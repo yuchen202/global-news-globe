@@ -7,10 +7,14 @@ No full article text is republished.
 import hashlib
 import html
 import json
+import os
 import re
 import sys
+import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -262,6 +266,162 @@ def fetch_feed(source, channel, url, now):
     return items
 
 
+# ---------- English -> Chinese translation ----------
+# Primary: SimplyTranslate "iciba" engine (free, no key; title+summary are
+# sent in one request joined by a separator that survives translation).
+# Fallbacks: MyMemory, then Google's public gtx endpoint. Every provider is
+# best-effort: any failure falls back to the English original and must never
+# fail the whole fetch. Translations from the previous news.json are reused
+# (matched by id/url) so each 30-minute run only translates new items.
+SEP = "\n@@@\n"
+CJK = re.compile(r"[\u4e00-\u9fff]")
+TRANSLATE_WORKERS = 4
+TRANSLATE_DEADLINE_S = 12 * 60  # hard budget so a slow provider can't stall cron
+
+
+def _get_json(url, timeout=25):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.load(resp)
+
+
+def _tr_iciba(text):
+    url = ("https://simplytranslate.org/api/translate/?engine=iciba"
+           "&from=en&to=zh-CN&text=" + urllib.parse.quote(text))
+    return (_get_json(url).get("translated_text") or "").strip()
+
+
+def _tr_mymemory(text):
+    # 500-byte request limit; truncate on a byte boundary.
+    raw = text.encode("utf-8")[:480]
+    text = raw.decode("utf-8", "ignore")
+    url = ("https://api.mymemory.translated.net/get?langpair=en|zh-CN&q="
+           + urllib.parse.quote(text))
+    data = _get_json(url)
+    out = ((data.get("responseData") or {}).get("translatedText") or "").strip()
+    if "QUERY LENGTH LIMIT" in out.upper() or "INVALID" in out.upper():
+        return ""
+    return out
+
+
+def _tr_google(text):
+    url = ("https://translate.googleapis.com/translate_a/single?client=gtx"
+           "&sl=en&tl=zh-CN&dt=t&q=" + urllib.parse.quote(text))
+    data = _get_json(url)
+    return "".join(seg[0] for seg in (data[0] or []) if seg and seg[0]).strip()
+
+
+def _valid_zh(text):
+    return bool(text) and bool(CJK.search(text))
+
+
+def translate_pair(title, summary):
+    """Return (title_zh, summary_zh); either may fall back to English."""
+    combined = title + SEP + summary if summary else title
+    for attempt in range(3):  # primary provider with backoff
+        try:
+            out = _tr_iciba(combined)
+            parts = out.split("@@@")
+            t_zh = parts[0].strip() if parts else ""
+            s_zh = parts[1].strip() if len(parts) > 1 else ""
+            if _valid_zh(t_zh):
+                return t_zh, (s_zh if _valid_zh(s_zh) else summary)
+        except Exception:
+            pass
+        if attempt < 2:
+            time.sleep(1.5 * (attempt + 1))
+    for provider in (_tr_mymemory, _tr_google):  # fallbacks, one try each
+        try:
+            t_zh = provider(title)
+            if _valid_zh(t_zh):
+                s_zh = ""
+                if summary:
+                    try:
+                        s_zh = provider(summary)
+                    except Exception:
+                        s_zh = ""
+                return t_zh, (s_zh if _valid_zh(s_zh) else summary)
+        except Exception:
+            continue
+    return title, summary
+
+
+def load_translation_cache():
+    """Reuse title_zh/summary_zh/place_zh from the previous news.json."""
+    by_id, by_url, places = {}, {}, {}
+    try:
+        prev = json.loads(OUT.read_text(encoding="utf-8"))
+    except Exception:
+        return by_id, by_url, places
+    for item in prev.get("items", []):
+        if item.get("title_zh") and _valid_zh(item["title_zh"]):
+            entry = (item.get("title"), item["title_zh"], item.get("summary_zh") or "")
+            by_id[item.get("id")] = entry
+            by_url[item.get("url")] = entry
+        if item.get("place") and item.get("place_zh") and _valid_zh(item["place_zh"]):
+            places[item["place"]] = item["place_zh"]
+    return by_id, by_url, places
+
+
+def translate_items(items):
+    by_id, by_url, place_cache = load_translation_cache()
+    todo = []
+    for item in items:
+        cached = by_id.get(item["id"]) or by_url.get(item["url"])
+        if cached and cached[0] == item["title"]:
+            item["title_zh"] = cached[1]
+            item["summary_zh"] = cached[2] or item["summary"]
+        else:
+            todo.append(item)
+    print(f"translation: {len(items) - len(todo)} cached, {len(todo)} new")
+    deadline = time.time() + TRANSLATE_DEADLINE_S
+    done = 0
+    if todo and not os.environ.get("NO_TRANSLATE"):
+        with ThreadPoolExecutor(TRANSLATE_WORKERS) as pool:
+            futures = {pool.submit(translate_pair, i["title"], i["summary"]): i
+                       for i in todo}
+            for fut in as_completed(futures):
+                item = futures[fut]
+                try:
+                    item["title_zh"], item["summary_zh"] = fut.result()
+                except Exception:
+                    item["title_zh"], item["summary_zh"] = item["title"], item["summary"]
+                done += 1
+                if time.time() > deadline:
+                    print("translation deadline reached; rest fall back to English",
+                          file=sys.stderr)
+                    for other in todo:
+                        other.setdefault("title_zh", other["title"])
+                        other.setdefault("summary_zh", other["summary"])
+                    break
+    for item in items:  # fields always present; English is the fallback
+        item.setdefault("title_zh", item["title"])
+        item.setdefault("summary_zh", item["summary"])
+    ok = sum(1 for i in items if _valid_zh(i["title_zh"]))
+    print(f"translation: title_zh {ok}/{len(items)} "
+          f"({ok / max(1, len(items)):.0%}) contain Chinese")
+    translate_places(items, place_cache)
+
+
+def translate_places(items, cache):
+    places = sorted({i["place"] for i in items if i.get("place")})
+    missing = [p for p in places if p not in cache]
+    if missing and not os.environ.get("NO_TRANSLATE"):
+        for start in range(0, len(missing), 15):  # batch lines in one request
+            chunk = missing[start:start + 15]
+            try:
+                out = _tr_iciba(SEP.join(chunk))
+                parts = [p.strip() for p in out.split("@@@")]
+                if len(parts) == len(chunk):
+                    for src, dst in zip(chunk, parts):
+                        if _valid_zh(dst):
+                            cache[src] = dst
+            except Exception as exc:
+                print(f"place translation failed: {exc}", file=sys.stderr)
+    for item in items:
+        item["place_zh"] = cache.get(item.get("place")) or item.get("place")
+
+
 def fetch_markets():
     out = []
     for name, symbol in MARKETS:
@@ -312,6 +472,14 @@ def main():
         per_source[item["source"]] = per_source.get(item["source"], 0) + 1
         capped.append(item)
     unique = capped[:300]
+    try:
+        translate_items(unique)
+    except Exception as exc:  # translation must never sink the fetch
+        print(f"translation step failed, keeping English: {exc}", file=sys.stderr)
+        for item in unique:
+            item.setdefault("title_zh", item["title"])
+            item.setdefault("summary_zh", item["summary"])
+            item.setdefault("place_zh", item.get("place"))
 
     payload = {
         "generated_at": now.isoformat().replace("+00:00", "Z"),
