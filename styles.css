@@ -394,7 +394,24 @@ footer p{margin:0 0 6px;max-width:640px}
 }
 .pop-meta{margin-top:8px;font-size:13px;color:var(--secondary-label);font-variant-numeric:tabular-nums}
 .pop-meta .src{font-weight:600;color:var(--label)}
+/* same-country paging: hairline row, navy ink, square corners */
+.pop-pager{
+  margin-top:10px;border-top:1px solid rgba(0,43,73,.14);
+  display:flex;align-items:center;justify-content:space-between;gap:4px;
+}
+.pop-page{
+  display:flex;align-items:center;gap:2px;min-height:44px;padding:0 6px;
+  color:#002b49;font-size:14px;font-weight:600;letter-spacing:.01em;border-radius:2px;
+}
+.pop-page svg{width:16px;height:16px;color:#187aba}
+.pop-page:active{background:rgba(0,43,73,.06)}
+.pop-page:disabled{opacity:.32;pointer-events:none}
+.pop-page-info{
+  font-size:13px;color:rgba(0,43,73,.66);font-variant-numeric:tabular-nums;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
 .pop-foot{margin-top:10px;border-top:1px solid var(--separator)}
+.pop-pager+.pop-foot{margin-top:0}
 .pop-detail{
   display:flex;align-items:center;justify-content:space-between;width:100%;
   min-height:48px;padding:12px 0;color:var(--blue);font-size:16px;font-weight:600;

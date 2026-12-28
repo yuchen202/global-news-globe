@@ -30,7 +30,7 @@ const STRINGS = {
     noActive:"该时刻没有仍在停留的光点",replay:"▶ 回放",pause:"⏸ 暂停",noMarket:"行情暂时不可用",noMarketNews:"暂无市场快讯",
     importance:"重要性",source:"来源",place:"事发地",publishedBJ:"发布时间（北京时间）",localTime:"事发地约当地时间",
     lightUntil:"地球光点停留至",readOriginal:"阅读原文 ↗",locate:"在地球仪查看",related:"相关新闻",viewDetail:"查看详情",close:"关闭",
-    noSummary:"（该来源未提供摘要，请阅读原文。）",all:"全部",globeKicker:"环球新闻地图 · 实时地球",globeTitle:"地球",globeLede:"全球快讯按事发地标在地球上：陆地与国界为矢量面和线，晨昏线按真实太阳位置分隔昼夜，光点按重要程度停留 4–24 小时。",statPoints:"当前光点",statNamed:"地点定位覆盖",statSources:"新闻来源",boundaryNote:"国家边界：Natural Earth（公共领域），已简化供网页显示；国界画法不代表政治立场。",sourceBase:"（来源地）",namedOf:"{n} / {total} 条已定位到事发地"},
+    noSummary:"（该来源未提供摘要，请阅读原文。）",all:"全部",globeKicker:"环球新闻地图 · 实时地球",globeTitle:"地球",globeLede:"全球快讯按事发地标在地球上：陆地与国界为矢量面和线，晨昏线按真实太阳位置分隔昼夜，光点按重要程度停留 4–24 小时。",statPoints:"当前光点",statNamed:"地点定位覆盖",statSources:"新闻来源",boundaryNote:"国家边界：Natural Earth（公共领域），已简化供网页显示；国界画法不代表政治立场。",sourceBase:"（来源地）",namedOf:"{n} / {total} 条已定位到事发地",prevNews:"上一条",nextNews:"下一条",countryStories:"{country} · {n} 条"},
   en:{brand:"Global News Globe",brandSub:"环球新闻地图",nav_home:"Home",nav_news:"News",nav_globe:"Globe",nav_market:"Markets",
     categories:"Categories",regions:"Regions",homeTitle:"Global News",beijingTime:"Beijing time",topStories:"Top Stories",catEntry:"Categories",
     openGlobe:"Open globe",day:"Day",terminator:"Terminator",night:"Night",searchPh:"Search headlines, places, sources…",searchLabel:"Search news",
@@ -47,7 +47,7 @@ const STRINGS = {
     noActive:"No light points were active at that moment",replay:"▶ Replay",pause:"⏸ Pause",noMarket:"Market data unavailable",noMarketNews:"No market news yet",
     importance:"Importance",source:"Source",place:"Location",publishedBJ:"Published (Beijing)",localTime:"Approx. local time",
     lightUntil:"Light point stays until",readOriginal:"Read original ↗",locate:"View on globe",related:"Related news",viewDetail:"View details",close:"Close",
-    noSummary:"(No summary from this source — please read the original.)",all:"All",globeKicker:"Global News Globe · Live",globeTitle:"Globe",globeLede:"Headlines pinned where they happened: land and borders drawn as vector shapes and lines, the terminator following the real sun, light points staying 4–24 hours by importance.",statPoints:"Active points",statNamed:"Place coverage",statSources:"Sources",boundaryNote:"Country boundaries: Natural Earth (public domain), simplified for the web; borders imply no political position.",sourceBase:" (source base)",namedOf:"{n} of {total} located to a named place"}
+    noSummary:"(No summary from this source — please read the original.)",all:"All",globeKicker:"Global News Globe · Live",globeTitle:"Globe",globeLede:"Headlines pinned where they happened: land and borders drawn as vector shapes and lines, the terminator following the real sun, light points staying 4–24 hours by importance.",statPoints:"Active points",statNamed:"Place coverage",statSources:"Sources",boundaryNote:"Country boundaries: Natural Earth (public domain), simplified for the web; borders imply no political position.",sourceBase:" (source base)",namedOf:"{n} of {total} located to a named place",prevNews:"Previous",nextNews:"Next",countryStories:"{country} · {n} stories"}
 };
 const CAT_EN = {"政治":"Politics","经济":"Economy","市场":"Markets","冲突":"Conflict","灾害":"Disasters","科技":"Technology","社会":"Society","气候":"Climate","全部":"All"};
 const REGION_EN = {"亚洲":"Asia","欧洲":"Europe","北美":"North America","南美":"South America","中东":"Middle East","非洲":"Africa","大洋洲":"Oceania","全球":"Global","极地":"Polar","全部":"All"};
@@ -133,6 +133,12 @@ async function loadWorld(){
         }
         return v;
       });
+      /* raw lon/lat rings + bbox kept for country lookup (preview paging) */
+      let bx0=180,by0=90,bx1=-180,by1=-90;
+      for(const flat of c.r) for(let i=0;i<flat.length;i+=2){
+        if(flat[i]<bx0)bx0=flat[i]; if(flat[i]>bx1)bx1=flat[i];
+        if(flat[i+1]<by0)by0=flat[i+1]; if(flat[i+1]>by1)by1=flat[i+1];
+      }
       /* bounding cap for back-face culling: centre + angular radius */
       let cx=0,cy=0,cz=0,n=0;
       for(const ring of rings) for(let i=0;i<ring.length;i+=3){cx+=ring[i];cy+=ring[i+1];cz+=ring[i+2];n++;}
@@ -140,10 +146,105 @@ async function loadWorld(){
       let minDot=1;
       for(const ring of rings) for(let i=0;i<ring.length;i+=3)
         minDot=Math.min(minDot,cx*ring[i]+cy*ring[i+1]+cz*ring[i+2]);
-      return {rings,c:[cx,cy,cz],sinR:Math.sqrt(Math.max(0,1-minDot*minDot))};
+      return {name:c.n,rings,raw:c.r,bbox:[bx0,by0,bx1,by1],
+              c:[cx,cy,cz],sinR:Math.sqrt(Math.max(0,1-minDot*minDot))};
     });
   }catch(e){ WORLD=null; /* globe still draws ocean, terminator and points */ }
 }
+/* ---------- country lookup for preview paging ----------
+   Which country a light point belongs to, so the preview can page
+   through that country's active stories. Frontend-only (no change to
+   the 5-minute fetch): (1) the place label the fetcher assigned
+   ("New York, USA" -> USA, "Bangladesh" -> Bangladesh) via an alias
+   table — most reliable, it knows what the story is about; (2) if the
+   label names no country (EU, Jerusalem, Kashmir, sea straits...),
+   point-in-polygon against the Natural Earth rings; (3) simplified
+   coastlines miss some coastal cities (Chennai, Hong Kong, Beirut),
+   so fall back to the nearest country polygon within 0.35 degrees
+   (coastal misses measure under 0.05; wider would claim sea stories
+   like the Persian Gulf for a neighbouring country).
+   Still nothing (open ocean) -> no paging group. Source-base pins
+   group by their pinned coordinates, keeping the "(source base)" tag. */
+const COUNTRY_ZH_EXTRA={"United States of America":"美国","United Kingdom":"英国",
+  "Turkey":"土耳其","Dem. Rep. Congo":"刚果（金）","Dominican Rep.":"多米尼加",
+  "S. Sudan":"南苏丹","Palestine":"巴勒斯坦","Burkina Faso":"布基纳法索",
+  "Moldova":"摩尔多瓦","Niger":"尼日尔","Hong Kong":"中国","Macao":"中国"};
+const COUNTRY_ALIAS={"USA":"United States of America","United States":"United States of America",
+  "UK":"United Kingdom","Türkiye":"Turkey","DR Congo":"Dem. Rep. Congo",
+  "Dominican Republic":"Dominican Rep.","South Sudan":"S. Sudan",
+  "Palestinian territories":"Palestine","West Bank":"Palestine","Hong Kong":"China","Macao":"China"};
+function countryZh(en){
+  if(COUNTRY_ZH_EXTRA[en]) return COUNTRY_ZH_EXTRA[en];
+  const hit=COUNTRY_LABELS.find(c=>c[0]===en);
+  return hit?hit[1]:en;
+}
+function countryFromPlace(place){
+  if(!place) return null;
+  const tail=place.includes(", ")?place.slice(place.lastIndexOf(", ")+2):place;
+  const name=COUNTRY_ALIAS[tail]||tail;
+  if(["EU","Jerusalem","Kashmir","Persian Gulf","Strait of Hormuz"].includes(tail)) return null;
+  return {key:name,en:name,zh:countryZh(name)};
+}
+function ringContains(flat,lon,lat){
+  let inside=false;
+  for(let i=0,j=flat.length-2;i<flat.length;j=i,i+=2){
+    const xi=flat[i],yi=flat[i+1],xj=flat[j],yj=flat[j+1];
+    if(((yi>lat)!==(yj>lat)) && lon<(xj-xi)*(lat-yi)/(yj-yi)+xi) inside=!inside;
+  }
+  return inside;
+}
+function segDist2(px,py,ax,ay,bx,by){
+  const dx=bx-ax,dy=by-ay,l2=dx*dx+dy*dy;
+  let t=l2?((px-ax)*dx+(py-ay)*dy)/l2:0; t=Math.max(0,Math.min(1,t));
+  const ex=ax+t*dx-px,ey=ay+t*dy-py; return ex*ex+ey*ey;
+}
+function countryFromCoords(lon,lat,world){
+  if(!world||lon==null||lat==null) return null;
+  let best=null,bestArea=Infinity;
+  for(const c of world){
+    const [x0,y0,x1,y1]=c.bbox;
+    if(lon<x0||lon>x1||lat<y0||lat>y1) continue;
+    let hits=0; for(const flat of c.raw) if(ringContains(flat,lon,lat)) hits++;
+    if(hits%2===1){ /* enclaves: smallest containing country wins */
+      const area=(x1-x0)*(y1-y0);
+      if(area<bestArea){bestArea=area;best=c;}
+    }
+  }
+  if(!best){ /* coastal miss: nearest polygon within 0.35 degrees */
+    const kx=Math.cos(lat*Math.PI/180), px=lon*kx;
+    let bd=0.1225; /* 0.35^2 */
+    for(const c of world){
+      const [x0,y0,x1,y1]=c.bbox;
+      if(lon<x0-2.5||lon>x1+2.5||lat<y0-2.5||lat>y1+2.5) continue;
+      for(const flat of c.raw)
+        for(let i=0,j=flat.length-2;i<flat.length;j=i,i+=2){
+          const d=segDist2(px,lat,flat[j]*kx,flat[j+1],flat[i]*kx,flat[i+1]);
+          if(d<bd){bd=d;best=c;}
+        }
+    }
+  }
+  if(!best) return null;
+  const name=COUNTRY_ALIAS[best.name]||best.name;
+  return {key:name,en:name,zh:countryZh(name)};
+}
+function countryOf(item){
+  if(item._country!==undefined && (item._country||!WORLD)) return item._country;
+  item._country=countryFromPlace(item.place)||countryFromCoords(item.lon,item.lat,WORLD);
+  return item._country;
+}
+function countryLabel(c){ return LANG==="en"?c.en:c.zh; }
+/* Active stories in the same country at the cursor moment, most
+   important first, then newest — the preview paging group. */
+function previewGroup(item){
+  const c=countryOf(item);
+  if(!c) return {country:null,list:[item],index:0};
+  const list=activeItems(cursorDate())
+    .filter(i=>{const k=countryOf(i);return k&&k.key===c.key;})
+    .sort((a,b)=>b.importance-a.importance||b._pub-a._pub);
+  const index=Math.max(0,list.findIndex(i=>i.id===item.id));
+  return {country:c,list:list.length?list:[item],index};
+}
+
 /* ---------- time helpers ---------- */
 function locale(){ return LANG==="en" ? "en-US" : "zh-CN"; }
 const fmtBJ = {format:d=>new Intl.DateTimeFormat(locale(),{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false}).format(d)};
@@ -642,6 +743,16 @@ popEl.className="globe-pop"; popEl.setAttribute("role","dialog"); popEl.setAttri
 function renderPreview(){
   if(!preview) return;
   const item=preview.item, p=new Date(item.published_at), summary=itemSummary(item);
+  /* paging group recomputed each render so timeline replay, language
+     switches and the 5-minute data refresh keep it current */
+  const group=previewGroup(item);
+  preview.group=group.list; preview.index=group.index; preview.country=group.country;
+  const pager=group.country&&group.list.length>1?`
+    <div class="pop-pager">
+      <button class="pop-page" data-dir="-1" aria-label="${t("prevNews")}" ${group.index<=0?"disabled":""}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5.5-6 6.5 6 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${t("prevNews")}</span></button>
+      <span class="pop-page-info">${esc(t("countryStories",{country:countryLabel(group.country),n:group.list.length}))} · ${group.index+1} / ${group.list.length}</span>
+      <button class="pop-page" data-dir="1" aria-label="${t("nextNews")}" ${group.index>=group.list.length-1?"disabled":""}><span>${t("nextNews")}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5.5 6 6.5-6 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>`:"";
   popEl.setAttribute("aria-label",itemTitle(item));
   popEl.innerHTML=`
     <span class="pop-arrow" aria-hidden="true"></span>
@@ -654,7 +765,9 @@ function renderPreview(){
     <span class="pop-title">${esc(itemTitle(item))}</span>
     ${summary?`<p class="pop-summary">${esc(summary)}</p>`:""}
     <div class="pop-meta"><span class="src">${esc(item.source)}</span>${item.place?" · "+esc(placeLabel(item)):""} · <time datetime="${item.published_at}">${relTime(p,new Date())}</time></div>
+    ${pager}
     <div class="pop-foot"><button class="pop-detail"><span>${t("viewDetail")}</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button></div>`;
+  popEl.querySelectorAll(".pop-page").forEach(b=>b.onclick=()=>pagePreview(+b.dataset.dir));
   popEl.querySelector(".pop-close").onclick=()=>closePreview();
   popEl.querySelector(".pop-detail").onclick=()=>{ const it=preview.item; closePreview(false); openDetail(it); };
   preview.h=popEl.offsetHeight;
@@ -669,6 +782,27 @@ function openPreview(item,canvas){
   positionPreview();
   void popEl.offsetWidth; /* restart the fade/scale transition */
   popEl.classList.add("open");
+}
+/* Page within the same country (no wrap-around: ends disable). The
+   selection ring moves to the new point; if it is behind the globe or
+   off-canvas at the current zoom, the globe flies to it and the popover
+   waits (preview.flying) instead of closing mid-flight. */
+function pagePreview(dir){
+  if(!preview) return;
+  const group=previewGroup(preview.item);
+  const next=group.index+dir;
+  if(next<0||next>=group.list.length) return;
+  const item=group.list[next];
+  preview.item=item; state.selected=item;
+  renderPreview();
+  const canvas=preview.canvas, w=canvas.clientWidth, h=canvas.clientHeight;
+  const pos=jitterOf(item);
+  const p=project(pos.lon,pos.lat,w/2,h/2,(Math.min(w,h)/2-14)*globe.zoom);
+  if(!p||p.x<0||p.x>w||p.y<0||p.y>h){
+    preview.flying=true;
+    flyTo(pos.lon,pos.lat);
+  }
+  positionPreview();
 }
 function closePreview(clearSelection=true){
   if(!preview) return;
@@ -685,8 +819,22 @@ function positionPreview(){
   const pos=jitterOf(item);
   const p=project(pos.lon,pos.lat,w/2,h/2,(Math.min(w,h)/2-14)*globe.zoom);
   if(!p || p.x<-8 || p.x>w+8 || p.y<-8 || p.y>h+8){
+    if(preview.flying && globe.targetLon!=null){
+      /* paging flight in progress: hold the popover centred until the
+         point swings into view, then anchor to it as usual */
+      if(!matchMedia("(max-width:640px)").matches){
+        const pw=Math.min(320,w-24), ph=preview.h||popEl.offsetHeight;
+        popEl.style.width=pw+"px";
+        popEl.style.left=((w-pw)/2)+"px";
+        popEl.style.top=Math.max(10,(h-ph)/2)+"px";
+        popEl.classList.remove("above","below");
+      }
+      return;
+    }
+    preview.flying=false;
     closePreview(); return; /* behind the globe or zoomed/panned off-canvas */
   }
+  preview.flying=false;
   if(matchMedia("(max-width:640px)").matches){ /* bottom sheet via CSS */
     popEl.classList.remove("above","below"); return;
   }
@@ -759,6 +907,7 @@ function bindGlobe(canvas){
     pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
     try{canvas.setPointerCapture(e.pointerId);}catch(_){}
     globe.dragging=true; globe.targetLon=null; canvas.style.cursor="grabbing";
+    if(preview) preview.flying=false; /* user grabbed the globe: flight over */
     if(pointers.size===1){
       globe.moved=0; globe.lastX=e.clientX; globe.lastY=e.clientY;
       globe.startX=e.clientX; globe.startY=e.clientY;
@@ -926,7 +1075,12 @@ function initControls(){
     else resetGlobeView();
   });
   syncZoomButtons();
-  document.addEventListener("keydown",e=>{ if(e.key==="Escape") closePreview(); });
+  document.addEventListener("keydown",e=>{
+    if(e.key==="Escape"){ closePreview(); return; }
+    if(!preview||/INPUT|TEXTAREA/.test(document.activeElement?.tagName||"")) return;
+    if(e.key==="ArrowLeft") pagePreview(-1);
+    else if(e.key==="ArrowRight") pagePreview(1);
+  });
   document.addEventListener("pointerdown",e=>{
     /* tap outside closes — except on the globe itself (tap logic there),
        the language switch and timeline controls (preview follows those) */
