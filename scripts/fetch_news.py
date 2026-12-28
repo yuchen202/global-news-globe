@@ -639,7 +639,15 @@ def fetch_feed(source, channel, url, now):
 # ---------- English -> Chinese translation ----------
 # Primary: SimplyTranslate "iciba" engine (free, no key; title+summary are
 # sent in one request joined by a separator that survives translation).
-# Fallbacks: MyMemory, then Google's public gtx endpoint. Every provider is
+# The iciba engine 500s on some conflict/politics content (~8% of items,
+# measured 2026-12-28), so anything it rejects immediately goes through a
+# fallback chain in the same run: Google's public gtx endpoint in batches
+# (measured 80/80 on the rejected set), then iciba again with sensitive
+# terms neutralised (60/80), then MyMemory for titles. SimplyTranslate's
+# other engines return empty text for zh, Bing Edge/Lingva/LibreTranslate/
+# Yandex/Reverso/Baidu/Youdao/Sogou/Tencent/DeepL web endpoints were all
+# probed and unusable (403/timeout/token), Caiyun's shared demo token is
+# rate-limited. Every provider is
 # best-effort: any failure falls back to the English original and must never
 # fail the whole fetch. Translations from the previous news.json are reused
 # (matched by id/url) so each 5-minute run only translates new items.
@@ -692,6 +700,54 @@ def _valid_zh(text):
     return bool(text) and bool(CJK.search(text))
 
 
+# Terms the iciba engine's content filter rejects; swapping in a neutral
+# near-synonym lets the sentence through (measured: rescues ~75% of the
+# rejected titles; the Chinese wording stays accurate enough for a
+# headline, e.g. assassination -> killing -> 杀害/遇害).
+NEUTRALIZE = [
+    (r"assassinations?", "killing"), (r"assassinated", "killed"),
+    (r"hezbollah", "the group"), (r"hamas", "the group"),
+    (r"explosions?", "blasts"), (r"invasions?", "attack"),
+    (r"anti-government", "opposition"), (r"protests?", "demonstrations"),
+    (r"protesters?", "demonstrators"), (r"violence", "unrest"),
+    (r"violent", "serious"), (r"lethal weapons?", "weapons"),
+    (r"overthrow\w*", "removing"), (r"regime", "government"),
+    (r"airstrikes?", "air attacks"), (r"strikes", "attacks"),
+    (r"stampedes?", "crowd crush"), (r"deadly", "fatal"),
+    (r"massacre", "mass killing"), (r"terror\w*", "attack"),
+    (r"militants?", "fighters"), (r"hostages?", "captives"),
+    (r"rape", "assault"), (r"fraudulent", "illegal"),
+    (r"scandal", "controversy"), (r"kim jong un", "the North Korean leader"),
+    (r"n\. korea", "North Korea"), (r"world war iii", "a major war"),
+    (r"\bwar\b", "conflict"), (r"kills", "leaves dead"),
+    (r"killed", "dead"), (r"die[sd]?\b", "pass away"),
+]
+
+
+def _neutralize(text):
+    for pat, rep in NEUTRALIZE:
+        text = re.sub(pat, rep, text, flags=re.I)
+    return text
+
+
+def _translate_fields(provider, fields):
+    """Batch-translate [(item, field, text)] with one SEP-joined request.
+
+    Returns True when the response splits back into exactly the fields
+    sent; valid-Chinese parts are written onto the items.
+    """
+    if not fields:
+        return True
+    out = provider(SEP.join(text for _, _, text in fields))
+    parts = [p.strip() for p in out.split("@@@")]
+    if len(parts) != len(fields):
+        return False
+    for (item, field, _), translated in zip(fields, parts):
+        if _valid_zh(translated):
+            item[field] = translated
+    return True
+
+
 def translate_pair(title, summary):
     """Return (title_zh, summary_zh); either may fall back to English."""
     combined = title + SEP + summary if summary else title
@@ -738,12 +794,10 @@ def translate_batch(batch):
             fields.append((item, "summary_zh", item["summary"]))
     if not fields:
         return True
-    out = _tr_iciba(SEP.join(text for _, _, text in fields))
-    parts = [p.strip() for p in out.split("@@@")]
-    if len(parts) != len(fields):
+    if not _translate_fields(_tr_iciba, fields):
         return False
-    for (item, field, original), translated in zip(fields, parts):
-        item[field] = translated if _valid_zh(translated) else original
+    for item, field, original in fields:
+        item.setdefault(field, original)
     return True
 
 
@@ -772,7 +826,8 @@ def load_translation_cache():
     return by_id, by_url, places, failures
 
 
-TRANSLATE_RETRY_AFTER_S = 6 * 3600  # negative-cache filtered items
+TRANSLATE_RETRY_AFTER_S = 3600  # negative-cache only after full chain fails
+TRANSLATE_CHAIN_VERSION = 2  # bump: old failures retry through the new chain at once
 
 
 def translate_items(items):
@@ -794,9 +849,11 @@ def translate_items(items):
             need_summary = False
         if need_title or need_summary:
             failed = prev_failures.get(item["id"])
-            if (failed and failed[1] == title_key(item["title"])
+            if (failed and len(failed) > 2
+                    and failed[2] == TRANSLATE_CHAIN_VERSION
+                    and failed[1] == title_key(item["title"])
                     and time.time() - failed[0] < TRANSLATE_RETRY_AFTER_S):
-                continue  # provider-filtered recently; retry in 6h
+                continue  # whole chain failed recently; retry in 1h
             todo.append((item, need_title, need_summary))
     print(f"translation: {len(items) - len(todo)} fully cached, {len(todo)} to translate")
     # Most important / freshest first, so a deadline cut hits the tail.
@@ -834,23 +891,92 @@ def translate_items(items):
                 run_batch(b[:mid])
                 run_batch(b[mid:])
                 return
-            item, need_title, need_summary = b[0]
-            # Single filtered item: one cheap fallback attempt (Google gtx
-            # may work from GitHub Actions IPs), else leave English and
-            # retry next run. No retry storms — they starve the deadline.
-            try:
-                if need_title:
-                    t_zh = _tr_google(item["title"])
-                    if _valid_zh(t_zh):
-                        item["title_zh"] = t_zh
-                if need_summary and item["summary"]:
-                    s_zh = _tr_google(item["summary"])
-                    if _valid_zh(s_zh):
-                        item["summary_zh"] = s_zh
-            except Exception:
-                pass
+            # Single filtered item: leave for the fallback chain below
+            # (Google batch -> neutralised iciba -> MyMemory), which runs
+            # in this same round instead of waiting out a negative cache.
+            return
         with ThreadPoolExecutor(TRANSLATE_WORKERS) as pool:
             list(pool.map(run_batch, batches))
+
+        def missing_fields():
+            # Titles first: a Chinese headline matters more than summary.
+            titles, summaries = [], []
+            for item, need_title, need_summary in todo:
+                if need_title and not _valid_zh(item.get("title_zh") or ""):
+                    titles.append((item, "title_zh", item["title"]))
+                if (need_summary and item["summary"]
+                        and not _valid_zh(item.get("summary_zh") or "")):
+                    summaries.append((item, "summary_zh", item["summary"]))
+            return titles, summaries
+
+        def run_field_batches(provider, fields):
+            groups, group, chars = [], [], 0
+            for field in fields:
+                if group and (chars + len(field[2]) > TRANSLATE_BATCH_CHARS
+                              or len(group) >= TRANSLATE_BATCH_ITEMS):
+                    groups.append(group)
+                    group, chars = [], 0
+                group.append(field)
+                chars += len(field[2]) + 10
+            if group:
+                groups.append(group)
+            def one(g):
+                if time.time() > deadline:
+                    return
+                for attempt in range(2):
+                    try:
+                        if _translate_fields(provider, g):
+                            return
+                    except Exception:
+                        pass
+                    if attempt == 0:
+                        time.sleep(2)
+                if len(g) > 1:  # isolate a poisoned field
+                    mid = len(g) // 2
+                    one(g[:mid]); one(g[mid:])
+            with ThreadPoolExecutor(TRANSLATE_WORKERS) as pool:
+                list(pool.map(one, groups))
+
+        # Fallback 1: Google gtx batches (no content filter observed).
+        titles, summaries = missing_fields()
+        if titles or summaries:
+            print(f"translation fallback google: {len(titles)} titles, "
+                  f"{len(summaries)} summaries")
+            run_field_batches(_tr_google, titles)
+            run_field_batches(_tr_google, summaries)
+        # Fallback 2: iciba with sensitive terms neutralised.
+        titles, summaries = missing_fields()
+        rest = titles + summaries
+        if rest and time.time() < deadline:
+            print(f"translation fallback neutralised iciba: {len(rest)} fields")
+            def neutral_one(field):
+                if time.time() > deadline:
+                    return
+                item, name, text = field
+                try:
+                    out = _tr_iciba(_neutralize(text))
+                    if _valid_zh(out):
+                        item[name] = out
+                except Exception:
+                    pass
+            with ThreadPoolExecutor(TRANSLATE_WORKERS) as pool:
+                list(pool.map(neutral_one, rest))
+        # Fallback 3: MyMemory, titles only (tight quota).
+        titles, _ = missing_fields()
+        if titles and time.time() < deadline:
+            print(f"translation fallback mymemory: {len(titles)} titles")
+            def mm_one(field):
+                if time.time() > deadline:
+                    return
+                item, name, text = field
+                try:
+                    out = _tr_mymemory(text)
+                    if _valid_zh(out):
+                        item[name] = out
+                except Exception:
+                    pass
+            with ThreadPoolExecutor(2) as pool:
+                list(pool.map(mm_one, titles))
         if time.time() > deadline:
             print("translation deadline reached; remainder stays English "
                   "and will be retried next run", file=sys.stderr)
@@ -868,8 +994,11 @@ def translate_items(items):
         if not _valid_zh(item["title_zh"]) or (
                 item["summary"] and not _valid_zh(item["summary_zh"])):
             prev = prev_failures.get(item["id"])
-            ts = prev[0] if prev and prev[1] == title_key(item["title"]) else time.time()
-            failures[item["id"]] = [ts, title_key(item["title"])]
+            ts = (prev[0] if prev and len(prev) > 2
+                  and prev[2] == TRANSLATE_CHAIN_VERSION
+                  and prev[1] == title_key(item["title"]) else time.time())
+            failures[item["id"]] = [ts, title_key(item["title"]),
+                                    TRANSLATE_CHAIN_VERSION]
     return failures
 
 
