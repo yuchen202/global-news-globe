@@ -521,3 +521,69 @@ footer p{margin:0 0 6px;max-width:640px}
 .globe-head{position:relative}
 .globe-clock{position:absolute;top:0;right:0}
 @media (max-width:640px){.globe-clock{position:static;text-align:left;margin-top:6px}}
+
+/* ---------- Full-interface review fixes (2026-12-28) ----------
+   Phone header: language switch becomes its own slim row; the large
+   title, date line and local clock share one row without squeezing.
+   No element may force another into per-character wrapping. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.large-title>div:first-child{flex:1 1 auto;min-width:0}
+.large-title h1,.large-title h2{white-space:nowrap}
+.large-title p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.live-clock{flex:0 0 auto}
+.globe-open{background:#fff;color:var(--navy);border:1px solid rgba(0,43,73,.35);
+  box-shadow:0 1px 3px rgba(0,43,73,.14)}
+.globe-open:hover{background:#eef3f7}
+@media (max-width:860px){
+  #content{padding-top:14px}
+  .mobile-lang{position:static;display:flex;justify-content:flex-end;margin-bottom:10px}
+  .mobile-lang .lang-switch{width:124px;box-shadow:none}
+  .mobile-lang .lang-switch button{min-height:40px;padding:6px 10px;font-size:14px}
+  .large-title{padding-right:0;min-height:0;align-items:flex-end;margin-bottom:14px}
+  .large-title h1,.large-title h2{font-size:30px}
+  .large-title p{font-size:13px;margin-top:3px}
+  .live-clock span{font-size:19px}
+  .live-clock small{font-size:11px;white-space:nowrap}
+  .globe-kicker{padding-right:0}
+  .globe-head h2{font-size:30px}
+  .globe-hint{font-size:12px}
+  .globe-clock{position:absolute;top:22px;right:0}
+  .globe-clock span{font-size:17px}
+  #homeGlobe{height:min(38vh,340px)}
+  #mainGlobe{height:min(50vh,520px)}
+  .globe-open{right:12px;top:12px;min-height:40px;padding:8px 12px;font-size:13px}
+  .globe-zoom button{width:40px;height:40px}
+  .globe-legend{gap:10px;padding:10px 14px;font-size:12px}
+  .hero-story{padding:14px 16px 16px}
+  .hero-story .hs-title{font-size:17px}
+  .clocks{grid-template-columns:repeat(2,1fr)}
+  .clock{padding:12px 16px;text-align:left}
+  .clock:nth-child(3),.clock:nth-child(4){border-top:1px solid var(--separator)}
+  .clock:nth-child(3)::before{display:none}
+  .section-title{font-size:20px;margin:26px 0 10px}
+  .news-row{padding:13px 14px}
+  .news-title{font-size:16px}
+  .news-meta{font-size:12px}
+  .cat-tile{min-height:72px;padding:14px}
+  .segmented button{min-height:42px;font-size:14px}
+  .chip{min-height:40px;padding:8px 14px;font-size:14px}
+  #searchBox{font-size:16px;min-height:42px}
+  .timeline-card{padding:16px}
+  .timeline-head .pill-btn{margin-left:0;min-height:40px;padding:8px 14px;font-size:14px}
+  .market-row{gap:10px;padding:12px 14px}
+  .market-row b,.market-row .price{font-size:15px}
+  .market-row .chg{min-width:64px;font-size:13px}
+  .detail-head{padding:18px 16px}
+  #detailBody h2{font-size:24px}
+  .info-row{font-size:14px;padding:11px 14px}
+  .primary-btn,.secondary-btn{min-height:48px;font-size:16px;padding:12px 16px}
+  .pop-page{font-size:13px;padding:0 2px}
+  .pop-page-info{font-size:12px}
+  .pop-title{font-size:16px}
+  footer{margin-top:32px}
+}
+@media (max-width:380px){
+  .large-title h1,.large-title h2{font-size:27px}
+  .live-clock span{font-size:17px}
+  .cat-grid{gap:10px}
+}

@@ -505,6 +505,29 @@ function drawGlobe(canvas){
   ctx.restore();
   ctx.beginPath();ctx.arc(cx,cy,R,0,7);
   ctx.strokeStyle=GLOBE_STYLE.rim;ctx.lineWidth=1;ctx.stroke();
+  /* news light points: size by importance, brightness by freshness */
+  const hits=[], pulse=REDUCED_MOTION?1:1+.12*Math.sin(Date.now()/520);
+  const active=activeItems(when); /* cached 30s; several hundred points */
+  for(const item of active){
+    const pos=item._pos||jitterOf(item);
+    const q=proj(item._vec||toVec(pos.lon,pos.lat));
+    if(q[2]<.015) continue;
+    const fade=fadeOf(item,when), col=POINT_COLORS[item.category]||"#0b5fa5";
+    const base=(2.1+item.importance*.78)*(w<480?.76:1)*(1+.07*(globe.zoom-1))*(item.importance>=4?pulse:1);
+    if(item.importance>=4){
+      ctx.globalAlpha=(w<480?.10:.16)*fade;ctx.fillStyle=col;
+      ctx.beginPath();ctx.arc(q[0],q[1],base*(w<480?1.8:2.3),0,7);ctx.fill();
+    }
+    ctx.globalAlpha=fade;ctx.fillStyle=col;
+    ctx.beginPath();ctx.arc(q[0],q[1],base,0,7);ctx.fill();
+    ctx.globalAlpha=Math.min(1,fade+.15);ctx.strokeStyle="#fff";ctx.lineWidth=1.2;ctx.stroke();
+    ctx.globalAlpha=1;
+    if(state.selected && state.selected.id===item.id){
+      ctx.strokeStyle=GLOBE_STYLE.label;ctx.lineWidth=1.6;
+      ctx.beginPath();ctx.arc(q[0],q[1],base*2.1,0,7);ctx.stroke();
+    }
+    hits.push({x:q[0],y:q[1],item});
+  }
   /* country labels: front-facing only, tier order, rectangle collision skip */
   if(WORLD){
     const maxTier=Math.min(4,(w<480?2:3)+(globe.zoom>=1.7?1:0));
@@ -520,7 +543,7 @@ function drawGlobe(canvas){
     const placed=[], fontFamily=getComputedStyle(document.body).fontFamily;
     ctx.textAlign="center";ctx.textBaseline="middle";
     for(const c of cands){
-      const size=c.tier===1?12:c.tier===2?11:c.tier===3?10:9.5;
+      const size=(c.tier===1?12:c.tier===2?11:c.tier===3?10:9.5)-(w<480?1:0);
       ctx.font=`600 ${size}px ${fontFamily}`;
       const tw=ctx.measureText(c.text).width, th=size+4;
       const rect=[c.x-tw/2-3,c.y-th/2,c.x+tw/2+3,c.y+th/2];
@@ -532,29 +555,6 @@ function drawGlobe(canvas){
       ctx.fillStyle=GLOBE_STYLE.label;ctx.fillText(c.text,c.x,c.y);
     }
     ctx.globalAlpha=1;
-  }
-  /* news light points: size by importance, brightness by freshness */
-  const hits=[], pulse=REDUCED_MOTION?1:1+.12*Math.sin(Date.now()/520);
-  const active=activeItems(when); /* cached 30s; several hundred points */
-  for(const item of active){
-    const pos=item._pos||jitterOf(item);
-    const q=proj(item._vec||toVec(pos.lon,pos.lat));
-    if(q[2]<.015) continue;
-    const fade=fadeOf(item,when), col=POINT_COLORS[item.category]||"#0b5fa5";
-    const base=(2.1+item.importance*.78)*(1+.07*(globe.zoom-1))*(item.importance>=4?pulse:1);
-    if(item.importance>=4){
-      ctx.globalAlpha=.16*fade;ctx.fillStyle=col;
-      ctx.beginPath();ctx.arc(q[0],q[1],base*2.3,0,7);ctx.fill();
-    }
-    ctx.globalAlpha=fade;ctx.fillStyle=col;
-    ctx.beginPath();ctx.arc(q[0],q[1],base,0,7);ctx.fill();
-    ctx.globalAlpha=Math.min(1,fade+.15);ctx.strokeStyle="#fff";ctx.lineWidth=1.2;ctx.stroke();
-    ctx.globalAlpha=1;
-    if(state.selected && state.selected.id===item.id){
-      ctx.strokeStyle=GLOBE_STYLE.label;ctx.lineWidth=1.6;
-      ctx.beginPath();ctx.arc(q[0],q[1],base*2.1,0,7);ctx.stroke();
-    }
-    hits.push({x:q[0],y:q[1],item});
   }
   canvas._hits=hits;
   return hits;
