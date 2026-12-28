@@ -1,2 +1,37 @@
-# global-news-globe
-Global News Globe — 环球新闻地图：地球仪新闻光点、晨昏线与时间线
+# 环球新闻地图 · Global News Globe
+
+在地球仪上看全球新闻的静态网站，部署在 GitHub Pages。
+
+## 功能
+
+- **四菜单 + 详情页**：首页 / 快讯 / 地球 / 市场，点新闻进入详情（手机底部标签栏，平板/电脑侧边栏，含分类与地区子菜单）
+- **晨昏线地球仪**：按真实太阳位置分隔昼夜——白昼半球明亮，黑夜半球深暗并透出城市灯光，中间是琥珀色晨昏线；可拖拽旋转、点光点看新闻
+- **限时新闻光点**：新闻按事发地标记在地球上，普通新闻停留约 30–60 分钟、重要新闻 3 小时、重大新闻 6 小时，临近到期变小变淡后消失
+- **时间线回放**：拖动或播放过去 24 小时，重现该时刻的光点与晨昏线
+- **世界时钟与行情**：北京 / 东京 / 伦敦 / 纽约时钟，标普、纳指、恒生、日经、黄金、原油、比特币行情（红涨绿跌）
+- 快讯可按重要程度、分类、地区筛选并搜索
+
+## 数据如何更新
+
+GitHub Pages 是静态托管，本站用 GitHub Actions 每 30 分钟运行
+`scripts/fetch_news.py`，抓取 BBC、The Guardian、Al Jazeera、DW、
+The New York Times、CNBC、NPR、The Japan Times、The Straits Times、SCMP、
+Times of India 等媒体的公开 RSS，按关键词/城市词典定位事发地坐标，
+做分类与重要性标注，生成 `data/news.json` 提交回仓库，页面读取该 JSON。
+
+本站只展示新闻标题、简短摘要、来源与原文链接，不转载全文，版权归原媒体所有。
+
+## 本地运行
+
+```bash
+python3 scripts/fetch_news.py          # 生成 data/news.json
+python3 -m http.server 8000            # 打开 http://localhost:8000
+```
+
+## 部署到 GitHub Pages
+
+仓库 Settings → Pages → Source 选择 `Deploy from a branch`，
+分支选 `main`、目录选 `/ (root)`，保存后即可通过
+`https://<用户名>.github.io/global-news-globe/` 访问。
+Actions 定时任务会在仓库有活动后自动运行（也可在 Actions 页手动触发
+`Update news data`）。
