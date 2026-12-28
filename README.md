@@ -14,13 +14,18 @@
 
 ## 数据如何更新
 
-GitHub Pages 是静态托管，本站用 GitHub Actions 每 30 分钟运行
-`scripts/fetch_news.py`，抓取 BBC、The Guardian、Al Jazeera、DW、
-The New York Times、CNBC、NPR、The Japan Times、The Straits Times、SCMP、
-Times of India 等媒体的公开 RSS，按扩充的城市/国家/人物/机构词典定位事发地坐标（无地名时以来源媒体所在地兜底并标注），
-做分类与重要性标注，并把标题与摘要机器翻译为中文（`title_zh` / `summary_zh`，
-上一版译文按条目缓存复用，只翻译新条目；翻译失败时回退英文原文），
-生成 `data/news.json` 提交回仓库，页面读取该 JSON。
+GitHub Pages 是静态托管，本站用 GitHub Actions 每 5 分钟运行
+`scripts/fetch_news.py`（GitHub 定时任务可能有数分钟延迟），并行抓取
+BBC、The Guardian、Al Jazeera、DW、The New York Times、CNBC、NPR、
+Bloomberg、Sky News、The Hindu、Yonhap 等约 50 家媒体、87 个频道的公开 RSS，
+按规范化 URL、标题与近似标题三重去重（同一事件多家报道合并为一条，
+其他媒体记在详情页「其他报道媒体」），保留最多 1000 条（48 小时内，
+重要新闻优先、单家媒体上限 60 条）。按扩充的城市/国家/人物/机构词典定位
+事发地坐标（无地名时以来源媒体所在地兜底并标注），做分类与重要性标注，
+并把标题与摘要批量机器翻译为中文（`title_zh` / `summary_zh`，上一版译文
+按条目缓存复用，只翻译新条目；单轮翻译有 3 分钟预算，未译完的先显示英文、
+下一轮补译），生成 `data/news.json` 提交回仓库（数据无变化时不提交），
+页面读取该 JSON 并每 5 分钟自动刷新数据、无需手动刷页面。
 
 本站只展示新闻标题、简短摘要、来源与原文链接，不转载全文，版权归原媒体所有。
 

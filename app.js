@@ -5,7 +5,7 @@ const CAT_COLORS = {"政治":"#007aff","经济":"#ff9500","市场":"#ff3b30","�
 const REDUCED_MOTION = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const REGIONS = ["亚洲","欧洲","北美","南美","中东","非洲","大洋洲","全球"];
 let DATA = {items:[], markets:[], sources:[], generated_at:null};
-let state = {view:"home", cat:"全部", region:"全部", imp:0, query:"", selected:null,
+let state = {view:"home", cat:"全部", region:"全部", imp:0, query:"", selected:null, newsLimit:120,
              cursor:null /* Date or null=live */, playing:false, lastView:"home"};
 let globe = {lon:105, lat:24, targetLon:null, targetLat:null, dragging:false, lastX:0, lastY:0, moved:0,
              zoom:1, targetZoom:null};
@@ -23,7 +23,7 @@ const STRINGS = {
     activePoints:"当前光点",marketSub:"全球主要指数、黄金、原油与比特币",marketNews:"市场与经济快讯",back:"返回",
     footerNote:"新闻标题与摘要来自各媒体公开 RSS，版权归原媒体所有；本站只做聚合索引，点击阅读原文。中文标题与摘要为机器翻译。",
     loading:"数据加载中…",loadFail:"新闻数据加载失败，请稍后刷新。",loadFailShort:"新闻数据加载失败",
-    updated:"数据更新于 {time} 北京时间，每 30 分钟自动刷新。",sources:"新闻源：{list}（公开 RSS）。",
+    updated:"数据更新于 {time} 北京时间，每 5 分钟自动刷新。",loadMore:"加载更多（还有 {n} 条）",alsoReported:"其他报道媒体",sources:"新闻源：{list}（公开 RSS）。",
     todayCount:"{n} 条全球快讯",noTop:"暂无要闻",heroKicker:"头条",catCount:"{n} 条快讯",global:"全球",
     beijingSuffix:"北京时间",newsCount:"共 {n} 条 · {cat} · {region}",hourHead:"{h} 点档（北京时间）",
     noNews:"没有符合条件的快讯",activeLive:"实时光点 {n} 个",activeAt:"该时刻光点 {n} 个",liveLabel:"现在 · 实时",
@@ -40,7 +40,7 @@ const STRINGS = {
     activePoints:"Active light points",marketSub:"Global indices, gold, oil and Bitcoin",marketNews:"Market & economy news",back:"Back",
     footerNote:"Headlines and summaries come from public RSS feeds; copyright belongs to the original outlets. This site is an index only — tap through to read the original. Chinese headlines are machine-translated.",
     loading:"Loading data…",loadFail:"Failed to load news data. Please refresh later.",loadFailShort:"Failed to load news data",
-    updated:"Updated {time} Beijing time · refreshes every 30 minutes.",sources:"Sources: {list} (public RSS).",
+    updated:"Updated {time} Beijing time · refreshes every 5 minutes.",loadMore:"Load more ({n} remaining)",alsoReported:"Also reported by",sources:"Sources: {list} (public RSS).",
     todayCount:"{n} global headlines",noTop:"No top stories yet",heroKicker:"Top story",catCount:"{n} headlines",global:"Global",
     beijingSuffix:"Beijing",newsCount:"{n} headlines · {cat} · {region}",hourHead:"{h}:00 (Beijing)",
     noNews:"No headlines match your filters",activeLive:"{n} live light points",activeAt:"{n} light points then",liveLabel:"Now · Live",
@@ -160,14 +160,34 @@ function relTime(d, now){
 function cursorDate(){ return state.cursor || new Date(); }
 /* Light-point lifetime by importance — keep in sync with fetch_news.py */
 const EXPIRY_MINUTES={5:1440,4:480,3:360,2:240,1:180};
-function expiryOf(item){ return new Date(new Date(item.published_at).getTime() + (EXPIRY_MINUTES[item.importance]||item.expiry_minutes||240)*60000); }
+function expiryOf(item){ return new Date((item._pub??new Date(item.published_at).getTime()) + (EXPIRY_MINUTES[item.importance]||item.expiry_minutes||240)*60000); }
+/* Precompute per-item timestamps / jitter / unit vector once per data
+   load, so drawing several hundred light points each frame stays cheap. */
+function prepareItems(){
+  for(const item of DATA.items){
+    item._pub=new Date(item.published_at).getTime();
+    item._exp=item._pub+(EXPIRY_MINUTES[item.importance]||item.expiry_minutes||240)*60000;
+    const pos=jitterOf(item); item._pos=pos; item._vec=toVec(pos.lon,pos.lat);
+  }
+  activeCache.key=null;
+}
+let activeCache={key:null,list:[]};
+function activeItems(when){
+  const key=(DATA.generated_at||"")+"|"+Math.floor(when.getTime()/30000);
+  if(activeCache.key!==key){
+    activeCache={key,list:DATA.items.filter(i=>activeAt(i,when))
+      .sort((a,b)=>a.importance-b.importance)}; /* major points drawn on top */
+  }
+  return activeCache.list;
+}
 function activeAt(item, when){
-  const p = new Date(item.published_at);
-  return item.lat!=null && p<=when && when<expiryOf(item);
+  const t=when.getTime();
+  return item.lat!=null && (item._pub??new Date(item.published_at).getTime())<=t
+    && t<(item._exp??expiryOf(item).getTime());
 }
 function fadeOf(item, when){
   /* fresher = brighter; gentle dimming over the lifetime, then fade out */
-  const p=new Date(item.published_at).getTime(), e=expiryOf(item).getTime();
+  const p=item._pub??new Date(item.published_at).getTime(), e=item._exp??expiryOf(item).getTime();
   const age=(when.getTime()-p)/Math.max(1,e-p);
   if(age<0) return 0;
   if(age<.75) return 1-.45*(age/.75);
@@ -414,11 +434,10 @@ function drawGlobe(canvas){
   }
   /* news light points: size by importance, brightness by freshness */
   const hits=[], pulse=REDUCED_MOTION?1:1+.12*Math.sin(Date.now()/520);
-  const active=DATA.items.filter(i=>activeAt(i,when))
-    .sort((a,b)=>a.importance-b.importance); /* major points drawn on top */
+  const active=activeItems(when); /* cached 30s; several hundred points */
   for(const item of active){
-    const pos=jitterOf(item);
-    const q=proj(toVec(pos.lon,pos.lat));
+    const pos=item._pos||jitterOf(item);
+    const q=proj(item._vec||toVec(pos.lon,pos.lat));
     if(q[2]<.015) continue;
     const fade=fadeOf(item,when), col=POINT_COLORS[item.category]||"#0b5fa5";
     const base=(2.1+item.importance*.78)*(1+.07*(globe.zoom-1))*(item.importance>=4?pulse:1);
@@ -520,18 +539,22 @@ function renderNews(){
   const items=filtered();
   $("#newsCount").textContent=t("newsCount",{n:items.length,cat:catLabel(state.cat),region:regionLabel(state.region)});
   let html="", lastHour="";
-  for(const item of items.slice(0,120)){
+  for(const item of items.slice(0,state.newsLimit)){
     const bjHour=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",hour12:false}).format(new Date(item.published_at));
     const hour=bjHour;
     if(hour!==lastHour){html+=`<div class="hour-head">${t("hourHead",{h:hour})}</div>`;lastHour=hour;}
     html+=newsRow(item);
   }
+  if(items.length>state.newsLimit)
+    html+=`<button class="load-more" id="loadMoreBtn">${t("loadMore",{n:items.length-state.newsLimit})}</button>`;
   $("#newsList").innerHTML=html||'<div class="empty">'+t("noNews")+'</div>';
   bindRows($("#newsList"));
+  const more=$("#loadMoreBtn");
+  if(more) more.onclick=()=>{state.newsLimit+=120;renderNews();};
 }
 function renderGlobePage(){
   const when=cursorDate();
-  const act=DATA.items.filter(i=>activeAt(i,when));
+  const act=activeItems(when);
   const label=state.cursor?t("activeAt",{n:act.length}):t("activeLive",{n:act.length});
   $("#activeCount").textContent=label; $("#activeCount2").textContent=label;
   $("#cursorLabel").textContent=state.cursor?fmtBJFull.format(when)+" "+t("beijingSuffix"):t("liveLabel");
@@ -589,6 +612,7 @@ function openDetail(item){
     </div>
     <div class="card info-card">
       <div class="info-row"><span>${t("source")}</span><b>${esc(item.source)} · ${esc(item.channel)}</b></div>
+      ${item.also_sources&&item.also_sources.length?`<div class="info-row"><span>${t("alsoReported")}</span><b>${esc(item.also_sources.join(LANG==="en"?", ":"、"))}</b></div>`:""}
       <div class="info-row"><span>${t("place")}</span><b>${esc(item.place?placeLabel(item):t("global"))}</b></div>
       <div class="info-row"><span>${t("publishedBJ")}</span><b>${fmtBJFull.format(p)}</b></div>
       ${localT?`<div class="info-row"><span>${t("localTime")}</span><b>${new Intl.DateTimeFormat(locale(),{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"UTC"}).format(localT)}</b></div>`:""}
@@ -693,8 +717,8 @@ function showView(view, keepNav){
   if(view==="home")renderHome(); if(view==="news")renderNews();
   if(view==="globe")renderGlobePage(); if(view==="market")renderMarket();
 }
-function setCat(c){state.cat=c;syncChips();renderNews();}
-function setRegion(r){state.region=r;syncChips();renderNews();}
+function setCat(c){state.cat=c;state.newsLimit=120;syncChips();renderNews();}
+function setRegion(r){state.region=r;state.newsLimit=120;syncChips();renderNews();}
 function syncChips(){
   $("#catChips").innerHTML=["全部",...CATS].map(c=>
     `<button class="chip ${state.cat===c?"active":""}" aria-pressed="${state.cat===c}" data-c="${c}">${catLabel(c)}</button>`).join("");
@@ -869,9 +893,9 @@ function initControls(){
   document.querySelectorAll(".lang-switch button").forEach(b=>b.onclick=()=>applyLang(b.dataset.lang));
   document.querySelectorAll("[data-goto]").forEach(b=>b.onclick=()=>showView(b.dataset.goto));
   $("#backBtn").onclick=()=>showView(state.lastView||"home");
-  $("#searchBox").addEventListener("input",e=>{state.query=e.target.value;renderNews();});
+  $("#searchBox").addEventListener("input",e=>{state.query=e.target.value;state.newsLimit=120;renderNews();});
   document.querySelectorAll("#impSeg button").forEach(b=>b.onclick=()=>{
-    state.imp=+b.dataset.imp;
+    state.imp=+b.dataset.imp;state.newsLimit=120;
     document.querySelectorAll("#impSeg button").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-pressed",x===b);});
     renderNews();
   });
@@ -911,13 +935,34 @@ function initControls(){
   });
   addEventListener("resize",()=>{drawTimeline(); if(preview){preview.h=0; positionPreview();}});
 }
+let lastDataFetch=0;
+async function fetchData(){
+  const resp=await fetch("data/news.json",{cache:"no-cache"});
+  if(!resp.ok) throw new Error(resp.status);
+  DATA=await resp.json();
+  prepareItems();
+  lastDataFetch=Date.now();
+}
+/* Data refreshes every 5 minutes server-side; pull it in without a page
+   reload, preserving view, filters, globe position and any open preview. */
+async function refreshData(){
+  const prevGenerated=DATA.generated_at;
+  try{ await fetchData(); }catch(e){ return; }
+  if(DATA.generated_at===prevGenerated) return;
+  if(state.selected)
+    state.selected=DATA.items.find(i=>i.id===state.selected.id)||state.selected;
+  if(preview){
+    const fresh=DATA.items.find(i=>i.id===preview.item.id);
+    if(fresh){ preview.item=fresh; renderPreview(); positionPreview(); }
+  }
+  renderMeta(); syncChips();
+  renderHome(); renderNews(); renderGlobePage(); renderMarket();
+}
 async function load(){
   loadWorld(); /* boundaries arrive async; globe fills in when ready */
   initControls(); applyLang(LANG,false); tickClocks(); setInterval(tickClocks,1000);
   try{
-    const resp=await fetch("data/news.json",{cache:"no-cache"});
-    if(!resp.ok) throw new Error(resp.status);
-    DATA=await resp.json();
+    await fetchData();
   }catch(e){
     $("#updatedAt").textContent=t("loadFail");
     $("#topStories").innerHTML='<div class="empty">'+t("loadFailShort")+'</div>';
@@ -930,5 +975,9 @@ async function load(){
   if(hot) flyTo(hot.lon,hot.lat);
   animate();
   setInterval(()=>{ if(state.view==="globe") renderGlobePage(); },60000);
+  setInterval(()=>{ if(!document.hidden) refreshData(); },5*60000);
+  document.addEventListener("visibilitychange",()=>{
+    if(!document.hidden && Date.now()-lastDataFetch>=5*60000) refreshData();
+  });
 }
 load();
