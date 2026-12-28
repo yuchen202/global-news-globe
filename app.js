@@ -661,10 +661,6 @@ function renderGlobePage(){
   $("#cursorLabel").textContent=state.cursor?fmtBJFull.format(when)+" "+t("beijingSuffix"):t("liveLabel");
   $("#activeList").innerHTML=act.slice(0,30).map(newsRow).join("")||'<div class="empty">'+t("noActive")+'</div>';
   const named=DATA.items.filter(i=>i.place_precision!=="source").length;
-  $("#statPoints").textContent=act.length;
-  $("#statNamed").textContent=DATA.items.length?Math.round(named/DATA.items.length*100)+"%":"—";
-  $("#statNamedSub").textContent=t("namedOf",{n:named,total:DATA.items.length});
-  $("#statSources").textContent=new Set(DATA.sources.filter(x=>x.ok).map(x=>x.source)).size;
   bindRows($("#activeList"));
   drawTimeline();
 }
