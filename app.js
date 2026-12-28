@@ -30,7 +30,7 @@ const STRINGS = {
     noActive:"该时刻没有仍在停留的光点",replay:"▶ 回放",pause:"⏸ 暂停",noMarket:"行情暂时不可用",noMarketNews:"暂无市场快讯",
     importance:"重要性",source:"来源",place:"事发地",publishedBJ:"发布时间（北京时间）",localTime:"事发地约当地时间",
     lightUntil:"地球光点停留至",readOriginal:"阅读原文 ↗",locate:"在地球仪查看",related:"相关新闻",viewDetail:"查看详情",close:"关闭",
-    noSummary:"（该来源未提供摘要，请阅读原文。）",all:"全部",globeKicker:"环球新闻地图 · 实时地球",globeTitle:"地球",globeLede:"全球快讯按事发地标在地球上：陆地与国界为矢量面和线，晨昏线按真实太阳位置分隔昼夜，光点按重要程度停留 4–24 小时。",statPoints:"当前光点",statNamed:"地点定位覆盖",statSources:"新闻来源",boundaryNote:"国家边界：Natural Earth（公共领域），已简化供网页显示；国界画法不代表政治立场。",sourceBase:"（来源地）",namedOf:"{n} / {total} 条已定位到事发地",prevNews:"上一条",nextNews:"下一条",countryStories:"{country}"},
+    noSummary:"（该来源未提供摘要，请阅读原文。）",all:"全部",globeKicker:"环球新闻地图 · 实时地球",globeTitle:"地球",globeLede:"全球快讯按事发地标在地球上：陆地与国界为矢量面和线，晨昏线按真实太阳位置分隔昼夜，光点按重要程度停留 4–24 小时。",statPoints:"当前光点",statNamed:"地点定位覆盖",statSources:"新闻来源",boundaryNote:"国家边界：Natural Earth（公共领域），已简化供网页显示；国界画法不代表政治立场。",sourceBase:"（来源地）",namedOf:"{n} / {total} 条已定位到事发地",prevNews:"上一条",nextNews:"下一条",countryStories:"{country} · {n} 条"},
   en:{brand:"Global News Globe",brandSub:"环球新闻地图",nav_home:"Home",nav_news:"News",nav_globe:"Globe",nav_market:"Markets",
     categories:"Categories",regions:"Regions",homeTitle:"Global News",beijingTime:"Beijing time",topStories:"Top Stories",catEntry:"Categories",
     openGlobe:"Open globe",day:"Day",terminator:"Terminator",night:"Night",searchPh:"Search headlines, places, sources…",searchLabel:"Search news",
@@ -47,7 +47,7 @@ const STRINGS = {
     noActive:"No light points were active at that moment",replay:"▶ Replay",pause:"⏸ Pause",noMarket:"Market data unavailable",noMarketNews:"No market news yet",
     importance:"Importance",source:"Source",place:"Location",publishedBJ:"Published (Beijing)",localTime:"Approx. local time",
     lightUntil:"Light point stays until",readOriginal:"Read original ↗",locate:"View on globe",related:"Related news",viewDetail:"View details",close:"Close",
-    noSummary:"(No summary from this source — please read the original.)",all:"All",globeKicker:"Global News Globe · Live",globeTitle:"Globe",globeLede:"Headlines pinned where they happened: land and borders drawn as vector shapes and lines, the terminator following the real sun, light points staying 4–24 hours by importance.",statPoints:"Active points",statNamed:"Place coverage",statSources:"Sources",boundaryNote:"Country boundaries: Natural Earth (public domain), simplified for the web; borders imply no political position.",sourceBase:" (source base)",namedOf:"{n} of {total} located to a named place",prevNews:"Previous",nextNews:"Next",countryStories:"{country}"}
+    noSummary:"(No summary from this source — please read the original.)",all:"All",globeKicker:"Global News Globe · Live",globeTitle:"Globe",globeLede:"Headlines pinned where they happened: land and borders drawn as vector shapes and lines, the terminator following the real sun, light points staying 4–24 hours by importance.",statPoints:"Active points",statNamed:"Place coverage",statSources:"Sources",boundaryNote:"Country boundaries: Natural Earth (public domain), simplified for the web; borders imply no political position.",sourceBase:" (source base)",namedOf:"{n} of {total} located to a named place",prevNews:"Previous",nextNews:"Next",countryStories:"{country} · {n} stories"}
 };
 const CAT_EN = {"政治":"Politics","经济":"Economy","市场":"Markets","冲突":"Conflict","灾害":"Disasters","科技":"Technology","社会":"Society","气候":"Climate","全部":"All"};
 const REGION_EN = {"亚洲":"Asia","欧洲":"Europe","北美":"North America","南美":"South America","中东":"Middle East","非洲":"Africa","大洋洲":"Oceania","全球":"Global","极地":"Polar","全部":"All"};
@@ -750,7 +750,7 @@ function renderPreview(){
   const pager=group.country&&group.list.length>1?`
     <div class="pop-pager">
       <button class="pop-page" data-dir="-1" aria-label="${t("prevNews")}" ${group.index<=0?"disabled":""}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5.5-6 6.5 6 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${t("prevNews")}</span></button>
-      <span class="pop-page-info">${esc(t("countryStories",{country:countryLabel(group.country)}))}</span>
+      <span class="pop-page-info">${esc(t("countryStories",{country:countryLabel(group.country),n:group.list.length}))} · ${group.index+1} / ${group.list.length}</span>
       <button class="pop-page" data-dir="1" aria-label="${t("nextNews")}" ${group.index>=group.list.length-1?"disabled":""}><span>${t("nextNews")}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5.5 6 6.5-6 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </div>`:"";
   popEl.setAttribute("aria-label",itemTitle(item));
@@ -759,7 +759,6 @@ function renderPreview(){
     <div class="pop-head">
       <span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>
       <span class="pop-cat" style="color:${CAT_COLORS[item.category]}">${esc(catLabel(item.category))}</span>
-      <span class="pop-imp" title="${t("importance")} ${item.importance}/5">${"●".repeat(item.importance)}<b>${item.importance}/5</b></span>
     </div>
     <button class="pop-close" aria-label="${t("close")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
     <span class="pop-title">${esc(itemTitle(item))}</span>
