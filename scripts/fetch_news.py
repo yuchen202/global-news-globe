@@ -132,6 +132,237 @@ PLACES = {
     "arctic": (82.0, 0.0, "Arctic", "极地"), "antarctica": (-82.0, 0.0, "Antarctica", "极地"),
 }
 
+
+# Expanded coverage: more cities, countries, demonyms, leaders and
+# institutions, so far fewer stories end up without a map position.
+PLACES.update({
+    # North America
+    "seattle": (47.6, -122.3, "Seattle, USA", "北美"), "san francisco": (37.8, -122.4, "San Francisco, USA", "北美"),
+    "silicon valley": (37.4, -122.1, "Silicon Valley, USA", "北美"), "boston": (42.4, -71.1, "Boston, USA", "北美"),
+    "miami": (25.8, -80.2, "Miami, USA", "北美"), "atlanta": (33.7, -84.4, "Atlanta, USA", "北美"),
+    "dallas": (32.8, -96.8, "Dallas, USA", "北美"), "denver": (39.7, -105.0, "Denver, USA", "北美"),
+    "phoenix": (33.4, -112.1, "Phoenix, USA", "北美"), "las vegas": (36.2, -115.1, "Las Vegas, USA", "北美"),
+    "detroit": (42.3, -83.0, "Detroit, USA", "北美"), "minneapolis": (44.9, -93.3, "Minneapolis, USA", "北美"),
+    "portland": (45.5, -122.7, "Portland, USA", "北美"), "austin": (30.3, -97.7, "Austin, USA", "北美"),
+    "nashville": (36.2, -86.8, "Nashville, USA", "北美"), "new orleans": (30.0, -90.1, "New Orleans, USA", "北美"),
+    "philadelphia": (39.9, -75.2, "Philadelphia, USA", "北美"), "pittsburgh": (40.4, -80.0, "Pittsburgh, USA", "北美"),
+    "cleveland": (41.5, -81.7, "Cleveland, USA", "北美"), "baltimore": (39.3, -76.6, "Baltimore, USA", "北美"),
+    "kansas city": (39.1, -94.6, "Kansas City, USA", "北美"), "st. louis": (38.6, -90.2, "St. Louis, USA", "北美"),
+    "salt lake city": (40.8, -111.9, "Salt Lake City, USA", "北美"), "honolulu": (21.3, -157.9, "Honolulu, USA", "北美"),
+    "anchorage": (61.2, -149.9, "Anchorage, USA", "北美"), "wall street": (40.7, -74.0, "New York, USA", "北美"),
+    "arizona": (34.3, -111.7, "Arizona, USA", "北美"), "nevada": (39.5, -116.6, "Nevada, USA", "北美"),
+    "ohio": (40.4, -82.8, "Ohio, USA", "北美"), "pennsylvania": (40.9, -77.8, "Pennsylvania, USA", "北美"),
+    "michigan": (44.3, -85.4, "Michigan, USA", "北美"), "virginia": (37.5, -78.7, "Virginia, USA", "北美"),
+    "colorado": (39.0, -105.5, "Colorado, USA", "北美"), "new jersey": (40.2, -74.7, "New Jersey, USA", "北美"),
+    "massachusetts": (42.3, -71.8, "Massachusetts, USA", "北美"), "illinois": (40.0, -89.2, "Illinois, USA", "北美"),
+    "minnesota": (46.4, -93.1, "Minnesota, USA", "北美"), "wisconsin": (44.6, -89.8, "Wisconsin, USA", "北美"),
+    "oregon": (43.9, -120.6, "Oregon, USA", "北美"), "utah": (39.3, -111.7, "Utah, USA", "北美"),
+    "hawaii": (20.9, -157.0, "Hawaii, USA", "北美"), "alaska": (64.2, -149.5, "Alaska, USA", "北美"),
+    "alabama": (32.8, -86.8, "Alabama, USA", "北美"), "tennessee": (35.9, -86.4, "Tennessee, USA", "北美"),
+    "missouri": (38.4, -92.5, "Missouri, USA", "北美"), "maryland": (39.0, -76.8, "Maryland, USA", "北美"),
+    "connecticut": (41.6, -72.7, "Connecticut, USA", "北美"), "iowa": (42.1, -93.5, "Iowa, USA", "北美"),
+    "kansas": (38.5, -98.4, "Kansas, USA", "北美"), "nebraska": (41.5, -99.8, "Nebraska, USA", "北美"),
+    "new mexico": (34.4, -106.1, "New Mexico, USA", "北美"), "idaho": (44.4, -114.5, "Idaho, USA", "北美"),
+    "montana": (47.0, -110.0, "Montana, USA", "北美"), "maine": (45.4, -69.0, "Maine, USA", "北美"),
+    "vermont": (44.1, -72.7, "Vermont, USA", "北美"), "new hampshire": (43.7, -71.6, "New Hampshire, USA", "北美"),
+    "mississippi": (32.7, -89.7, "Mississippi, USA", "北美"), "arkansas": (34.9, -92.4, "Arkansas, USA", "北美"),
+    "louisiana": (31.0, -92.0, "Louisiana, USA", "北美"), "kentucky": (37.8, -84.9, "Kentucky, USA", "北美"),
+    "indiana": (39.9, -86.3, "Indiana, USA", "北美"), "oklahoma": (35.6, -97.5, "Oklahoma, USA", "北美"),
+    "south carolina": (33.9, -80.9, "South Carolina, USA", "北美"),
+    "north carolina": (35.5, -79.4, "North Carolina, USA", "北美"),
+    "west virginia": (38.6, -80.6, "West Virginia, USA", "北美"),
+    "vancouver": (49.3, -123.1, "Vancouver, Canada", "北美"), "montreal": (45.5, -73.6, "Montreal, Canada", "北美"),
+    "calgary": (51.0, -114.1, "Calgary, Canada", "北美"), "alberta": (55.0, -115.0, "Alberta, Canada", "北美"),
+    "quebec": (53.0, -72.0, "Quebec, Canada", "北美"), "ontario": (50.0, -86.0, "Ontario, Canada", "北美"),
+    "canadian": (56.1, -106.3, "Canada", "北美"), "mexican": (23.6, -102.6, "Mexico", "北美"),
+    "guadalajara": (20.7, -103.3, "Guadalajara, Mexico", "北美"), "monterrey": (25.7, -100.3, "Monterrey, Mexico", "北美"),
+    "havana": (23.1, -82.4, "Havana, Cuba", "北美"), "haiti": (19.0, -72.4, "Haiti", "北美"),
+    "dominican republic": (18.7, -70.2, "Dominican Republic", "北美"),
+    "puerto rico": (18.2, -66.5, "Puerto Rico", "北美"), "jamaica": (18.1, -77.3, "Jamaica", "北美"),
+    "panama": (8.4, -80.8, "Panama", "北美"), "costa rica": (9.7, -84.0, "Costa Rica", "北美"),
+    "guatemala": (15.5, -90.3, "Guatemala", "北美"), "honduras": (15.2, -86.4, "Honduras", "北美"),
+    "nicaragua": (12.9, -85.0, "Nicaragua", "北美"), "el salvador": (13.8, -88.9, "El Salvador", "北美"),
+    # South America
+    "brasilia": (-15.8, -47.9, "Brasília, Brazil", "南美"), "rio de janeiro": (-22.9, -43.2, "Rio de Janeiro, Brazil", "南美"),
+    "brazilian": (-14.2, -51.9, "Brazil", "南美"), "argentine": (-38.4, -63.6, "Argentina", "南美"),
+    "santiago": (-33.4, -70.7, "Santiago, Chile", "南美"), "lima": (-12.0, -77.0, "Lima, Peru", "南美"),
+    "bogota": (4.7, -74.1, "Bogotá, Colombia", "南美"), "quito": (-0.2, -78.5, "Quito, Ecuador", "南美"),
+    "ecuador": (-1.8, -78.2, "Ecuador", "南美"), "bolivia": (-17.1, -64.9, "Bolivia", "南美"),
+    "paraguay": (-23.4, -58.4, "Paraguay", "南美"), "uruguay": (-32.5, -55.8, "Uruguay", "南美"),
+    "montevideo": (-34.9, -56.2, "Montevideo, Uruguay", "南美"), "guyana": (5.0, -59.0, "Guyana", "南美"),
+    # Europe
+    "dublin": (53.3, -6.3, "Dublin, Ireland", "欧洲"), "lisbon": (38.7, -9.1, "Lisbon, Portugal", "欧洲"),
+    "prague": (50.1, 14.4, "Prague, Czechia", "欧洲"), "budapest": (47.5, 19.0, "Budapest, Hungary", "欧洲"),
+    "bucharest": (44.4, 26.1, "Bucharest, Romania", "欧洲"), "sofia": (42.7, 23.3, "Sofia, Bulgaria", "欧洲"),
+    "zagreb": (45.8, 16.0, "Zagreb, Croatia", "欧洲"), "belgrade": (44.8, 20.5, "Belgrade, Serbia", "欧洲"),
+    "minsk": (53.9, 27.6, "Minsk, Belarus", "欧洲"), "vilnius": (54.7, 25.3, "Vilnius, Lithuania", "欧洲"),
+    "riga": (56.9, 24.1, "Riga, Latvia", "欧洲"), "tallinn": (59.4, 24.7, "Tallinn, Estonia", "欧洲"),
+    "helsinki": (60.2, 24.9, "Helsinki, Finland", "欧洲"), "oslo": (59.9, 10.7, "Oslo, Norway", "欧洲"),
+    "copenhagen": (55.7, 12.6, "Copenhagen, Denmark", "欧洲"), "reykjavik": (64.1, -21.9, "Reykjavik, Iceland", "欧洲"),
+    "zurich": (47.4, 8.5, "Zurich, Switzerland", "欧洲"), "munich": (48.1, 11.6, "Munich, Germany", "欧洲"),
+    "frankfurt": (50.1, 8.7, "Frankfurt, Germany", "欧洲"), "hamburg": (53.6, 10.0, "Hamburg, Germany", "欧洲"),
+    "milan": (45.5, 9.2, "Milan, Italy", "欧洲"), "barcelona": (41.4, 2.2, "Barcelona, Spain", "欧洲"),
+    "valencia": (39.5, -0.4, "Valencia, Spain", "欧洲"), "marseille": (43.3, 5.4, "Marseille, France", "欧洲"),
+    "lyon": (45.8, 4.8, "Lyon, France", "欧洲"), "manchester": (53.5, -2.2, "Manchester, UK", "欧洲"),
+    "edinburgh": (55.9, -3.2, "Edinburgh, UK", "欧洲"), "cardiff": (51.5, -3.2, "Cardiff, UK", "欧洲"),
+    "belfast": (54.6, -5.9, "Belfast, UK", "欧洲"), "liverpool": (53.4, -3.0, "Liverpool, UK", "欧洲"),
+    "birmingham": (52.5, -1.9, "Birmingham, UK", "欧洲"), "leeds": (53.8, -1.5, "Leeds, UK", "欧洲"),
+    "glasgow": (55.9, -4.3, "Glasgow, UK", "欧洲"), "bristol": (51.5, -2.6, "Bristol, UK", "欧洲"),
+    "oxford": (51.8, -1.3, "Oxford, UK", "欧洲"), "cambridge": (52.2, 0.1, "Cambridge, UK", "欧洲"),
+    "rotterdam": (51.9, 4.5, "Rotterdam, Netherlands", "欧洲"), "the hague": (52.1, 4.3, "The Hague, Netherlands", "欧洲"),
+    "antwerp": (51.2, 4.4, "Antwerp, Belgium", "欧洲"), "luxembourg": (49.8, 6.1, "Luxembourg", "欧洲"),
+    "austria": (47.6, 14.1, "Austria", "欧洲"), "slovakia": (48.7, 19.7, "Slovakia", "欧洲"),
+    "slovenia": (46.2, 14.8, "Slovenia", "欧洲"), "bosnia": (43.9, 17.7, "Bosnia and Herzegovina", "欧洲"),
+    "albania": (41.2, 20.2, "Albania", "欧洲"), "montenegro": (42.7, 19.4, "Montenegro", "欧洲"),
+    "north macedonia": (41.6, 21.7, "North Macedonia", "欧洲"), "moldova": (47.4, 28.4, "Moldova", "欧洲"),
+    "lithuania": (56.0, 24.0, "Lithuania", "欧洲"), "latvia": (56.9, 24.9, "Latvia", "欧洲"),
+    "estonia": (58.6, 25.0, "Estonia", "欧洲"), "malta": (35.9, 14.4, "Malta", "欧洲"),
+    "cyprus": (35.1, 33.4, "Cyprus", "欧洲"), "sicily": (37.6, 14.2, "Sicily, Italy", "欧洲"),
+    "catalonia": (41.8, 1.6, "Catalonia, Spain", "欧洲"), "bavaria": (49.0, 11.4, "Bavaria, Germany", "欧洲"),
+    "donbas": (48.0, 37.8, "Donbas, Ukraine", "欧洲"), "crimea": (45.3, 34.4, "Crimea", "欧洲"),
+    "siberia": (63.0, 105.0, "Siberia, Russia", "欧洲"), "st petersburg": (59.9, 30.3, "St Petersburg, Russia", "欧洲"),
+    "saint petersburg": (59.9, 30.3, "St Petersburg, Russia", "欧洲"),
+    "british": (54.0, -2.5, "United Kingdom", "欧洲"), "french": (46.6, 2.5, "France", "欧洲"),
+    "german": (51.1, 10.4, "Germany", "欧洲"), "italian": (42.8, 12.8, "Italy", "欧洲"),
+    "spanish": (40.2, -3.6, "Spain", "欧洲"), "polish": (51.9, 19.1, "Poland", "欧洲"),
+    "ukrainian": (48.4, 31.2, "Ukraine", "欧洲"), "russian": (61.5, 105.3, "Russia", "欧洲"),
+    "dutch": (52.2, 5.3, "Netherlands", "欧洲"), "swiss": (46.8, 8.2, "Switzerland", "欧洲"),
+    "swedish": (60.1, 18.6, "Sweden", "欧洲"), "norwegian": (60.5, 8.5, "Norway", "欧洲"),
+    "danish": (56.3, 9.5, "Denmark", "欧洲"), "finnish": (61.9, 25.7, "Finland", "欧洲"),
+    "greek": (39.1, 21.8, "Greece", "欧洲"), "portuguese": (39.6, -8.0, "Portugal", "欧洲"),
+    "irish": (53.4, -8.2, "Ireland", "欧洲"), "europe": (50.8, 4.4, "Brussels, EU", "欧洲"),
+    "eurozone": (50.1, 8.7, "Frankfurt, Germany", "欧洲"), "kremlin": (55.8, 37.6, "Moscow, Russia", "欧洲"),
+    "downing street": (51.5, -0.1, "London, UK", "欧洲"),
+    # Middle East / Caucasus / Central Asia
+    "georgia": (42.3, 43.7, "Georgia", "欧洲"), "tbilisi": (41.7, 44.8, "Tbilisi, Georgia", "欧洲"),
+    "armenia": (40.3, 44.9, "Armenia", "中东"), "yerevan": (40.2, 44.5, "Yerevan, Armenia", "中东"),
+    "azerbaijan": (40.1, 47.6, "Azerbaijan", "中东"), "baku": (40.4, 49.9, "Baku, Azerbaijan", "中东"),
+    "kyrgyzstan": (41.2, 74.8, "Kyrgyzstan", "亚洲"), "tajikistan": (38.9, 71.3, "Tajikistan", "亚洲"),
+    "turkmenistan": (39.1, 59.6, "Turkmenistan", "亚洲"), "almaty": (43.2, 76.9, "Almaty, Kazakhstan", "亚洲"),
+    "astana": (51.2, 71.4, "Astana, Kazakhstan", "亚洲"), "tashkent": (41.3, 69.2, "Tashkent, Uzbekistan", "亚洲"),
+    "turkish": (38.9, 35.2, "Türkiye", "中东"), "israeli": (31.0, 34.9, "Israel", "中东"),
+    "iranian": (32.4, 53.7, "Iran", "中东"), "iraqi": (33.2, 43.7, "Iraq", "中东"),
+    "lebanese": (33.9, 35.9, "Lebanon", "中东"), "syrian": (35.0, 38.0, "Syria", "中东"),
+    "saudi": (24.6, 45.1, "Saudi Arabia", "中东"), "emirates": (24.2, 54.3, "UAE", "中东"),
+    "u.a.e.": (24.2, 54.3, "UAE", "中东"), "bahrain": (26.1, 50.6, "Bahrain", "中东"),
+    "manama": (26.2, 50.6, "Manama, Bahrain", "中东"), "muscat": (23.6, 58.4, "Muscat, Oman", "中东"),
+    "amman": (31.9, 35.9, "Amman, Jordan", "中东"), "haifa": (32.8, 35.0, "Haifa, Israel", "中东"),
+    "ramallah": (31.9, 35.2, "Ramallah, West Bank", "中东"), "sanaa": (15.4, 44.2, "Sanaa, Yemen", "中东"),
+    "houthi": (15.6, 47.6, "Yemen", "中东"), "hezbollah": (33.9, 35.5, "Beirut, Lebanon", "中东"),
+    "hamas": (31.4, 34.4, "Gaza", "中东"), "knesset": (31.8, 35.2, "Jerusalem", "中东"),
+    "red sea": (20.0, 38.5, "Red Sea", "中东"), "strait of hormuz": (26.6, 56.3, "Strait of Hormuz", "中东"),
+    "persian gulf": (26.5, 52.0, "Persian Gulf", "中东"), "suez": (30.0, 32.5, "Suez Canal, Egypt", "非洲"),
+    # Africa
+    "addis ababa": (9.0, 38.7, "Addis Ababa, Ethiopia", "非洲"), "mogadishu": (2.0, 45.3, "Mogadishu, Somalia", "非洲"),
+    "abuja": (9.1, 7.5, "Abuja, Nigeria", "非洲"), "accra": (5.6, -0.2, "Accra, Ghana", "非洲"),
+    "dakar": (14.7, -17.4, "Dakar, Senegal", "非洲"), "senegal": (14.4, -14.5, "Senegal", "非洲"),
+    "ivory coast": (7.6, -5.6, "Côte d'Ivoire", "非洲"), "cote d'ivoire": (7.6, -5.6, "Côte d'Ivoire", "非洲"),
+    "cameroon": (5.7, 12.3, "Cameroon", "非洲"), "angola": (-12.3, 17.9, "Angola", "非洲"),
+    "luanda": (-8.8, 13.2, "Luanda, Angola", "非洲"), "zambia": (-13.1, 27.9, "Zambia", "非洲"),
+    "lusaka": (-15.4, 28.3, "Lusaka, Zambia", "非洲"), "botswana": (-22.2, 24.7, "Botswana", "非洲"),
+    "namibia": (-22.1, 17.1, "Namibia", "非洲"), "madagascar": (-19.9, 46.9, "Madagascar", "非洲"),
+    "cape town": (-33.9, 18.4, "Cape Town, South Africa", "非洲"), "pretoria": (-25.7, 28.2, "Pretoria, South Africa", "非洲"),
+    "durban": (-29.9, 31.0, "Durban, South Africa", "非洲"), "kinshasa": (-4.3, 15.3, "Kinshasa, DR Congo", "非洲"),
+    "goma": (-1.7, 29.2, "Goma, DR Congo", "非洲"), "dar es salaam": (-6.8, 39.3, "Dar es Salaam, Tanzania", "非洲"),
+    "kampala": (0.3, 32.6, "Kampala, Uganda", "非洲"), "kigali": (-1.9, 30.1, "Kigali, Rwanda", "非洲"),
+    "harare": (-17.8, 31.1, "Harare, Zimbabwe", "非洲"), "maputo": (-26.0, 32.6, "Maputo, Mozambique", "非洲"),
+    "tripoli": (32.9, 13.2, "Tripoli, Libya", "非洲"), "algiers": (36.8, 3.1, "Algiers, Algeria", "非洲"),
+    "rabat": (34.0, -6.8, "Rabat, Morocco", "非洲"), "casablanca": (33.6, -7.6, "Casablanca, Morocco", "非洲"),
+    "tunis": (36.8, 10.2, "Tunis, Tunisia", "非洲"), "bamako": (12.6, -8.0, "Bamako, Mali", "非洲"),
+    "ouagadougou": (12.4, -1.5, "Ouagadougou, Burkina Faso", "非洲"), "burkina faso": (12.3, -1.7, "Burkina Faso", "非洲"),
+    "niger": (16.6, 9.7, "Niger", "非洲"), "chad": (15.5, 18.7, "Chad", "非洲"),
+    "south sudan": (7.9, 29.7, "South Sudan", "非洲"), "eritrea": (15.2, 39.8, "Eritrea", "非洲"),
+    "djibouti": (11.8, 42.6, "Djibouti", "非洲"), "sahara": (23.4, 12.6, "Sahara", "非洲"),
+    "sahel": (15.0, 2.0, "Sahel", "非洲"), "african union": (9.0, 38.7, "Addis Ababa, Ethiopia", "非洲"),
+    "egyptian": (26.8, 30.8, "Egypt", "非洲"), "nigerian": (9.6, 7.5, "Nigeria", "非洲"),
+    "kenyan": (0.5, 37.9, "Kenya", "非洲"), "ethiopian": (9.1, 40.5, "Ethiopia", "非洲"),
+    "sudanese": (12.9, 30.0, "Sudan", "非洲"),
+    # Asia
+    "guangzhou": (23.1, 113.3, "Guangzhou, China", "亚洲"), "shenzhen": (22.5, 114.1, "Shenzhen, China", "亚洲"),
+    "wuhan": (30.6, 114.3, "Wuhan, China", "亚洲"), "chengdu": (30.7, 104.1, "Chengdu, China", "亚洲"),
+    "hangzhou": (30.3, 120.2, "Hangzhou, China", "亚洲"), "nanjing": (32.1, 118.8, "Nanjing, China", "亚洲"),
+    "tianjin": (39.1, 117.2, "Tianjin, China", "亚洲"), "chongqing": (29.6, 106.5, "Chongqing, China", "亚洲"),
+    "suzhou": (31.3, 120.6, "Suzhou, China", "亚洲"), "xian": (34.3, 108.9, "Xi'an, China", "亚洲"),
+    "macau": (22.2, 113.5, "Macau", "亚洲"), "xinjiang": (41.8, 86.0, "Xinjiang, China", "亚洲"),
+    "tibet": (30.0, 89.0, "Tibet, China", "亚洲"), "south china sea": (14.0, 114.0, "South China Sea", "亚洲"),
+    "taiwan strait": (24.5, 119.5, "Taiwan Strait", "亚洲"), "chinese": (35.0, 104.9, "China", "亚洲"),
+    "osaka": (34.7, 135.5, "Osaka, Japan", "亚洲"), "kyoto": (35.0, 135.8, "Kyoto, Japan", "亚洲"),
+    "nagoya": (35.2, 137.0, "Nagoya, Japan", "亚洲"), "fukuoka": (33.6, 130.4, "Fukuoka, Japan", "亚洲"),
+    "sapporo": (43.1, 141.3, "Sapporo, Japan", "亚洲"), "hiroshima": (34.4, 132.5, "Hiroshima, Japan", "亚洲"),
+    "okinawa": (26.3, 127.8, "Okinawa, Japan", "亚洲"), "yokohama": (35.4, 139.6, "Yokohama, Japan", "亚洲"),
+    "kobe": (34.7, 135.2, "Kobe, Japan", "亚洲"), "hokkaido": (43.4, 142.4, "Hokkaido, Japan", "亚洲"),
+    "japanese": (36.2, 138.3, "Japan", "亚洲"), "busan": (35.2, 129.1, "Busan, South Korea", "亚洲"),
+    "incheon": (37.5, 126.7, "Incheon, South Korea", "亚洲"), "korean": (36.5, 127.9, "South Korea", "亚洲"),
+    "ulaanbaatar": (47.9, 106.9, "Ulaanbaatar, Mongolia", "亚洲"), "mongolian": (46.9, 103.8, "Mongolia", "亚洲"),
+    "hyderabad": (17.4, 78.5, "Hyderabad, India", "亚洲"), "chennai": (13.1, 80.3, "Chennai, India", "亚洲"),
+    "kolkata": (22.6, 88.4, "Kolkata, India", "亚洲"), "bengaluru": (13.0, 77.6, "Bengaluru, India", "亚洲"),
+    "bangalore": (13.0, 77.6, "Bengaluru, India", "亚洲"), "pune": (18.5, 73.9, "Pune, India", "亚洲"),
+    "jaipur": (26.9, 75.8, "Jaipur, India", "亚洲"), "lucknow": (26.8, 80.9, "Lucknow, India", "亚洲"),
+    "ahmedabad": (23.0, 72.6, "Ahmedabad, India", "亚洲"), "gujarat": (22.3, 71.2, "Gujarat, India", "亚洲"),
+    "kerala": (10.9, 76.3, "Kerala, India", "亚洲"), "tamil nadu": (11.1, 78.7, "Tamil Nadu, India", "亚洲"),
+    "west bengal": (22.9, 87.9, "West Bengal, India", "亚洲"), "assam": (26.2, 92.9, "Assam, India", "亚洲"),
+    "uttar pradesh": (27.0, 80.9, "Uttar Pradesh, India", "亚洲"), "maharashtra": (19.7, 75.7, "Maharashtra, India", "亚洲"),
+    "karnataka": (15.3, 75.7, "Karnataka, India", "亚洲"), "punjab": (31.1, 75.3, "Punjab, India", "亚洲"),
+    "kashmir": (34.1, 74.8, "Kashmir", "亚洲"), "rajasthan": (27.0, 74.2, "Rajasthan, India", "亚洲"),
+    "bihar": (25.1, 85.3, "Bihar, India", "亚洲"), "madhya pradesh": (23.5, 78.7, "Madhya Pradesh, India", "亚洲"),
+    "andhra pradesh": (15.9, 79.7, "Andhra Pradesh, India", "亚洲"), "telangana": (18.1, 79.0, "Telangana, India", "亚洲"),
+    "odisha": (20.2, 85.1, "Odisha, India", "亚洲"), "goa": (15.3, 74.1, "Goa, India", "亚洲"),
+    "indian": (21.1, 78.4, "India", "亚洲"), "karachi": (24.9, 67.0, "Karachi, Pakistan", "亚洲"),
+    "lahore": (31.5, 74.3, "Lahore, Pakistan", "亚洲"), "pakistani": (30.4, 69.3, "Pakistan", "亚洲"),
+    "chittagong": (22.4, 91.8, "Chattogram, Bangladesh", "亚洲"), "bangladeshi": (23.7, 90.4, "Bangladesh", "亚洲"),
+    "colombo": (6.9, 79.9, "Colombo, Sri Lanka", "亚洲"), "pokhara": (28.2, 84.0, "Pokhara, Nepal", "亚洲"),
+    "yangon": (16.8, 96.2, "Yangon, Myanmar", "亚洲"), "naypyidaw": (19.8, 96.2, "Naypyidaw, Myanmar", "亚洲"),
+    "chiang mai": (18.8, 99.0, "Chiang Mai, Thailand", "亚洲"), "phuket": (7.9, 98.4, "Phuket, Thailand", "亚洲"),
+    "thai": (15.9, 101.0, "Thailand", "亚洲"), "ho chi minh": (10.8, 106.6, "Ho Chi Minh City, Vietnam", "亚洲"),
+    "da nang": (16.1, 108.2, "Da Nang, Vietnam", "亚洲"), "vietnamese": (14.1, 108.3, "Vietnam", "亚洲"),
+    "cebu": (10.3, 123.9, "Cebu, Philippines", "亚洲"), "davao": (7.1, 125.6, "Davao, Philippines", "亚洲"),
+    "filipino": (12.9, 121.8, "Philippines", "亚洲"), "bali": (-8.4, 115.2, "Bali, Indonesia", "亚洲"),
+    "surabaya": (-7.3, 112.7, "Surabaya, Indonesia", "亚洲"), "bandung": (-6.9, 107.6, "Bandung, Indonesia", "亚洲"),
+    "indonesian": (-2.2, 118.0, "Indonesia", "亚洲"), "penang": (5.4, 100.3, "Penang, Malaysia", "亚洲"),
+    "johor": (1.9, 103.4, "Johor, Malaysia", "亚洲"), "malaysian": (4.2, 101.9, "Malaysia", "亚洲"),
+    "phnom penh": (11.5, 104.9, "Phnom Penh, Cambodia", "亚洲"), "vientiane": (18.0, 102.6, "Vientiane, Laos", "亚洲"),
+    "laos": (19.9, 102.5, "Laos", "亚洲"), "brunei": (4.7, 115.0, "Brunei", "亚洲"),
+    "timor-leste": (-8.9, 125.7, "Timor-Leste", "亚洲"), "asean": (-6.2, 106.9, "Jakarta, Indonesia", "亚洲"),
+    "singaporean": (1.35, 103.8, "Singapore", "亚洲"),
+    # Oceania
+    "perth": (-31.9, 115.9, "Perth, Australia", "大洋洲"), "brisbane": (-27.5, 153.0, "Brisbane, Australia", "大洋洲"),
+    "adelaide": (-34.9, 138.6, "Adelaide, Australia", "大洋洲"), "hobart": (-42.9, 147.3, "Hobart, Australia", "大洋洲"),
+    "darwin": (-12.5, 130.8, "Darwin, Australia", "大洋洲"), "wellington": (-41.3, 174.8, "Wellington, New Zealand", "大洋洲"),
+    "christchurch": (-43.5, 172.6, "Christchurch, New Zealand", "大洋洲"),
+    "australian": (-25.3, 133.8, "Australia", "大洋洲"), "pacific islands": (-15.0, 170.0, "Pacific Islands", "大洋洲"),
+    # Leaders / institutions (place of government)
+    "xi jinping": (39.9, 116.4, "Beijing, China", "亚洲"), "putin": (55.8, 37.6, "Moscow, Russia", "欧洲"),
+    "zelensky": (50.5, 30.5, "Kyiv, Ukraine", "欧洲"), "netanyahu": (31.8, 35.2, "Jerusalem", "中东"),
+    "modi": (28.6, 77.2, "New Delhi, India", "亚洲"), "starmer": (51.5, -0.1, "London, UK", "欧洲"),
+    "macron": (48.9, 2.4, "Paris, France", "欧洲"), "merz": (52.5, 13.4, "Berlin, Germany", "欧洲"),
+    "erdogan": (39.9, 32.9, "Ankara, Türkiye", "中东"), "lula": (-15.8, -47.9, "Brasília, Brazil", "南美"),
+    "milei": (-34.6, -58.4, "Buenos Aires, Argentina", "南美"),
+    "sheinbaum": (19.4, -99.1, "Mexico City, Mexico", "北美"), "carney": (45.4, -75.7, "Ottawa, Canada", "北美"),
+    "albanese": (-35.3, 149.1, "Canberra, Australia", "大洋洲"),
+    "united nations": (40.7, -74.0, "New York, USA", "北美"), "u.n.": (40.7, -74.0, "New York, USA", "北美"),
+    "imf": (38.9, -77.0, "Washington, USA", "北美"), "world bank": (38.9, -77.0, "Washington, USA", "北美"),
+    "opec": (48.2, 16.4, "Vienna, Austria", "欧洲"), "federal reserve": (38.9, -77.0, "Washington, USA", "北美"),
+    "bank of england": (51.5, -0.1, "London, UK", "欧洲"), "bank of japan": (35.7, 139.7, "Tokyo, Japan", "亚洲"),
+    "european central bank": (50.1, 8.7, "Frankfurt, Germany", "欧洲"),
+})
+
+# When a story names no place at all, pin it at the outlet's home base and
+# mark it place_precision="source" so the UI can say so honestly instead of
+# pretending the event happened there. Region stays 全球 for these.
+SOURCE_FALLBACK = {
+    "BBC": (51.5, -0.1, "London, UK"),
+    "The Guardian": (51.5, -0.1, "London, UK"),
+    "Al Jazeera": (25.3, 51.5, "Doha, Qatar"),
+    "DW": (52.5, 13.4, "Berlin, Germany"),
+    "The New York Times": (40.7, -74.0, "New York, USA"),
+    "CNBC": (40.7, -74.0, "New York, USA"),
+    "NPR": (38.9, -77.0, "Washington, USA"),
+    "The Japan Times": (35.7, 139.7, "Tokyo, Japan"),
+    "The Straits Times": (1.35, 103.8, "Singapore"),
+    "SCMP": (22.3, 114.2, "Hong Kong"),
+    "Times of India": (28.6, 77.2, "New Delhi, India"),
+}
+
 CATEGORY_KEYWORDS = [
     ("冲突", ["war", "missile", "airstrike", "air strike", "troops", "ceasefire", "invasion",
               "drone attack", "shelling", "hostage", "terror attack", "gunmen", "bombing", "offensive", "frontline"]),
@@ -194,11 +425,18 @@ def child_text(item, names):
     return ""
 
 
+_PLACE_PATTERNS = [
+    (name, info, re.compile(r"(?<![a-z])" + re.escape(name) + r"(?![a-z])"))
+    for name, info in PLACES.items()
+]
+
+
 def locate(text):
+    """Longest place-name match wins (so 'new york' beats 'york')."""
     low = " " + text.lower() + " "
     best = None
-    for name, info in PLACES.items():
-        if re.search(r"(?<![a-z])" + re.escape(name) + r"(?![a-z])", low):
+    for name, info, pattern in _PLACE_PATTERNS:
+        if pattern.search(low):
             if best is None or len(name) > len(best[0]):
                 best = (name, info)
     return best[1] if best else None
@@ -224,8 +462,13 @@ def importance(title, summary):
     return min(score, 4)
 
 
+# Light-point lifetime by importance: ordinary ~4h, important ~8h,
+# major ~24h. Keep in sync with EXPIRY_MINUTES in app.js.
+EXPIRY_MINUTES = {5: 1440, 4: 480, 3: 360, 2: 240, 1: 180}
+
+
 def expiry_minutes(imp):
-    return {5: 360, 4: 180, 3: 60, 2: 45, 1: 30}[imp]
+    return EXPIRY_MINUTES[imp]
 
 
 def fetch_feed(source, channel, url, now):
@@ -246,6 +489,13 @@ def fetch_feed(source, channel, url, now):
         if published < now - timedelta(hours=48) or published > now + timedelta(hours=2):
             continue
         place = locate(title + ". " + summary)
+        if place:
+            lat, lon, place_label, region = place
+            precision = "city" if "," in place_label else "country"
+        else:  # no place named: pin at the outlet's home base, labelled as such
+            lat, lon, place_label = SOURCE_FALLBACK.get(
+                source, (20.0, 0.0, "Global"))
+            region, precision = "全球", "source"
         imp = importance(title, summary)
         items.append({
             "id": hashlib.sha1((source + link).encode()).hexdigest()[:16],
@@ -258,10 +508,11 @@ def fetch_feed(source, channel, url, now):
             "category": classify(title + " " + summary),
             "importance": imp,
             "expiry_minutes": expiry_minutes(imp),
-            "place": place[2] if place else None,
-            "region": place[3] if place else "全球",
-            "lat": place[0] if place else None,
-            "lon": place[1] if place else None,
+            "place": place_label,
+            "place_precision": precision,
+            "region": region,
+            "lat": lat,
+            "lon": lon,
         })
     return items
 
@@ -490,7 +741,10 @@ def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     located = sum(1 for i in unique if i["lat"] is not None)
-    print(f"Wrote {OUT}: {len(unique)} items, {located} located, {len(payload['markets'])} markets")
+    named = sum(1 for i in unique if i["place_precision"] != "source")
+    print(f"Wrote {OUT}: {len(unique)} items, {located} on globe "
+          f"({named} place-named, {located - named} source-base fallback), "
+          f"{len(payload['markets'])} markets")
     if not unique:
         raise SystemExit("No news items fetched; refusing to publish empty data")
 
