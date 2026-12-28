@@ -403,3 +403,75 @@ footer p{margin:0 0 6px;max-width:640px}
   .globe-pop .pop-arrow{display:none}
   .pop-summary{-webkit-line-clamp:2}
 }
+
+/* ---------- Vector globe + consulting-style globe page ----------
+   Morgan Stanley / McKinsey register: deep navy ink (#051c2c), white,
+   hairline rules, one bright-blue accent (#2251ff), editorial type,
+   square corners. No gradients, no glow, no glass. The globe itself is
+   a report chart: pale ocean, white land faces, navy border lines,
+   amber terminator, navy night shading. */
+:root{--navy:#051c2c;--consult-blue:#2251ff;--globe-bg:#f4f7fa}
+.brand-globe{background:var(--navy)}
+.globe-card{background:var(--globe-bg);border:1px solid rgba(5,28,44,.14);
+  border-radius:6px;box-shadow:none}
+.globe-legend{color:rgba(5,28,44,.72);border-top:1px solid rgba(5,28,44,.12);
+  letter-spacing:.01em}
+.globe-legend strong{color:var(--navy);background:none;border:1px solid rgba(5,28,44,.25);
+  border-radius:2px;padding:3px 9px}
+.dot.day{background:#e9eff5;box-shadow:inset 0 0 0 1px rgba(5,28,44,.35)}
+.dot.term{background:#c77400}
+.dot.night{background:var(--navy);box-shadow:none}
+.globe-open{background:var(--navy);color:#fff;border:0;border-radius:2px;
+  backdrop-filter:none;-webkit-backdrop-filter:none;font-weight:600;letter-spacing:.02em}
+.globe-open:hover{background:#0a2c44}
+.hero-story{border-top:1px solid rgba(5,28,44,.12)}
+.hero-story:hover{background:rgba(5,28,44,.04)}
+.hero-story .hs-kicker{color:var(--consult-blue)}
+.hero-story .hs-title{color:var(--navy)}
+.hero-story .hs-meta{color:rgba(5,28,44,.62)}
+
+/* Globe page editorial header */
+#view-globe{background:#fff;margin:-28px -24px -80px;padding:36px 24px 80px;
+  border-left:1px solid rgba(5,28,44,.08);border-right:1px solid rgba(5,28,44,.08)}
+.globe-head{border-top:3px solid var(--navy);padding-top:22px;margin-bottom:22px}
+.globe-kicker{margin:0;font-size:12px;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--consult-blue)}
+.globe-head h2{margin:10px 0 0;font-size:40px;line-height:1.08;font-weight:700;
+  letter-spacing:-.02em;color:var(--navy)}
+.globe-lede{margin:14px 0 0;max-width:640px;font-size:16px;line-height:1.65;
+  color:rgba(5,28,44,.78)}
+.globe-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:26px;
+  border-top:1px solid rgba(5,28,44,.16);border-bottom:1px solid rgba(5,28,44,.16)}
+.gstat{padding:16px 18px 14px 0}
+.gstat+.gstat{border-left:1px solid rgba(5,28,44,.12);padding-left:18px}
+.gstat b{display:block;font-size:30px;font-weight:700;letter-spacing:-.02em;
+  color:var(--navy);font-variant-numeric:tabular-nums}
+.gstat span{display:block;margin-top:4px;font-size:12px;font-weight:600;
+  letter-spacing:.08em;text-transform:uppercase;color:rgba(5,28,44,.6)}
+.gstat small{display:block;margin-top:3px;font-size:12px;color:rgba(5,28,44,.55);
+  font-variant-numeric:tabular-nums}
+.globe-hint{margin:14px 0 0;font-size:13px;color:rgba(5,28,44,.62)}
+#view-globe .globe-card{margin:0;border-radius:2px}
+.boundary-note{margin:10px 0 0;font-size:12px;line-height:1.6;color:rgba(5,28,44,.55)}
+#view-globe .timeline-card{border:1px solid rgba(5,28,44,.14);border-radius:2px;
+  box-shadow:none;margin-top:22px}
+#view-globe .timeline-head strong{color:var(--navy);letter-spacing:.02em}
+#view-globe .pill-btn{background:var(--navy);color:#fff;border-radius:2px}
+#view-globe .pill-btn:hover{background:#0a2c44}
+#view-globe .pill-btn.ghost{background:none;color:var(--navy);
+  box-shadow:inset 0 0 0 1px rgba(5,28,44,.35)}
+#view-globe #timeline{accent-color:var(--consult-blue)}
+#view-globe .section-title{color:var(--navy);font-size:20px;
+  border-top:1px solid rgba(5,28,44,.16);padding-top:20px}
+#view-globe .list-card{border:1px solid rgba(5,28,44,.14);border-radius:2px;box-shadow:none}
+#view-globe .news-row:hover{background:rgba(5,28,44,.04)}
+@media (max-width:1100px){#view-globe{margin:-24px -20px -80px;padding:32px 20px 80px}}
+@media (max-width:860px){
+  #view-globe{margin:-20px -16px -108px;padding:28px 16px 108px}
+  .globe-head h2{font-size:32px}
+  .gstat b{font-size:24px}
+  .gstat{padding-right:10px}
+  .gstat+.gstat{padding-left:12px}
+}
+
+@media (max-width:860px){.globe-kicker{padding-right:164px}}

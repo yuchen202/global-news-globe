@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f2f2f7">
 <title>环球新闻地图 – 在地球仪上看全球快讯 | Global News Globe</title>
-<meta name="description" content="环球新闻地图把全球快讯标在可旋转的地球仪上：真实晨昏线区分白昼与黑夜，新闻光点限时停留后消失，支持 24 小时时间线回放，并提供世界时钟与全球市场行情。中英文一键切换，每 30 分钟自动更新。">
+<meta name="description" content="环球新闻地图把全球快讯标在可旋转的地球仪上：真实晨昏线区分白昼与黑夜，新闻光点按重要程度停留 4–24 小时，支持 24 小时时间线回放，并提供世界时钟与全球市场行情。中英文一键切换，每 30 分钟自动更新。">
 <meta name="keywords" content="环球新闻,全球快讯,新闻地图,地球仪,晨昏线,世界时钟,全球行情,Global News Globe">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="google-site-verification" content="If78WTDAIoD6U0BejMnBOpvWJrDLNItXsiDCndqzyUI" />
@@ -104,7 +104,7 @@
     <noscript>
       <div class="card noscript-card">
         <h2>环球新闻地图 · Global News Globe</h2>
-        <p>环球新闻地图把来自 BBC、The Guardian、Al Jazeera、DW、纽约时报、CNBC 等全球媒体的快讯，标在可旋转的地球仪上。地球仪按真实太阳位置显示晨昏线，白昼与黑夜半球一目了然；每条新闻以光点标记事发地，普通新闻停留约 30–60 分钟、重要新闻 3 小时、重大新闻 6 小时后自动消失。</p>
+        <p>环球新闻地图把来自 BBC、The Guardian、Al Jazeera、DW、纽约时报、CNBC 等全球媒体的快讯，标在可旋转的地球仪上。地球仪按真实太阳位置显示晨昏线，白昼与黑夜半球一目了然；每条新闻以光点标记事发地，普通新闻停留约 4 小时、重要新闻约 8 小时、重大新闻约 24 小时，临近到期淡出消失；未提及地点的新闻标在来源媒体所在地。</p>
         <p>本站还提供 24 小时时间线回放、北京/东京/伦敦/纽约世界时钟、全球主要指数与黄金原油行情，新闻标题与摘要支持中文与英文一键切换，每 30 分钟自动更新。请启用 JavaScript 以使用交互式地球仪与快讯列表。</p>
       </div>
     </noscript>
@@ -112,8 +112,8 @@
     <section class="view active" id="view-home">
       <header class="large-title"><div><h1 data-i18n="homeTitle">全球快讯</h1><p id="todayLine"></p></div><div class="live-clock"><span id="beijingClock">--:--:--</span><small data-i18n="beijingTime">北京时间</small></div></header>
       <div class="card globe-card hero">
-        <div class="globe-stage"><canvas id="homeGlobe" role="img" aria-label="带晨昏线和新闻光点的地球仪"></canvas></div>
-        <div class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜 · 城市灯光</span></span><strong id="activeCount"></strong></div>
+        <div class="globe-stage"><canvas id="homeGlobe" role="img" aria-label="带国家边界、晨昏线和新闻光点的地球仪"></canvas></div>
+        <div class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜</span></span><strong id="activeCount"></strong></div>
         <button class="hero-story" id="heroStory" hidden></button>
         <button class="globe-open" data-goto="globe"><span data-i18n="openGlobe">打开地球页</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
       </div>
@@ -140,20 +140,31 @@
       <div class="card list-card" id="newsList"></div>
     </section>
 
-    <!-- GLOBE -->
+    <!-- GLOBE: Morgan Stanley / McKinsey editorial style -->
     <section class="view" id="view-globe">
-      <header class="large-title"><div><h2 data-i18n="nav_globe">地球</h2><p data-i18n="globeHint">拖拽旋转 · 点光点预览新闻 · 光点到期自动消失</p></div></header>
-      <div class="card globe-card big">
-        <div class="globe-stage"><canvas id="mainGlobe" role="img" aria-label="可旋转的新闻地球仪"></canvas></div>
-        <div class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜 · 城市灯光</span></span><strong id="activeCount2"></strong></div>
-      </div>
+      <header class="globe-head">
+        <p class="globe-kicker" data-i18n="globeKicker">环球新闻地图 · 实时地球</p>
+        <h2 data-i18n="globeTitle">地球</h2>
+        <p class="globe-lede" data-i18n="globeLede">全球快讯按事发地标在地球上：陆地与国界为矢量面和线，晨昏线按真实太阳位置分隔昼夜，光点按重要程度停留 4–24 小时。</p>
+        <div class="globe-stats">
+          <div class="gstat"><b id="statPoints">—</b><span data-i18n="statPoints">当前光点</span></div>
+          <div class="gstat"><b id="statNamed">—</b><span data-i18n="statNamed">地点定位覆盖</span><small id="statNamedSub"></small></div>
+          <div class="gstat"><b id="statSources">—</b><span data-i18n="statSources">新闻来源</span></div>
+        </div>
+        <p class="globe-hint" data-i18n="globeHint">拖拽旋转 · 点光点预览新闻 · 光点按重要程度停留 4–24 小时</p>
+      </header>
+      <figure class="card globe-card big">
+        <div class="globe-stage"><canvas id="mainGlobe" role="img" aria-label="可旋转的新闻地球仪，带国家边界与晨昏线"></canvas></div>
+        <figcaption class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜</span></span><strong id="activeCount2"></strong></figcaption>
+      </figure>
+      <p class="boundary-note" data-i18n="boundaryNote">国家边界：Natural Earth（公共领域），已简化供网页显示；国界画法不代表政治立场。</p>
       <div class="card timeline-card">
         <div class="timeline-head"><strong data-i18n="timeline">时间线</strong><span id="cursorLabel">现在 · 实时</span>
           <button id="playBtn" class="pill-btn">▶ 回放</button><button id="liveBtn" class="pill-btn ghost" data-i18n="backToLive">回到现在</button></div>
         <canvas id="timelineBars" height="44" aria-hidden="true"></canvas>
         <input id="timeline" type="range" min="0" max="1440" value="1440" step="5" aria-label="时间线游标（过去24小时）">
         <div class="timeline-scale"><span data-i18n="h24ago">24 小时前</span><span data-i18n="h12ago">12 小时前</span><span data-i18n="now">现在</span></div>
-        <p class="hint" data-i18n="expiryHint">普通新闻光点停留约 30–60 分钟，重要新闻 3 小时，重大新闻 6 小时；回放会重现该时刻的光点与晨昏线。</p>
+        <p class="hint" data-i18n="expiryHint">光点停留：普通新闻约 4 小时，重要新闻约 8 小时，重大新闻约 24 小时，越新越亮、临近到期淡出。未提及地点的新闻标在来源媒体所在地。回放会重现该时刻的光点与晨昏线。</p>
       </div>
       <h3 class="section-title" data-i18n="activePoints">当前光点</h3>
       <div class="card list-card" id="activeList"></div>

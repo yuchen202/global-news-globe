@@ -13,10 +13,10 @@ let LANG = localStorage.getItem("gng-lang") === "en" ? "en" : "zh";
 const STRINGS = {
   zh:{brand:"环球新闻地图",brandSub:"Global News Globe",nav_home:"首页",nav_news:"快讯",nav_globe:"地球",nav_market:"市场",
     categories:"分类",regions:"地区",homeTitle:"全球快讯",beijingTime:"北京时间",topStories:"今日要闻",catEntry:"分类入口",
-    openGlobe:"打开地球页",day:"白昼",terminator:"晨昏线",night:"黑夜 · 城市灯光",searchPh:"搜索标题、地点、来源…",searchLabel:"搜索快讯",
-    impAll:"全部",impImportant:"重要",impMajor:"重大",globeHint:"拖拽旋转 · 点光点预览新闻 · 光点到期自动消失",timeline:"时间线",
+    openGlobe:"打开地球页",day:"白昼",terminator:"晨昏线",night:"黑夜",searchPh:"搜索标题、地点、来源…",searchLabel:"搜索快讯",
+    impAll:"全部",impImportant:"重要",impMajor:"重大",globeHint:"拖拽旋转 · 点光点预览新闻 · 光点按重要程度停留 4–24 小时",timeline:"时间线",
     backToLive:"回到现在",h24ago:"24 小时前",h12ago:"12 小时前",now:"现在",
-    expiryHint:"普通新闻光点停留约 30–60 分钟，重要新闻 3 小时，重大新闻 6 小时；回放会重现该时刻的光点与晨昏线。",
+    expiryHint:"光点停留：普通新闻约 4 小时，重要新闻约 8 小时，重大新闻约 24 小时，越新越亮、临近到期淡出。未提及地点的新闻标在来源媒体所在地。回放会重现该时刻的光点与晨昏线。",
     activePoints:"当前光点",marketSub:"全球主要指数、黄金、原油与比特币",marketNews:"市场与经济快讯",back:"返回",
     footerNote:"新闻标题与摘要来自各媒体公开 RSS，版权归原媒体所有；本站只做聚合索引，点击阅读原文。中文标题与摘要为机器翻译。",
     loading:"数据加载中…",loadFail:"新闻数据加载失败，请稍后刷新。",loadFailShort:"新闻数据加载失败",
@@ -27,13 +27,13 @@ const STRINGS = {
     noActive:"该时刻没有仍在停留的光点",replay:"▶ 回放",pause:"⏸ 暂停",noMarket:"行情暂时不可用",noMarketNews:"暂无市场快讯",
     importance:"重要性",source:"来源",place:"事发地",publishedBJ:"发布时间（北京时间）",localTime:"事发地约当地时间",
     lightUntil:"地球光点停留至",readOriginal:"阅读原文 ↗",locate:"在地球仪查看",related:"相关新闻",viewDetail:"查看详情",close:"关闭",
-    noSummary:"（该来源未提供摘要，请阅读原文。）",all:"全部"},
+    noSummary:"（该来源未提供摘要，请阅读原文。）",all:"全部",globeKicker:"环球新闻地图 · 实时地球",globeTitle:"地球",globeLede:"全球快讯按事发地标在地球上：陆地与国界为矢量面和线，晨昏线按真实太阳位置分隔昼夜，光点按重要程度停留 4–24 小时。",statPoints:"当前光点",statNamed:"地点定位覆盖",statSources:"新闻来源",boundaryNote:"国家边界：Natural Earth（公共领域），已简化供网页显示；国界画法不代表政治立场。",sourceBase:"（来源地）",namedOf:"{n} / {total} 条已定位到事发地"},
   en:{brand:"Global News Globe",brandSub:"环球新闻地图",nav_home:"Home",nav_news:"News",nav_globe:"Globe",nav_market:"Markets",
     categories:"Categories",regions:"Regions",homeTitle:"Global News",beijingTime:"Beijing time",topStories:"Top Stories",catEntry:"Categories",
-    openGlobe:"Open globe",day:"Day",terminator:"Terminator",night:"Night · City lights",searchPh:"Search headlines, places, sources…",searchLabel:"Search news",
-    impAll:"All",impImportant:"Important",impMajor:"Major",globeHint:"Drag to rotate · Tap a light point for a preview · Points expire automatically",timeline:"Timeline",
+    openGlobe:"Open globe",day:"Day",terminator:"Terminator",night:"Night",searchPh:"Search headlines, places, sources…",searchLabel:"Search news",
+    impAll:"All",impImportant:"Important",impMajor:"Major",globeHint:"Drag to rotate · Tap a light point for a preview · Points stay 4–24 hours by importance",timeline:"Timeline",
     backToLive:"Back to live",h24ago:"24h ago",h12ago:"12h ago",now:"Now",
-    expiryHint:"Ordinary light points stay 30–60 minutes, important ones 3 hours, major ones 6 hours. Replay restores the points and terminator of that moment.",
+    expiryHint:"Light points stay about 4 hours (ordinary), 8 hours (important) or 24 hours (major); fresher points are brighter and fade before expiring. Stories naming no place are pinned at the outlet\u2019s home base. Replay restores the points and terminator of that moment.",
     activePoints:"Active light points",marketSub:"Global indices, gold, oil and Bitcoin",marketNews:"Market & economy news",back:"Back",
     footerNote:"Headlines and summaries come from public RSS feeds; copyright belongs to the original outlets. This site is an index only — tap through to read the original. Chinese headlines are machine-translated.",
     loading:"Loading data…",loadFail:"Failed to load news data. Please refresh later.",loadFailShort:"Failed to load news data",
@@ -44,7 +44,7 @@ const STRINGS = {
     noActive:"No light points were active at that moment",replay:"▶ Replay",pause:"⏸ Pause",noMarket:"Market data unavailable",noMarketNews:"No market news yet",
     importance:"Importance",source:"Source",place:"Location",publishedBJ:"Published (Beijing)",localTime:"Approx. local time",
     lightUntil:"Light point stays until",readOriginal:"Read original ↗",locate:"View on globe",related:"Related news",viewDetail:"View details",close:"Close",
-    noSummary:"(No summary from this source — please read the original.)",all:"All"}
+    noSummary:"(No summary from this source — please read the original.)",all:"All",globeKicker:"Global News Globe · Live",globeTitle:"Globe",globeLede:"Headlines pinned where they happened: land and borders drawn as vector shapes and lines, the terminator following the real sun, light points staying 4–24 hours by importance.",statPoints:"Active points",statNamed:"Place coverage",statSources:"Sources",boundaryNote:"Country boundaries: Natural Earth (public domain), simplified for the web; borders imply no political position.",sourceBase:" (source base)",namedOf:"{n} of {total} located to a named place"}
 };
 const CAT_EN = {"政治":"Politics","经济":"Economy","市场":"Markets","冲突":"Conflict","灾害":"Disasters","科技":"Technology","社会":"Society","气候":"Climate","全部":"All"};
 const REGION_EN = {"亚洲":"Asia","欧洲":"Europe","北美":"North America","南美":"South America","中东":"Middle East","非洲":"Africa","大洋洲":"Oceania","全球":"Global","极地":"Polar","全部":"All"};
@@ -60,42 +60,74 @@ function marketLabel(n){ return LANG==="en" ? (MARKET_EN[n]||n) : n; }
 function itemTitle(i){ return LANG==="zh" ? (i.title_zh||i.title) : i.title; }
 function itemSummary(i){ return LANG==="zh" ? (i.summary_zh||i.summary) : i.summary; }
 function itemPlace(i){ return LANG==="zh" ? (i.place_zh||i.place) : i.place; }
+function placeLabel(i){ return itemPlace(i) + (i.place_precision==="source" ? t("sourceBase") : ""); }
 
 
-/* ---------- land polygons (rough coastlines, [lon,lat]) ---------- */
-const LAND = [
-[[-168,66],[-140,70],[-125,71],[-110,68],[-95,69],[-85,66],[-80,73],[-75,72],[-65,62],[-55,52],[-60,46],[-70,42],[-74,40],[-76,35],[-80,32],[-81,26],[-84,30],[-89,30],[-94,29],[-97,26],[-97,22],[-94,18],[-90,21],[-87,21],[-83,9],[-79,9],[-83,15],[-90,14],[-95,16],[-102,20],[-108,23],[-112,29],[-117,33],[-122,37],[-124,46],[-130,54],[-145,60],[-158,58],[-165,60]],
-[[-45,60],[-30,68],[-22,70],[-25,76],[-40,80],[-55,76],[-58,68],[-53,62]],
-[[-79,9],[-72,12],[-64,10],[-52,5],[-44,-3],[-35,-8],[-39,-15],[-40,-22],[-48,-26],[-52,-33],[-58,-39],[-65,-41],[-65,-45],[-67,-50],[-69,-54],[-71,-54],[-74,-48],[-73,-40],[-72,-30],[-70,-20],[-70,-15],[-75,-15],[-79,-8],[-80,-4],[-77,1],[-80,5]],
-[[-17,15],[-10,31],[0,36],[10,37],[11,34],[20,32],[30,31],[33,27],[36,22],[39,15],[43,12],[48,11],[51,12],[48,5],[42,-2],[40,-10],[38,-18],[35,-24],[31,-29],[26,-34],[19,-35],[16,-29],[14,-22],[12,-15],[13,-5],[9,0],[9,4],[-8,4],[-13,8],[-17,12]],
-[[-9,43],[-2,44],[0,46],[-5,48],[0,49],[5,50],[8,54],[8,57],[12,56],[18,56],[21,60],[25,66],[30,70],[45,68],[50,60],[40,52],[35,48],[30,46],[28,41],[23,40],[23,36],[19,42],[15,44],[12,46],[8,44],[3,43],[0,39],[-2,37],[-6,36],[-9,37]],
-[[-5,50],[-3,53],[-5,56],[-3,58],[0,54],[1,51]],
-[[30,46],[40,52],[50,60],[60,69],[80,73],[100,77],[120,73],[140,72],[160,70],[178,66],[170,60],[158,52],[142,50],[140,40],[129,33],[122,31],[120,25],[110,20],[108,12],[104,2],[100,6],[98,10],[94,17],[91,22],[88,22],[80,15],[77,8],[72,20],[66,25],[61,25],[57,27],[52,26],[48,30],[44,29],[42,37],[36,36],[30,36],[27,37],[30,41],[28,46]],
-[[35,29],[42,12],[45,12],[52,15],[59,22],[55,26],[50,29],[43,29]],
-[[113,-22],[114,-28],[115,-34],[118,-35],[124,-33],[130,-32],[136,-35],[140,-38],[145,-38],[150,-37],[153,-30],[153,-25],[151,-20],[146,-19],[142,-11],[142,-15],[136,-15],[136,-12],[132,-11],[126,-14],[122,-17],[118,-20]],
-[[130,31],[133,34],[137,35],[140,36],[141,40],[142,44],[140,42],[138,38],[135,34],[131,33]],
-[[95,5],[100,0],[105,-3],[110,-3],[115,-2],[120,-1],[125,-2],[131,-3],[136,-4],[141,-5],[146,-7],[150,-9],[147,-9],[140,-8],[133,-4],[126,-5],[119,-8],[112,-7],[105,-6],[98,2]],
-[[167,-45],[172,-41],[174,-37],[176,-38],[174,-41],[169,-46]],
-[[-22,64],[-14,64],[-14,66],[-22,66]],
-[[120,18],[122,16],[121,13],[123,10],[122,7],[120,10],[119,14]],
+/* ---------- vector world: land faces, borders, country labels ----------
+   Boundaries: Natural Earth 50m (public domain) via world-atlas, simplified
+   into assets/world-countries.json and loaded locally (no runtime CDN).
+   Rendering is orthographic: every ring vertex is a unit vector, rotated
+   into view space (x right, y up, z toward viewer) and clipped against
+   the z>=0 horizon plane, so coastlines and borders end exactly at the
+   limb. Land is one even-odd fill; borders are one stroke of the
+   front-facing segment portions. */
+let WORLD=null; /* [{rings:[Float32Array xyz...], c:[x,y,z], sinR}] */
+const COUNTRY_LABELS=[ /* [en, zh, lon, lat, tier] — tier 1 largest first */
+  ["China","中国",104,35,1],["United States","美国",-98,39.5,1],["Russia","俄罗斯",95,62,1],
+  ["India","印度",78.4,21.1,1],["Brazil","巴西",-52,-10,1],["Canada","加拿大",-106,57,1],
+  ["Australia","澳大利亚",134,-25.3,1],["Indonesia","印度尼西亚",113,-2.2,1],
+  ["Japan","日本",138.3,37.5,2],["Germany","德国",10.4,51.1,2],["United Kingdom","英国",-2.5,54,2],
+  ["France","法国",2.5,46.6,2],["Mexico","墨西哥",-102.6,23.6,2],["South Korea","韩国",127.9,36.5,2],
+  ["Türkiye","土耳其",35.2,38.9,2],["Saudi Arabia","沙特阿拉伯",45.1,24.6,2],["Iran","伊朗",53.7,32.4,2],
+  ["Egypt","埃及",30.8,26.8,2],["Nigeria","尼日利亚",7.5,9.6,2],["South Africa","南非",25,-29,2],
+  ["Ukraine","乌克兰",31.2,48.4,2],["Poland","波兰",19.1,51.9,2],["Spain","西班牙",-3.6,40.2,2],
+  ["Italy","意大利",12.8,42.8,2],["Kazakhstan","哈萨克斯坦",67,48,2],["Pakistan","巴基斯坦",69.3,30.4,2],
+  ["Thailand","泰国",101,15.9,2],["Vietnam","越南",108.3,14.1,2],["Philippines","菲律宾",121.8,12.9,2],
+  ["Argentina","阿根廷",-63.6,-38.4,2],["Algeria","阿尔及利亚",2.6,28,2],["Ethiopia","埃塞俄比亚",40.5,9.1,2],
+  ["Kenya","肯尼亚",37.9,0.5,2],["Sweden","瑞典",16.5,62,2],["Norway","挪威",9.5,61.5,2],
+  ["Mongolia","蒙古",103.8,46.9,3],["Myanmar","缅甸",96,21.9,3],["Malaysia","马来西亚",102.2,4.2,3],
+  ["Bangladesh","孟加拉国",90.4,23.7,3],["Nepal","尼泊尔",84.1,28.4,3],["Sri Lanka","斯里兰卡",80.8,7.9,3],
+  ["Afghanistan","阿富汗",67.7,33.9,3],["Uzbekistan","乌兹别克斯坦",64.6,41.4,3],["Iraq","伊拉克",43.7,33.2,3],
+  ["Israel","以色列",34.9,31,3],["Yemen","也门",47.6,15.6,3],["Syria","叙利亚",38,35,3],
+  ["Netherlands","荷兰",5.3,52.2,3],["Greece","希腊",21.8,39.1,3],["Portugal","葡萄牙",-8,39.6,3],
+  ["Ireland","爱尔兰",-8.2,53.4,3],["Denmark","丹麦",9.5,56.3,3],["Finland","芬兰",25.7,63.5,3],
+  ["Czechia","捷克",15.5,49.8,3],["Hungary","匈牙利",19.5,47.2,3],["Romania","罗马尼亚",25,45.9,3],
+  ["Belarus","白俄罗斯",27.9,53.9,3],["Iceland","冰岛",-18.7,65,3],["Greenland","格陵兰",-41,72.5,3],
+  ["Chile","智利",-71.5,-33,3],["Peru","秘鲁",-75,-9.2,3],["Colombia","哥伦比亚",-74.1,4.6,3],
+  ["Venezuela","委内瑞拉",-66.6,6.4,3],["Cuba","古巴",-77.8,21.5,3],["Libya","利比亚",17.2,26.3,3],
+  ["Sudan","苏丹",30,12.9,3],["Mali","马里",-2,17.6,3],["DR Congo","刚果（金）",23.7,-2.9,3],
+  ["Angola","安哥拉",17.9,-12.3,3],["Tanzania","坦桑尼亚",34.9,-6.4,3],["Somalia","索马里",46.2,5.2,3],
+  ["Madagascar","马达加斯加",46.9,-19.9,3],["Morocco","摩洛哥",-6,31.8,3],["Ghana","加纳",-1.2,7.9,3],
+  ["New Zealand","新西兰",172.8,-41.8,3],["Papua New Guinea","巴布亚新几内亚",147,-6.3,3],
+  ["North Korea","朝鲜",127.5,40.3,3],["Taiwan","台湾",121,23.7,3],["Singapore","新加坡",103.8,1.35,3],
 ];
-function inPoly(lon, lat, poly){
-  let inside = false;
-  for (let i=0,j=poly.length-1;i<poly.length;j=i++){
-    const xi=poly[i][0], yi=poly[i][1], xj=poly[j][0], yj=poly[j][1];
-    if (((yi>lat)!==(yj>lat)) && (lon < (xj-xi)*(lat-yi)/(yj-yi)+xi)) inside=!inside;
-  }
-  return inside;
+function toVec(lon,lat){
+  const r=Math.PI/180, la=lat*r, lo=lon*r;
+  return [Math.cos(la)*Math.cos(lo), Math.cos(la)*Math.sin(lo), Math.sin(la)];
 }
-const LAND_DOTS = [];
-for (let lat=-56; lat<=82; lat+=1.7){
-  const step = 1.7/Math.max(.28, Math.cos(lat*Math.PI/180));
-  for (let lon=-180; lon<180; lon+=step){
-    if (LAND.some(p=>inPoly(lon,lat,p))){
-      const h = Math.abs(Math.sin(lon*12.9898+lat*78.233)*43758.5453)%1;
-      LAND_DOTS.push({lon,lat,city:h<.10});
-    }
-  }
+async function loadWorld(){
+  try{
+    const resp=await fetch("assets/world-countries.json");
+    if(!resp.ok) throw new Error(resp.status);
+    const data=await resp.json();
+    WORLD=data.countries.map(c=>{
+      const rings=c.r.map(flat=>{
+        const v=new Float32Array(flat.length/2*3);
+        for(let i=0,j=0;i<flat.length;i+=2,j+=3){
+          const p=toVec(flat[i],flat[i+1]); v[j]=p[0];v[j+1]=p[1];v[j+2]=p[2];
+        }
+        return v;
+      });
+      /* bounding cap for back-face culling: centre + angular radius */
+      let cx=0,cy=0,cz=0,n=0;
+      for(const ring of rings) for(let i=0;i<ring.length;i+=3){cx+=ring[i];cy+=ring[i+1];cz+=ring[i+2];n++;}
+      const cl=Math.hypot(cx,cy,cz)||1; cx/=cl;cy/=cl;cz/=cl;
+      let minDot=1;
+      for(const ring of rings) for(let i=0;i<ring.length;i+=3)
+        minDot=Math.min(minDot,cx*ring[i]+cy*ring[i+1]+cz*ring[i+2]);
+      return {rings,c:[cx,cy,cz],sinR:Math.sqrt(Math.max(0,1-minDot*minDot))};
+    });
+  }catch(e){ WORLD=null; /* globe still draws ocean, terminator and points */ }
 }
 /* ---------- time helpers ---------- */
 function locale(){ return LANG==="en" ? "en-US" : "zh-CN"; }
@@ -111,15 +143,28 @@ function relTime(d, now){
   const h = Math.floor(m/60); if (h<24) return h+" 小时前"; return Math.floor(h/24)+" 天前";
 }
 function cursorDate(){ return state.cursor || new Date(); }
-function expiryOf(item){ return new Date(new Date(item.published_at).getTime() + item.expiry_minutes*60000); }
+/* Light-point lifetime by importance — keep in sync with fetch_news.py */
+const EXPIRY_MINUTES={5:1440,4:480,3:360,2:240,1:180};
+function expiryOf(item){ return new Date(new Date(item.published_at).getTime() + (EXPIRY_MINUTES[item.importance]||item.expiry_minutes||240)*60000); }
 function activeAt(item, when){
   const p = new Date(item.published_at);
   return item.lat!=null && p<=when && when<expiryOf(item);
 }
 function fadeOf(item, when){
+  /* fresher = brighter; gentle dimming over the lifetime, then fade out */
   const p=new Date(item.published_at).getTime(), e=expiryOf(item).getTime();
-  const remain=(e-when.getTime())/(e-p);
-  return remain>=.2 ? 1 : Math.max(.08, remain/.2);
+  const age=(when.getTime()-p)/Math.max(1,e-p);
+  if(age<0) return 0;
+  if(age<.75) return 1-.45*(age/.75);
+  return Math.max(.06,.55*(1-(age-.75)/.25));
+}
+/* deterministic jitter so same-city / source-base points do not stack */
+function jitterOf(item){
+  let h=0; for(const ch of item.id) h=(h*31+ch.charCodeAt(0))>>>0;
+  const a=((h%1000)/1000-.5)*2, b=(((h/1000|0)%1000)/1000-.5)*2;
+  const scale=item.place_precision==="source"?1.15:item.place_precision==="country"?.55:.22;
+  return {lat:item.lat+a*scale*.7,
+          lon:item.lon+b*scale/Math.max(.35,Math.cos(item.lat*Math.PI/180))};
 }
 /* ---------- sun / terminator ---------- */
 function sunPosition(date){
@@ -140,55 +185,194 @@ function project(lon,lat,cx,cy,R){
   return {x:cx+R*Math.cos(la)*Math.sin(dLon),
           y:cy-R*(Math.cos(la0)*Math.sin(la)-Math.sin(la0)*Math.cos(la)*Math.cos(dLon)), cosc};
 }
+/* Consulting-report palette: deep navy ink, pale ocean, white land,
+   one bright-blue accent, amber terminator. Flat fills, hairlines. */
+const GLOBE_STYLE={ocean:"#e9eff5",land:"#fbfcfe",border:"rgba(5,28,44,.42)",
+  coast:"rgba(5,28,44,.65)",graticule:"rgba(5,28,44,.09)",night:"rgba(5,28,44,.34)",
+  terminator:"#c77400",label:"#051c2c",rim:"rgba(5,28,44,.55)"};
+const POINT_COLORS={"政治":"#2251ff","经济":"#007a87","市场":"#b54708","冲突":"#b42318",
+  "灾害":"#dc6803","科技":"#175cd3","社会":"#363f72","气候":"#027a48"};
+function slerp(a,b,t){
+  const d=Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2]));
+  const th=Math.acos(d); if(th<1e-6) return a;
+  const s1=Math.sin((1-t)*th)/Math.sin(th), s2=Math.sin(t*th)/Math.sin(th);
+  return [a[0]*s1+b[0]*s2,a[1]*s1+b[1]*s2,a[2]*s1+b[2]*s2];
+}
 function drawGlobe(canvas){
   if (!canvas || !canvas.offsetParent) return [];
   const dpr=Math.min(devicePixelRatio||1,2), w=canvas.clientWidth, h=canvas.clientHeight;
-  if (canvas.width!==w*dpr){canvas.width=w*dpr;canvas.height=h*dpr;}
+  if (canvas.width!==Math.round(w*dpr)){canvas.width=w*dpr;canvas.height=h*dpr;}
   const ctx=canvas.getContext("2d"); ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,w,h);
   const cx=w/2, cy=h/2, R=Math.min(w,h)/2-14, when=cursorDate(), sun=sunPosition(when);
-  // ocean sphere with day/night gradient toward the sun
-  const sp=project(sun.lon,sun.lat,cx,cy,R);
-  const gx=sp?sp.x:cx+(Math.cos((sun.lon-globe.lon)*Math.PI/180)>=0?R:-R), gy=sp?sp.y:cy;
-  const grad=ctx.createRadialGradient(gx,gy,R*.1,cx,cy,R*1.25);
-  grad.addColorStop(0,"#1d4e79"); grad.addColorStop(.45,"#123a63"); grad.addColorStop(.72,"#0a1f3d"); grad.addColorStop(1,"#050d1f");
-  ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fillStyle=grad;ctx.fill();
-  ctx.strokeStyle="rgba(160,200,240,.28)";ctx.lineWidth=1;ctx.stroke();
-  // graticule
-  ctx.strokeStyle="rgba(148,197,255,.10)";ctx.lineWidth=1;
-  for(let lon=-180;lon<180;lon+=30){ctx.beginPath();let started=false;
-    for(let lat=-80;lat<=80;lat+=4){const p=project(lon,lat,cx,cy,R);if(!p){started=false;continue;}
-      started?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y);started=true;}ctx.stroke();}
-  // land dots: bright day side, dark + city lights on night side, amber terminator
-  const dotR=Math.max(1.15,R/215);
-  for(const d of LAND_DOTS){
-    const p=project(d.lon,d.lat,cx,cy,R); if(!p) continue;
-    const c=sunCos(d.lon,d.lat,sun);
-    if (c>0.10) ctx.fillStyle=`rgba(165,220,255,${.55+.4*Math.min(1,c)})`;
-    else if (c>-0.10) ctx.fillStyle="rgba(255,196,64,.95)";           // terminator band
-    else if (d.city) ctx.fillStyle="rgba(255,190,90,.9)";              // city lights
-    else ctx.fillStyle="rgba(70,100,150,.38)";
-    ctx.beginPath();ctx.arc(p.x,p.y,dotR,0,7);ctx.fill();
+  /* view basis: r = screen right, u = screen up, v = toward viewer */
+  const rad=Math.PI/180, lo=globe.lon*rad, la=globe.lat*rad;
+  const r=[-Math.sin(lo),Math.cos(lo),0];
+  const u=[-Math.sin(la)*Math.cos(lo),-Math.sin(la)*Math.sin(lo),Math.cos(la)];
+  const v=[Math.cos(la)*Math.cos(lo),Math.cos(la)*Math.sin(lo),Math.sin(la)];
+  const proj=p=>[cx+R*(p[0]*r[0]+p[1]*r[1]+p[2]*r[2]),
+                 cy-R*(p[0]*u[0]+p[1]*u[1]+p[2]*u[2]),
+                 p[0]*v[0]+p[1]*v[1]+p[2]*v[2]];
+  /* ocean disc */
+  ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fillStyle=GLOBE_STYLE.ocean;ctx.fill();
+  ctx.save();ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.clip();
+  /* graticule every 20 degrees, horizon-clipped segments */
+  ctx.strokeStyle=GLOBE_STYLE.graticule;ctx.lineWidth=1;ctx.beginPath();
+  const gratLine=pts=>{
+    let prev=null;
+    for(const p of pts){
+      const q=proj(p);
+      if(prev){
+        const a=prev,b=q;
+        if(a[2]>=0||b[2]>=0){
+          let p1=a,p2=b;
+          if(a[2]<0||b[2]<0){const t=a[2]/(a[2]-b[2]);
+            const m=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,0];
+            if(a[2]<0)p1=m;else p2=m;}
+          ctx.moveTo(p1[0],p1[1]);ctx.lineTo(p2[0],p2[1]);
+        }
+      }
+      prev=q;
+    }
+  };
+  for(let lon=-180;lon<180;lon+=20){
+    const pts=[];for(let lat=-80;lat<=80;lat+=4)pts.push(toVec(lon,lat));gratLine(pts);
   }
-  // news light points
-  const hits=[], pulse=REDUCED_MOTION?1:1+.22*Math.sin(Date.now()/460);
-  for(const item of DATA.items){
-    if(!activeAt(item,when)) continue;
-    const p=project(item.lon,item.lat,cx,cy,R); if(!p) continue;
-    const fade=fadeOf(item,when), col=CAT_COLORS[item.category]||"#fff";
-    const base=(2.6+item.importance*1.15)*pulse;
-    ctx.globalAlpha=.22*fade;ctx.fillStyle=col;
-    ctx.beginPath();ctx.arc(p.x,p.y,base*2.6,0,7);ctx.fill();
-    ctx.globalAlpha=fade;ctx.beginPath();ctx.arc(p.x,p.y,base,0,7);ctx.fill();
-    ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(p.x,p.y,base*.42,0,7);ctx.fill();
+  for(let lat=-60;lat<=60;lat+=20){
+    const pts=[];for(let lon=-180;lon<=180;lon+=4)pts.push(toVec(lon,lat));gratLine(pts);
+  }
+  ctx.stroke();
+  /* land faces + borders */
+  if(WORLD){
+    const fill=new Path2D(), stroke=new Path2D();
+    for(const country of WORLD){
+      const c=country.c;
+      if(c[0]*v[0]+c[1]*v[1]+c[2]*v[2] < -country.sinR-.02) continue; /* fully behind */
+      for(const ring of country.rings){
+        const n=ring.length/3, pts=new Array(n);
+        for(let i=0;i<n;i++){
+          const x=ring[i*3],y=ring[i*3+1],z=ring[i*3+2];
+          pts[i]=[cx+R*(x*r[0]+y*r[1]+z*r[2]),cy-R*(x*u[0]+y*u[1]+z*u[2]),
+                  x*v[0]+y*v[1]+z*v[2]];
+        }
+        /* fill: Sutherland-Hodgman clip of the ring against depth>=0 */
+        let poly=pts;
+        const clipped=[];
+        for(let i=0;i<poly.length;i++){
+          const cur=poly[i], nxt=poly[(i+1)%poly.length];
+          if(cur[2]>=0) clipped.push(cur);
+          if((cur[2]>=0)!==(nxt[2]>=0)){
+            const t=cur[2]/(cur[2]-nxt[2]);
+            clipped.push([cur[0]+(nxt[0]-cur[0])*t,cur[1]+(nxt[1]-cur[1])*t,0]);
+          }
+        }
+        if(clipped.length>=3){
+          fill.moveTo(clipped[0][0],clipped[0][1]);
+          for(let i=1;i<clipped.length;i++)fill.lineTo(clipped[i][0],clipped[i][1]);
+          fill.closePath();
+        }
+        /* borders: only the front-facing portion of each original segment,
+           so no artificial chords are stroked along the limb */
+        for(let i=0;i<n;i++){
+          const a=pts[i], b=pts[(i+1)%n];
+          if(a[2]<0&&b[2]<0) continue;
+          let p1=a,p2=b;
+          if(a[2]<0||b[2]<0){const t=a[2]/(a[2]-b[2]);
+            const m=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,0];
+            if(a[2]<0)p1=m;else p2=m;}
+          stroke.moveTo(p1[0],p1[1]);stroke.lineTo(p2[0],p2[1]);
+        }
+      }
+    }
+    ctx.fillStyle=GLOBE_STYLE.land;ctx.fill(fill,"evenodd");
+    /* night hemisphere + terminator (exact great-circle construction) */
+    drawNight(ctx,cx,cy,R,proj,v,sun);
+    ctx.strokeStyle=GLOBE_STYLE.border;ctx.lineWidth=.7;ctx.stroke(stroke);
+  }else{
+    drawNight(ctx,cx,cy,R,proj,v,sun);
+  }
+  ctx.restore();
+  ctx.beginPath();ctx.arc(cx,cy,R,0,7);
+  ctx.strokeStyle=GLOBE_STYLE.rim;ctx.lineWidth=1;ctx.stroke();
+  /* country labels: front-facing only, tier order, rectangle collision skip */
+  if(WORLD){
+    const maxTier=w<480?2:3;
+    const cands=[];
+    for(const [en,zh,lon,lat,tier] of COUNTRY_LABELS){
+      if(tier>maxTier) continue;
+      const q=proj(toVec(lon,lat));
+      if(q[2]<.30) continue; /* too close to the limb */
+      cands.push({text:LANG==="en"?en:zh,x:q[0],y:q[1],depth:q[2],tier,
+                  night:sunCos(lon,lat,sun)<0});
+    }
+    cands.sort((a,b)=>a.tier-b.tier||b.depth-a.depth);
+    const placed=[], fontFamily=getComputedStyle(document.body).fontFamily;
+    ctx.textAlign="center";ctx.textBaseline="middle";
+    for(const c of cands){
+      const size=c.tier===1?12:c.tier===2?11:10;
+      ctx.font=`600 ${size}px ${fontFamily}`;
+      const tw=ctx.measureText(c.text).width, th=size+4;
+      const rect=[c.x-tw/2-3,c.y-th/2,c.x+tw/2+3,c.y+th/2];
+      if(placed.some(o=>rect[0]<o[2]&&rect[2]>o[0]&&rect[1]<o[3]&&rect[3]>o[1])) continue;
+      placed.push(rect);
+      ctx.globalAlpha=(.5+.5*c.depth)*(c.night?.8:1);
+      ctx.lineWidth=3;ctx.strokeStyle="rgba(244,247,250,.85)";
+      ctx.strokeText(c.text,c.x,c.y);
+      ctx.fillStyle=GLOBE_STYLE.label;ctx.fillText(c.text,c.x,c.y);
+    }
+    ctx.globalAlpha=1;
+  }
+  /* news light points: size by importance, brightness by freshness */
+  const hits=[], pulse=REDUCED_MOTION?1:1+.12*Math.sin(Date.now()/520);
+  const active=DATA.items.filter(i=>activeAt(i,when))
+    .sort((a,b)=>a.importance-b.importance); /* major points drawn on top */
+  for(const item of active){
+    const pos=jitterOf(item);
+    const q=proj(toVec(pos.lon,pos.lat));
+    if(q[2]<.015) continue;
+    const fade=fadeOf(item,when), col=POINT_COLORS[item.category]||"#2251ff";
+    const base=(2.1+item.importance*.78)*(item.importance>=4?pulse:1);
+    if(item.importance>=4){
+      ctx.globalAlpha=.16*fade;ctx.fillStyle=col;
+      ctx.beginPath();ctx.arc(q[0],q[1],base*2.3,0,7);ctx.fill();
+    }
+    ctx.globalAlpha=fade;ctx.fillStyle=col;
+    ctx.beginPath();ctx.arc(q[0],q[1],base,0,7);ctx.fill();
+    ctx.globalAlpha=Math.min(1,fade+.15);ctx.strokeStyle="#fff";ctx.lineWidth=1.2;ctx.stroke();
     ctx.globalAlpha=1;
     if(state.selected && state.selected.id===item.id){
-      ctx.strokeStyle="#fff";ctx.lineWidth=1.6;
-      ctx.beginPath();ctx.arc(p.x,p.y,base*2.1,0,7);ctx.stroke();
+      ctx.strokeStyle=GLOBE_STYLE.label;ctx.lineWidth=1.6;
+      ctx.beginPath();ctx.arc(q[0],q[1],base*2.1,0,7);ctx.stroke();
     }
-    hits.push({x:p.x,y:p.y,item});
+    hits.push({x:q[0],y:q[1],item});
   }
   canvas._hits=hits;
   return hits;
+}
+function drawNight(ctx,cx,cy,R,proj,v,sun){
+  const s=toVec(sun.lon,sun.lat);
+  const cross=[v[1]*s[2]-v[2]*s[1],v[2]*s[0]-v[0]*s[2],v[0]*s[1]-v[1]*s[0]];
+  const cl=Math.hypot(...cross), vs=v[0]*s[0]+v[1]*s[1]+v[2]*s[2];
+  if(cl<1e-4){ /* sun straight at / behind the viewer */
+    if(vs<0){ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fillStyle=GLOBE_STYLE.night;ctx.fill();}
+    return;
+  }
+  const a=cross.map(x=>x/cl), na=a.map(x=>-x);
+  const norm=p=>{const l=Math.hypot(...p);return p.map(x=>x/l);};
+  const termMid=norm([v[0]-vs*s[0],v[1]-vs*s[1],v[2]-vs*s[2]]);   /* terminator, front */
+  const limbMid=norm([-(s[0]-vs*v[0]),-(s[1]-vs*v[1]),-(s[2]-vs*v[2])]); /* limb, nightmost */
+  const arc=(p,mid,q,n)=>{const out=[];
+    for(let i=0;i<=n;i++){const t=i/n;
+      out.push(t<.5?slerp(p,mid,t*2):slerp(mid,q,(t-.5)*2));}return out;};
+  const termArc=arc(a,termMid,na,48), limbArc=arc(na,limbMid,a,48);
+  ctx.beginPath();
+  [...termArc,...limbArc].forEach((p,i)=>{
+    const q=proj(p); i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);
+  });
+  ctx.closePath();ctx.fillStyle=GLOBE_STYLE.night;ctx.fill();
+  ctx.beginPath();
+  termArc.forEach((p,i)=>{const q=proj(p);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);});
+  ctx.strokeStyle=GLOBE_STYLE.terminator;ctx.lineWidth=1.6;ctx.globalAlpha=.9;ctx.stroke();
+  ctx.globalAlpha=1;
 }
 
 /* ---------- rendering ---------- */
@@ -199,7 +383,7 @@ function newsRow(item){
     <span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>
     <span class="news-main"><span class="news-title">${esc(itemTitle(item))}</span>
     <span class="news-meta"><span class="imp">${"●".repeat(item.importance)}</span>
-    <span class="src">${esc(item.source)}</span><span>${item.place?esc(itemPlace(item)):t("global")}</span>
+    <span class="src">${esc(item.source)}</span><span>${item.place?esc(placeLabel(item)):t("global")}</span>
     <span><time datetime="${item.published_at}">${fmtBJ.format(p)} ${t("beijingSuffix")}</time> · ${relTime(p,now)}</span></span></span>
     <span class="chev">›</span></button>`;
 }
@@ -229,7 +413,7 @@ function renderHome(){
     hs.hidden=false;
     hs.innerHTML=`<span class="hs-kicker">${t("heroKicker")} · ${esc(catLabel(hero.category))}</span>
       <span class="hs-title">${esc(itemTitle(hero))}</span>
-      <span class="hs-meta">${esc(hero.source)}${hero.place?" · "+esc(itemPlace(hero)):""} · ${relTime(new Date(hero.published_at),now)}</span>`;
+      <span class="hs-meta">${esc(hero.source)}${hero.place?" · "+esc(placeLabel(hero)):""} · ${relTime(new Date(hero.published_at),now)}</span>`;
     hs.onclick=()=>openDetail(hero);
   } else if(hs){ hs.hidden=true; }
   $("#marketStrip").innerHTML=DATA.markets.map(m=>
@@ -261,6 +445,11 @@ function renderGlobePage(){
   $("#activeCount").textContent=label; $("#activeCount2").textContent=label;
   $("#cursorLabel").textContent=state.cursor?fmtBJFull.format(when)+" "+t("beijingSuffix"):t("liveLabel");
   $("#activeList").innerHTML=act.slice(0,30).map(newsRow).join("")||'<div class="empty">'+t("noActive")+'</div>';
+  const named=DATA.items.filter(i=>i.place_precision!=="source").length;
+  $("#statPoints").textContent=act.length;
+  $("#statNamed").textContent=DATA.items.length?Math.round(named/DATA.items.length*100)+"%":"—";
+  $("#statNamedSub").textContent=t("namedOf",{n:named,total:DATA.items.length});
+  $("#statSources").textContent=new Set(DATA.sources.filter(x=>x.ok).map(x=>x.source)).size;
   bindRows($("#activeList"));
   drawTimeline();
 }
@@ -277,12 +466,12 @@ function drawTimeline(){
   const max=Math.max(1,...buckets), bw=w/48;
   const cursorFrac=(+$("#timeline").value)/1440;
   buckets.forEach((v,i)=>{
-    ctx.fillStyle=(i+.5)/48<=cursorFrac?"rgba(0,122,255,.85)":"rgba(120,120,128,.3)";
+    ctx.fillStyle=(i+.5)/48<=cursorFrac?"#2251ff":"rgba(5,28,44,.22)";
     const bh=Math.max(2,v/max*(h-6));
     ctx.beginPath();ctx.roundRect(i*bw+1,h-bh,bw-2,bh,2);ctx.fill();
   });
   if(cursorFrac<1){
-    ctx.fillStyle="#ff3b30";
+    ctx.fillStyle="#c77400";
     ctx.fillRect(cursorFrac*w-1,0,2,h);
   }
 }
@@ -304,12 +493,12 @@ function openDetail(item){
     <div class="detail-head">
     <span class="tag" style="color:${CAT_COLORS[item.category]}"><span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>${catLabel(item.category)} · ${t("importance")} ${item.importance}/5</span>
     <h2>${esc(itemTitle(item))}</h2>
-    <p class="detail-meta">${esc(item.source)}${item.place?" · "+esc(itemPlace(item)):""} · <time datetime="${item.published_at}">${fmtBJ.format(p)} ${t("beijingSuffix")}</time> · ${relTime(p,new Date())}</p>
+    <p class="detail-meta">${esc(item.source)}${item.place?" · "+esc(placeLabel(item)):""} · <time datetime="${item.published_at}">${fmtBJ.format(p)} ${t("beijingSuffix")}</time> · ${relTime(p,new Date())}</p>
     <p class="detail-summary">${esc(itemSummary(item)||t("noSummary"))}</p>
     </div>
     <div class="card info-card">
       <div class="info-row"><span>${t("source")}</span><b>${esc(item.source)} · ${esc(item.channel)}</b></div>
-      <div class="info-row"><span>${t("place")}</span><b>${esc(item.place?itemPlace(item):t("global"))}</b></div>
+      <div class="info-row"><span>${t("place")}</span><b>${esc(item.place?placeLabel(item):t("global"))}</b></div>
       <div class="info-row"><span>${t("publishedBJ")}</span><b>${fmtBJFull.format(p)}</b></div>
       ${localT?`<div class="info-row"><span>${t("localTime")}</span><b>${new Intl.DateTimeFormat(locale(),{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"UTC"}).format(localT)}</b></div>`:""}
       <div class="info-row"><span>${t("lightUntil")}</span><b>${fmtBJFull.format(exp)} ${t("beijingSuffix")}</b></div>
@@ -349,7 +538,7 @@ function renderPreview(){
     <button class="pop-close" aria-label="${t("close")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
     <span class="pop-title">${esc(itemTitle(item))}</span>
     ${summary?`<p class="pop-summary">${esc(summary)}</p>`:""}
-    <div class="pop-meta"><span class="src">${esc(item.source)}</span>${item.place?" · "+esc(itemPlace(item)):""} · <time datetime="${item.published_at}">${relTime(p,new Date())}</time></div>
+    <div class="pop-meta"><span class="src">${esc(item.source)}</span>${item.place?" · "+esc(placeLabel(item)):""} · <time datetime="${item.published_at}">${relTime(p,new Date())}</time></div>
     <div class="pop-foot"><button class="pop-detail"><span>${t("viewDetail")}</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button></div>`;
   popEl.querySelector(".pop-close").onclick=()=>closePreview();
   popEl.querySelector(".pop-detail").onclick=()=>{ const it=preview.item; closePreview(false); openDetail(it); };
@@ -378,7 +567,8 @@ function positionPreview(){
   const {item,canvas}=preview;
   if(!canvas.offsetParent || !activeAt(item,cursorDate())){ closePreview(); return; }
   const w=canvas.clientWidth, h=canvas.clientHeight;
-  const p=project(item.lon,item.lat,w/2,h/2,Math.min(w,h)/2-14);
+  const pos=jitterOf(item);
+  const p=project(pos.lon,pos.lat,w/2,h/2,Math.min(w,h)/2-14);
   if(!p){ closePreview(); return; } /* rotated behind the globe */
   if(matchMedia("(max-width:640px)").matches){ /* bottom sheet via CSS */
     popEl.classList.remove("above","below"); return;
@@ -556,6 +746,7 @@ function initControls(){
   addEventListener("resize",()=>{drawTimeline(); if(preview){preview.h=0; positionPreview();}});
 }
 async function load(){
+  loadWorld(); /* boundaries arrive async; globe fills in when ready */
   initControls(); applyLang(LANG,false); tickClocks(); setInterval(tickClocks,1000);
   try{
     const resp=await fetch("data/news.json",{cache:"no-cache"});
