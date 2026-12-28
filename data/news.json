@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:29:12.107089Z",
+ "generated_at": "2026-12-28T02:20:54.003424Z",
  "sources": [
   {
    "source": "BBC",
@@ -92,31 +92,88 @@
   },
   {
    "name": "恒生指数",
-   "price": 22697.41,
-   "change_pct": 3.77
+   "price": 22465.21,
+   "change_pct": 2.08
   },
   {
    "name": "日经225",
-   "price": 60123.88,
-   "change_pct": -1.46
+   "price": 60000.09,
+   "change_pct": -1.66
   },
   {
    "name": "黄金",
-   "price": 3645.2,
-   "change_pct": 0.26
+   "price": 3622.5,
+   "change_pct": -0.37
   },
   {
    "name": "原油WTI",
-   "price": 79.99,
-   "change_pct": -2.38
+   "price": 80.55,
+   "change_pct": -1.7
   },
   {
    "name": "比特币",
-   "price": 48958.57,
-   "change_pct": -0.47
+   "price": 48598.65,
+   "change_pct": -1.2
   }
  ],
  "items": [
+  {
+   "id": "8e01a9c1727186d2",
+   "title": "Higashikokubaru returns as Miyazaki governor after 16 years",
+   "summary": "Referring to his achievements during his previous term, Hideo Higashikokubaru stressed that he would promote Miyazaki Prefecture nationwide.",
+   "source": "The Japan Times",
+   "channel": "All",
+   "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/miyazaki-governor-higashikokubaru/",
+   "published_at": "2026-12-28T02:07:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": null,
+   "region": "全球",
+   "lat": null,
+   "lon": null,
+   "title_zh": "东古库巴鲁在离开16年后重返宫崎县，再度出任县知事",
+   "summary_zh": "谈及上一届任期期间的政绩时，东古库巴鲁强调，他将致力于提升宫崎县在全国范围内的知名度。",
+   "place_zh": null
+  },
+  {
+   "id": "6e1bac507f44011b",
+   "title": "Maybank Singapore breach drains US$175,000 from 138 accounts",
+   "summary": "Singapore’s central bank is closely following up with the local arm of Malaysia’s largest bank after a cybersecurity breach led to S$227,000 (US$174,600) in unauthorised transfers from 138 customers’ accounts. Some 1,160 Maybank Singapore customers in total were affected by the i",
+   "source": "SCMP",
+   "channel": "China",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379480/maybank-singapore-breach-drains-us175000-138-accounts",
+   "published_at": "2026-12-28T02:04:30Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "Singapore",
+   "region": "亚洲",
+   "lat": 1.35,
+   "lon": 103.8,
+   "title_zh": "Maybank新加坡分行发生网络安全漏洞事件，138个账户共遭盗取17.5万美元",
+   "summary_zh": "新加坡中央银行正密切跟进马来西亚最大银行在新加坡的分行。此次网络安全漏洞事件导致138名客户账户中的资金遭未经授权转移，金额共计22.7万新元（17.46万美元）。共有约1,160名Maybank新加坡分行客户受到此次事件的影响",
+   "place_zh": "新加坡"
+  },
+  {
+   "id": "90cc6694bb640629",
+   "title": "Famed Russian figure skating coach Tatyana Tarasova dies at 79",
+   "summary": "Tarasova, 79, had been suffering from serious health problems but continued her 60-year training career until the end of her life.",
+   "source": "The Japan Times",
+   "channel": "All",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/tatyana-tarasova-russian-legend-dies/",
+   "published_at": "2026-12-28T02:02:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": null,
+   "region": "全球",
+   "lat": null,
+   "lon": null,
+   "title_zh": "著名俄罗斯花样滑冰教练塔季扬娜·塔拉索娃逝世，享年79岁",
+   "summary_zh": "79岁的塔拉索娃此前一直饱受严重的健康问题困扰，但仍坚持从事长达60年的教练工作，直至生命终点。",
+   "place_zh": null
+  },
   {
    "id": "0d17bad89b6a34fd",
    "title": "Japan’s megabanks are betting billions on India’s credit boom",
@@ -124,19 +181,250 @@
    "source": "CNBC",
    "channel": "Top News",
    "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "published_at": "2026-12-28T01:22:23Z",
+   "published_at": "2026-12-28T02:01:54Z",
    "category": "社会",
    "importance": 2,
    "expiry_minutes": 45,
    "place": "Japan",
    "region": "亚洲",
    "lat": 36.2,
-   "lon": 138.3
+   "lon": 138.3,
+   "title_zh": "日本大型银行正押上数十亿美元，押注印度信贷繁荣",
+   "summary_zh": "日本银行业巨头正豪掷数十亿美元，押注印度市场增长；与此同时，西方银行则正谨慎地评估在该市场拓展业务的前景。",
+   "place_zh": "日本"
+  },
+  {
+   "id": "126d4f1f0a393df1",
+   "title": "Choi murder trial, scams and a space first: who and what shaped Hong Kong in 2026",
+   "summary": "Resignations at the top, blockbuster trials, AI-era scams – and even animals – defined Hong Kong’s news cycle in 2026. Some commanded sympathy, others drew fierce scrutiny or awe, and together they captured the full swing of public life in the city. The Post looks back at the fig",
+   "source": "SCMP",
+   "channel": "China",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3379443/choi-murder-trial-scams-and-space-first-who-and-what-shaped-hong-kong-2026",
+   "published_at": "2026-12-28T02:00:32Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "Hong Kong",
+   "region": "亚洲",
+   "lat": 22.3,
+   "lon": 114.2,
+   "title_zh": "崔谋杀案审判、诈骗案与一项太空首例：2026年的香港，是谁与什么塑造了这座城市？",
+   "summary_zh": "高层官员辞职、轰动一时的审判、人工智能时代的诈骗案——甚至动物相关事件——共同构成了2026年香港新闻周期的主旋律。有些事件引人同情，有些则遭到严厉审视或令人惊叹，而这些事件共同展现了这座城市公共生活的全貌。《邮报》回顾了这一系列事件",
+   "place_zh": "香港"
+  },
+  {
+   "id": "1bcdebd128a290ac",
+   "title": "Chinese boy, 9, goes viral translating for parents’ foreign clients after 2 years of English",
+   "summary": "A nine-year-old boy in eastern China who has studied English for only two years has gone viral on social media for acting as an English translator as his parents do business with foreigners. As reported by Zhejiang TV, the boy, nicknamed Yangyang, is a Primary Four student in Yiw",
+   "source": "SCMP",
+   "channel": "China",
+   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379477/chinese-boy-9-goes-viral-translating-parents-foreign-clients-after-2-years-english",
+   "published_at": "2026-12-28T02:00:10Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "China",
+   "region": "亚洲",
+   "lat": 35.0,
+   "lon": 104.9,
+   "title_zh": "一名9岁中国男孩在学习英语两年后，为父母与外国客户沟通时担任英语翻译，其事迹在社交媒体上迅速走红",
+   "summary_zh": "中国东部一名9岁男孩因在父母与外国人进行商务往来时担任英语翻译而登上社交媒体热搜。该男孩仅学习英语两年，被网友昵称为“杨杨”，是益阳市的一名小学四年级学生。",
+   "place_zh": "中国"
+  },
+  {
+   "id": "3f8d886157e152be",
+   "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+   "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne ",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+   "published_at": "2026-12-28T02:00:06Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "Australia",
+   "region": "大洋洲",
+   "lat": -25.3,
+   "lon": 133.8,
+   "title_zh": "澳大利亚部分地区将遭遇极端高温，火灾风险达到灾难性水平；墨尔本气温预计将升至40℃",
+   "summary_zh": "“超越山谷”音乐节取消两天活动，因维多利亚州和南澳大利亚州正经历酷热；悉尼气温则将急剧上升，随后在除夕夜回落。周二，维多利亚州和南澳大利亚州大部分地区预计将出现极端至灾难性级别的火灾风险，同时遭遇剧烈高温；墨尔本……",
+   "place_zh": "澳大利亚"
+  },
+  {
+   "id": "6dc451795a2ede4a",
+   "title": "After turbulent 2026, the global AI boom’s reality check for 2027: memory, money and megawatts",
+   "summary": "2026 saw Nvidia face its most turbulent test since the artificial intelligence boom began. Co-founder Jensen Huang briefly stepped down as CEO before being reinstated in late November, only to face pointed questions from US lawmakers over the suspected diversion of restricted chi",
+   "source": "SCMP",
+   "channel": "China",
+   "url": "https://www.scmp.com/tech/big-tech/article/3379441/after-turbulent-2026-global-ai-booms-reality-check-2027-memory-money-and-megawatts",
+   "published_at": "2026-12-28T02:00:05Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": null,
+   "region": "全球",
+   "lat": null,
+   "lon": null,
+   "title_zh": "2026年经历了一番动荡之后，2027年全球人工智能热潮将迎来现实考验：内存、资金与兆瓦级电力",
+   "summary_zh": "2026年，英伟达遭遇了自人工智能热潮兴起以来最为动荡的考验。联合创始人黄仁勋曾短暂卸任首席执行官，随后于11月下旬重新出任该职；然而他随即面临美国议员的尖锐质询，质疑其涉嫌挪用受限制的芯片资源",
+   "place_zh": null
+  },
+  {
+   "id": "73b2fc4ab7319c34",
+   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+   "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+   "source": "The New York Times",
+   "channel": "World",
+   "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "published_at": "2026-12-28T01:58:20Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "Israel",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "内塔尼亚胡领导的骚乱给以色列新政府带来早期考验",
+   "summary_zh": "加迪·艾森科特两周前成为以色列新领导人，誓言要在多年战争后迎来稳定。他的竞争对手，现在是反对党，表示他将在每一个关键时刻进行战斗。",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "cd5c3a6271e13ade",
+   "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+   "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+   "source": "CNBC",
+   "channel": "Top News",
+   "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+   "published_at": "2026-12-28T01:54:58Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": null,
+   "region": "全球",
+   "lat": null,
+   "lon": null,
+   "title_zh": "亚洲年度回顾：2026年谁的表现最出色——谁的处境最艰难",
+   "summary_zh": "从农民群体经历的艰难一年，到K-pop超级巨星丽莎迎来的辉煌之年，我们回顾2026年亚洲地区表现最出色与处境最艰难的各方。",
+   "place_zh": null
+  },
+  {
+   "id": "af23cf3046a10170",
+   "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
+   "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two economies.",
+   "source": "CNBC",
+   "channel": "Top News",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "published_at": "2026-12-28T01:50:33Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "China",
+   "region": "亚洲",
+   "lat": 35.0,
+   "lon": 104.9,
+   "title_zh": "2026年最后一个交易周来临之际，股票期货价格小幅下跌：实时更新",
+   "summary_zh": "通胀担忧继续对美国市场构成压力，而旨在加强对华科技限制的立法，或将进一步加剧这个世界两大经济体之间的紧张关系。",
+   "place_zh": "中国"
+  },
+  {
+   "id": "5134c9ea0184f029",
+   "title": "Houston's mayor was distributing winter coats when police discovered a woman reported missing in Dallas 18 months earlier",
+   "summary": "Houston police helped bring missing Dallas woman Annie Allen back together with her daughter in North Carolina after an unexpected encounter on Buffalo Bayou. Mayor John Whitmire’s outreach team met Allen while handing out coats and learned she had been reported missing by Naomi ",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/us/houstons-mayor-was-distributing-winter-coats-when-police-discovered-a-woman-living-by-a-bayou-had-been-reported-missing-in-dallas-18-months-earlier-officers-contacted-her-daughter-and-arranged-a-bus-trip/articleshow/137068215.cms",
+   "published_at": "2026-12-28T01:31:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "Houston, USA",
+   "region": "北美",
+   "lat": 29.8,
+   "lon": -95.4,
+   "title_zh": "休斯顿市长正在分发冬季外套时，警方发现一名女子——该女子已于18个月前在达拉斯被报失踪。",
+   "summary_zh": "休斯顿警方在布法罗贝尤河畔的一次意外相遇后，协助让失踪的达拉斯女子安妮·艾伦重新与女儿团聚；此次会面发生在北卡罗来纳州。市长约翰·惠特迈尔的联络团队在分发外套时与艾伦相遇，并得知她曾被娜奥米报失踪。",
+   "place_zh": "美国休斯敦"
+  },
+  {
+   "id": "c12567c2d03a611f",
+   "title": "Hong Kong must fix its culture of complacency, cheating and cutting corners",
+   "summary": "Hong Kong Chief Executive John Lee Ka-chiu has concluded the final duty visit of his first term in office. Chinese President Xi Jinping has “fully affirmed” his administration’s work. For the people of Hong Kong, it is comforting that the president and chief executive specificall",
+   "source": "SCMP",
+   "channel": "China",
+   "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379159/hong-kong-must-fix-its-culture-complacency-cheating-and-cutting-corners",
+   "published_at": "2026-12-28T01:30:07Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "Hong Kong",
+   "region": "亚洲",
+   "lat": 22.3,
+   "lon": 114.2,
+   "title_zh": "香港必须纠正自满、欺骗和偷工减料的文化",
+   "summary_zh": "香港特首李家超结束首个任期最后一次职务访问。中国国家主席习近平“充分肯定”了政府的工作。对于香港人民来说，令人欣慰的是，主席和行政长官特别",
+   "place_zh": "香港"
+  },
+  {
+   "id": "f188a890ac4b4cb0",
+   "title": "Third Christmas stampede in Nigeria kills 12",
+   "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+   "source": "Al Jazeera",
+   "channel": "All",
+   "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+   "published_at": "2026-12-28T01:29:16Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "Nigeria",
+   "region": "非洲",
+   "lat": 9.6,
+   "lon": 7.5,
+   "title_zh": "尼日利亚第三次圣诞节踩踏事件造成12人死亡",
+   "summary_zh": "圣诞节期间，尼日利亚发生三起踩踏事件，已有数十人被压死。",
+   "place_zh": "尼日利亚"
+  },
+  {
+   "id": "2bcebca8e4b80886",
+   "title": "Chiefs shut down 49ers to move closer to clinching playoff berth",
+   "summary": "The Chiefs, coming off an upset loss to New England, their third defeat in four games, improved to 10-5.",
+   "source": "The Japan Times",
+   "channel": "All",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/chiefs-defense-shut-down-49ers/",
+   "published_at": "2026-12-28T01:27:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "England, UK",
+   "region": "欧洲",
+   "lat": 52.4,
+   "lon": -1.5,
+   "title_zh": "酋长队力克49人队，进一步逼近锁定季后赛席位",
+   "summary_zh": "酋长队在遭遇一场爆冷失利后重返赛场——此役他们负于新英格兰队，这也是他们四场比赛中的第三场败仗；此战过后，球队战绩提升至10胜5负。",
+   "place_zh": "英国英格兰"
+  },
+  {
+   "id": "c282da72069ea56e",
+   "title": "Fire in Hokkaido killed at least four, police say",
+   "summary": "Authorities are working to determine the whereabouts of the five people who could not be contacted, while investigating the cause of the fire.",
+   "source": "The Japan Times",
+   "channel": "All",
+   "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/society/hokkaido-fire-four-dead/",
+   "published_at": "2026-12-28T01:20:00Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 60,
+   "place": null,
+   "region": "全球",
+   "lat": null,
+   "lon": null,
+   "title_zh": "警方表示，北海道发生火灾，至少有4人遇难",
+   "summary_zh": "有关部门正努力确定五名无法取得联系者的下落，同时也在调查火灾的起因。",
+   "place_zh": null
   },
   {
    "id": "882712d4f296681c",
-   "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake-up’ domestic flights in Australia",
-   "summary": "New challenger’s first plane arrives as it makes pitch of putting ‘fun’ back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the gauntlet, with VietJet Australia’s first plane landing in the country on Chris",
+   "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+   "summary": "New airline’s first plane arrives as it makes pitch of putting ‘fun’ back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the gauntlet, with VietJet Australia’s first plane landing in the country on Christma",
    "source": "The Guardian",
    "channel": "World",
    "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
@@ -147,23 +435,10 @@
    "place": "Australia",
    "region": "大洋洲",
    "lat": -25.3,
-   "lon": 133.8
-  },
-  {
-   "id": "af23cf3046a10170",
-   "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
-   "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two economies.",
-   "source": "CNBC",
-   "channel": "Top News",
-   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-   "published_at": "2026-12-28T01:00:19Z",
-   "category": "市场",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "China",
-   "region": "亚洲",
-   "lat": 35.0,
-   "lon": 104.9
+   "lon": 133.8,
+   "title_zh": "VietJet向澳洲航空和维珍航空发出警示：该公司正试图“重塑”澳大利亚国内航空市场格局",
+   "summary_zh": "这家新航空公司首架飞机已抵达；该公司正致力于为航空旅行重新注入“乐趣”——不过仍需获得监管机构的批准。澳大利亚国内航空市场的双寡头格局即将迎来新的挑战者——VietJet Australia的首架飞机已于圣诞节当天在该国降落",
+   "place_zh": "澳大利亚"
   },
   {
    "id": "0c3afac797e3d5ed",
@@ -179,7 +454,29 @@
    "place": "Hong Kong",
    "region": "亚洲",
    "lat": 22.3,
-   "lon": 114.2
+   "lon": 114.2,
+   "title_zh": "科利尔公司研究显示：获得数字连接认证的香港办公场所租金溢价率达4.9%",
+   "summary_zh": "根据科利尔公司的一项研究，获得认证、具备可靠且高效数字连接能力的香港商业建筑，其租金溢价水平很可能高于未获得该认证的资产。获得数字连接认证的商业物业资产……",
+   "place_zh": "香港"
+  },
+  {
+   "id": "2354add7684b070e",
+   "title": "Death row inmate executed over 2016 Sagamihara care center mass stabbing",
+   "summary": "Satoshi Uematsu was sentenced for killing 19 people and injuring 26 others at a care facility for people with disabilities in Kanagawa Prefecture.",
+   "source": "The Japan Times",
+   "channel": "All",
+   "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder/",
+   "published_at": "2026-12-28T00:59:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": null,
+   "region": "全球",
+   "lat": null,
+   "lon": null,
+   "title_zh": "因2016年濑户内市护理中心大规模持刀袭击事件，一名死囚被执行死刑",
+   "summary_zh": "上松智司因在神奈川县一处残疾人护理机构内杀害19人、致26人受伤而被判刑。",
+   "place_zh": null
   },
   {
    "id": "4568894c0e25fcfa",
@@ -195,12 +492,15 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "特朗普在福克斯新闻的评论中将古巴无人机和导弹称为威胁",
+   "summary_zh": "关于美国可能对该岛发动攻击的猜测正日益升温，因为一些共和党议员已警告不要采取军事行动。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "dc384f3e7bbe4636",
    "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
-   "summary": "⁠Japan’s education ⁠minister, Yoshihiro Seki, said on Monday he submitted his ‌resignation to Prime Minister Sanae Takaichi. Seki had come under mounting criticism and ⁠pressure to step down over ‌his political fundraising. He is ‌the second minister to leave ⁠Takaichi’s ⁠cabinet",
+   "summary": "Japan’s education ⁠minister, Yoshihiro Seki, resigned on Monday to become the second minister to leave Prime Minister ‌Sanae Takaichi’s cabinet. Seki had been under fire for months over his political fundraising. He drew criticism after admitting to having invited bureaucrats to ",
    "source": "SCMP",
    "channel": "China",
    "url": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
@@ -211,7 +511,10 @@
    "place": "Japan",
    "region": "亚洲",
    "lat": 36.2,
-   "lon": 138.3
+   "lon": 138.3,
+   "title_zh": "日本教育部长在高市早苗内阁中成为第二位辞职的部长",
+   "summary_zh": "日本教育部长濑木义广于周一辞职，成为高市早苗内阁中第二位离任的部长。数月以来，濑木因政治筹款行为一直面临猛烈抨击。他在承认曾邀请政府官员出席后，随即遭到批评。",
+   "place_zh": "日本"
   },
   {
    "id": "a6f128445a05b368",
@@ -227,7 +530,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "马来西亚一个重要的政治联盟听从国王指示，同意继续留任政府职务",
+   "summary_zh": "国王已下令，巴林斯南斯拉克联盟的各部长须继续留任，以确保局势稳定。",
+   "place_zh": null
   },
   {
    "id": "8dd2b72f02e01e24",
@@ -243,7 +549,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "您不需要收据——您有权退回圣诞礼物",
+   "summary_zh": "消费者在退货、换货或申请退款方面享有多种权利——不过，在每年的这个时候，商家往往会提供更多额外便利。",
+   "place_zh": null
   },
   {
    "id": "2f35fa16088cc70b",
@@ -259,7 +568,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "泰格·伍兹在 TGL 赛季揭幕战中为朱庇特链接高尔夫俱乐部亮相，表现略显不稳定",
+   "summary_zh": "伍兹与北爱尔兰选手麦克伊洛伊共同创立了该联赛，迄今已在这三个赛季中全部三次以竞技选手身份参赛。",
+   "place_zh": null
   },
   {
    "id": "ecde290a10a4b153",
@@ -275,7 +587,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "处境艰难的教育部长濑木义广已提交辞呈",
+   "summary_zh": "这位部长是继首相高市早苗内阁中第二位辞职的成员；他因一些颇具争议的政治筹款活动而遭到批评。",
+   "place_zh": null
   },
   {
    "id": "36acd78122551d24",
@@ -291,7 +606,10 @@
    "place": "Serbia",
    "region": "欧洲",
    "lat": 44.0,
-   "lon": 20.8
+   "lon": 20.8,
+   "title_zh": "塞尔维亚的萨伊契奇有望赢得总统选举",
+   "summary_zh": "拉多米尔·萨伊契奇是一位大学教授，得到塞尔维亚由学生主导的抗议运动的支持；他已宣布获胜。",
+   "place_zh": "塞尔维亚"
   },
   {
    "id": "5b0a552854dabf41",
@@ -307,7 +625,10 @@
    "place": "France",
    "region": "欧洲",
    "lat": 46.6,
-   "lon": 2.5
+   "lon": 2.5,
+   "title_zh": "继法国之后，谁将塑造萨赫勒地区？",
+   "summary_zh": "马里、布基纳法索和尼日尔正寻求更大的独立，但仍依赖外国势力。",
+   "place_zh": "法国"
   },
   {
    "id": "31c1a4509baa8cf7",
@@ -323,7 +644,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "法国人工智能初创公司Mistral表示，安全事件已波及沙盒环境",
+   "summary_zh": "该事件在数小时内得到控制，Mistral已采取措施保障并强化其平台的安全性。",
+   "place_zh": null
   },
   {
    "id": "f7a34119f6202ade",
@@ -339,7 +663,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
+   "lon": -98.6,
+   "title_zh": "尽管美国加强了签证审查，哈佛大学的香港学生入学人数仍上升了23%",
+   "summary_zh": "今年在哈佛大学就读的香港学生人数上升了23%。尽管美国政府在2025年开放申请时对来自香港及中国大陆的申请人采取了不利措施，但这一趋势依然显现。美国方面也记录到相关人数略有上升……",
+   "place_zh": "美国"
   },
   {
    "id": "7a192926028690d1",
@@ -355,7 +682,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "一对夫妇为购买一座移动房屋借款121,157美元，仅完成了一次还款；法院裁定可向贷款方提起诉讼",
+   "summary_zh": "西弗吉尼亚州一对夫妇借款121,157.88美元，利率为11.25%，用于购买一座移动房屋；但在遭遇财务困境前，他们仅完成了一次还款。他们指控贷款方在评估其还款能力时，采用了不切实际的家庭开支估算。一名联邦法官已裁定允许",
+   "place_zh": null
   },
   {
    "id": "f890757c631c397c",
@@ -371,7 +701,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "人工智能能否为卡尔·马克思正名？",
+   "summary_zh": "如今，我们正急速驶向这样一个未来：人工智能与机器人技术最终可能消除大部分工作岗位。在这样的背景下，马克思的伟大思想似乎重新焕发出现实意义。",
+   "place_zh": null
   },
   {
    "id": "98643f3e644a0c4c",
@@ -387,7 +720,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "特朗普的燃料禁运如何重创古巴医疗体系",
+   "summary_zh": "联合国警告称，在美国制裁之下，医疗危机正不断加剧，已使古巴陷入近年来最为艰难的一年。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "887b60f3a4302087",
@@ -403,7 +739,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "毛里西奥·波切蒂诺认为，马库斯·拉什福德能够帮助曼彻斯特联队避免降级",
+   "summary_zh": "在以2比0战胜诺丁汉森林的比赛中，拉什福德打入了自己时隔两年多后为曼联打进的首粒进球；这场胜利也让这支20次问鼎英格兰冠军的球队摆脱了积分榜末位。",
+   "place_zh": null
   },
   {
    "id": "93a86d4c1bbdb126",
@@ -419,7 +758,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "特朗普拒绝签署美国国会旨在限制向中国出售芯片的法案",
+   "summary_zh": "总统指责《2026年出口管制现代化法案》会损害美国与中国的关系。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "c69c2285ffc3f829",
@@ -435,7 +777,10 @@
    "place": "United Kingdom",
    "region": "欧洲",
    "lat": 54.0,
-   "lon": -2.5
+   "lon": -2.5,
+   "title_zh": "TUC：政府无法通过“在实际工资水平上削减工人薪酬”来解决生活成本危机",
+   "summary_zh": "工会秘书长警告称，安迪·伯纳姆必须终结工资停滞，并确保工人在2027年从经济增长中获益。工会秘书长警告称，安迪·伯纳姆必须确保英国工人在2027年从经济增长中获益；在生活水平经历了两个“失落的十年”之后，英国工会大会（",
+   "place_zh": "英国"
   },
   {
    "id": "8bf1bc309d6dcefd",
@@ -451,7 +796,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "爱尔兰档案显示，托尼·布莱尔曾认为新芬党知晓2004年诺森银行抢劫案",
+   "summary_zh": "相关文件中包含一份记录，记载时任英国首相与杰里·亚当斯及马丁·麦金尼斯会面的情况：双方讨论了贝尔法斯特抢劫案，涉案金额为2650万英镑。托尼·布莱尔曾表示，新芬党的杰里·亚当斯与马丁·麦金尼斯在抢劫案发生数周后举行的会晤中，便已知晓2004年诺森银行抢劫案。相关文件已向《民族报》公开。",
+   "place_zh": null
   },
   {
    "id": "2dfacabe1d44f819",
@@ -467,7 +815,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "英国最高级别的儿童医学专家表示：食品企业的“成瘾性”产品正助推肥胖危机",
+   "summary_zh": "史蒂夫·特纳教授将食品行业比作烟草公司，并批评历届政府未能对垃圾食品实施监管。食品行业正通过生产对健康有害的“成瘾性”产品，加剧肥胖症流行危机；烟草公司当年通过香烟也曾造成类似影响——英国最高级别的儿童",
+   "place_zh": null
   },
   {
    "id": "93cfbc1ef65ebd06",
@@ -483,7 +834,10 @@
    "place": "Beijing, China",
    "region": "亚洲",
    "lat": 39.9,
-   "lon": 116.4
+   "lon": 116.4,
+   "title_zh": "特朗普表示，他不会签署芯片出口管制法案，但会允许该法案正式成为法律。",
+   "summary_zh": "据报道，特朗普已警告共和党议员：若签署该法案，将引发与北京方面的冲突，而这场冲突可能升级至对台湾的入侵。",
+   "place_zh": "中国北京"
   },
   {
    "id": "510e60a38b26998a",
@@ -499,12 +853,15 @@
    "place": "Peru",
    "region": "南美",
    "lat": -9.2,
-   "lon": -75.0
+   "lon": -75.0,
+   "title_zh": "厄瓜多尔沿海海域一艘船只倾覆，至少6人丧生；与厄尔尼诺现象相关的强降雨正猛烈袭击该地区",
+   "summary_zh": "厄尔尼诺现象已引发厄瓜多尔和秘鲁境内强降雨，导致多座城市发生致命性山体滑坡并遭遇洪涝灾害。",
+   "place_zh": "秘鲁"
   },
   {
    "id": "5d6f0ad4d7f38e5b",
-   "title": "Three Israeli strikes target Beirut's southern suburbs, two Lebanese security sources say",
-   "summary": "Dec 28 - Three Israeli strikes targeted Beirut's southern suburbs, a Hezbollah stronghold known as Dahiyeh, two Lebanese security sources told Reuters on Monday.",
+   "title": "Israel military denies strikes that caused large fire near Beirut",
+   "summary": "Dec 28 - Israel’s military early on Monday denied carrying out strikes on the southern suburbs of Beirut, after Lebanese security sources had said a large fire had been set off in a Hezbollah stronghold by a suspected Israeli air attack.",
    "source": "The Straits Times",
    "channel": "World",
    "url": "https://www.straitstimes.com/world/middle-east/three-israeli-strikes-target-beiruts-southern-suburbs-two-lebanese-security-sources-say",
@@ -512,10 +869,13 @@
    "category": "社会",
    "importance": 2,
    "expiry_minutes": 45,
-   "place": "Beirut, Lebanon",
+   "place": "Israel",
    "region": "中东",
-   "lat": 33.9,
-   "lon": 35.5
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "以色列军方否认空袭导致贝鲁特附近发生大火",
+   "summary_zh": "12 月 28 日 - 以色列军方周一早些时候否认对贝鲁特南郊发动袭击，此前黎巴嫩安全部门消息人士称，真主党据点因疑似以色列空袭而引发大火。",
+   "place_zh": "以色列"
   },
   {
    "id": "ffc018bb4cd0c198",
@@ -531,7 +891,10 @@
    "place": "China",
    "region": "亚洲",
    "lat": 35.0,
-   "lon": 104.9
+   "lon": 104.9,
+   "title_zh": "在中美人工智能竞赛中，东南亚国家是否有能力继续保持选项开放？",
+   "summary_zh": "分析人士表示，随着美中竞争可能迫使东南亚国家为其人工智能技术维持独立的系统，这些国家为保持对人工智能基础设施的控制权而作出的努力，其成本或将日益攀升。美国正试图将……嵌入其中",
+   "place_zh": "中国"
   },
   {
    "id": "998803acd45df3e7",
@@ -547,23 +910,10 @@
    "place": "Beirut, Lebanon",
    "region": "中东",
    "lat": 33.9,
-   "lon": 35.5
-  },
-  {
-   "id": "cd5c3a6271e13ade",
-   "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-   "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-   "source": "CNBC",
-   "channel": "Top News",
-   "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-   "published_at": "2026-12-27T23:54:57Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": null,
-   "region": "全球",
-   "lat": null,
-   "lon": null
+   "lon": 35.5,
+   "title_zh": "伊朗战争直播：在真主党抗议中贝鲁特海马迪发生爆炸",
+   "summary_zh": "爆炸发生前一天，以色列军队在贝鲁特以南刺杀了一名真主党指挥官。",
+   "place_zh": "黎巴嫩贝鲁特"
   },
   {
    "id": "e2fafb27b7ebc16f",
@@ -579,7 +929,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "谷歌推出Gemini安全防护机制，以遏制密码学相关风险",
+   "summary_zh": "谷歌表示，从事网络安全工作的防御人员仍可使用Gemini来迁移其代码。",
+   "place_zh": null
   },
   {
    "id": "25a27b1e655661c0",
@@ -595,7 +948,10 @@
    "place": "Australia",
    "region": "大洋洲",
    "lat": -25.3,
-   "lon": 133.8
+   "lon": 133.8,
+   "title_zh": "昆士兰州热带低压强度已减弱，目前“不太可能”发展成为本季首个气旋",
+   "summary_zh": "远北部海岸附近的风暴仍预计将带来强降雨，并在周二、可能还包括周三出现突发性洪水的风险。气象局表示，该热带低压在周一穿越昆士兰州海岸之前，“不太可能”发展成为澳大利亚本季首个气旋。",
+   "place_zh": "澳大利亚"
   },
   {
    "id": "b84cf2f118dc316e",
@@ -611,7 +967,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "解析：关于美古关系紧张局势升级，你需要了解哪些信息",
+   "summary_zh": "特朗普一直保持低调，同时反复表示：“我们看看会发生什么。”与此同时，人们对美国可能对古巴采取军事行动的担忧正日益加剧。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "dd783ae1766f11a9",
@@ -627,7 +986,10 @@
    "place": "Bangladesh",
    "region": "亚洲",
    "lat": 23.7,
-   "lon": 90.4
+   "lon": 90.4,
+   "title_zh": "在谢赫·哈西娜预计重返政坛之际，孟加拉国爆发致命性骚乱",
+   "summary_zh": "一名警察身亡，另一名警察受伤；孟加拉国政府承诺将逮捕前总理。",
+   "place_zh": "孟加拉国"
   },
   {
    "id": "c1b9c14d03214ab4",
@@ -643,7 +1005,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "澳大利亚土地买家已支付定金，随后开发商在未告知买家的情况下，将一处价值750万澳元的地块售出；法院驳回了要求撤销合同的申请",
+   "summary_zh": "两名买家已为澳大利亚地块支付了定金，但由于种种延误，其合同未能完成登记。在禽类养殖场相关问题导致议会审批陷入停滞后，开发商请求法院撤销相关协议。随后，开发商将该地块售予Allcap，却未事先通知买家，致使交付……",
+   "place_zh": null
   },
   {
    "id": "79cfd3541bd920ba",
@@ -659,7 +1024,10 @@
    "place": "New Zealand",
    "region": "大洋洲",
    "lat": -41.8,
-   "lon": 172.8
+   "lon": 172.8,
+   "title_zh": "照片鉴定：专家确认此为稀有袋虎虎照片；该作品在2027年的拍卖中或可拍得12,000澳元",
+   "summary_zh": "一位新西兰买家在2018年的一场拍卖会上购得的一本相册中，发现了一张照片。专家加雷思·林纳德确认，这张照片拍摄的是霍巴特贝莫里斯动物园中最后一只圈养袋虎虎。其侧身条纹为这一鉴定提供了佐证，不过该照片标注的1932年拍摄日期尚未得到验证。",
+   "place_zh": "新西兰"
   },
   {
    "id": "64812edcf9f18411",
@@ -675,7 +1043,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "《非凡律师南》是一部制作精良的翻拍作品",
+   "summary_zh": "关西电视台对这部热门韩剧的改编，为故事注入了全新视角，同时巧妙地避开了关于残障人士的常见套路。",
+   "place_zh": null
   },
   {
    "id": "bee1dc065ec42482",
@@ -691,7 +1062,10 @@
    "place": "New York, USA",
    "region": "北美",
    "lat": 40.7,
-   "lon": -74.0
+   "lon": -74.0,
+   "title_zh": "强奸指控撤销后，美国一家人在开车送儿子出狱回家时发生车祸身亡",
+   "summary_zh": "据警方和家庭成员称，在强奸指控被撤销后，纽约市一个家庭的四名成员在开车送儿子从北部监狱回家时遭遇车祸身亡。 26 岁的乔迪·洛佩兹 (Jordy Lopez) 和他的父亲、母亲和哥哥于周三晚上被杀",
+   "place_zh": "美国纽约"
   },
   {
    "id": "88d23babe28d8b50",
@@ -707,7 +1081,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "喀麦隆一场法国说唱歌手演出的主办方在至少21人因人群挤压事故死亡后遭逮捕",
+   "summary_zh": "当局表示，主办方是“为配合调查”而被拘押的。",
+   "place_zh": null
   },
   {
    "id": "40d0dca4b2982053",
@@ -723,7 +1100,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "厄瓜多尔发生船只事故，受厄尔尼诺现象引发的风暴影响，事故已造成至少六人死亡",
+   "summary_zh": "在埃斯梅拉达斯省发生船只倾覆事故后，另有三人仍下落不明，其中包括一名青少年。",
+   "place_zh": null
   },
   {
    "id": "4b3ee4c3b9c41f97",
@@ -739,7 +1119,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "阿森纳在保级压力下的水晶宫队身上战平；迪萨西在比赛尾声阶段扳平比分",
+   "summary_zh": "凯·哈弗茨首粒进球被阿克塞尔·迪萨西以一记精彩的进球扳平；英超领头羊兼卫冕冠军球队的表现令人失望。",
+   "place_zh": null
   },
   {
    "id": "fc889d46f0913e39",
@@ -755,7 +1138,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "特朗普表示，他将允许这项出口管制法案在未经其签署的情况下正式成为法律",
+   "summary_zh": "如果特朗普在收到该法案后10天内既不签署这项芯片出口管制法案，也不对该法案行使否决权，该法案将自动成为法律。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "4b09a5437452bb15",
@@ -771,7 +1157,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "特朗普表示，他不会签署这项对人工智能芯片出口施加严格限制的法案",
+   "summary_zh": "唐纳德·特朗普表示，该法案将损害美国与中国的关系，但他仍将允许该法案在未经其签署的情况下继续推进。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "3aef8ec23fab00d9",
@@ -787,7 +1176,10 @@
    "place": "New York, USA",
    "region": "北美",
    "lat": 40.7,
-   "lon": -74.0
+   "lon": -74.0,
+   "title_zh": "美国一家庭在车祸中丧生；其子在被错误指控后，从监狱获释回家途中遭遇事故",
+   "summary_zh": "周三，纽约州洛佩兹家族中的两名父母和两名兄弟在纽约州遭遇车祸身亡：一辆厢式货车撞上了他们的汽车。纽约州布鲁克林的一个社区正哀悼四名家庭成员的离世——他们在接回一名儿子后遭遇车祸身亡；该儿子曾被错误指控犯有性侵罪。",
+   "place_zh": "美国纽约"
   },
   {
    "id": "e3e4eced82d5c0b2",
@@ -803,7 +1195,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "特氟龙·高木：为何争议并未对这位日本首相造成不利影响",
+   "summary_zh": "从对政党的忠诚，到国际局势的紧张，多种因素共同解释了为何高木能够在接连遭遇争议的情况下，仍能保持公众支持。",
+   "place_zh": null
   },
   {
    "id": "6e3e2cac96b89acb",
@@ -819,7 +1214,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "随着特朗普加强威胁，立法者对与古巴的潜在战争感到畏惧",
+   "summary_zh": "下周将在众议院和参议院掌权的民主党人将强力反击任何新的军事冲突。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "60e9930c48ef0254",
@@ -835,7 +1233,10 @@
    "place": "Gaza",
    "region": "中东",
    "lat": 31.4,
-   "lon": 34.4
+   "lon": 34.4,
+   "title_zh": "加沙医生胡萨姆·阿布·萨菲亚已在以色列拘留中度过第三年",
+   "summary_zh": "胡萨姆·阿布·萨菲亚医生已在以色列拘留中度过第三年；期间既未被指控，也未接受审判。",
+   "place_zh": "加沙"
   },
   {
    "id": "1aaa6a0addef2730",
@@ -851,12 +1252,15 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "喜马拉雅地区创纪录的降雪与降雨加剧了雪崩和山体滑坡的威胁",
+   "summary_zh": "在过去48小时内，该地区至少有12人丧生；专家认为厄尔尼诺现象与此次降水增多有关。",
+   "place_zh": null
   },
   {
    "id": "f06b252762ca1288",
    "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-   "summary": "Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triu",
+   "summary": "Early results give student-backed chemistry professor almost 83% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic Octob",
    "source": "The Guardian",
    "channel": "World",
    "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
@@ -867,7 +1271,10 @@
    "place": "Serbia",
    "region": "欧洲",
    "lat": 44.0,
-   "lon": 20.8
+   "lon": 20.8,
+   "title_zh": "政治新人萨伊奇宣布在塞尔维亚总统选举中获胜",
+   "summary_zh": "初步结果显示，学生支持的化学教授在遭到主要反对派抵制的竞选中获得了近 83% 的选票。化学教授兼政治新人拉多米尔·赛伊奇 (Radomir Saičić) 宣布在塞尔维亚总统选举中获胜，巩固了学生领导的运动的历史性十月胜利",
+   "place_zh": "塞尔维亚"
   },
   {
    "id": "584fdcc8abfed760",
@@ -883,7 +1290,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "未来一周股市中值得关注的两大重点",
+   "summary_zh": "美联储12月会议纪要将是本次关注的焦点。",
+   "place_zh": null
   },
   {
    "id": "dbec5c7cc62a8efe",
@@ -899,7 +1309,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "伊利诺伊州一名男子在任职两年后遭解雇，其针对22.5万美元奖金的上诉遭驳回；法院维持了117,349.65美元的判决金额",
+   "summary_zh": "一名伊利诺伊州男子对一项法院命令提出异议；该命令要求他在银行终止其雇佣关系后偿还一笔奖金。该22.5万美元激励奖金中包含一项还款条款：若其工作关系在奖金支付日期之前终止，则须偿还该奖金。他主张，还款应待其不当解雇争议及重新",
+   "place_zh": null
   },
   {
    "id": "9cb8c2cc6f512ad2",
@@ -915,7 +1328,10 @@
    "place": "India",
    "region": "亚洲",
    "lat": 21.1,
-   "lon": 78.4
+   "lon": 78.4,
+   "title_zh": "从诺伊达到波士顿：印度裔学生开发研究工具，下载量突破4.3万次",
+   "summary_zh": "来自印度的波士顿学生阿库尔·库马尔在印度度过的寒假期间开发了RINet——一款用于蛋白质研究的数学工具。该平台的下载量已突破4.3万次，并已在35所以上大学投入使用。他现在希望探索该工具在农业研究领域的应用",
+   "place_zh": "印度"
   },
   {
    "id": "daf441c6e326505f",
@@ -931,7 +1347,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "特朗普表示，他不会签署芯片出口管制法案，但该法案即便没有他的签署也将成为法律",
+   "summary_zh": "该法案旨在防止外国对手获得先进的美国技术。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "e5b1c2cb515660a9",
@@ -947,7 +1366,10 @@
    "place": "Yemen",
    "region": "中东",
    "lat": 15.6,
-   "lon": 47.6
+   "lon": 47.6,
+   "title_zh": "胡塞武装与也门政府军就塔伊兹市场致命袭击事件相互指责",
+   "summary_zh": "12月27日——至少有18人在也门丧生。胡塞武装控制的《马西拉电视台》周日称，此次袭击是沙特对也门塔伊兹省一处市场发动的打击；而得到沙特支持的也门政府军则表示，此次袭击是由与伊朗结盟的……发射的导弹所造成的",
+   "place_zh": "也门"
   },
   {
    "id": "6f36a01dcb37f852",
@@ -963,7 +1385,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "你在睡眠中：5篇你可能错过的报道，2026年12月28日",
+   "summary_zh": "你在睡眠中：5篇你可能错过的报道，2026年12月28日",
+   "place_zh": null
   },
   {
    "id": "5749347cbb63c3f5",
@@ -979,7 +1404,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "特朗普突然改变立场，表示不会签署这项“方向错误”的针对中国的芯片法案，但会任由该法案生效",
+   "summary_zh": "美国总统唐纳德·特朗普周日表示，他不会签署这项以中国为重点的芯片管制立法，但会允许这项“方向错误的立法”继续推进——此举逆转了他此前承诺将签署该法案的立场。特朗普在社交媒体上发表的一份长篇声明中表示，该立法……",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "f8ee781dae0023c2",
@@ -995,7 +1423,10 @@
    "place": "Germany",
    "region": "欧洲",
    "lat": 51.1,
-   "lon": 10.4
+   "lon": 10.4,
+   "title_zh": "人类学家向彪：中国年轻人究竟在试图逃离什么",
+   "summary_zh": "向彪是一位社会人类学家，现任德国哈勒马克斯·普朗克社会人类学研究所所长。他通过人们日常生活的经验来分析社会变迁，在中国以研究复杂结构性焦虑而闻名。",
+   "place_zh": "德国"
   },
   {
    "id": "392eb900fd6195d1",
@@ -1011,7 +1442,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "在蒂阿科拉演唱会前，喀麦隆体育场发生人群挤压事故，造成20多人死亡",
+   "summary_zh": "目击者称，人们开始在场馆入口处推挤，导致部分人跌倒并遭到踩踏。",
+   "place_zh": null
   },
   {
    "id": "75296e46a39c1fb3",
@@ -1027,7 +1461,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
+   "lon": -98.6,
+   "title_zh": "“我们有机会解放古巴，”特朗普表示；与此同时，美国国会议员已发出警告",
+   "summary_zh": "据报道，特朗普在指责古巴正在增建无人机和导弹后感到愤怒。据称，在与福克斯新闻频道的通话中，唐纳德·特朗普于周日将古巴的无人机和导弹描述为对美国构成的直接威胁；在通话期间，",
+   "place_zh": "美国"
   },
   {
    "id": "17b43c62766bc1d9",
@@ -1036,14 +1473,17 @@
    "source": "The New York Times",
    "channel": "World",
    "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "published_at": "2026-12-27T21:30:21Z",
+   "published_at": "2026-12-27T21:30:22Z",
    "category": "政治",
    "importance": 3,
    "expiry_minutes": 60,
    "place": "Russia",
    "region": "欧洲",
    "lat": 61.5,
-   "lon": 105.3
+   "lon": 105.3,
+   "title_zh": "塞尔维亚新政府是否会向俄罗斯发起挑战？",
+   "summary_zh": "周日举行的选举为一段动荡的政治过渡期画上了句号，也标志着塞尔维亚新的政治格局正式形成。有关莫斯科轰炸塞尔维亚工厂的指控，将成为该政府面临的首批挑战之一。",
+   "place_zh": "俄罗斯"
   },
   {
    "id": "79226c904a9c2f67",
@@ -1059,7 +1499,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
+   "lon": -98.6,
+   "title_zh": "伊朗战争揭示了美国对华包围战略的脆弱性",
+   "summary_zh": "本月初，伊朗外交部长阿巴斯·阿拉格奇与美国右翼广播主持人塔克·卡尔森——真是出人意料——进行了对谈，并传达了一条值得从东京到马尼拉各地国防部门予以关注的信息。他表示，美国在中东的军事基地已……",
+   "place_zh": "美国"
   },
   {
    "id": "e17a3c451b0079ce",
@@ -1075,7 +1518,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "西弗吉尼亚州一名男子在确诊后仍须继续为前妻偿还房贷；上诉法院维持原判",
+   "summary_zh": "西弗吉尼亚州一家上诉法院维持了詹姆斯·斯沃福德继续为前妻偿还房贷的义务。在一次诊断结果导致他请假后，他试图修改双方此前达成的安排。但法院裁定，双方的和解协议构成具有约束力的合同，而仅凭经济困难这一因素",
+   "place_zh": null
   },
   {
    "id": "abf48f128a2f0bd4",
@@ -1091,11 +1537,14 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "两起上诉挑战住宅审批决定：委员会裁决面临质疑；项目能否完工仍不确定",
+   "summary_zh": "萨斯卡通一对夫妇所建的4,140平方英尺住宅仍处于区划争议的中心——上诉方对一项变通许可提出了质疑；该许可允许该住宅突破所在社区的高度限制。在施工期间，市方共进行了11次检查，却未能发现这一违规行为。业主随后修正了另外两项违规事项，而……",
+   "place_zh": null
   },
   {
    "id": "da3a3ab440bf50f7",
-   "title": "ISS astronauts partially repair cooling system during second spacewalk",
+   "title": "ISS astronauts need third spacewalk to finish cooling system repair",
    "summary": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, Nasa said. A pump on one of the station’s two cooling systems failed on December 21, prompting urgent repai",
    "source": "SCMP",
    "channel": "China",
@@ -1107,7 +1556,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "国际空间站宇航员需进行第三次太空行走，以完成冷却系统维修",
+   "summary_zh": "两名宇航员于周日进行了第二次太空行走，旨在修复国际空间站（ISS）上一处故障的冷却系统；不过，NASA表示仍需进行另一次太空行走。该空间站的两套冷却系统之一中的泵于12月21日发生故障，由此引发了紧急维修需求",
+   "place_zh": null
   },
   {
    "id": "2f01b97ea6e55185",
@@ -1123,7 +1575,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "在密歇根州一家肉类市场查获107头正在腐烂的鹿，总价值21,400美元；这些鹿因不符合食用标准而被没收",
+   "summary_zh": "在密歇根州上半岛的一家肉类加工企业——Buried Stone Farm，发现超过100头鹿正在腐烂。此事促使州政府当局没收这些鹿尸，并责令该企业停止接收及加工鹿肉。企业所有者将此归咎于异常温暖的天气",
+   "place_zh": null
   },
   {
    "id": "47505ef416a19a1b",
@@ -1139,7 +1594,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "立法者警告特朗普不要攻击古巴，因为美国展示了实力",
+   "summary_zh": "美国军队正在古巴附近进行演习，古巴总统米格尔·迪亚斯-卡内尔坚称古巴不会投降。由于美国加大制裁力度以及限制古巴石油进口的严格能源限制，美国和古巴之间的关系恶化",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "df4ea7b2b7c6caf8",
@@ -1155,7 +1613,10 @@
    "place": "Yemen",
    "region": "中东",
    "lat": 15.6,
-   "lon": 47.6
+   "lon": 47.6,
+   "title_zh": "胡塞武装称塔伊兹遭空袭，18人丧生；也门政府否认应对此负责",
+   "summary_zh": "胡塞武装的阿尔马西拉电视台报道称，沙特空军发动的空袭 targeting 塔伊兹市东南部的一处市场，导致18人丧生。",
+   "place_zh": "也门"
   },
   {
    "id": "4ecedd0fc97ba7a9",
@@ -1171,7 +1632,10 @@
    "place": "Serbia",
    "region": "欧洲",
    "lat": 44.0,
-   "lon": 20.8
+   "lon": 20.8,
+   "title_zh": "塞尔维亚由学生主导的运动宣布在总统选举中获胜",
+   "summary_zh": "据民调机构 CRTA 的初步数据，学生名单候选人拉多米尔·赛伊契奇获得了83.7%的选票。",
+   "place_zh": "塞尔维亚"
   },
   {
    "id": "4459dcd2859b887f",
@@ -1187,7 +1651,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "喀麦隆法国说唱歌手演唱会前发生人群挤压事故，至少21人丧生",
+   "summary_zh": "在首都雅温德的一座体育场内，粉丝们正排队等候观看说唱歌手蒂亚科拉的演出，此时现场突然陷入混乱。",
+   "place_zh": null
   },
   {
    "id": "1923b93c79cd0f32",
@@ -1203,7 +1670,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "强风暴即将袭击美国东海岸，正值繁忙的假日旅行季",
+   "summary_zh": "一场猛烈的东北风暴预计将袭击涵盖14个州的地区，在今年最后一周内带来强降雨和强风。一场猛烈的美国东海岸风暴即将对返程旅客造成影响——这些旅客正于周一从假日周末行程中返回，或在这一年最后一周通勤出行；这标志着又一场……",
+   "place_zh": null
   },
   {
    "id": "9799b24632414e11",
@@ -1219,23 +1689,10 @@
    "place": "Serbia",
    "region": "欧洲",
    "lat": 44.0,
-   "lon": 20.8
-  },
-  {
-   "id": "73b2fc4ab7319c34",
-   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "published_at": "2026-12-27T20:48:54Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "Israel",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9
+   "lon": 20.8,
+   "title_zh": "塞尔维亚由学生支持的萨伊契奇宣布在总统选举中获胜",
+   "summary_zh": "周日的胜利巩固了“学生名单”运动的成果；该运动在10月议会选举中赢得了议会多数席位。",
+   "place_zh": "塞尔维亚"
   },
   {
    "id": "40ef12ccb6be7949",
@@ -1251,7 +1708,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "特朗普威胁将实施美国汇款禁令，以遏制据称来自索马里的“诈骗分子”",
+   "summary_zh": "总统声称，索马里移民会将被盗的福利资金汇往国内的武装组织，但并未提供任何证据。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "e7e432b456d29e32",
@@ -1267,7 +1727,10 @@
    "place": "Yemen",
    "region": "中东",
    "lat": 15.6,
-   "lon": 47.6
+   "lon": 47.6,
+   "title_zh": "胡塞武装向也门泰伊兹市发射了14枚弹道导弹，并向该市发射无人机",
+   "summary_zh": "这座遭围困的城市内的战斗持续加剧，当局呼吁采取更严格的防护措施。",
+   "place_zh": "也门"
   },
   {
    "id": "6370156630f0f88a",
@@ -1283,7 +1746,10 @@
    "place": "Serbia",
    "region": "欧洲",
    "lat": 44.0,
-   "lon": 20.8
+   "lon": 20.8,
+   "title_zh": "推翻武契奇后，塞尔维亚学生运动宣布总统选举获胜",
+   "summary_zh": "塞尔维亚学生运动宣布，其候选人拉多米尔·萨伊契奇在该国周日举行的总统选举中取得压倒性胜利。此次选举在学生推翻长期执政的强人亚历山大·武契奇两个月后举行；此前，学生群体通过一场具有深远政治影响的变革，推翻了武契奇。65岁的萨伊契奇……",
+   "place_zh": "塞尔维亚"
   },
   {
    "id": "261cacabe2bdb04d",
@@ -1299,7 +1765,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "小特朗普表示，为共和党开展竞选活动已变得“更加困难”",
+   "summary_zh": "唐纳德·特朗普之子在一场播客节目中表示，他“并不支持”对伊朗战争，并就共和党在中期选举中的失利发表了看法。唐纳德·特朗普之子——这位与父亲同名同姓的儿子——已承认，为父亲所属的共和党开展竞选活动已变得“更加困难”——他坦言自己担心会牺牲自己的",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "e413d72af42d53cb",
@@ -1315,7 +1784,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
+   "lon": -98.6,
+   "title_zh": "一场逆转灭绝的探索",
+   "summary_zh": "《纽约时报》的一项调查报道审视了美国科洛萨尔生物科学公司所作的声明：这家估值100亿美元的公司声称已让史前迪尔狼重获生机。",
+   "place_zh": "美国"
   },
   {
    "id": "3db1caa73552fdec",
@@ -1331,7 +1803,10 @@
    "place": "Serbia",
    "region": "欧洲",
    "lat": 44.0,
-   "lon": 20.8
+   "lon": 20.8,
+   "title_zh": "塞尔维亚学生运动宣布在总统选举中获胜",
+   "summary_zh": "化学教授拉多米尔·萨伊契奇在三方角逐中被视为最有可能赢得总统职位的人；竞争对手包括前总理伊维察·达齐奇和商人博戈柳布·卡里奇。",
+   "place_zh": "塞尔维亚"
   },
   {
    "id": "d68c5dc095b39abc",
@@ -1347,7 +1822,10 @@
    "place": "Iran",
    "region": "中东",
    "lat": 32.4,
-   "lon": 53.7
+   "lon": 53.7,
+   "title_zh": "伊朗高级官员称，美国已向伊朗提出举行直接会谈的请求",
+   "summary_zh": "一位伊朗官员表示，美国副总统J.D.万斯于三周前发出的直接会谈邀请中包含了一个WhatsApp联系方式。",
+   "place_zh": "伊朗"
   },
   {
    "id": "cead9ea1650983f2",
@@ -1363,7 +1841,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "加拿大房东因错过 15 天期限而被勒令偿还双倍押金",
+   "summary_zh": "爱德华王子岛的一名房东在接受租户 6 月中旬退房和半个月租金后，错过了返还或索取租户押金的最后期限。她未能在租约结束后 15 天内采取行动。委员会允许扣除反击损坏和 p",
+   "place_zh": null
   },
   {
    "id": "af43e98dd42f6676",
@@ -1379,7 +1860,10 @@
    "place": "Brazil",
    "region": "南美",
    "lat": -14.2,
-   "lon": -51.9
+   "lon": -51.9,
+   "title_zh": "福克斯新闻主持人马克·莱文删除了一段视频；该视频曾声称展示了以色列的抗议活动，但后来证实该视频实为Lady Gaga在巴西举行的演唱会。",
+   "summary_zh": "",
+   "place_zh": "巴西"
   },
   {
    "id": "0845863deef3f1ba",
@@ -1395,7 +1879,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "来认识一下尼基塔·坎德赫里亚：她17岁时便开始管理一家餐厅，如今则为OpenAI和Anthropic提供服务",
+   "summary_zh": "17岁时，坎德赫里亚开始负责管理一家餐厅，统筹员工事务，并管理租金及薪资成本。后来，她在索萨利托经营Ditas餐厅；在此期间，私人聚会让她得以接触活动策划领域。她参与的第一个Anthropic活动是一场晚宴，约有50位宾客出席；随后，ERIA与OpenAI展开合作",
+   "place_zh": null
   },
   {
    "id": "65b0e273e6e107e8",
@@ -1411,7 +1898,10 @@
    "place": "Serbia",
    "region": "欧洲",
    "lat": 44.0,
-   "lon": 20.8
+   "lon": 20.8,
+   "title_zh": "学生支持的教授拉多米尔·赛西奇赢得塞尔维亚总统选举",
+   "summary_zh": "Saicic即将赢得一场遭到主要反对党抵制并因致命的军工厂爆炸而蒙上阴影的总统竞选。",
+   "place_zh": "塞尔维亚"
   },
   {
    "id": "5f387076aafd1541",
@@ -1427,7 +1917,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "飞行员登上错误的航班；达美航空从波士顿飞往亚特兰大的航班在圣诞节早晨延误了3小时",
+   "summary_zh": "",
+   "place_zh": null
   },
   {
    "id": "d43c73858419e879",
@@ -1443,7 +1936,10 @@
    "place": "Iraq",
    "region": "中东",
    "lat": 33.2,
-   "lon": 43.7
+   "lon": 43.7,
+   "title_zh": "伊拉克总理能否将各武装派系纳入政府控制之下？",
+   "summary_zh": "他已承诺在六个月内终止这些派系的活动。",
+   "place_zh": "伊拉克"
   },
   {
    "id": "c3383aa12a53e347",
@@ -1459,7 +1955,10 @@
    "place": "Ethiopia",
    "region": "非洲",
    "lat": 9.1,
-   "lon": 40.5
+   "lon": 40.5,
+   "title_zh": "苏丹称准军事组织从埃塞俄比亚境内发起跨境袭击",
+   "summary_zh": "此次袭击发生前，已有数周的警告指出，苏丹准军事组织——即快速支援部队——正在埃塞俄比亚边境境内进行军事集结。",
+   "place_zh": "埃塞俄比亚"
   },
   {
    "id": "e13cce03231b9144",
@@ -1475,7 +1974,10 @@
    "place": "Lebanon",
    "region": "中东",
    "lat": 33.9,
-   "lon": 35.9
+   "lon": 35.9,
+   "title_zh": "以色列在杀害真主党军事指挥官后对黎巴嫩东部发动一波袭击",
+   "summary_zh": "真主党表示，其军事指挥官阿布·伊萨（全名穆罕默德·阿里·沙夫）在以色列对黎巴嫩山的袭击中丧生。",
+   "place_zh": "黎巴嫩"
   },
   {
    "id": "65f0bc61da662f5a",
@@ -1491,7 +1993,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "明尼苏达州一名男子因涉嫌在路怒事件中开枪致人死伤而遭逮捕，事件导致一名19岁青年死亡",
+   "summary_zh": "理查德·厄尔·利里面临二级谋杀指控，而其母亲则被指控非法协助他逃避警方追捕。明尼苏达州警方于周六逮捕了一名32岁男子；该男子被指控在圣诞节前数日的一场路怒冲突中，开枪致一名19岁男子死亡——",
+   "place_zh": null
   },
   {
    "id": "5df4fedf75b32aef",
@@ -1507,7 +2012,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "亚利桑那州两姐妹对兄弟将家族土地秘密转让给自己及妻子的行为提出质疑",
+   "summary_zh": "两名亚利桑那州姐妹就4.48英亩家族土地提起的诉讼已重新启动。她们的兄弟于2005年将该地块转让给了自己及其妻子。姐妹俩表示，她们是在其于2021年去世后才发现这一交易。上诉法院表示，陪审团必须审查是否……",
+   "place_zh": null
   },
   {
    "id": "ae6fc52464c24353",
@@ -1523,7 +2031,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "俄罗斯空袭在乌克兰造成12人死亡；欧洲各国则报告无人机坠毁及侵入事件",
+   "summary_zh": "基辅市长表示，在乌克兰首都，一架俄罗斯无人机击中了一栋五层公寓楼，导致一人死亡。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "63655995b58b6f44",
@@ -1539,7 +2050,10 @@
    "place": "Ethiopia",
    "region": "非洲",
    "lat": 9.1,
-   "lon": 40.5
+   "lon": 40.5,
+   "title_zh": "苏丹宣布埃塞俄比亚为侵略国，指其涉嫌发动袭击",
+   "summary_zh": "苏丹已宣布埃塞俄比亚为侵略国，并指责埃塞俄比亚于12月25日从其境内发动袭击。",
+   "place_zh": "埃塞俄比亚"
   },
   {
    "id": "4afe14f71919ab08",
@@ -1555,7 +2069,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "西村地区一家旧加油站以创纪录的1.3625亿美元售出，室内装修尚未完工",
+   "summary_zh": "位于华盛顿街775号的一栋联排住宅以1.3625亿美元售出，创下曼哈顿地区成交价纪录。在重新开发之前，该地块曾是海湾加油站、劳斯莱斯车库及Barbuto餐厅所在地。Winter Properties于2018年以8900万美元购得该物业，在保留砖砌结构的同时，新增了g",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "a047c458c1f440c3",
@@ -1571,7 +2088,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "无塑料咖啡胶囊真的更有利于地球环境，还是仅仅是一种营销噱头？",
+   "summary_zh": "咖啡公司正逐步用可生物降解的胶囊取代塑料胶囊。然而研究表明，包装仅占咖啡气候影响足迹的约10%。更大的环境影响则早在咖啡冲泡之前就已经产生。",
+   "place_zh": null
   },
   {
    "id": "47efdc13f852a17c",
@@ -1587,7 +2107,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "在紧张局势不断升级之际，加勒比国家共同体提出在古巴与美国之间发挥调解作用",
+   "summary_zh": "加勒比地区领导人与其他政府一道，呼吁各方保持克制；与此同时，特朗普正考虑对该岛采取军事行动。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "6ec306c6016559e8",
@@ -1603,7 +2126,10 @@
    "place": "Scotland, UK",
    "region": "欧洲",
    "lat": 57.0,
-   "lon": -4.2
+   "lon": -4.2,
+   "title_zh": "英国部分地区铁路旅客正被呼吁避免出行，因为铁路服务将出现中断，且服务运行将“极为繁忙”",
+   "summary_zh": "铁路管理部门已警告称，英格兰北部及苏格兰境内的热门线路将出现“严重服务中断”。",
+   "place_zh": "英国苏格兰"
   },
   {
    "id": "fa505398bd6f31f1",
@@ -1619,7 +2145,10 @@
    "place": "Texas, USA",
    "region": "北美",
    "lat": 31.0,
-   "lon": -100.0
+   "lon": -100.0,
+   "title_zh": "他以7.9万美元购得得克萨斯州320英亩的沙漠土地，计划在此建造一片森林；四年后，绿意正逐渐蔓延",
+   "summary_zh": "肖恩·奥弗顿以7.9万美元购得得克萨斯州一处偏远地区的320英亩荒地，希望将这片沙漠转变为森林。四年后，集水坝、马粪以及生物炭已助力植被扎根。他最新的进展报告揭示了哪些措施取得了成效，以及土壤为何……",
+   "place_zh": "美国得克萨斯州"
   },
   {
    "id": "dfe6b622b3616cd1",
@@ -1635,7 +2164,10 @@
    "place": "DR Congo",
    "region": "非洲",
    "lat": -2.9,
-   "lon": 23.7
+   "lon": 23.7,
+   "title_zh": "政府表示，刚果确诊埃博拉病例数已突破1.4万例",
+   "summary_zh": "周日，刚果卫生部表示，自5月疫情被宣布暴发以来，已记录确诊病例14,001例，其中7,066例死亡。",
+   "place_zh": "刚果民主共和国"
   },
   {
    "id": "dacef0cf8ee3d497",
@@ -1651,7 +2183,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "美国民主党人和一些共和党人警告特朗普不要攻击古巴",
+   "summary_zh": "华盛顿，12 月 27 日 - 民主党议员和一些共和党人周末对唐纳德·特朗普总统可能对古巴采取军事行动表示担忧，因为一艘美国军舰在古巴海岸的存在加剧了紧张局势。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "6d0d07d716651ad9",
@@ -1667,7 +2202,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "宇航员完成六小时太空行走，修复国际空间站故障泵",
+   "summary_zh": "阿尼尔·梅农和约书亚·库特里克花费数小时，试图修复国际空间站上一台发生故障的泵。",
+   "place_zh": null
   },
   {
    "id": "74006586c3c5f32b",
@@ -1683,7 +2221,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "曼彻斯特联队以2比0战胜诺丁汉森林队，成功摆脱降级区",
+   "summary_zh": "尤里·蒂勒曼斯和马库斯·拉什福德的进球助力曼联摆脱英超积分榜末位；切尔西则击败考文垂队。",
+   "place_zh": null
   },
   {
    "id": "1e99bcd7f414ca09",
@@ -1699,7 +2240,10 @@
    "place": "India",
    "region": "亚洲",
    "lat": 21.1,
-   "lon": 78.4
+   "lon": 78.4,
+   "title_zh": "维韦克·拉马斯瓦米则更加成功，也富有得多：劳拉·卢默谴责网络喷子，因为他们批评这位俄亥俄州政治人物访问瓦拉纳西；有人称，世界上最富有的人就居住在印度。",
+   "summary_zh": "",
+   "place_zh": "印度"
   },
   {
    "id": "e7888e93201fc170",
@@ -1715,7 +2259,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
+   "lon": -98.6,
+   "title_zh": "特朗普试图禁止从美国向索马里进行资金转账",
+   "summary_zh": "美国总统唐纳德·特朗普于周日发布消息称，他将很快签署一项行政命令，禁止从美国向索马里进行汇款。他声称，索马里移民向该非洲国家汇款的资金通常会流向“罪犯、恐怖",
+   "place_zh": "美国"
   },
   {
    "id": "493ef0e0c1cdd9b2",
@@ -1731,7 +2278,10 @@
    "place": "Cuba",
    "region": "北美",
    "lat": 21.5,
-   "lon": -77.8
+   "lon": -77.8,
+   "title_zh": "美国国会议员警告，不应对古巴采取军事行动",
+   "summary_zh": "有人警告称，不应任由总统“将我国拖入又一场违宪且筹划不当的军事冲突”。",
+   "place_zh": "古巴"
   },
   {
    "id": "abf243c807d6c8db",
@@ -1747,7 +2297,10 @@
    "place": "Bangladesh",
    "region": "亚洲",
    "lat": 23.7,
-   "lon": 90.4
+   "lon": 90.4,
+   "title_zh": "孟加拉国出现对立阵营的抗议活动，抗议哈西娜回归计划",
+   "summary_zh": "随着谢赫·哈西娜计划从印度流亡地返回，孟加拉国的对立阵营抗议者已纷纷集结。",
+   "place_zh": "孟加拉国"
   },
   {
    "id": "de6b517604c82a1a",
@@ -1763,7 +2316,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "科罗拉多州当局逮捕一名75岁男子，涉嫌于1970年谋杀一名少女",
+   "summary_zh": "威廉·刘易斯被指控谋杀15岁的玛莉莉·伯特。在其DNA拭子样本与从她遗体中提取的证据样本相匹配后，科罗拉多州当局对这起1970年发生的谋杀案及性侵案展开调查。该案涉及一名少女啦啦队队员；调查人员在克里斯……前两天将一名75岁男子作为该案嫌疑人予以羁押。",
+   "place_zh": null
   },
   {
    "id": "a575b06908aaffb0",
@@ -1779,7 +2335,10 @@
    "place": "London, UK",
    "region": "欧洲",
    "lat": 51.5,
-   "lon": -0.1
+   "lon": -0.1,
+   "title_zh": "一名男子因在伦敦东部一座清真寺发生的事件而被控犯有种族因素加重型刑事毁损罪",
+   "summary_zh": "瓦西莱·巴蒂乌，40岁，于12月24日被捕，涉案事件发生在斯特拉特福的哈萨纳中心，共涉及两起事件。一名男子因在伦敦东部一座清真寺发生的两起独立事件而被控两项种族因素加重型刑事毁损罪。礼拜者此前正在进行祷告……",
+   "place_zh": "英国伦敦"
   },
   {
    "id": "dc45ab4eb26ec265",
@@ -1795,7 +2354,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "马萨诸塞州一名男子在以1美元成交后索要110万美元；其家人则试图以62万美元出售三块地块",
+   "summary_zh": "马萨诸塞州上诉法院已裁定马钦斯基须转让一块地块；该地块原由其父母同意出售。1999年，艾伦以1美元的价格转让了三块地块，而马钦斯基则保留其中一块地块的法律所有权。史密斯夫妇负责管理这些房产，并促成三块地块整体以62万美元售出。",
+   "place_zh": null
   },
   {
    "id": "04cdead3ede2970e",
@@ -1811,7 +2373,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "住宅出售：伊利诺伊州地下住宅以60,500美元售出；买家计划进行修复翻新",
+   "summary_zh": "这座地下掩护式住宅于1977年在伊利诺伊州建成，在吸引到来自全美各地的买家关注后，最终以60,500美元售出。戴维斯在发现矿井内部空气凉爽后，投入约15,000美元建造了这座拥有五间卧室的住宅。其覆土式设计有助于稳定室内温度，",
+   "place_zh": null
   },
   {
    "id": "4fb47fcfdbed5e10",
@@ -1827,7 +2392,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
+   "lon": 34.9,
+   "title_zh": "真主党警告指挥官被杀将产生“危险后果”",
+   "summary_zh": "真主党周日警告称，以色列杀害该组织军事指挥官将产生“危险后果”，同时誓言将继续针对政府解除真主党武装的长期抗议活动。真主党的支持者伊朗称周六对指挥官的致命袭击",
+   "place_zh": "以色列"
   },
   {
    "id": "32e9a52fd459748f",
@@ -1843,7 +2411,10 @@
    "place": "Lebanon",
    "region": "中东",
    "lat": 33.9,
-   "lon": 35.9
+   "lon": 35.9,
+   "title_zh": "以色列加强对黎巴嫩的军事行动，针对真主党进行空袭",
+   "summary_zh": "官员称，真主党军事指挥官被杀一天后，贝卡地区的军火库成为目标之一。以色列对真主党据点黎巴嫩东部贝卡地区发动了一波空袭，以色列在黎巴嫩的军事行动进一步升级。",
+   "place_zh": "黎巴嫩"
   },
   {
    "id": "468c59507ffc05ea",
@@ -1859,7 +2430,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "在印度教民族主义者的抗议声中，一部宝莱坞大片删减了某段场景",
+   "summary_zh": "由沙鲁克·汗主演的电影《King》中，一段打斗场面已被删除；该场景曾展示女性身着杜尔迦女神装扮。争议已波及这部由印度电影偶像沙鲁克·汗主演的最新宝莱坞大片——影片全球首映仅过去不到一周。这部备受期待的电影制作方……",
+   "place_zh": null
   },
   {
    "id": "b402833681c8b1c0",
@@ -1875,7 +2449,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "乌克兰动用本土研发的弹道导弹实施打击，此举被视为一个里程碑",
+   "summary_zh": "此次对俄罗斯工厂的袭击发生之际，乌克兰正大力推动自主研发弹道导弹，并努力缩小与俄罗斯之间的差距。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "bbffce36b5268bfe",
@@ -1891,7 +2468,10 @@
    "place": "Ethiopia",
    "region": "非洲",
    "lat": 9.1,
-   "lon": 40.5
+   "lon": 40.5,
+   "title_zh": "埃塞俄比亚坚称“ RSF 并未从埃塞俄比亚领土上发动攻击”",
+   "summary_zh": "埃塞俄比亚东非事务顾问部长否认 RSF 部队曾从埃塞俄比亚领土上发动攻击。",
+   "place_zh": "埃塞俄比亚"
   },
   {
    "id": "0f9e8837deac926b",
@@ -1907,7 +2487,10 @@
    "place": "DR Congo",
    "region": "非洲",
    "lat": -2.9,
-   "lon": 23.7
+   "lon": 23.7,
+   "title_zh": "刚果民主共和国埃博拉病例数激增至1.4万例",
+   "summary_zh": "与前一日的数据相比，病例数出现大幅攀升；这也是该国增速最快的埃博拉疫情爆发中的最新数据。",
+   "place_zh": "刚果民主共和国"
   },
   {
    "id": "8f74776928aac7fe",
@@ -1923,7 +2506,10 @@
    "place": "Nepal",
    "region": "亚洲",
    "lat": 28.4,
-   "lon": 84.1
+   "lon": 84.1,
+   "title_zh": "尼泊尔直升机坠毁事故：机上四人全部遇难",
+   "summary_zh": "该飞机正运送工人及建筑物资，前往一处水电站建设项目现场。",
+   "place_zh": "尼泊尔"
   },
   {
    "id": "a7d237b6c15131c9",
@@ -1939,7 +2525,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
+   "lon": -98.6,
+   "title_zh": "特朗普寻求禁止从美国向索马里汇款",
+   "summary_zh": "12月27日——美国总统唐纳德·特朗普于周日发布声明，称自己即将签署一项行政命令，禁止从美国向索马里汇款。他声称，索马里移民向这个非洲国家汇款的资金通常会流入“犯罪分子”之手，但并未提供任何证据。",
+   "place_zh": "美国"
   },
   {
    "id": "dcab9ecbc33ce134",
@@ -1955,7 +2544,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "战时预算使伊朗工人面临失控的通货膨胀",
+   "summary_zh": "工资正获得大幅上涨，但仍无法跟上全球最高水平的通货膨胀率之一。",
+   "place_zh": null
   },
   {
    "id": "37d2d91395c8b436",
@@ -1971,7 +2563,29 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "为在以色列袭击中丧生的真主党指挥官举行葬礼",
+   "summary_zh": "这是自本月早些时候加迪·艾森科特就任总理以来以色列对真主党发动的最严重的袭击。",
+   "place_zh": null
+  },
+  {
+   "id": "472ecf759ba7fdc4",
+   "title": "US lawmakers warn Trump against launching military action against Cuba",
+   "summary": "Democratic lawmakers and some Republicans voiced alarm over the weekend at the possibility that President Donald Trump will take military action against Cuba amid tensions heightened by the presence of a US warship off the island’s coast. The lawmakers said an attack without cong",
+   "source": "SCMP",
+   "channel": "China",
+   "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+   "published_at": "2026-12-27T17:42:39Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": "Washington, USA",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "美国议员警告特朗普不要对古巴采取军事行动",
+   "summary_zh": "周末，民主党议员和一些共和党人对唐纳德·特朗普总统可能对古巴采取军事行动表示担忧，因为一艘美国军舰在古巴海岸的存在加剧了紧张局势。立法者称这是一次没有国会议员的袭击",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "f67f00cff8e753d1",
@@ -1987,7 +2601,10 @@
    "place": "Cuba",
    "region": "北美",
    "lat": 21.5,
-   "lon": -77.8
+   "lon": -77.8,
+   "title_zh": "加勒比国家集团提出发挥调解作用，因美国与古巴之间的紧张局势不断升级",
+   "summary_zh": "这个由23个成员国组成的地区集团领导人警告称，军事行动可能对平民造成严重影响。",
+   "place_zh": "古巴"
   },
   {
    "id": "849948e5ae6bbd87",
@@ -2003,7 +2620,29 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "乌克兰首次使用国产弹道导弹袭击俄罗斯",
+   "summary_zh": "乌克兰总统沃洛德imir·泽连斯基表示，周日的此次袭击是乌克兰首次仅依靠国产导弹及弹道技术对俄罗斯发动攻击。",
+   "place_zh": "乌克兰"
+  },
+  {
+   "id": "fa1bb189ed9d1ca8",
+   "title": "ISS astronauts partially repair cooling system during second spacewalk",
+   "summary": "NASA said a third walk would be required to finish installing the replacement pump module, and would take place no earlier than Dec 29.",
+   "source": "The Straits Times",
+   "channel": "World",
+   "url": "https://www.straitstimes.com/world/astronauts-undertake-second-spacewalk-to-replace-iss-cooling-pump",
+   "published_at": "2026-12-27T17:30:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 45,
+   "place": null,
+   "region": "全球",
+   "lat": null,
+   "lon": null,
+   "title_zh": "国际空间站宇航员在第二次太空行走期间对冷却系统进行了部分修复",
+   "summary_zh": "美国国家航空航天局表示，需进行第三次太空行走才能完成替换泵模块的安装，且该次行走最早将于12月29日进行。",
+   "place_zh": null
   },
   {
    "id": "4a63124464e304e7",
@@ -2019,7 +2658,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
+   "lon": 34.9,
+   "title_zh": "内塔尼亚胡支持者发起更多暴力抗议后，艾森科特承诺“坚决采取行动”",
+   "summary_zh": "前领导人告诉示威者要继续抗议，直到以色列新政府垮台，示威者与警方发生冲突。以色列新总理加迪·艾森科特承诺，“对那些诉诸暴力、伤害人民和从事危险煽动行为的人采取坚决行动”。",
+   "place_zh": "以色列"
   },
   {
    "id": "69187a91073a8430",
@@ -2035,7 +2677,10 @@
    "place": "United Kingdom",
    "region": "欧洲",
    "lat": 54.0,
-   "lon": -2.5
+   "lon": -2.5,
+   "title_zh": "英国移动通信巨头沃达丰表示，其数字化业务遭受了网络攻击",
+   "summary_zh": "英国最大的移动电话运营商沃达丰于周日表示，其部分数字化业务上周遭到网络攻击，但通信服务未受影响。该公司表示，部分客户的“有限信息”遭到访问，且",
+   "place_zh": "英国"
   },
   {
    "id": "b59c91bf61b93a22",
@@ -2051,7 +2696,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "法官驳回俄亥俄州一对夫妇的诉讼：田纳西州某城市征用并拆除了他们的住宅",
+   "summary_zh": "一对来自俄亥俄州的夫妇在联邦法院提起的诉讼败诉；该诉讼旨在挑战皮金福奇市对他们在田纳西州的住宅的征用及拆除行为。查尔斯·阿奇利法官认定该案未违反宪法，同时指出，该夫妇是在该路线规划获得批准后才购得该房产的。法院驳回了以下指控：",
+   "place_zh": null
   },
   {
    "id": "b40ee249aed4be83",
@@ -2067,23 +2715,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
-  },
-  {
-   "id": "a75b3017584180c7",
-   "title": "Arizona woman adds husband to home title to avoid forced sale; court upholds his $5,000 share after divorce",
-   "summary": "",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/an-arizona-woman-added-her-husband-to-the-title-of-her-home-so-she-could-refinance-it-and-avoid-a-forced-sale-after-an-earlier-divorce-he-filed-for-divorce-months-later-and-judges-have-now-upheld-his-5000-share/articleshow/137087283.cms",
-   "published_at": "2026-12-27T17:00:49Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": null,
-   "region": "全球",
-   "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "喀麦隆：蒂亚科拉演唱会现场发生人群挤压事故，多人丧生",
+   "summary_zh": "在喀麦隆首都雅温得的一座军事体育场内，一场人群挤压事故导致20余人丧生。数千名观众曾在此聚集，参加法国裔刚果说唱艺人蒂亚科拉的演唱会。",
+   "place_zh": null
   },
   {
    "id": "a4f61016c36cbe3d",
@@ -2099,7 +2734,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "爱沙尼亚外交部长察赫克纳表示：“普京正在像煮青蛙一样让欧洲陷入煎熬”",
+   "summary_zh": "爱沙尼亚外交部长马尔古斯·察赫克纳表示，欧洲“此刻无法动摇”，必须全力支持乌克兰对抗俄罗斯。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "e725b4311d1f0f4b",
@@ -2115,7 +2753,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "俄罗斯发动的袭击在乌克兰造成12人死亡；欧洲各国则报告无人机侵入及坠毁事件",
+   "summary_zh": "官员周日表示，俄罗斯在乌克兰各地发动的袭击已造成12人死亡；邻国则报告了无人机侵入及坠毁事件。乌克兰前线地区顿涅茨克州地方负责人瓦迪姆·菲拉什金表示，该地区已有4人丧生；袭击还部分摧毁了两栋建筑。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "4e6f0bbdcacf0336",
@@ -2131,7 +2772,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "在喀麦隆体育场，法国说唱歌手蒂亚科拉演出前发生人群拥挤事故，至少21人丧生",
+   "summary_zh": "数千人试图通过雅温德场馆内的小型入口。在喀麦隆一座体育场内，球迷排队等候聆听法属刚果籍说唱歌手蒂亚科拉的演唱会时，发生人群拥挤事故，已造成至少21人死亡、31人受伤。目击者向路透社表示，拥挤事故发生在……",
+   "place_zh": null
   },
   {
    "id": "f26fa14255dcc5ea",
@@ -2147,7 +2791,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
+   "lon": 34.9,
+   "title_zh": "“这是一种反抗的表现”：人群聚集参加真主党指挥官的送葬队伍",
+   "summary_zh": "葬礼是在以色列军方在贝鲁特南部的一次空袭中暗杀真主党最高军事指挥官之后举行的。",
+   "place_zh": "以色列"
   },
   {
    "id": "0392070eb2ed2c26",
@@ -2163,7 +2810,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
+   "lon": 34.9,
+   "title_zh": "以色列反政府骚乱造成100人被捕、31名警察受伤",
+   "summary_zh": "在直播信息中，前总理内塔尼亚胡谴责“一个由恐怖主义支持者控制的政府，他们想要结束犹太国家”。",
+   "place_zh": "以色列"
   },
   {
    "id": "1c8620554cdba635",
@@ -2179,23 +2829,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
-  },
-  {
-   "id": "25438cc3a241e63a",
-   "title": "Gaza’s displaced children share their wishes for 2027",
-   "summary": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-   "source": "Al Jazeera",
-   "channel": "All",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-   "published_at": "2026-12-27T16:31:03Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "Palestinian territories",
-   "region": "中东",
-   "lat": 31.9,
-   "lon": 35.2
+   "lon": null,
+   "title_zh": "哈尔科夫户外冰场已安装反无人机防护网",
+   "summary_zh": "哈尔科夫已安装一套反无人机防护网，旨在保护滑冰运动员免受俄罗斯无人机攻击。",
+   "place_zh": null
   },
   {
    "id": "da281820f8d15559",
@@ -2211,7 +2848,10 @@
    "place": "London, UK",
    "region": "欧洲",
    "lat": 51.5,
-   "lon": -0.1
+   "lon": -0.1,
+   "title_zh": "一名男子因涉嫌在伦敦东南部格林威治地区谋杀17岁的阿奇·克鲁克斯顿而被起诉",
+   "summary_zh": "19岁的亚当·萨拉赫将于周一出庭受审；此前，这名青少年在一起交通事故现场被发现，身上有多处刺伤。一名19岁的男子已被指控谋杀一名17岁的少年，案发地位于伦敦东南部。19岁的亚当·萨拉赫目前被羁押，将于周一出庭。",
+   "place_zh": "英国伦敦"
   },
   {
    "id": "fd7bb489476fee55",
@@ -2227,7 +2867,10 @@
    "place": "Paris, France",
    "region": "欧洲",
    "lat": 48.9,
-   "lon": 2.4
+   "lon": 2.4,
+   "title_zh": "历史悠久的巴黎 BHV 百货商店在运营170年后关闭",
+   "summary_zh": "这家著名商店于1856年开业，其关闭是在历经多年经营困境，加之近期多次收购尝试均告失败之后发生的。",
+   "place_zh": "法国巴黎"
   },
   {
    "id": "4f825181386cc532",
@@ -2243,7 +2886,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "海地将前总统排除在2027年总统选举候选人名单之外",
+   "summary_zh": "太子港，12月27日——海地选举委员会已将前总统米歇尔·马特莱及其他多位知名人士排除在明年总统选举候选人名单之外。当前，该国正努力在帮派暴力事件广泛蔓延的背景下恢复民主治理。",
+   "place_zh": null
   },
   {
    "id": "f1bd81da15650e5f",
@@ -2259,7 +2905,10 @@
    "place": "Hong Kong",
    "region": "亚洲",
    "lat": 22.3,
-   "lon": 114.2
+   "lon": 114.2,
+   "title_zh": "社交饮酒方式的演变",
+   "summary_zh": "[本文内容由我们的广告合作伙伴提供。]香港正再度沉浸在派对氛围中。人群涌向港湾沿岸的户外音乐节，酒吧与小酒馆里交谈声此起彼伏，而这座城市夜生活区的街道则人潮涌动",
+   "place_zh": "香港"
   },
   {
    "id": "624a16103a917675",
@@ -2275,7 +2924,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "喀麦隆一场法国说唱歌手演出前的人群挤压事故至少造成21人死亡",
+   "summary_zh": "该国总理办公室周日表示，在喀麦隆首都的一座体育场内，人群涌入现场时至少有21人被挤压致死，31人受伤；该体育场原定举办一位法国说唱歌手的演出。这位27岁的艺人蒂亚科拉正正在进行地区巡演，以宣传其",
+   "place_zh": null
   },
   {
    "id": "cb5e64aa19373584",
@@ -2291,7 +2943,10 @@
    "place": "Hong Kong",
    "region": "亚洲",
    "lat": 22.3,
-   "lon": 114.2
+   "lon": 114.2,
+   "title_zh": "香港一栋公屋公寓发生与电热保温瓶有关的火灾，导致一对老年夫妇被送往医院",
+   "summary_zh": "一对老年夫妇在香港一处公屋公寓内遭遇火灾，火灾与电热保温瓶有关；事发后两人被送往医院，约100人因此被迫撤离。警方于周日晚上表示，当晚7时52分接到该夫妇之女的报案……",
+   "place_zh": "香港"
   },
   {
    "id": "0e7723221e93a789",
@@ -2307,7 +2962,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "反对派领导人表示，斯洛伐克总理菲科前往莫斯科与普京会谈",
+   "summary_zh": "12月27日 - 斯洛伐克总理罗伯特·菲科周日飞往莫斯科，主要反对党领导人表示，会见俄罗斯总统弗拉基米尔·普京，这将是自俄罗斯2022年全面入侵乌克兰以来菲科第五次举行此类会晤。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "5f1d96ef27739b94",
@@ -2323,7 +2981,10 @@
    "place": "Ireland",
    "region": "欧洲",
    "lat": 53.4,
-   "lon": -8.2
+   "lon": -8.2,
+   "title_zh": "英国政府称北爱尔兰大多数人希望脱离联盟“没有依据”",
+   "summary_zh": "爱尔兰即将上任的爱尔兰总理西蒙·哈里斯表示，爱尔兰统一势头强劲，“不制定计划将是不负责任的”。英国政府表示，“没有依据”表明北爱尔兰大多数人希望在爱尔兰统一后离开英国",
+   "place_zh": "爱尔兰"
   },
   {
    "id": "c2880b93b0c5dcc1",
@@ -2339,7 +3000,10 @@
    "place": "France",
    "region": "欧洲",
    "lat": 46.6,
-   "lon": 2.5
+   "lon": 2.5,
+   "title_zh": "法国已将战时领导人夏尔·戴高乐的故居指定为历史古迹",
+   "summary_zh": "该房产每年吸引多达4万人参观，仍将由该家族持有。",
+   "place_zh": "法国"
   },
   {
    "id": "7fee9046460c8f49",
@@ -2355,7 +3019,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "泽连斯基表示：乌克兰首次仅使用国产导弹对俄罗斯发动打击",
+   "summary_zh": "12月27日——乌克兰总统沃洛迪米尔·泽连斯基周日表示，乌克兰军队在夜间袭击了一处俄罗斯导弹零部件工厂，且全程仅使用国产导弹技术。他称赞这是这场持续近五年的战争中首次实施的此类行动。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "3381b18449c2dbd7",
@@ -2371,7 +3038,10 @@
    "place": "Lebanon",
    "region": "中东",
    "lat": 33.9,
-   "lon": 35.9
+   "lon": 35.9,
+   "title_zh": "以色列在黎巴嫩重大袭击中杀死真主党军事首领",
+   "summary_zh": "周六，以色列军方在贝鲁特附近的黎巴嫩山地区袭击了真主党军事组织的一名高级成员，这是几个月来以色列对黎巴嫩首都最近的一次袭击。",
+   "place_zh": "黎巴嫩"
   },
   {
    "id": "e532cdc680a41f73",
@@ -2387,7 +3057,10 @@
    "place": "Iran",
    "region": "中东",
    "lat": 32.4,
-   "lon": 53.7
+   "lon": 53.7,
+   "title_zh": "伊拉克与伊朗支持的民兵关系紧张，任命新军事指挥官",
+   "summary_zh": "12月27日 - 据国家通讯社报道，在总理阿里·扎伊迪政府与强大的伊朗支持的武装组织真主党旅之间的紧张关系不断升级之际，伊拉克于周日任命了海军和防空部队的新指挥官。",
+   "place_zh": "伊朗"
   },
   {
    "id": "ca794b321db0c1b2",
@@ -2403,7 +3076,10 @@
    "place": "Australia",
    "region": "大洋洲",
    "lat": -25.3,
-   "lon": 133.8
+   "lon": 133.8,
+   "title_zh": "今年澳大利亚经济上空笼罩着阴云。2027年，阳光是否终将穿透云层？",
+   "summary_zh": "经济衰退是否已在望？房价又将走向何方？让我们深入剖析来年经济领域的重大议题。订阅我们的突发新闻邮件服务、免费应用或每日新闻播客。对经济的焦虑期已持续一年，如今终于告一段落，而新的阶段正悄然开启。2026年可谓艰难，而接下来的……",
+   "place_zh": "澳大利亚"
   },
   {
    "id": "4924beb8bf855129",
@@ -2419,7 +3095,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "只有10个引体向上？美国海军海豹突击队体能测试视频在中国社交媒体上走红",
+   "summary_zh": "在美军海豹突击队的体能筛选测试中，仅完成10个引体向上就足以通过其中一项考核——海豹突击队是全球最精锐的军事力量之一。而在一所中国大学里，同样的表现却会让一名男生在大学前两年勉强及格，而在大学第三年则会以不及格的成绩告终",
+   "place_zh": null
   },
   {
    "id": "871790985abeb666",
@@ -2435,7 +3114,10 @@
    "place": "Germany",
    "region": "欧洲",
    "lat": 51.1,
-   "lon": 10.4
+   "lon": 10.4,
+   "title_zh": "德国新闻：警方调查柏林酒吧恐同袭击事件",
+   "summary_zh": "本周发生街头袭击事件后，柏林警方正在调查第二起恐同仇恨犯罪。与此同时，警方在北莱茵-威斯特法伦州一处房产爆炸事件的调查中发现了自制爆炸物。",
+   "place_zh": "德国"
   },
   {
    "id": "27cee72b9fc9bd46",
@@ -2451,7 +3133,10 @@
    "place": "Jerusalem",
    "region": "中东",
    "lat": 31.8,
-   "lon": 35.2
+   "lon": 35.2,
+   "title_zh": "以色列中央银行行长将提前近两年卸任",
+   "summary_zh": "耶路撒冷，12月27日——以色列中央银行行长阿米尔·亚龙周日表示，他将于3月卸任，比原定时间提前近两年。他的八年任期已告结束；这一任期以疫情与战争为背景，期间他多次敦促各国政府维持财政纪律。",
+   "place_zh": "耶路撒冷"
   },
   {
    "id": "e736e781168b469e",
@@ -2467,7 +3152,10 @@
    "place": "Iran",
    "region": "中东",
    "lat": 32.4,
-   "lon": 53.7
+   "lon": 53.7,
+   "title_zh": "伊朗核活动“比以往更加活跃”，原子能事务负责人表示",
+   "summary_zh": "伊朗原子能组织负责人表示，伊朗目前没有计划允许国际核查人员进入。",
+   "place_zh": "伊朗"
   },
   {
    "id": "6ca785d9bd0a9988",
@@ -2483,7 +3171,10 @@
    "place": "Yemen",
    "region": "中东",
    "lat": 15.6,
-   "lon": 47.6
+   "lon": 47.6,
+   "title_zh": "在也门，一座古老的港口城市正严阵以待，准备迎战战争",
+   "summary_zh": "阿丁长期以来一直深受各大帝国与商人青睐。如今，随着与伊朗结盟的胡塞武装战士日益逼近，当地居民正陷入紧张不安之中。",
+   "place_zh": "也门"
   },
   {
    "id": "1dcae502fdabf2e7",
@@ -2499,7 +3190,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "总统表示，与厄尔尼诺现象相关的热浪在玻利维亚造成13人死亡",
+   "summary_zh": "总统罗德里戈·帕斯表示，面对气温升至40℃的情况，他对这些死亡事件感到“深感悲痛”。",
+   "place_zh": null
   },
   {
    "id": "9148e8506c62a287",
@@ -2515,7 +3209,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "克什米尔地区：斯利那加迎来数十年来最强降雪",
+   "summary_zh": "在斯利那加，两起与极端天气有关的独立事件中均有人受伤。此时正值游客纷纷前往该地区参加新年庆祝活动。",
+   "place_zh": null
   },
   {
    "id": "8505f69cad6e8998",
@@ -2531,7 +3228,10 @@
    "place": "Hong Kong",
    "region": "亚洲",
    "lat": 22.3,
-   "lon": 114.2
+   "lon": 114.2,
+   "title_zh": "香港警方正调查中环一家雪茄吧涉嫌发生的入室盗窃案",
+   "summary_zh": "警方正在调查圣诞节假期期间香港中环一家雪茄吧涉嫌发生的入室盗窃案。警方表示，目前已确认有四至五名嫌疑人。警方于周日表示，中环达德尔街一家雪茄吧的员工曾向警方发出警报，指出……",
+   "place_zh": "香港"
   },
   {
    "id": "5edb5c7fb5fbdff7",
@@ -2547,7 +3247,10 @@
    "place": "China",
    "region": "亚洲",
    "lat": 35.0,
-   "lon": 104.9
+   "lon": 104.9,
+   "title_zh": "中国推出统一的解放军联合演习数据共享系统以增强作战优势",
+   "summary_zh": "据《解放军报》周日的头版报道，中国军队推出了统一的作战训练数据共享系统，以使联合作战更加有效。该系统由信息支援部队（ISF）开发，该部队成立于 2024 年 4 月",
+   "place_zh": "中国"
   },
   {
    "id": "90e47798c7c99e5d",
@@ -2563,7 +3266,10 @@
    "place": "Hong Kong",
    "region": "亚洲",
    "lat": 22.3,
-   "lon": 114.2
+   "lon": 114.2,
+   "title_zh": "两名骑手上马救援一匹27岁的马——香港骑乘学校即将关闭",
+   "summary_zh": "一匹年长的马已找到新的主人，并将移入新的马厩。此前，由于一家在香港运营、饲养26匹马的私人骑乘学校即将关闭，引发了有关该马匹福利状况的担忧。这一进展紧随相关消息之后：元朗国际骑乘中心将于本季末关闭",
+   "place_zh": "香港"
   },
   {
    "id": "74ad30d6794900c0",
@@ -2579,7 +3285,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "伯纳姆誓言将加快推进将被冻结的俄罗斯资产移交给基辅方面的进程",
+   "summary_zh": "首相表示，释放2230亿英镑主权财富基金“或将成为改变乌克兰战争局势的关键因素”。安迪·伯纳姆表示，他将进一步推动与欧洲各国领导人合作，寻求一种途径，使乌克兰能够获取数十亿英镑的被冻结俄罗斯资产；他指出，这些资金或有助于终结这场战争。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "82d288ce68e5d440",
@@ -2595,7 +3304,10 @@
    "place": "Riyadh, Saudi Arabia",
    "region": "中东",
    "lat": 24.7,
-   "lon": 46.7
+   "lon": 46.7,
+   "title_zh": "胡塞武装袭击在利雅得造成2人死亡、数十人受伤",
+   "summary_zh": "周六的此次袭击是利雅得自10月初胡塞武装袭击该市主要机场以来最致命的一次袭击；那次袭击已导致十余人死亡。",
+   "place_zh": "沙特阿拉伯利雅得"
   },
   {
    "id": "92f5d72799b8953f",
@@ -2611,7 +3323,10 @@
    "place": "Paris, France",
    "region": "欧洲",
    "lat": 48.9,
-   "lon": 2.4
+   "lon": 2.4,
+   "title_zh": "购物时代已终结：巴黎历史悠久的百货公司 BHV 永久关闭",
+   "summary_zh": "该店距宏伟的巴黎市政厅仅一步之遥，坐落于塞纳河畔。",
+   "place_zh": "法国巴黎"
   },
   {
    "id": "c15ea194efc9c49c",
@@ -2627,7 +3342,10 @@
    "place": "Nepal",
    "region": "亚洲",
    "lat": 28.4,
-   "lon": 84.1
+   "lon": 84.1,
+   "title_zh": "尼泊尔直升机坠毁事故造成4人死亡",
+   "summary_zh": "警方称，一架直升机周日在尼泊尔东部坠毁，机上四人全部遇难，其中包括飞行员。尼泊尔的航空安全记录极为糟糕；在过去的几十年里，这座位于喜马拉雅山脉的共和国已接连发生多起致命的小型飞机与直升机坠毁事故。",
+   "place_zh": "尼泊尔"
   },
   {
    "id": "51f292263135a103",
@@ -2643,7 +3361,10 @@
    "place": "China",
    "region": "亚洲",
    "lat": 35.0,
-   "lon": 104.9
+   "lon": 104.9,
+   "title_zh": "中国完成对美国贸易壁垒的调查，暂未公布调查结果",
+   "summary_zh": "这一公告发布之际，正值全球两大经济体面临的关键时刻。",
+   "place_zh": "中国"
   },
   {
    "id": "d196a3bae9e8c1c1",
@@ -2659,7 +3380,10 @@
    "place": "Riyadh, Saudi Arabia",
    "region": "中东",
    "lat": 24.7,
-   "lon": 46.7
+   "lon": 46.7,
+   "title_zh": "官员称，两名妇女在利雅得被拦截的胡塞武装导弹碎片杀死",
+   "summary_zh": "这是沙特首都自十月以来与伊朗支持的叛乱组织交战以来首次发生的死亡事件。",
+   "place_zh": "沙特阿拉伯利雅得"
   },
   {
    "id": "f759cc03f943f7f5",
@@ -2675,7 +3399,10 @@
    "place": "China",
    "region": "亚洲",
    "lat": 35.0,
-   "lon": 104.9
+   "lon": 104.9,
+   "title_zh": "脉冲装置以较低成本将中国火炮弹药转化为智能制导弹头",
+   "summary_zh": "据一篇经过同行评审的论文显示，中国科学家已测试一种小型装置：该装置能够以相对较低的成本，将大量常规火炮弹药转化为精确制导弹药。该装置通过短暂的推力脉冲，在弹药飞行过程中调整其弹道，",
+   "place_zh": "中国"
   },
   {
    "id": "0242e6627f7165bf",
@@ -2691,7 +3418,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "痴呆症症状可能导致精神科危机。医疗体系尚未做好准备",
+   "summary_zh": "痴呆症会引发记忆障碍，但也可能伴随精神科症状，这些症状可能危及患者自身或他人。医疗体系尚未做好准备，以应对这类病情复杂且处于衰老期的患者。",
+   "place_zh": null
   },
   {
    "id": "66ada64e52348cb1",
@@ -2707,7 +3437,10 @@
    "place": "Hong Kong",
    "region": "亚洲",
    "lat": 22.3,
-   "lon": 114.2
+   "lon": 114.2,
+   "title_zh": "内地游客赴港人数激增近50%；黄岗口岸吸引大量人流",
+   "summary_zh": "过去三天内，在港度过圣诞节的内地游客人数较去年同期增长近50%；重新开发后的黄岗口岸成为最受欢迎的出入境口岸之一。入境事务处统计数据显示……",
+   "place_zh": "香港"
   },
   {
    "id": "5646818ea1eaf85c",
@@ -2723,7 +3456,10 @@
    "place": "Hong Kong",
    "region": "亚洲",
    "lat": 22.3,
-   "lon": 114.2
+   "lon": 114.2,
+   "title_zh": "国泰航空飞往伦敦的航班因技术故障改降成都",
+   "summary_zh": "一架从香港飞往伦敦的国泰航空航班因技术故障改降中国内地城市——四川省成都市。该航空公司周日向《南华早报》表示，飞往伦敦希思罗机场的CX257航班已改降",
+   "place_zh": "香港"
   },
   {
    "id": "38afa685b73aae47",
@@ -2739,7 +3475,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "在喀麦隆说唱歌手蒂阿科拉的演唱会前，人群挤压事故已造成至少21人死亡",
+   "summary_zh": "该体育场活动还导致31人受伤，不过无人伤势严重。",
+   "place_zh": null
   },
   {
    "id": "2024fc3522ef71cf",
@@ -2755,7 +3494,10 @@
    "place": "Nigeria",
    "region": "非洲",
    "lat": 9.6,
-   "lon": 7.5
+   "lon": 7.5,
+   "title_zh": "经济困境持续困扰尼日利亚总统“T-Pain”竞选连任之路",
+   "summary_zh": "在博拉·蒂努布执政期间，生活成本上升、安全局势恶化以及停电等问题成为选民的不满焦点。最近一个周二早晨，桑迪·中士在尼日利亚里弗斯州与贝耶尔萨州交界处拦下了一辆私家车。这名警员当时正寻求免费……",
+   "place_zh": "尼日利亚"
   },
   {
    "id": "a42be2fd877ca3b0",
@@ -2771,7 +3513,10 @@
    "place": "Lebanon",
    "region": "中东",
    "lat": 33.9,
-   "lon": 35.9
+   "lon": 35.9,
+   "title_zh": "以色列在杀害真主党指挥官后对黎巴嫩东部发动袭击",
+   "summary_zh": "这些袭击标志着自本月早些时候总理加迪·艾森科特上任以来，以色列在黎巴嫩的军事行动升级。",
+   "place_zh": "黎巴嫩"
   },
   {
    "id": "4b6bce41280d66e1",
@@ -2787,7 +3532,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "自民党旨在减少首相在议会的出席时间",
+   "summary_zh": "改革方案指出，首相用于回应议会会议的时间明显长于其他国家的领导人。",
+   "place_zh": null
   },
   {
    "id": "4cce16f73e711d3b",
@@ -2803,7 +3551,10 @@
    "place": "Lebanon",
    "region": "中东",
    "lat": 33.9,
-   "lon": 35.9
+   "lon": 35.9,
+   "title_zh": "以色列在袭击杀死真主党领导人后袭击黎巴嫩东部",
+   "summary_zh": "以色列在要求居民撤离后对黎巴嫩东部贝卡谷地进行了空袭。袭击发生前一天，以色列在贝鲁特附近发动空袭，导致一名真主党高级指挥官死亡。",
+   "place_zh": "黎巴嫩"
   },
   {
    "id": "c288372277f4462a",
@@ -2819,55 +3570,10 @@
    "place": "Japan",
    "region": "亚洲",
    "lat": 36.2,
-   "lon": 138.3
-  },
-  {
-   "id": "af50225e28985501",
-   "title": "Suspected illegal petrol station found after car yard blaze damaged 5 vehicles",
-   "summary": "Hong Kong firefighters have uncovered a suspected illegal petrol station storing thousands of litres of fuel after a blaze at a Tin Shui Wai car yard severely damaged five vehicles. A middle-aged man with multiple burns was also found near the scene on Sunday morning, and police ",
-   "source": "SCMP",
-   "channel": "China",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379452/suspected-illegal-petrol-station-found-after-car-yard-blaze-damaged-5-vehicles",
-   "published_at": "2026-12-27T10:44:32Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "Hong Kong",
-   "region": "亚洲",
-   "lat": 22.3,
-   "lon": 114.2
-  },
-  {
-   "id": "662e5d169f1b0aa9",
-   "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
-   "summary": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections between corporate software and banking sys",
-   "source": "SCMP",
-   "channel": "China",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
-   "published_at": "2026-12-27T10:39:55Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": null,
-   "region": "全球",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "70ceec7759648c45",
-   "title": "Chinese man raises ‘music chickens’ that listen to classical tunes while roaming forest",
-   "summary": "A music graduate student from eastern China has put his studies on hold to raise musical chickens in his hometown, boosting local tourism and village incomes. Li Tianhao, 28, from Zhejiang province, was pursuing a master’s degree in music engineering at the Shanghai Conservatory ",
-   "source": "SCMP",
-   "channel": "China",
-   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379451/chinese-man-raises-music-chickens-listen-classical-tunes-while-roaming-forest",
-   "published_at": "2026-12-27T10:10:09Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "Shanghai, China",
-   "region": "亚洲",
-   "lat": 31.2,
-   "lon": 121.5
+   "lon": 138.3,
+   "title_zh": "日本北海道发生火灾，造成4人死亡，另有人员失踪",
+   "summary_zh": "当地当局表示，周日日本北海道一处住宅发生火灾后，已发现4具遗体，一名男子已被送往医院；当局还表示，另有数人下落不明。消防员表示，他们接到紧急求助电话，称有6人……",
+   "place_zh": "日本"
   },
   {
    "id": "1887ea7a631abf39",
@@ -2883,7 +3589,10 @@
    "place": "Peru",
    "region": "南美",
    "lat": -9.2,
-   "lon": -75.0
+   "lon": -75.0,
+   "title_zh": "温暖天气扰乱秘鲁马铃薯收成，迫使餐馆实行薯条配给",
+   "summary_zh": "圣诞节前，温暖天气扰乱了秘鲁的马铃薯收成，迫使利马的鸡肉餐馆调整菜单或对薯条实行配给。",
+   "place_zh": "秘鲁"
   },
   {
    "id": "075faec1508ac954",
@@ -2899,7 +3608,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "乌克兰如何在全球范围内对抗俄罗斯",
+   "summary_zh": "乌克兰已部署特种部队、无人机编队及各类技术装备，在从非洲到中东的广阔地域上向俄罗斯展开多线作战。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "6c564a0ada4b7735",
@@ -2915,39 +3627,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
-  },
-  {
-   "id": "c65af146711124f4",
-   "title": "India’s airlines keep failing, even as millions take to the skies",
-   "summary": "For Priyasha Bhardwaj, a Mumbai-based actress, the soaring cost of flying home for Christmas has put a visit to see family in New Delhi out of reach, after one-way fares nearly doubled in a month to 15,000 rupees (US$160). “Diwali or Christmas, you want to be with your family, bu",
-   "source": "SCMP",
-   "channel": "China",
-   "url": "https://www.scmp.com/week-asia/economics/article/3379342/indias-airlines-keep-failing-even-millions-take-skies",
-   "published_at": "2026-12-27T10:00:08Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "New Delhi, India",
-   "region": "亚洲",
-   "lat": 28.6,
-   "lon": 77.2
-  },
-  {
-   "id": "a16506431c0670b7",
-   "title": "China’s students flock to gardening, baking classes to escape academic burnout",
-   "summary": "Hu Lewen, a second-year student majoring in world history at Nankai University in northern China’s Tianjin municipality, spent a recent class with shears in hand, trimming branches and leaves instead of jotting down notes on ancient empires and treaties. She was enrolled in Campu",
-   "source": "SCMP",
-   "channel": "China",
-   "url": "https://www.scmp.com/news/china/politics/article/3378785/chinas-students-flock-gardening-baking-classes-escape-academic-burnout",
-   "published_at": "2026-12-27T10:00:06Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "China",
-   "region": "亚洲",
-   "lat": 35.0,
-   "lon": 104.9
+   "lon": null,
+   "title_zh": "在2027年变得更加强壮。立即注册，获取我们的《增强力量训练5天指南》",
+   "summary_zh": "在接下来的一周里，我们将向您提供增强肌肉与力量训练的核心要点，这些内容基于最新研究成果，以及对全球一些顶尖专家的访谈。立即在此注册。",
+   "place_zh": null
   },
   {
    "id": "b22cae798312f8ec",
@@ -2963,7 +3646,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "测验：这是我们在全球卫生领域的一则好消息！请不要偷偷看手机！",
+   "summary_zh": "这一年对全球卫生领域而言颇为艰难：埃博拉疫情爆发、麻疹再度抬头，以及外援体系动荡所带来的影响。不过，也有好消息。我们希望这次测验能带来一丝乐观的希望。",
+   "place_zh": null
   },
   {
    "id": "712c9088c6ae6cb5",
@@ -2979,23 +3665,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
-  },
-  {
-   "id": "ae3a72e2eafc3979",
-   "title": "Chasing a white Christmas: Hong Kong travellers press ahead amid Hokkaido snow",
-   "summary": "Hong Kong tour groups and travellers are pressing ahead with white Christmas holidays in Hokkaido even as severe blizzards and heavy snow wreak havoc on the Japanese tourist hotspot. More than 200 flights across Japan have been cancelled since Saturday amid a ‘once-in-a-decade’ s",
-   "source": "SCMP",
-   "channel": "China",
-   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379448/chasing-white-christmas-hong-kong-travellers-press-ahead-amid-hokkaido-snow",
-   "published_at": "2026-12-27T09:48:26Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "Hong Kong",
-   "region": "亚洲",
-   "lat": 22.3,
-   "lon": 114.2
+   "lon": null,
+   "title_zh": "总统目前负责遴选版权局局长",
+   "summary_zh": "一些版权领域内部人士担心，这一人事变动可能会使这个通常秉持中立立场的机构变得政治化；而此时正有许多涉及版权与人工智能的法律问题及案件亟待处理。",
+   "place_zh": null
   },
   {
    "id": "f9c401b5ad14d013",
@@ -3011,7 +3684,10 @@
    "place": "Damascus, Syria",
    "region": "中东",
    "lat": 33.5,
-   "lon": 36.3
+   "lon": 36.3,
+   "title_zh": "以色列炮击导致叙利亚南部一处水泵站受损",
+   "summary_zh": "大马士革，12月27日——叙利亚能源部表示，周日以色列炮击袭击了叙利亚南部昆奈特拉省的一处水泵站，导致该设施停运，并使附近三个社区的电力供应中断。",
+   "place_zh": "叙利亚大马士革"
   },
   {
    "id": "a463ce3fc88d0c5d",
@@ -3027,7 +3703,10 @@
    "place": "Beirut, Lebanon",
    "region": "中东",
    "lat": 33.9,
-   "lon": 35.5
+   "lon": 35.5,
+   "title_zh": "街头抗议导致航空旅行停止后，贝鲁特航班恢复",
+   "summary_zh": "在真主党与政府之间多年来最严重的对峙中，旅客被迫拖着行李步行。",
+   "place_zh": "黎巴嫩贝鲁特"
   },
   {
    "id": "b1318c51f095f6bb",
@@ -3043,7 +3722,10 @@
    "place": "Tel Aviv, Israel",
    "region": "中东",
    "lat": 32.1,
-   "lon": 34.8
+   "lon": 34.8,
+   "title_zh": "多名伤者在支持内塔尼亚胡的抗议者与以色列警方发生冲突时受伤",
+   "summary_zh": "防暴警察使用眩晕手榴弹；数百名示威者突破路障，涌入特拉维夫的主要公路。",
+   "place_zh": "以色列特拉维夫"
   },
   {
    "id": "0db3d1bc4c2ed3b1",
@@ -3059,7 +3741,10 @@
    "place": "Nepal",
    "region": "亚洲",
    "lat": 28.4,
-   "lon": 84.1
+   "lon": 84.1,
+   "title_zh": "尼泊尔直升机坠毁事故造成4人遇难",
+   "summary_zh": "一架载有水电项目设备的直升机在尼泊尔北部多拉卡县坠毁，机上4人全部遇难。",
+   "place_zh": "尼泊尔"
   },
   {
    "id": "1a9d5df4509f81dd",
@@ -3075,7 +3760,10 @@
    "place": "Tel Aviv, Israel",
    "region": "中东",
    "lat": 32.1,
-   "lon": 34.8
+   "lon": 34.8,
+   "title_zh": "以色列：特拉维夫支持内塔尼亚胡的抗议者与警方发生冲突",
+   "summary_zh": "另一场反对以色列新政府的抗议活动已演变为暴力冲突，冲突中数名警察受伤。前总理本雅明·内塔尼亚胡呼吁采取非暴力方式，同时呼吁继续举行示威游行。",
+   "place_zh": "以色列特拉维夫"
   },
   {
    "id": "11d8cb025a38ff5f",
@@ -3091,7 +3779,10 @@
    "place": "Cuba",
    "region": "北美",
    "lat": 21.5,
-   "lon": -77.8
+   "lon": -77.8,
+   "title_zh": "美国大使表示，随着军事活动引发关注，古巴政权“岌岌可危”",
+   "summary_zh": "联合国大使迈克·沃尔茨的言论发表之际，有关美国正考虑对这一加勒比邻国采取军事行动的猜测正日益升温。",
+   "place_zh": "古巴"
   },
   {
    "id": "5f22e72bf2d1291a",
@@ -3107,7 +3798,10 @@
    "place": "Japan",
    "region": "亚洲",
    "lat": 36.2,
-   "lon": 138.3
+   "lon": 138.3,
+   "title_zh": "日本语言学校：是教育者，还是移民执法者？",
+   "summary_zh": "如果东京方面期望学校能够维持教育标准并遵守移民法规，就必须承认教育工作者的工作负荷，并为其提供适当的支援与经费。",
+   "place_zh": "日本"
   },
   {
    "id": "f236b4edbd787988",
@@ -3123,7 +3817,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "拜访岳父母家：如何充分利用新年假期，拜访岳父母家",
+   "summary_zh": "从御节料理到初诣，前往岳父母家拜访可能需要周密的规划。以下是一些方法，助您充分利用与家人共度的假期时光。",
+   "place_zh": null
   },
   {
    "id": "d7671cae72ba9360",
@@ -3139,7 +3836,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "在无过错驱逐制度终止前，法院诉讼案件数量创下纪录",
+   "summary_zh": "无过错驱逐制度已于5月废止，但已发出驱逐通知的房东则可在7月31日前启动法院诉讼程序。",
+   "place_zh": null
   },
   {
    "id": "750196e7ffc56d3e",
@@ -3155,7 +3855,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "当特朗普推动古巴遴选新领导人之际，一位卡斯特罗的继承人站了出来",
+   "summary_zh": "随着特朗普政府对古巴施加压力，古巴副总理已发挥核心作用，并被视为未来可能的领导人人选。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "6a53d1610a03a73c",
@@ -3171,7 +3874,10 @@
    "place": "Japan",
    "region": "亚洲",
    "lat": 36.2,
-   "lon": 138.3
+   "lon": 138.3,
+   "title_zh": "日本脑死亡捐献者的器官捐献量创下历史新高",
+   "summary_zh": "明年将迎来日本器官移植法颁布30周年；该法律允许在脑死亡后进行器官捐献。",
+   "place_zh": "日本"
   },
   {
    "id": "b25725e0d70dede2",
@@ -3187,7 +3893,10 @@
    "place": "Russia",
    "region": "欧洲",
    "lat": 61.5,
-   "lon": 105.3
+   "lon": 105.3,
+   "title_zh": "塞尔维亚发生爆炸事件，向俄罗斯昔日的盟友传递了一个信号：无人能够置身事外",
+   "summary_zh": "与亚美尼亚和摩尔多瓦一样，塞尔维亚正面临一些棘手的问题：其长期合作伙伴所带来的威胁究竟意味着什么。",
+   "place_zh": "俄罗斯"
   },
   {
    "id": "a4e58a7dc333251f",
@@ -3203,7 +3912,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "随着物价上涨，日本家庭正重新思考自己的消费方式",
+   "summary_zh": "从批量采购到二手购物，各家庭正寻找各种创新方式来压缩开支，以应对新一轮物价上涨的冲击。",
+   "place_zh": null
   },
   {
    "id": "12d42b8abc20bd1c",
@@ -3219,7 +3931,10 @@
    "place": "Tel Aviv, Israel",
    "region": "中东",
    "lat": 32.1,
-   "lon": 34.8
+   "lon": 34.8,
+   "title_zh": "警方在特拉维夫对示威者使用眩晕弹并启用水炮",
+   "summary_zh": "以色列前总理本雅明·内塔尼亚胡表示，示威集会将持续进行，直到加迪·艾森科特的新政府被推翻。",
+   "place_zh": "以色列特拉维夫"
   },
   {
    "id": "b220282e09294235",
@@ -3235,7 +3950,10 @@
    "place": "Serbia",
    "region": "欧洲",
    "lat": 44.0,
-   "lon": 20.8
+   "lon": 20.8,
+   "title_zh": "在工厂发生致命爆炸事故之后，塞尔维亚举行了总统选举投票",
+   "summary_zh": "此次总统选举对塞尔维亚学生运动而言意义重大，因为该运动在推翻强人亚历山大·武契奇的政府后，将掌握该国行政管理权；此前，武契奇所属政党已执政14年。",
+   "place_zh": "塞尔维亚"
   },
   {
    "id": "26695a718249e679",
@@ -3251,7 +3969,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "俄罗斯表示，已在乌克兰敖德萨附近对一艘货船发动打击",
+   "summary_zh": "莫斯科，12月27日——俄罗斯国防部周日表示，俄方部队已于昨夜对乌克兰境内的军事工业及能源设施实施打击，同时在黑海海域对一艘货船发动了攻击。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "0ad9a77ed60f9fd5",
@@ -3267,7 +3988,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "一位从破产经历中走出、如今却帮助他人应对财务困境的女性",
+   "summary_zh": "来自哈德斯菲尔德的乔伊·爱德华兹表示，在自己经历过资金短缺的困境后，她希望“将善意传递下去”。",
+   "place_zh": null
   },
   {
    "id": "8c74a09ee6ce2c15",
@@ -3283,7 +4007,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "一位跑酷教练正帮助孩子们重拾勇气",
+   "summary_zh": "赫里福德的一项假期项目为孩子们提供了尝试跑酷和霹雳舞的机会。",
+   "place_zh": null
   },
   {
    "id": "353429ad6bad741e",
@@ -3299,7 +4026,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
+   "lon": 34.9,
+   "title_zh": "在一场规模庞大的、支持内塔尼亚胡并反对以色列新政府的集会上，冲突爆发",
+   "summary_zh": "大批右翼抗议者与警方发生冲突，部分抗议者高喊反阿拉伯口号。前总理本雅明·内塔尼亚胡已呼吁支持者抵抗其政敌所领导的政府。",
+   "place_zh": "以色列"
   },
   {
    "id": "130e58df4ee4f81d",
@@ -3315,7 +4045,10 @@
    "place": "Bangladesh",
    "region": "亚洲",
    "lat": 23.7,
-   "lon": 90.4
+   "lon": 90.4,
+   "title_zh": "检察官警告称，孟加拉国被罢免的总理谢赫·哈西娜若于周一返回，将面临“立即”逮捕",
+   "summary_zh": "阿瓦米联盟表示，哈西娜将尝试于周一进入孟加拉国。自2024年因大规模起义而逃离后，她一直流亡于印度。孟加拉国被罢免的总理谢赫·哈西娜若从印度流亡地返回，将面临立即逮捕——该国首席检察官……",
+   "place_zh": "孟加拉国"
   },
   {
    "id": "8f86802f0094c0bb",
@@ -3331,7 +4064,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
+   "lon": 34.9,
+   "title_zh": "以色列杀害指挥官后真主党支持者暂停机场封锁",
+   "summary_zh": "此举旨在允许支持者参加在以色列袭击中丧生的高级指挥官的葬礼。",
+   "place_zh": "以色列"
   },
   {
    "id": "75946a08e2f39cb1",
@@ -3347,7 +4083,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "支持内塔尼亚胡的抗议者与以色列警方发生冲突，并纵火",
+   "summary_zh": "总理加迪·艾森科特表示，他将保障抗议权，但同时誓言严厉打击由此引发的暴力行为。",
+   "place_zh": null
   },
   {
    "id": "a6d2ae8782a3dad7",
@@ -3363,7 +4102,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "在欧盟范围内，因公众对笼养动物状况强烈抗议，母猪分娩笼将逐步淘汰",
+   "summary_zh": "《向围栏饲养系统过渡》立法草案将于明年提交，同时还将提出禁止母鸡笼养以及禁止宰杀公雏鸡的提案。根据即将出台的欧盟法律，将逐步淘汰将母猪关在笼中的做法；这种做法会严重损害母猪的健康与福利。",
+   "place_zh": null
   },
   {
    "id": "39e5a51aa4051ec7",
@@ -3379,7 +4121,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "英国空中交通管制主管：“99.9%的时间，系统都不会出错”",
+   "summary_zh": "马丁·罗尔夫排除在新年前辞职的可能性；英国航空交通管制主管将在CAA于新年前对9月发生的航班混乱事件展开年度审查之前，明确表示不会辞职。这位英国主要空中交通管制服务机构的负责人已排除在新年前辞职的可能性；一项独立审查将于下个月启动，对该机构最近发生的系统故障进行评估，相关报告将呈交部长们。马",
+   "place_zh": null
   },
   {
    "id": "4eec88a2bbbf81e9",
@@ -3395,7 +4140,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "杜特尔特家族正面临清算。马科斯家族会成为下一个被清算的对象吗？",
+   "summary_zh": "菲律宾的政治动荡正与地区范围内高企的通货膨胀、增长乏力、多次加息以及比索贬值等现象同步发生。",
+   "place_zh": null
   },
   {
    "id": "3f64f229a92c0fc4",
@@ -3411,7 +4159,10 @@
    "place": "Australia",
    "region": "大洋洲",
    "lat": -25.3,
-   "lon": 133.8
+   "lon": 133.8,
+   "title_zh": "本季首场气旋正向昆士兰州逼近；维多利亚州与南澳大利亚州正严阵以待，应对可能造成灾难性后果的丛林火灾威胁",
+   "summary_zh": "该国东南部地区的狂野、多风且多雨的天气正在缓解；与此同时，南澳大利亚州东部与维多利亚州西部正出现火灾风险。订阅我们的突发新闻邮件服务、下载免费应用或收听每日新闻播客。昆士兰州居民正为本季首场气旋做准备；而其他地区的住户……",
+   "place_zh": "澳大利亚"
   },
   {
    "id": "3a5d9f22c965e66e",
@@ -3427,7 +4178,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
+   "lon": 34.9,
+   "title_zh": "以色列在贝鲁特以南的袭击中杀死真主党参谋长",
+   "summary_zh": "在总理加迪·艾森科特领导下的第一次此类袭击中，以色列袭击了贝鲁特南部真主党的阿布伊萨。真主党周日早些时候证实了他的死亡。",
+   "place_zh": "以色列"
   },
   {
    "id": "bd1bc42f8b5f7660",
@@ -3443,7 +4197,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
+   "lon": 34.9,
+   "title_zh": "僵局、否认与拒认战争：2026年国际法如何遭到削弱",
+   "summary_zh": "全球范围内的武装冲突不断升级，一场新的核军备竞赛加速展开，而美国则加入了以色列对伊朗的战争。这一年，我们目睹了这样的混乱局面：那些本应肩负维护国际法职责的人，却选择抛弃这一执行力度本就有限的规范体系。",
+   "place_zh": "以色列"
   },
   {
    "id": "69cc39058b3ca676",
@@ -3459,7 +4216,10 @@
    "place": "United Kingdom",
    "region": "欧洲",
    "lat": 54.0,
-   "lon": -2.5
+   "lon": -2.5,
+   "title_zh": "中国仿制车型正迫使西方汽车制造商在两个战线上同时展开对抗",
+   "summary_zh": "BYD 正在对路虎Defender的设计权提出挑战；而奇瑞的杰酷7则与Evoque极为相似，已在英国新车销量排行榜上位居榜首。",
+   "place_zh": "英国"
   },
   {
    "id": "31bef0ad55e1e33e",
@@ -3475,7 +4235,10 @@
    "place": "Texas, USA",
    "region": "北美",
    "lat": 31.0,
-   "lon": -100.0
+   "lon": -100.0,
+   "title_zh": "印度新闻：德克萨斯州夫妇因儿童性虐待而被拘留",
+   "summary_zh": "据称，这对美国夫妇引诱儿童到他们斋浦尔的家中，并拍摄了在 Telegram 上传播的露骨色情视频。 DW有最新的。",
+   "place_zh": "美国得克萨斯州"
   },
   {
    "id": "41dba11e890791f6",
@@ -3491,23 +4254,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
-  },
-  {
-   "id": "c02eaf4417266a3a",
-   "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
-   "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the late",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
-   "published_at": "2026-12-27T05:12:28Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "Australia",
-   "region": "大洋洲",
-   "lat": -25.3,
-   "lon": 133.8
+   "lon": 34.9,
+   "title_zh": "真主党称最高指挥官在贝鲁特附近的以色列袭击中丧生",
+   "summary_zh": "阿布·伊萨在以色列新领导层领导下的首次针对真主党高级人物的此类袭击中丧生 伊朗支持的激进组织周日表示，以色列军方在贝鲁特以南击毙了真主党军事指挥官，这是以色列新领导层领导下的首次针对真主党高级人物的此类袭击",
+   "place_zh": "以色列"
   },
   {
    "id": "9a1fecf87125745d",
@@ -3523,7 +4273,10 @@
    "place": "Japan",
    "region": "亚洲",
    "lat": 36.2,
-   "lon": 138.3
+   "lon": 138.3,
+   "title_zh": "日本汽车制造商将推出基于人工智能的自动驾驶系统",
+   "summary_zh": "尽管驾驶员仍需负责操控车辆，但这些系统将使车辆能够在普通道路上实现无需驾驶员手动操控的自动驾驶。",
+   "place_zh": "日本"
   },
   {
    "id": "de27e02ddca81f2a",
@@ -3539,7 +4292,10 @@
    "place": "Japan",
    "region": "亚洲",
    "lat": 36.2,
-   "lon": 138.3
+   "lon": 138.3,
+   "title_zh": "日本将研究人工智能在自杀预防中的应用",
+   "summary_zh": "一项涉及私营部门组织的试点项目将于2027财政年度启动，旨在探索如何运用人工智能开展自杀预防工作。",
+   "place_zh": "日本"
   },
   {
    "id": "8304d6e592bb9b05",
@@ -3555,7 +4311,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "在喀麦隆一名法国说唱歌手的演出前，人群挤压事故导致9名女性死亡",
+   "summary_zh": "最初预计该场演出将有约1.5万人到场，不过实际到场人数似乎更高。",
+   "place_zh": null
   },
   {
    "id": "63e74ccf7724a14d",
@@ -3571,7 +4330,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "教皇利奥有时仍只是鲍勃·普雷沃斯特",
+   "summary_zh": "教皇利奥常常以自己在就任教皇之前的名字来称呼自己，从而模糊了精神领袖与私人个体之间的界限。",
+   "place_zh": null
   },
   {
    "id": "0762e904a3eba4dd",
@@ -3587,7 +4349,10 @@
    "place": "Russia",
    "region": "欧洲",
    "lat": 61.5,
-   "lon": 105.3
+   "lon": 105.3,
+   "title_zh": "在深圳电子市场：一个“中国梦”与一个“美国之头痛”",
+   "summary_zh": "这座城市的硬件市场崇尚坚韧不拔的精神，也见证着白手起家的财富积累。这里同时也是俄罗斯战争机器所需零部件易手交易的场所。",
+   "place_zh": "俄罗斯"
   },
   {
    "id": "a6d0d331b3d31da6",
@@ -3603,7 +4368,10 @@
    "place": "Palestinian territories",
    "region": "中东",
    "lat": 31.9,
-   "lon": 35.2
+   "lon": 35.2,
+   "title_zh": "以色列民众对新政府的抗议活动已演变为暴力冲突；艾森科特则警告称，必须避免煽动性言论",
+   "summary_zh": "针对总理加迪·艾森科特政府的示威活动中，出现了强烈的反阿拉伯情绪。与此同时，内塔尼亚胡及其盟友正试图将以色列境内的巴勒斯坦公民描绘成一种威胁",
+   "place_zh": "巴勒斯坦领土"
   },
   {
    "id": "3e89c17551e6e52e",
@@ -3619,7 +4387,10 @@
    "place": "Japan",
    "region": "亚洲",
    "lat": 36.2,
-   "lon": 138.3
+   "lon": 138.3,
+   "title_zh": "瑞穗银行旨在将更多美国股票交易引入日本家庭市场",
+   "summary_zh": "该银行正寻求在担任Anthropic与SpaceX这两家备受瞩目的首次公开募股项目本地份额部分牵头管理人期间所取得的成功基础上，进一步拓展业务。",
+   "place_zh": "日本"
   },
   {
    "id": "4dbfc77ec82833fd",
@@ -3635,7 +4406,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "“教会抛弃了我们”：喀拉拉邦一位修女讲述她为争取正义而与天主教主教抗争的经历",
+   "summary_zh": "2022年，弗兰科·穆拉卡尔主教在被指控性侵拉尼特修女一案中被判无罪。此后，她在等待上诉期间被迫与其他修女一起从事服装制作工作。在一座日渐衰败的修道院后室里，缝纫机柔和的嗡鸣声穿透了午后令人昏沉的氛围。",
+   "place_zh": null
   },
   {
    "id": "1d7c74d67f607e44",
@@ -3651,23 +4425,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
-  },
-  {
-   "id": "a8bf2cf90bfaf864",
-   "title": "North-east US faces heavy rain and some snow on heels of holiday storm",
-   "summary": "Heavy rain could affect some areas in US still recovering from flooding this week.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/united-states/north-east-us-faces-heavy-rain-and-some-snow-on-heels-of-holiday-storm",
-   "published_at": "2026-12-27T03:15:00Z",
-   "category": "灾害",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": null,
-   "region": "全球",
-   "lat": null,
-   "lon": null
+   "lon": -98.6,
+   "title_zh": "古巴总统誓言“绝不投降”：美古关系紧张局势持续升级",
+   "summary_zh": "随着特朗普政府加大经济施压，并威胁对这个岛国采取军事行动，古巴与美国之间的紧张关系已持续数月不断升级。",
+   "place_zh": "美国"
   },
   {
    "id": "8cabef55c747ffdc",
@@ -3683,7 +4444,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "为全球最贫困儿童挑选的最佳年终礼物",
+   "summary_zh": "你越贫困，一切痛苦就越强烈。正是贫困让这个女孩面临疟疾、饥饿、劣质学校教育以及战争的威胁。",
+   "place_zh": null
   },
   {
    "id": "08d3d19454246d82",
@@ -3699,7 +4463,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "特朗普时代的动荡将持续至2027年",
+   "summary_zh": "对于像美国总统唐纳德·特朗普这样善变的人而言，他的行为举止实在难以预测。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "316b095b0b30fcd2",
@@ -3715,7 +4482,10 @@
    "place": "Japan",
    "region": "亚洲",
    "lat": 36.2,
-   "lon": 138.3
+   "lon": 138.3,
+   "title_zh": "草间弥生完全独树一帜。接下来会是谁呢？",
+   "summary_zh": "日本艺术界在这一年中的大部分时间里都处于相对平静的休憩期，但真正的转折出现在2026年的后半段。",
+   "place_zh": "日本"
   },
   {
    "id": "15b40ced4d968bb4",
@@ -3731,7 +4501,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "日本同意将用于接待美军的开支提高57%",
+   "summary_zh": "在面临白宫施压的情况下，东京方面已同意从2027财年起的五年间将相关开支提高至创纪录的1.66万亿日元。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "f29cf05264b9c652",
@@ -3747,7 +4520,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "日本电力公司与城市燃气公司将于1月大幅下调费率",
+   "summary_zh": "普通家庭的月度电费预计较上月下降713日元，降至910日元；燃气费则预计下降179日元，降至236日元。",
+   "place_zh": null
   },
   {
    "id": "b2d67f89d4d4bc8c",
@@ -3763,87 +4539,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
-  },
-  {
-   "id": "5cb2333841b223c7",
-   "title": "Illinois dominates North Carolina to win Duke’s Mayo Bowl",
-   "summary": "Illinois coach Bret Bielema's wife and their two daughters joined him for the traditional postgame mayonnaise bath.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/27/more-sports/dukes-mayo-bowl-illinois/",
-   "published_at": "2026-12-27T01:21:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": null,
-   "region": "全球",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "fd715773d85780f0",
-   "title": "Thousands rally against Israel’s new government, sparking clashes with police",
-   "summary": "Police said that 31 officers were wounded and 29 protesters had been arrested during the altercations as protests turned violent.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
-   "published_at": "2026-12-27T01:12:00Z",
-   "category": "政治",
-   "importance": 3,
-   "expiry_minutes": 60,
-   "place": "Israel",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9
-  },
-  {
-   "id": "537dd1b43bec49a9",
-   "title": "Japan designates 35 more airports and seaports for use by SDF",
-   "summary": "The latest designations were approved Friday, bringing the total number of designated facilities to 42 airports and 50 ports.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/",
-   "published_at": "2026-12-27T01:01:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "Japan",
-   "region": "亚洲",
-   "lat": 36.2,
-   "lon": 138.3
-  },
-  {
-   "id": "91a6180cfe5aa38f",
-   "title": "From Hungary to Brazil: A closer look at the year in populism",
-   "summary": "In 2026, there were multiple defeats for figures who had seemed destined to win office, either through poll-rigging or ingenious political strategies.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/year-in-populism/",
-   "published_at": "2026-12-27T01:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": "Hungary",
-   "region": "欧洲",
-   "lat": 47.2,
-   "lon": 19.5
-  },
-  {
-   "id": "4fbac62ea2349606",
-   "title": "This Shiba inu is playful and affectionate, and a bit unusual",
-   "summary": "Age seems irrelevant with 12-year-old Zakuro and he exhibits no signs of aging.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/community/2026/12/27/zakuro-shiba-inu-adoption/",
-   "published_at": "2026-12-27T00:42:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 45,
-   "place": null,
-   "region": "全球",
-   "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "在自民党总统候选人选举之前，武贵一坚持推行“积极型”财政政策",
+   "summary_zh": "尽管这份创纪录的151.7万亿日元预算案草案遭到批评，首相仍承诺维持财政纪律。",
+   "place_zh": null
   },
   {
    "id": "75b323769d04608c",
@@ -3859,7 +4558,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "派对达人——尼日利亚人设法在经济困境中享受“黛蒂十二月”",
+   "summary_zh": "尼日利亚人如何在不花费超出自身承受能力的资金的情况下，尽情享受这个持续一个月的派对季？",
+   "place_zh": null
   },
   {
    "id": "7da661f2fc58c981",
@@ -3875,7 +4577,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "圣诞节过后，数以百万计的人将返家，而东北风暴可能扰乱出行交通",
+   "summary_zh": "据美国国家气象局称，一场强东北风暴将“急剧增强”，为大西洋中部地区和东北部部分地区带来强降雨及内陆降雪。",
+   "place_zh": null
   },
   {
    "id": "17fcab5ee45ad2b4",
@@ -3891,7 +4596,10 @@
    "place": "Beirut, Lebanon",
    "region": "中东",
    "lat": 33.9,
-   "lon": 35.5
+   "lon": 35.5,
+   "title_zh": "真主党封锁了通往贝鲁特机场的道路，航班取消",
+   "summary_zh": "伊朗支持的什叶派激进组织几周来一直举行示威活动，以推翻黎巴嫩政府禁止其军事活动的决定。",
+   "place_zh": "黎巴嫩贝鲁特"
   },
   {
    "id": "638f8364df5f7816",
@@ -3907,7 +4615,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "观看：韩国料理正在全国各地逐渐消失——BBC烹制了几道韩国菜肴，以探究其背后的原因",
+   "summary_zh": "BBC记者杰克·权烹制了几道韩国菜肴，并就此解释为何传统餐馆正在全国各地缓慢消失。",
+   "place_zh": null
   },
   {
    "id": "5273581a9471e3d1",
@@ -3923,7 +4634,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "韩国料理正迎来全球风潮——但在本土却面临困境",
+   "summary_zh": "长期以来一直定义韩国料理的独特烹饪传统，正变得越来越难以延续。",
+   "place_zh": null
   },
   {
    "id": "1222374ed047b56f",
@@ -3939,7 +4653,10 @@
    "place": "Islamabad, Pakistan",
    "region": "亚洲",
    "lat": 33.7,
-   "lon": 73.1
+   "lon": 73.1,
+   "title_zh": "巴基斯坦关闭半岛电视台伊斯兰堡办事处",
+   "summary_zh": "官员表示，此举是因该电视台违反监管规定。此前，政府曾对这家新闻网络在报道巴基斯坦一处采矿项目遭遇致命袭击一事时的报道方式提出批评。",
+   "place_zh": "巴基斯坦伊斯兰堡"
   },
   {
    "id": "56afce6b0013ae0f",
@@ -3955,7 +4672,10 @@
    "place": "Lebanon",
    "region": "中东",
    "lat": 33.9,
-   "lon": 35.9
+   "lon": 35.9,
+   "title_zh": "以色列袭击黎巴嫩真主党高级领导人",
+   "summary_zh": "以色列军方表示，他们对真主党参谋长比拉尔·阿布·伊萨进行了袭击。该激进组织没有立即发表评论。",
+   "place_zh": "黎巴嫩"
   },
   {
    "id": "a3f1f4b093c88ff9",
@@ -3971,7 +4691,10 @@
    "place": "Nigeria",
    "region": "非洲",
    "lat": 9.6,
-   "lon": 7.5
+   "lon": 7.5,
+   "title_zh": "尼日利亚发生人群挤压事故，21人在等待食物和圣诞礼物时丧生",
+   "summary_zh": "该事故发生前一天，尼日利亚南部已发生类似事故，至少19人遇难。",
+   "place_zh": "尼日利亚"
   },
   {
    "id": "2b0eb101b0e792b7",
@@ -3987,7 +4710,10 @@
    "place": "Riyadh, Saudi Arabia",
    "region": "中东",
    "lat": 24.7,
-   "lon": 46.7
+   "lon": 46.7,
+   "title_zh": "当局称，胡塞武装袭击沙特首都导致两人死亡",
+   "summary_zh": "周六在利雅得发生的死亡事件是自去年10月这一与伊朗结盟的武装组织袭击该市国际机场以来，首次出现此类死亡事件；当时有12人丧生，逾300人受伤。",
+   "place_zh": "沙特阿拉伯利雅得"
   },
   {
    "id": "ead4d417fd662dd8",
@@ -4003,7 +4729,10 @@
    "place": "Germany",
    "region": "欧洲",
    "lat": 51.1,
-   "lon": 10.4
+   "lon": 10.4,
+   "title_zh": "德国驱逐一名叙利亚母亲；其子在慕尼黑机场滞留数周",
+   "summary_zh": "一名女子与其四岁女儿自11月以来一直被拘留在慕尼黑机场。此案已引起全国关注，甚至得到了联合国委员会的介入。",
+   "place_zh": "德国"
   },
   {
    "id": "68cfe8d0268b34e9",
@@ -4019,7 +4748,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
+   "lon": -98.6,
+   "title_zh": "鲁比奥在历史中寻得蓝图，为新的美国帝国主义提供范本",
+   "summary_zh": "国务卿马尔科·鲁比奥倡导一种保守主义观点：西方国家唯有以自身的征服与扩张历史为荣，才能采取行动。",
+   "place_zh": "美国"
   },
   {
    "id": "8bd121e859c3f85b",
@@ -4035,7 +4767,10 @@
    "place": "Russia",
    "region": "欧洲",
    "lat": 61.5,
-   "lon": 105.3
+   "lon": 105.3,
+   "title_zh": "圣诞节首次停火协议结束后不久，俄罗斯便向基辅发射导弹进行猛烈打击",
+   "summary_zh": "为应对节日期间战斗而计划实施的三次停火期中的第一期，于周五格林威治标准时间21:01结束；此时距有关袭击的报道发布仅有一小时有余。",
+   "place_zh": "俄罗斯"
   },
   {
    "id": "0cdd6beebb3e9dc1",
@@ -4051,7 +4786,10 @@
    "place": "Palestinian territories",
    "region": "中东",
    "lat": 31.9,
-   "lon": 35.2
+   "lon": 35.2,
+   "title_zh": "巴勒斯坦官员向BBC表示，土耳其因担忧以色列可能暗杀哈马斯领导人，已为哈马斯负责人提供保护。",
+   "summary_zh": "该官员称，土耳其已告知哈里勒·阿尔·海亚，土耳其方面已追踪到一些秘密通信，这些通信表明以色列正策划暗杀哈马斯在当地领导人的行动。",
+   "place_zh": "巴勒斯坦领土"
   },
   {
    "id": "8155e9abf99e8d32",
@@ -4067,7 +4805,10 @@
    "place": "Nigeria",
    "region": "非洲",
    "lat": 9.6,
-   "lon": 7.5
+   "lon": 7.5,
+   "title_zh": "尼日利亚：至少20名妇女在第二次圣诞节踩踏事件中丧生",
+   "summary_zh": "尼日利亚包奇州圣诞节食品分发期间发生踩踏事故，造成至少 20 名妇女死亡。这是尼日利亚两天内发生的第二起致命事件，此前卡拉巴尔已造成 19 人死亡。",
+   "place_zh": "尼日利亚"
   },
   {
    "id": "5827d92626a33019",
@@ -4083,7 +4824,10 @@
    "place": "Egypt",
    "region": "非洲",
    "lat": 26.8,
-   "lon": 30.8
+   "lon": 30.8,
+   "title_zh": "“马达·马斯尔”案将埃及的新闻自由置于审判之下",
+   "summary_zh": "莉娜·阿塔拉赫被判入狱，法院下令关闭新闻门户网站“马达·马斯尔”，整个新闻编辑室则面临恐怖主义指控：埃及当局正加紧打压独立媒体。",
+   "place_zh": "埃及"
   },
   {
    "id": "6858325a89aafeea",
@@ -4099,7 +4843,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
+   "lon": -98.6,
+   "title_zh": "伊朗盟友民兵组织警告伊拉克美国大使馆附近居民：请撤离",
+   "summary_zh": "卡塔伊布·赫塞尔拉布组织构成的威胁，加剧了该武装团体与美国及伊拉克政府之间的争端；伊拉克政府已采取行动，要求该国各民兵组织解除武装。",
+   "place_zh": "美国"
   },
   {
    "id": "1ea5378a72515098",
@@ -4115,7 +4862,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "节礼日购物日的人流同比下降11%",
+   "summary_zh": "MRI Software的数据显示，英国所有零售场所的人流均比去年水平低11%。",
+   "place_zh": null
   },
   {
    "id": "58dd06bbb9b5bbf3",
@@ -4131,7 +4881,10 @@
    "place": "Russia",
    "region": "欧洲",
    "lat": 61.5,
-   "lon": 105.3
+   "lon": 105.3,
+   "title_zh": "圣诞节停火协议终止后，俄罗斯对基辅发动猛烈打击",
+   "summary_zh": "由特朗普政府斡旋达成的此次停火协议，是节日期间计划实施的三项停火协议中的第一项。",
+   "place_zh": "俄罗斯"
   },
   {
    "id": "50d272beb8500e69",
@@ -4147,7 +4900,10 @@
    "place": "Saudi Arabia",
    "region": "中东",
    "lat": 24.6,
-   "lon": 45.1
+   "lon": 45.1,
+   "title_zh": "也门战事升级，利雅得两名女性遇害",
+   "summary_zh": "在沙特阿拉伯，利雅得两名女性因一枚被拦截的胡塞导弹弹片坠落而丧生。也门境内胡塞武装与政府军之间的交火同样加剧，在塔伊兹有七名平民死亡。",
+   "place_zh": "沙特阿拉伯"
   },
   {
    "id": "eb994a53f97d3f93",
@@ -4163,7 +4919,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "为什么当前美国与古巴之间的紧张关系如此激烈？",
+   "summary_zh": "一系列经济制裁，加上特朗普不断升级的军事行动威胁，已使美古关系紧张程度攀升至新高。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "ceba571ee831eb94",
@@ -4179,7 +4938,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "乌克兰：泽连斯基警告，俄罗斯或将在新年前发动大规模袭击",
+   "summary_zh": "乌克兰总统警告称，俄罗斯可能在除夕夜前发动“大规模”袭击。昨夜的导弹袭击已切断基辅逾3000栋公寓楼的供暖供应。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "116bf90798bb5665",
@@ -4195,7 +4957,10 @@
    "place": "Finland",
    "region": "欧洲",
    "lat": 61.9,
-   "lon": 25.7
+   "lon": 25.7,
+   "title_zh": "芬兰指控俄罗斯再次侵犯领空；此前数日，俄方曾击落一枚疑似导弹。",
+   "summary_zh": "芬兰国防部长表示，该国对此次“疑似领土侵犯行为”予以高度重视，并已启动调查。",
+   "place_zh": "芬兰"
   },
   {
    "id": "a0719916f47194fe",
@@ -4211,7 +4976,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "观看：节礼日促销活动是否仍像过去那样受欢迎？",
+   "summary_zh": "BBC商业记者本·金探讨了哪些因素正在影响今年的节礼日促销活动，并将此置于主流零售业销售预测下滑的背景下进行分析。",
+   "place_zh": null
   },
   {
    "id": "9a4917808b1a868a",
@@ -4227,7 +4995,10 @@
    "place": "Iran",
    "region": "中东",
    "lat": 32.4,
-   "lon": 53.7
+   "lon": 53.7,
+   "title_zh": "据报道，胡塞武装无人机袭击在也门泰伊兹市一所学校内造成7人死亡",
+   "summary_zh": "由于一个与伊朗结盟的团体控制了具有战略意义的阿尔·阿鲁斯山——该山可俯瞰正遭围困的城市——民众在夜间纷纷逃离。也门政府当局表示，胡塞武装的无人机袭击在泰伊兹市一所收容流离失所者的学校内造成7名平民死亡、60人受伤。",
+   "place_zh": "伊朗"
   },
   {
    "id": "10f3c9704d7332d7",
@@ -4243,7 +5014,10 @@
    "place": "Bangladesh",
    "region": "亚洲",
    "lat": 23.7,
-   "lon": 90.4
+   "lon": 90.4,
+   "title_zh": "在谢赫·哈西娜计划返国之际，孟加拉国边境城镇的动荡局势日益加剧",
+   "summary_zh": "阿瓦迈联盟活动人士正在设置路障；与此同时，警方正加强安保，以应对这位前总理计划返国之际的局势。",
+   "place_zh": "孟加拉国"
   },
   {
    "id": "78776d030cf3faab",
@@ -4259,7 +5033,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "俄罗斯人争相购入在乌克兰“坟场”上新建的住宅",
+   "summary_zh": "俄罗斯正在被占领的乌克兰城市马里乌波尔建造高层建筑，选址位于入侵期间被摧毁的建筑原址。这些房产的买家是谁？而曾经居住在此地的乌克兰人又遭遇了什么？",
+   "place_zh": "乌克兰"
   },
   {
    "id": "b55c63bf424ef02a",
@@ -4275,7 +5052,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "查尔斯国王在圣诞致辞中警告人工智能可能带来的危险",
+   "summary_zh": "这位英国君主在八分钟的演讲中表示，技术绝不能“掩盖一切中最耀眼的火焰——即我们内心深处的人性之光”。",
+   "place_zh": null
   },
   {
    "id": "d02d19c1823158bd",
@@ -4291,7 +5071,10 @@
    "place": "Washington, USA",
    "region": "北美",
    "lat": 38.9,
-   "lon": -77.0
+   "lon": -77.0,
+   "title_zh": "日本将为美军驻留支付高出50%的费用",
+   "summary_zh": "在特朗普政府的强烈施压下，日本承诺在未来五年内实现创纪录的费用增幅，尽管其债务负担十分沉重。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "0351431ac322d694",
@@ -4307,7 +5090,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "事实核查：2026年，你是否也中了这些病毒式传播的虚假信息的圈套？",
+   "summary_zh": "从选举干预、人工智能生成的虚假内容，到战时宣传以及关于热浪的谣言，DW事实核查团队在2026年揭穿了100余条广泛传播的虚假信息。以下是定义这一年的种种叙事。",
+   "place_zh": null
   },
   {
    "id": "dd184d775efef453",
@@ -4323,7 +5109,10 @@
    "place": "Nigeria",
    "region": "非洲",
    "lat": 9.6,
-   "lon": 7.5
+   "lon": 7.5,
+   "title_zh": "尼日利亚圣诞节当天发生人群冲撞事件，至少19人丧生",
+   "summary_zh": "警方表示，他们正在调查究竟是什么引发了这场人群冲撞事件：此前，大批人群聚集在卡拉巴尔市，原本期待获得食物和节日礼包。",
+   "place_zh": "尼日利亚"
   },
   {
    "id": "7a3f72ac37c0645e",
@@ -4339,7 +5128,10 @@
    "place": "United States",
    "region": "北美",
    "lat": 39.8,
-   "lon": -98.6
+   "lon": -98.6,
+   "title_zh": "特朗普如何在驱逐移民行动中找到联合国合作伙伴",
+   "summary_zh": "从美国被驱逐出境的移民表示，联合国移民署曾施压，迫使他们返回那些他们曾逃离的国家。",
+   "place_zh": "美国"
   },
   {
    "id": "123a91dfda4d5979",
@@ -4355,7 +5147,10 @@
    "place": "Palestinian territories",
    "region": "中东",
    "lat": 31.9,
-   "lon": 35.2
+   "lon": 35.2,
+   "title_zh": "基督徒已在加沙地区生活约2000年。他们正思索：这样的生活还能持续多久。",
+   "summary_zh": "本节庆季，加沙地区的许多圣诞庆祝活动规模都较为低调。战前巴勒斯坦基督徒人口中，如今仅剩约一半。",
+   "place_zh": "巴勒斯坦领土"
   },
   {
    "id": "c5e092d44109413c",
@@ -4371,7 +5166,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "军方称，博科圣地在尼日尔边境附近杀害了56名乍得士兵",
+   "summary_zh": "此次袭击发生在乍得湖地区，正值圣战主义暴力活动再度抬头之际；此类暴力活动已波及多个西非国家。",
+   "place_zh": null
   },
   {
    "id": "de0125979313bea0",
@@ -4387,7 +5185,10 @@
    "place": "Ukraine",
    "region": "欧洲",
    "lat": 48.4,
-   "lon": 31.2
+   "lon": 31.2,
+   "title_zh": "在俄罗斯，普京战争的人类代价正由远离莫斯科的地区承担",
+   "summary_zh": "在俄罗斯广袤疆域中那些偏远且较为贫困的地区，数千名被派往乌克兰参战的士兵相继阵亡，这一悲剧正在当地城镇与村庄中留下难以磨灭的印记。",
+   "place_zh": "乌克兰"
   },
   {
    "id": "1d41fd372e9b8ee3",
@@ -4403,7 +5204,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "请替我做个决定！我们是否应该带着两个年幼的孩子离开纽约市，前往乡村生活，开启全新的生活？",
+   "summary_zh": "决策教练内尔·麦克肖恩·沃尔夫哈特在CNBC《Make It》的建议专栏首期节目中，就这一读者提问发表了看法——本期专栏题为《请替我做个决定！》",
+   "place_zh": null
   },
   {
    "id": "d99e6469f6279ec0",
@@ -4419,7 +5223,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "高盛表示，这些股票在2027年极具吸引力，不容忽视",
+   "summary_zh": "高盛列出了多只股票，并表示这些股票在2027年具有极强的投资吸引力。",
+   "place_zh": null
   },
   {
    "id": "8bf609184f254a8a",
@@ -4435,7 +5242,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "巴菲特的子女目前仍掌控伯克希尔……至少在现阶段是如此",
+   "summary_zh": "沃伦·E·巴菲特遗产管理机构现已成为伯克希尔·哈撒韦公司股份的正式所有者；这些股份所代表的股东表决权占比接近30%。",
+   "place_zh": null
   },
   {
    "id": "c965d131b81fd052",
@@ -4451,7 +5261,10 @@
    "place": "Islamabad, Pakistan",
    "region": "亚洲",
    "lat": 33.7,
-   "lon": 73.1
+   "lon": 73.1,
+   "title_zh": "巴基斯坦禁止半岛电视台在该国开展运营，此举被指“削弱新闻自由”",
+   "summary_zh": "伊斯兰堡分社关闭一事发生于政府对该广播机构的报道表示不满之后；该报道涉及一起分离主义分子袭击采矿项目事件，该袭击导致8人死亡。半岛电视台表示，巴基斯坦政府已关闭其伊斯兰堡分社；此前当局对这家由卡塔尔所有的一家媒体机构提出了异议。",
+   "place_zh": "巴基斯坦伊斯兰堡"
   },
   {
    "id": "b830c27ab2fe02a5",
@@ -4467,7 +5280,10 @@
    "place": "Israel",
    "region": "中东",
    "lat": 31.0,
-   "lon": 34.9
+   "lon": 34.9,
+   "title_zh": "关于以色列反政府抗议活动需要了解什么",
+   "summary_zh": "数千名以色列右翼人士集会反对总理加迪·艾森科特政府，示威活动往往针对阿拉伯少数民族并演变为暴力活动。",
+   "place_zh": "以色列"
   },
   {
    "id": "3370b064d8cf0c49",
@@ -4483,7 +5299,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "有益的建议",
+   "summary_zh": "今天，我们以《晨间》读者的智慧箴言为这一年画上句号。",
+   "place_zh": null
   },
   {
    "id": "d0403f72bfb1f996",
@@ -4499,7 +5318,10 @@
    "place": "New York, USA",
    "region": "北美",
    "lat": 40.7,
-   "lon": -74.0
+   "lon": -74.0,
+   "title_zh": "2026年度最佳：加拿大版",
+   "summary_zh": "聚焦那些出现在《纽约时报》“年度最佳”榜单上的加拿大人。",
+   "place_zh": "美国纽约"
   },
   {
    "id": "7c9e28b704dfc702",
@@ -4515,7 +5337,10 @@
    "place": "Germany",
    "region": "欧洲",
    "lat": 51.1,
-   "lon": 10.4
+   "lon": 10.4,
+   "title_zh": "极右翼政党掌权：欧洲各政党与AfD相比如何？",
+   "summary_zh": "德国的AfD并非孤例：在许多欧洲国家，处于政治光谱极右端的政党正崛起，甚至已进入执政行列。这些政党的成功背后有何原因？它们之间又存在哪些差异？",
+   "place_zh": "德国"
   },
   {
    "id": "2635fded9756d263",
@@ -4531,7 +5356,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "保留标签，然后立即出售——如何从闲置的圣诞礼物中赚钱",
+   "summary_zh": "从如何保持标签完整，到如何防范网络诈骗者，专家们分享了相关建议。",
+   "place_zh": null
   },
   {
    "id": "60c7bdf10901dc6f",
@@ -4547,7 +5375,10 @@
    "place": "New York, USA",
    "region": "北美",
    "lat": 40.7,
-   "lon": -74.0
+   "lon": -74.0,
+   "title_zh": "伦敦最大的圣诞传统，就是让所有设施全部停运",
+   "summary_zh": "与纽约、巴黎或其他实行节假日期间运营安排的主要城市不同，伦敦会全面关闭其整个公共交通网络。而那些维持城市运转的工作人员，仍需在城市中出行。",
+   "place_zh": "美国纽约"
   },
   {
    "id": "899317ec186425f8",
@@ -4563,7 +5394,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "图片：世界各地的圣诞庆典",
+   "summary_zh": "这一节日通过弥撒与守夜祈祷、亲友聚会，以及圣诞老人的现身而庆祝。",
+   "place_zh": null
   },
   {
    "id": "47414d77e26d6036",
@@ -4579,7 +5413,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "网红是否正在改变我们看待汽车后备箱拍卖会的方式？",
+   "summary_zh": "三位汽车后备箱拍卖专家解释了为何年轻消费者可能正转向选购二手商品。",
+   "place_zh": null
   },
   {
    "id": "cb48c670dae07591",
@@ -4595,7 +5432,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "厄瓜多尔暴雨引发山体滑坡，造成17人死亡",
+   "summary_zh": "厄瓜多尔北部遭遇暴雨，引发致命山体滑坡，至少17人遇难；厄尔尼诺现象导致洪涝灾害，并造成广泛破坏。",
+   "place_zh": null
   },
   {
    "id": "ebfc41d095b97e02",
@@ -4611,7 +5451,10 @@
    "place": null,
    "region": "全球",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "title_zh": "人工智能攻击中央银行，且瑞银将迁至迈阿密？某银行对2027年的10项大胆预测",
+   "summary_zh": "Syz Group对2027年的10种市场情景预测包括：中央银行遭遇网络攻击、瑞银迁至迈阿密，以及减肥药导致包装食品需求下降",
+   "place_zh": null
   },
   {
    "id": "b9fd8e9b07f102a5",
@@ -4627,7 +5470,10 @@
    "place": "France",
    "region": "欧洲",
    "lat": 46.6,
-   "lon": 2.5
+   "lon": 2.5,
+   "title_zh": "法国许多乡村酒吧正宣布“最后营业”。这家酒吧能否重新开业？",
+   "summary_zh": "2002年至2022年间，法国共有近2万家酒吧——即“tabacs”——关闭，使各地社区失去了维系社会联系的重要纽带。法国西部的一座村庄正试图扭转这一趋势。",
+   "place_zh": "法国"
   }
  ]
 }
