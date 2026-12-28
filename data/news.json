@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:34:36.055016Z",
+ "generated_at": "2026-12-28T21:44:35.678368Z",
  "sources": [
   {
    "source": "BBC",
@@ -233,7 +233,7 @@
    "source": "The Straits Times",
    "channel": "Business",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "source": "SCMP",
@@ -245,7 +245,7 @@
    "source": "SCMP",
    "channel": "World",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "source": "SCMP",
@@ -287,7 +287,7 @@
    "source": "NBC News",
    "channel": "News",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "source": "Washington Post",
@@ -365,7 +365,7 @@
    "source": "RNZ",
    "channel": "News",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "source": "The Hindu",
@@ -382,9 +382,8 @@
   {
    "source": "Indian Express",
    "channel": "World",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 16
   },
   {
    "source": "Hindustan Times",
@@ -554,21 +553,164 @@
   },
   {
    "name": "黄金",
-   "price": 3608.2,
-   "change_pct": 0.02
+   "price": 3606.2,
+   "change_pct": -0.03
   },
   {
    "name": "原油WTI",
-   "price": 80.22,
-   "change_pct": -4.88
+   "price": 80.17,
+   "change_pct": -4.94
   },
   {
    "name": "比特币",
-   "price": 48764.81,
-   "change_pct": -0.86
+   "price": 48661.26,
+   "change_pct": -1.07
   }
  ],
  "items": [
+  {
+   "id": "c04662c61b10b8ea",
+   "title": "Trump Says “We’re Not Finished” After US Strikes",
+   "summary": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken — and potentially topple — the country’s Communist government. Ka",
+   "source": "Bloomberg",
+   "channel": "Markets",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
+   "published_at": "2026-12-28T21:40:11Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Havana, Cuba",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 23.1,
+   "lon": -82.4,
+   "also_sources": [
+    "NPR"
+   ],
+   "title_zh": "特朗普表示：“我们尚未结束”——美国发动空袭之后",
+   "summary_zh": "唐纳德·特朗普总统于周一对古巴发动空袭，并威胁称，若与哈瓦那的谈判未能取得成果，将采取进一步军事行动。此举标志着特朗普政府在削弱——并有可能推翻——古巴共产党政府的行动中，局势已出现重大升级。卡",
+   "place_zh": "古巴哈瓦那"
+  },
+  {
+   "id": "112f809fdfd01bce",
+   "title": "Cloud and rain dampens the heat, thunderstorm alert",
+   "summary": "Cloud and showers or rain have rolled in across the motu for Tuesday, with a Severe Thunderstorm Watch issued for the top of the South Island down to Canterbury.",
+   "source": "RNZ",
+   "channel": "News",
+   "url": "https://www.rnz.co.nz/news/weather/3379883/cloud-and-rain-dampens-the-heat-thunderstorm-alert",
+   "published_at": "2026-12-28T21:38:39Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Wellington, New Zealand",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": -41.3,
+   "lon": 174.8,
+   "title_zh": "云层和降雨缓解了高温，雷暴预警已发布",
+   "summary_zh": "周二，整个莫图地区已出现云层覆盖及阵雨或降雨天气；南岛北部地区至坎特伯雷地区已发布强雷暴预警。",
+   "place_zh": "新西兰惠灵顿"
+  },
+  {
+   "id": "c29b255715844c07",
+   "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+   "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+   "source": "The New York Times",
+   "channel": "World",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "published_at": "2026-12-28T21:38:35Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "实时更新：特朗普声称美国正面临“直接”威胁，同时警告古巴领导人",
+   "summary_zh": "美国对古巴军事设施发动的打击行动，标志着特朗普总统旨在推翻共产主义政府的行动出现了戏剧性的升级。古巴表示此举不构成任何威胁，并誓言捍卫自身的主权。",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "07d414986485208e",
+   "title": "US stocks close lower as Cuba attack dampens risk appetite",
+   "summary": "The S&P 500 lost 11.96 points, or 0.16%, to 7,418.97 and the Nasdaq Composite lost 96.52 points, or 0.38%, to 25,090.63.",
+   "source": "The Straits Times",
+   "channel": "Business",
+   "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite",
+   "published_at": "2026-12-28T21:38:17Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Cuba",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 21.5,
+   "lon": -77.8,
+   "title_zh": "美国股市收盘下跌：古巴袭击事件抑制了市场风险偏好",
+   "summary_zh": "标普500指数下跌11.96点，跌幅为0.16%，报7,418.97点；纳斯达克综合指数下跌96.52点，跌幅为0.38%，报25,090.63点。",
+   "place_zh": "古巴"
+  },
+  {
+   "id": "0e4923f16c4a9301",
+   "title": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
+   "summary": "Democratic Senate Leader Chuck Schumer (D-N.Y.) is leading the call for Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify before Congress while under oath about the reason the Trump administration chose to launch strikes against Cuba. “Today’s belated c",
+   "source": "The Hill",
+   "channel": "News",
+   "url": "https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/",
+   "published_at": "2026-12-28T21:37:19Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "舒默呼吁鲁比奥与赫格塞斯在宣誓下就古巴打击行动作证",
+   "summary_zh": "民主党参议院领袖查克·舒默（纽约州民主党人）正带头呼吁国务卿马可·鲁比奥与国防部长皮特·赫格塞斯在宣誓下于国会作证，说明特朗普政府为何选择对古巴发动打击行动。“今日这场姗姗来迟的……",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "ee7e788162e19ec1",
+   "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+   "summary": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
+   "source": "The New York Times",
+   "channel": "World",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+   "published_at": "2026-12-28T21:36:08Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Havana, Cuba",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 23.1,
+   "lon": -82.4,
+   "title_zh": "在火力上处于劣势且孤军奋战，古巴在遭遇美国打击后几乎无力实施反击",
+   "summary_zh": "在美国对哈瓦那发动攻击后，古巴日渐老化的军队已难以找到有效的反击手段；与此同时，前美国官员则对特朗普总统所提及的无人机是否构成实质性的威胁表示怀疑。",
+   "place_zh": "古巴哈瓦那"
+  },
+  {
+   "id": "94ac04b3a907ea0d",
+   "title": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram",
+   "summary": "Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, including the prohibition on marriage within the same ‘gotra’",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece",
+   "published_at": "2026-12-28T21:35:20Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "部长朱阿尔·奥拉姆表示，拉胡尔·甘地称部落居民为“vanavasi”，此举构成了对部落居民的侮辱。",
+   "summary_zh": "Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, including the prohibition on marriage within the same ‘gotra’",
+   "place_zh": "印度钦奈"
+  },
   {
    "id": "147f2c032da955fc",
    "title": "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis",
@@ -588,6 +730,26 @@
    "title_zh": "数十个新注册的Polymarket账户在古巴空袭投注中获胜：分析",
    "summary_zh": "据Betting Intelligence（BetInt）发布的报告，在周一对该岛国发动军事行动前的数日乃至数小时内，数十个新创建的Polymarket账户对“美国将对古巴发动空袭”这一事件下了获胜的投注。该机构共标记出61个账户，这些账户曾下注……",
    "place_zh": "美国"
+  },
+  {
+   "id": "3232df9bd4328ce1",
+   "title": "Trump administration’s purported Cuba drone photos fuel skepticism",
+   "summary": "Some experts say the drones in the photos wouldn't pose a threat to the U.S.",
+   "source": "ABC News",
+   "channel": "Top",
+   "url": "https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557",
+   "published_at": "2026-12-28T21:32:22Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "特朗普政府所谓拍摄的古巴无人机照片引发质疑",
+   "summary_zh": "一些专家表示，照片中的无人机不会对美国构成威胁。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "305d93eae27c0f8e",
@@ -710,24 +872,24 @@
    "place_zh": "澳大利亚堪培拉"
   },
   {
-   "id": "c29b255715844c07",
-   "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
-   "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "published_at": "2026-12-28T21:28:22Z",
+   "id": "5d414bc07ad6233c",
+   "title": "Trump’s Cuba Strikes Test US Primacy and Split the Hemisphere",
+   "summary": "President Donald Trump launched predawn airstrikes against a Cuban naval shipyard on Monday and threatened further attacks if talks with Havana stall, even as defense experts questioned his claim that the island’s fledgling drone program posed a serious danger to the US.",
+   "source": "Bloomberg",
+   "channel": "Politics",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-s-cuba-strikes-test-us-primacy-and-split-the-hemisphere",
+   "published_at": "2026-12-28T21:29:16Z",
    "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Havana, Cuba",
    "place_precision": "city",
    "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "实时更新：特朗普声称美国正面临“直接”威胁，同时警告古巴领导人",
-   "summary_zh": "美国对古巴军事设施发动的打击行动，标志着特朗普总统旨在推翻共产主义政府的行动出现了戏剧性的升级。古巴表示此举不构成任何威胁，并誓言捍卫自身的主权。",
-   "place_zh": "美国华盛顿"
+   "lat": 23.1,
+   "lon": -82.4,
+   "title_zh": "特朗普对古巴的军事打击考验美国的主导地位，并使美洲大陆陷入分裂",
+   "summary_zh": "唐纳德·特朗普总统于周一在黎明前对古巴海军造船厂发动了空袭，并威胁称，若与哈瓦那的谈判陷入停滞，将进一步发动攻击；与此同时，国防专家对特朗普的这一说法表示质疑——他认为古巴尚处起步阶段的无人机计划对美国构成了严重威胁。",
+   "place_zh": "古巴哈瓦那"
   },
   {
    "id": "087170032b425d30",
@@ -748,6 +910,26 @@
    "title_zh": "以下是最新消息。",
    "summary_zh": "",
    "place_zh": "美国纽约"
+  },
+  {
+   "id": "d32ac0c36e4374b2",
+   "title": "Alberta homeowner loses nuisance claim over neighbours' 12 spruce trees blocking his valley view",
+   "summary": "An Alberta court held that a neighbour’s trees blocking a view cannot, by itself, support a private nuisance claim. The case involved twelve spruce trees planted beside a Calgary home overlooking the Bow Valley. Although a covenant limited building areas, it did not bar planting ",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/canada/an-alberta-homeowner-said-neighbours-planted-12-spruces-each-about-25-feet-tall-to-block-his-view-of-calgary-and-the-bow-valley-a-judge-ruled-that-losing-a-view-is-not-something-he-can-sue-over-as-a-nuisance/articleshow/137098218.cms",
+   "published_at": "2026-12-28T21:28:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Calgary, Canada",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 51.0,
+   "lon": -114.1,
+   "title_zh": "艾伯塔省一名房屋业主因邻居种植的12棵云杉树遮挡其山谷景观而提起妨害索赔，但最终败诉",
+   "summary_zh": "艾伯塔省一家法院裁定，邻居的树木若遮挡视线，并不能单独构成私人妨害索赔的依据。本案涉及12棵云杉树，这些树种在卡尔加里的一处住宅旁栽种，而该住宅可俯瞰鲍河谷。尽管相关契约对建筑区域有所限制，但该契约并未禁止种植树木",
+   "place_zh": "加拿大卡尔加里"
   },
   {
    "id": "2d3a0a9b5dce6207",
@@ -808,6 +990,46 @@
    "title_zh": "猜词游戏能否让人工智能保持在可控范围内？",
    "summary_zh": "困惑度提供了一种准确衡量前沿人工智能模型能力的方法——不过，这一方法并不像听起来那么简单。",
    "place_zh": "美国旧金山"
+  },
+  {
+   "id": "17064b25387e4b3c",
+   "title": "Meet Olivia Knowles: Florida teen who turned an $80 kindergarten fundraiser into an 11-year hot cocoa tradition; has now raised $30,000 for children in need",
+   "summary": "",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/us/in-palm-beach-county-florida-teenager-olivia-knowles-turned-an-80-kindergarten-fundraiser-into-an-11-year-hot-cocoa-tradition-her-annual-stand-has-now-raised-30000-for-grandmas-place-helping-children-and-families-facing-difficult-circumstances/articleshow/137103082.cms",
+   "published_at": "2026-12-28T21:27:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Florida, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 27.8,
+   "lon": -81.7,
+   "title_zh": "认识奥利维亚·诺尔斯：这位佛罗里达州少女将一场80美元的幼儿园筹款活动，转化为一项已延续11年的热可可传统；如今她已为需要帮助的儿童筹集了3万美元",
+   "summary_zh": "",
+   "place_zh": "美国佛罗里达州"
+  },
+  {
+   "id": "0afdcd2e9f8d15e1",
+   "title": "Brisbane neighbour told to prune trees blocking family's river view for 10 years",
+   "summary": "",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/australia/a-brisbane-neighbour-planted-trees-to-protect-her-familys-privacy-but-they-blocked-another-familys-river-view-tribunal-orders-pruning-twice-a-year-for-10-years-with-maintenance-estimated-at-a2000-annually/articleshow/137107331.cms",
+   "published_at": "2026-12-28T21:25:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Brisbane, Australia",
+   "place_precision": "city",
+   "region": "大洋洲",
+   "lat": -27.5,
+   "lon": 153.0,
+   "title_zh": "布里斯班一名邻居被告知须修剪树木——这些树木已阻挡该家庭长达10年的河景视野",
+   "summary_zh": "",
+   "place_zh": "澳大利亚布里斯班"
   },
   {
    "id": "2a6d0c2075cfb5c7",
@@ -910,6 +1132,26 @@
    "place_zh": "美国"
   },
   {
+   "id": "698ce860c5883deb",
+   "title": "'The girl from Tahiti': how Jeffrey Epstein's network reached the Pacific",
+   "summary": "Files released by the US Department of Justice show the Pacific Islands was not immune to the",
+   "source": "RNZ",
+   "channel": "News",
+   "url": "https://www.rnz.co.nz/news/pacific/586904/the-girl-from-tahiti-pacific-islands-in-the-epstein-files",
+   "published_at": "2026-12-28T21:23:10Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Pacific Islands",
+   "place_precision": "country",
+   "region": "大洋洲",
+   "lat": -15.0,
+   "lon": 170.0,
+   "title_zh": "《来自塔希提岛的女孩》：杰弗里·爱泼斯坦的社交网络如何触及太平洋地区",
+   "summary_zh": "美国司法部公布的文件显示，太平洋群岛并未能免受……的影响",
+   "place_zh": "太平洋群岛"
+  },
+  {
    "id": "ed916e5fe56b649c",
    "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
    "summary": "Oil prices ‌dropped on Monday despite a brief spike following the U.S. military strike on Cuba.",
@@ -975,7 +1217,7 @@
   {
    "id": "89a9c16b7e698dcd",
    "title": "Jeffries says House Democrats will advance Cuba war powers resolution next week",
-   "summary": "Speaker-designate Hakeem Jeffries (D-N.Y.) said that House Democrats will advance a war powers resolution next week prohibiting President Trump from engaging in further hostilities against Cuba. Jeffries said in a video clip posted to X that “our country is in the midst of a deva",
+   "summary": "Speaker-designate Hakeem Jeffries (D-N.Y.) said House Democrats will advance a war powers resolution next week prohibiting President Trump from engaging in further hostilities against Cuba. Jeffries said in a video clip posted to social platform X that “our country is in the mids",
    "source": "The Hill",
    "channel": "News",
    "url": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/",
@@ -989,7 +1231,7 @@
    "lat": 38.9,
    "lon": -77.0,
    "title_zh": "杰弗里斯表示，众议院民主党人将于下周推进有关古巴冲突问题的权力行使方案。",
-   "summary_zh": "议长指定人选哈基姆·杰弗里斯（民主党，纽约州）表示，众议院民主党人将于下周推进一项冲突权力解决法案，该法案将禁止特朗普总统继续对古巴采取敌对行动。杰弗里斯在发布于X平台的一段视频中表示：“我们的国家正处于一场……的之中”",
+   "summary_zh": "议长指定人选哈基姆·杰弗里斯（民主党，纽约州）表示，众议院民主党人将于下周推进一项冲突权力问题解决方案，该方案将禁止特朗普总统继续对古巴采取敌对行动。杰弗里斯在社交平台X上发布的一段视频中表示：“我们的国家正处于……”",
    "place_zh": "美国华盛顿"
   },
   {
@@ -1037,7 +1279,7 @@
    "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
    "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found i",
    "source": "The Guardian",
-   "channel": "Australia",
+   "channel": "World",
    "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
    "published_at": "2026-12-28T21:19:55Z",
    "category": "社会",
@@ -1199,6 +1441,26 @@
    "place_zh": "美国华盛顿"
   },
   {
+   "id": "2af104d7e050ceeb",
+   "title": "'We're not finished': Trump says after strike on Cuba",
+   "summary": "US warplanes bombed military facilities in Havana to destroy drones and other weapons, President Donald Trump said, asserting that Cuba represented a \"direct threat\" to the United States.",
+   "source": "SMH",
+   "channel": "World",
+   "url": "https://www.smh.com.au/world/were-not-finished-trump-says-after-strike-on-cuba-20261229-p61p4n.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+   "published_at": "2026-12-28T21:15:16Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "“我们还没有结束”：特朗普在古巴遭打击后如是表示",
+   "summary_zh": "US warplanes bombed military facilities in Havana to destroy drones and other weapons, President Donald Trump said, asserting that Cuba represented a \"direct threat\" to the United States.",
+   "place_zh": "美国"
+  },
+  {
    "id": "c8471606fd272e40",
    "title": "Artist turns battered old swags into award-winning portraits",
    "summary": "At a remote cattle station in WA's Kimberley region, William Upchurch stumbled upon a unique way of painting those closest to him, winning regional and national recognition.",
@@ -1277,8 +1539,8 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "summary_zh": "“我们准备走到底；古巴终将获得自由，”美国总统唐纳德·特朗普表示",
    "title_zh": "美国对古巴发动打击：实时更新——古巴总统表示该岛“绝不会攻击美国”",
+   "summary_zh": "“我们准备走到底；古巴终将获得自由，”美国总统唐纳德·特朗普表示",
    "place_zh": "美国华盛顿"
   },
   {
@@ -1460,8 +1722,8 @@
    "region": "北美",
    "lat": 23.1,
    "lon": -82.4,
-   "summary_zh": "迈阿密——周一日出前，古巴流亡者及其子女、孙辈们已涌上小哈瓦那的街头，庆祝他们所期盼的——这一时刻将成为他们祖辈故土新时代的开端。",
    "title_zh": "在迈阿密，人们对特朗普对古巴政策的举措感到欣喜，而对未知的恐惧则与这种欣喜交织在一起",
+   "summary_zh": "迈阿密——周一日出前，古巴流亡者及其子女、孙辈们已涌上小哈瓦那的街头，庆祝他们所期盼的——这一时刻将成为他们祖辈故土新时代的开端。",
    "place_zh": "古巴哈瓦那"
   },
   {
@@ -1643,26 +1905,6 @@
    "title_zh": "公共成长基金批准今年向高端战略领域提供34.7万亿韩元融资",
    "summary_zh": "首尔，12月29日（韩联社）——由政府与私营部门共同出资的公共成长基金已批准  ...",
    "place_zh": "韩国首尔"
-  },
-  {
-   "id": "a1d76e1839b802da",
-   "title": "A John Constable painting sells for $225,000 after tests confirm authenticity",
-   "summary": "For decades, a Texas museum displayed the painting as a copy; experts have now authenticated it as an original by John Constable. They identified it as a study for The Cornfield, his 1826 landscape at London's National Gallery. Pigment, paint-layer and compositional tests support",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/a-texas-museum-had-a-painting-on-its-wall-for-decades-that-was-thought-to-be-a-copy-by-john-constable-tests-pointed-to-the-artist-himself-and-it-sold-for-225000-in-june/articleshow/137114908.cms",
-   "published_at": "2026-12-28T21:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "London, UK",
-   "place_precision": "city",
-   "region": "欧洲",
-   "lat": 51.5,
-   "lon": -0.1,
-   "title_zh": "约翰·康斯太勃的一幅画作在经过鉴定确认为真迹后，以22.5万美元售出",
-   "summary_zh": "几十年来，得克萨斯州的一家博物馆一直将该画作作为复制品展出；如今专家已确认该作品为约翰·康斯太勃的真迹。专家认定该画作是《玉米田》的习作——《玉米田》是康斯太勃于1826年创作的风景画，现藏于伦敦国家美术馆。颜料、涂料层及构图测试结果均支持",
-   "place_zh": "英国伦敦"
   },
   {
    "id": "f3f78632175d8cf2",
@@ -1903,26 +2145,6 @@
    "title_zh": "加拿大血液服务组织呼吁民众直接前往献血：因网络攻击导致在线预约系统中断",
    "summary_zh": "该组织于周一发出呼吁，表示预约系统暂时无法使用，因此正邀请符合条件的献血者于本周直接前往献血。",
    "place_zh": "加拿大"
-  },
-  {
-   "id": "ee7e788162e19ec1",
-   "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-   "summary": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-   "published_at": "2026-12-28T20:51:06Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Havana, Cuba",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 23.1,
-   "lon": -82.4,
-   "title_zh": "在火力上处于劣势且孤军奋战，古巴在遭遇美国打击后几乎无力实施反击",
-   "summary_zh": "在美国对哈瓦那发动攻击后，古巴日渐老化的军队已难以找到有效的反击手段；与此同时，前美国官员则对特朗普总统所提及的无人机是否构成实质性的威胁表示怀疑。",
-   "place_zh": "古巴哈瓦那"
   },
   {
    "id": "5dbebd76d0a33293",
@@ -2366,13 +2588,13 @@
   },
   {
    "id": "9f027f01a22392e6",
-   "title": "Feral animals, climate change spark perfect ecological storm in Arnhem Land",
+   "title": "Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains",
    "summary": "Arnhem Land rangers say feral animals are \"wrecking our country\" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.",
    "source": "ABC Australia",
    "channel": "Just In",
    "url": "https://www.abc.net.au/news/2026-12-29/feral-pigs-buffalo-arnhem-land-climate-change-rangers-research/107513482",
    "published_at": "2026-12-28T20:33:48Z",
-   "category": "气候",
+   "category": "灾害",
    "importance": 2,
    "expiry_minutes": 240,
    "place": "Canberra, Australia",
@@ -2380,8 +2602,8 @@
    "region": "全球",
    "lat": -35.3,
    "lon": 149.1,
-   "title_zh": "野化动物与气候变化在阿恩海姆兰地区共同引发了一场完美的生态风暴",
    "summary_zh": "阿恩海姆兰保护区管理员表示，野化动物正在“摧毁我们的土地”，而气候变化则使情况进一步恶化——因此他们已与麦考瑞大学携手合作，共同应对这一问题。",
+   "title_zh": "护林员采取行动应对野猪；水牛正改变阿恩海姆兰洪泛平原的景观",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -2520,8 +2742,8 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "summary_zh": "他似乎希望实现类似委内瑞拉式的政府更迭，即由一个听从华盛顿指令的政权取而代之",
    "title_zh": "特朗普对古巴的攻击支持该政权的反美立场",
+   "summary_zh": "他似乎希望实现类似委内瑞拉式的政府更迭，即由一个听从华盛顿指令的政权取而代之",
    "place_zh": "美国华盛顿"
   },
   {
@@ -3843,7 +4065,7 @@
    "source": "The New York Times",
    "channel": "US",
    "url": "https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html",
-   "published_at": "2026-12-28T19:38:43Z",
+   "published_at": "2026-12-28T19:38:44Z",
    "category": "科技",
    "importance": 2,
    "expiry_minutes": 240,
@@ -4263,26 +4485,6 @@
    "place_zh": "加拿大安大略省"
   },
   {
-   "id": "4bfd773e785436aa",
-   "title": "More than half a million people lose power as powerful storms slam East Coast",
-   "summary": "A strong nor'easter on the East Coast and an atmospheric river on the West Coast are creating a soggy final week of 2026 for much of the nation.",
-   "source": "ABC News",
-   "channel": "Top",
-   "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
-   "published_at": "2026-12-28T19:27:51Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "强风暴袭击东海岸，逾50万人遭遇停电",
-   "summary_zh": "东海岸遭遇强东北风暴，西海岸则出现“大气河流”现象；这两股天气系统正使美国大部分地区在2026年的最后一个星期陷入持续潮湿的天气之中。",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "493c547547310af0",
    "title": "Meet Lisa Warner: 50-year-old Baltimore running coach who completed 7 marathons on 7 continents in 7 days despite a hairline fracture and twisted ankle; raised nearly $5,000 for suicide awareness",
    "summary": "",
@@ -4587,6 +4789,26 @@
    "place_zh": "美国密歇根州"
   },
   {
+   "id": "fd68882da14fd09d",
+   "title": "Beware of roaming tiger, Arunachal town warned",
+   "summary": "The Lohit Forest Division has issued a public safety advisory, urging the residents of Tezu town and adjoining villages to remain vigilant",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/arunachal-pradesh/beware-of-roaming-tiger-arunachal-town-warned/article71865064.ece",
+   "published_at": "2026-12-28T19:20:33Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "summary_zh": "洛希特森林分区已发布公共安全警示，呼吁特祖镇及邻近村庄的居民保持警惕。",
+   "title_zh": "Beware of roaming tiger, Arunachal town warned",
+   "place_zh": "印度钦奈"
+  },
+  {
    "id": "61f9d4dc3593ccb5",
    "title": "US launches strikes on Cuba",
    "summary": "Donald Trump claims Cuba was developing a ‘new and deadly threat’ as he explained the military strikes on Havana",
@@ -4622,8 +4844,8 @@
    "region": "全球",
    "lat": -35.3,
    "lon": 149.1,
-   "summary_zh": "在经历了多年的缓慢发展之后，二手电动汽车（EV）销售正加速增长。以下是一些需要考虑的因素，以避免买到一辆问题车辆。",
    "title_zh": "更多二手电动汽车正在出售。但这些车值得购买吗？",
+   "summary_zh": "在经历了多年的缓慢发展之后，二手电动汽车（EV）销售正加速增长。以下是一些需要考虑的因素，以避免买到一辆问题车辆。",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -4948,8 +5170,8 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "summary_zh": "从古巴独立战争到唐纳德·特朗普的行动，以下是美古关系一个多世纪以来的一些重要事件。",
    "title_zh": "那些定义了美国与古巴之间动荡关系的关键时刻",
+   "summary_zh": "从古巴独立战争到唐纳德·特朗普的行动，以下是美古关系一个多世纪以来的一些重要事件。",
    "place_zh": "美国华盛顿"
   },
   {
@@ -5957,8 +6179,8 @@
    "region": "全球",
    "lat": -35.3,
    "lon": 149.1,
-   "summary_zh": "约有1810万澳大利亚人已为2027年设定了财务目标，而排名前三的目标答案归根结底都指向同一点：是时候尽快多赚些钱了。",
    "title_zh": "如何大幅削减账单支出并控制生活成本",
+   "summary_zh": "约有1810万澳大利亚人已为2027年设定了财务目标，而排名前三的目标答案归根结底都指向同一点：是时候尽快多赚些钱了。",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -5977,8 +6199,8 @@
    "region": "大洋洲",
    "lat": -25.3,
    "lon": 133.8,
-   "summary_zh": "布雷特·怀特利曾多少次获得阿奇博尔德奖？而林迪·李的《衔尾蛇》雕塑售价是多少？欢迎参加艺术知识测验。",
    "title_zh": "测验：你对澳大利亚艺术了解多少？",
+   "summary_zh": "布雷特·怀特利曾多少次获得阿奇博尔德奖？而林迪·李的《衔尾蛇》雕塑售价是多少？欢迎参加艺术知识测验。",
    "place_zh": "澳大利亚"
   },
   {
@@ -7225,26 +7447,6 @@
    "place_zh": "英国伦敦"
   },
   {
-   "id": "876ed60c3cbef668",
-   "title": "WATCH: Reaction on US attack on Cuba from lawmakers, public opinion",
-   "summary": "ABC News’ Elizabeth Schulze is on Capitol Hill with the reaction from both sides of the aisle.",
-   "source": "ABC News",
-   "channel": "Top",
-   "url": "https://abcnews.com/video/139207778/",
-   "published_at": "2026-12-28T17:46:20Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Cuba",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 21.5,
-   "lon": -77.8,
-   "title_zh": "观看：立法者与公众对美国袭击古巴事件的反应",
-   "summary_zh": "ABC新闻的伊丽莎白·舒尔茨正在国会山，报道两党人士对此次事件的反应。",
-   "place_zh": "古巴"
-  },
-  {
    "id": "f2d99e8f1c1bc07b",
    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
@@ -7380,9 +7582,6 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "also_sources": [
-    "Channel NewsAsia"
-   ],
    "title_zh": "特朗普表示，美联储对美国而言比中国和俄罗斯都是更大的敌人",
    "summary_zh": "特朗普总统于周日再次猛烈抨击美联储上调利率，称这家中央银行对美国而言比中国或俄罗斯都是更大的敌人。“我们应该提供全球最低的利率，因为几乎所有这些国家所支付的利率都更低……”",
    "place_zh": "美国华盛顿"
@@ -7648,26 +7847,6 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "e244328d91504c19",
-   "title": "Trump justifies strikes on Cuba, says country's accumulation of weapons was \"surprising\"",
-   "summary": "President Trump said Cuba's large accumulation of weapons was \"surprising,\" adding the U.S. had a \"very strong indication\" that something would happen. Trump held a news conference after the U.S. conducted strikes against Cuba early Monday. CBS News' Olivia Rinaldi and Cristian B",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/video/trump-justifies-strikes-on-cuba-says-countrys-accumulation-of-weapons-was-surprising/",
-   "published_at": "2026-12-28T17:34:00Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "特朗普为对古巴的打击行动辩护，并称古巴大量积存武器“令人惊讶”",
-   "summary_zh": "特朗普总统表示，古巴大量积存武器“令人惊讶”，并补充说美国已获得“非常明确的迹象”，表明某些事态将会发生。周一清晨美国对古巴发动打击行动后，特朗普举行了新闻发布会。CBS新闻的奥利维亚·里纳尔迪与克里斯蒂安·B",
-   "place_zh": "美国华盛顿"
-  },
-  {
    "id": "87eaa6a7322626ff",
    "title": "Colorado woman’s 17-month marriage dispute returns to court after $150,000 asset allegations",
    "summary": "Colorado's appeals court has sent Safiye Turkmen's divorce case back to district court after overturning rulings on property division and maintenance following a 17-month marriage. Turkmen alleged her husband concealed or disposed of belongings worth more than $150,000, and raise",
@@ -7726,26 +7905,6 @@
    "title_zh": "青年赋权与体育部向NSS志愿者颁发“最佳NSS奖”，以表彰他们的贡献。",
    "summary_zh": "",
    "place_zh": "印度钦奈"
-  },
-  {
-   "id": "c3c44be82b9047f5",
-   "title": "Boyd Lodge To Close: Schwieters family ends guest operations; final season ends Sept 5, 2028",
-   "summary": "A chapter in Crosslake, Minnesota, is nearing its close: Boyd Lodge will welcome guests for the final time on September 5, 2028, after 94 years. Founded by Lynn Boyd in 1934, the resort remained in his family for three generations. Mike and Ruth Schwieters decided after weighing ",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/a-minnesota-resort-founded-by-a-family-in-1934-will-close-its-guest-operations-in-september-2028-after-94-years-the-owners-considered-outside-management-but-decided-the-business-should-end-with-their-family/articleshow/137020539.cms",
-   "published_at": "2026-12-28T17:33:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Minnesota, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 46.4,
-   "lon": -93.1,
-   "title_zh": "博伊德旅馆即将关闭：施维特斯家族终止宾客接待业务；最后一个运营季将于2028年9月5日结束",
-   "summary_zh": "明尼苏达州克罗斯莱克的一段历史正接近尾声：在运营94年后，博伊德旅馆将于2028年9月5日最后一次接待宾客。该度假村由林恩·博伊德于1934年创立，此后由其家族世代经营，历经三代。迈克·施维特斯和鲁斯·施维特斯在权衡各项因素后作出决定",
-   "place_zh": "美国，明尼苏达州"
   },
   {
    "id": "8003aae6d9bb4831",
@@ -8415,26 +8574,6 @@
    "place_zh": "印度钦奈"
   },
   {
-   "id": "f72f11a1c8c9a4b0",
-   "title": "Trump Says US Might 'Go All the Way' on Cuba",
-   "summary": "\"Cuba will be free,\" President Donald Trump says during a news conference following US strikes on a military facility and naval shipyard in the Port of Havana. (Source: Bloomberg)",
-   "source": "Bloomberg",
-   "channel": "Politics",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-us-might-go-all-the-way-on-cuba-video",
-   "published_at": "2026-12-28T17:01:31Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Havana, Cuba",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 23.1,
-   "lon": -82.4,
-   "title_zh": "特朗普表示，美国在古巴问题上或会“贯彻到底”",
-   "summary_zh": "“古巴将获得自由，”总统唐纳德·特朗普在新闻发布会上表示。此次发布会是在美国对哈瓦那港一处军事设施及一艘海军船厂举行打击行动后举行的。（来源：彭博社）",
-   "place_zh": "古巴哈瓦那"
-  },
-  {
    "id": "de449d63bbb8cbfd",
    "title": "As critics blame Collegium, a judge’s opinion flagged executive ‘control’ over appointments",
    "summary": "Justice Dipankar Datta says ‘judges appointing judges’ is actually a ‘myth’, and, in fact, it is the ‘executive that wields decisive control and holds the reins over appointments of judges at every stratum’",
@@ -8533,26 +8672,6 @@
    "title_zh": "希腊移民部长未就“保护边境”一事道歉",
    "summary_zh": "希腊移民部长为其国家的政策辩护：该政策旨在严厉打击寻求庇护者及无证移民。",
    "place_zh": "希腊"
-  },
-  {
-   "id": "07aa76165419fd27",
-   "title": "Premallatha seeks memorial for Vijayakant in Madurai on third death anniversary",
-   "summary": "DMDK takes out a procession in memory of its founder and pays floral tributes at his memorial in Koyambedu",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/premallatha-seeks-memorial-for-vijayakant-in-madurai-on-third-death-anniversary/article71865649.ece",
-   "published_at": "2026-12-28T16:59:55Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "普雷马拉塔在马杜赖为维贾亚坎特设立纪念场所，正值其逝世三周年",
-   "summary_zh": "DMDK 举行游行，以纪念其创始人，并在科亚姆贝杜的纪念场所献上鲜花以示敬意",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "4b37f90cd76a156c",
@@ -8673,26 +8792,6 @@
    "title_zh": "普京承认发生导弹侵入事件，并将责任归于技术故障；芬兰方面表示",
    "summary_zh": "芬兰上周在其领空内击落了一枚据称来自俄罗斯的Kh-101巡航导弹",
    "place_zh": "芬兰"
-  },
-  {
-   "id": "534d54e6dd272b4a",
-   "title": "Congress heads three hill councils in Ladakh, BJP two; three others pending",
-   "summary": "The Congress, which won 50 of the 97 seats up for grabs in the LAHDC election, will head the hill councils of Leh, Sham, and Changthang. The BJP, which won 20 seats, will head the hill councils of Zanskar and Sankoo.",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/ladakh/congress-heads-three-hill-councils-in-ladakh-bjp-two-three-others-pending/article71865770.ece",
-   "published_at": "2026-12-28T16:55:51Z",
-   "category": "政治",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "国大党将领导拉达克地区的三个山区议会，印度人民党将领导两个；其余三个议会的领导权尚待确定",
-   "summary_zh": "在 LAHDC 选举中，国大党在97个竞选席位中赢得50席，将领导莱赫、沙姆和昌唐格三个山区议会。印度人民党赢得20席，将领导赞斯卡尔和桑库两个山区议会。",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "a04b63db30be3fbf",
@@ -9384,26 +9483,6 @@
    "place_zh": "古巴哈瓦那"
   },
   {
-   "id": "f1baff757c322a71",
-   "title": "British Columbia man’s $1.22 million support arrears cut to $96,000 by court",
-   "summary": "After reviewing Dennis Petke’s circumstances, a British Columbia court reduced his support arrears from $1.22 million to $96,000, including interest. A 2008 order set $6,852 monthly based on income near $215,400. The judge cited Petke’s health, work restrictions, income and asset",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/canada/a-british-columbia-man-separated-from-his-wife-in-2005-and-was-ordered-to-support-her-and-their-two-children-his-unpaid-support-reached-1-22-million-but-a-court-has-now-cut-the-arrears-to-96000/articleshow/137112895.cms",
-   "published_at": "2026-12-28T16:30:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United Kingdom",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 54.0,
-   "lon": -2.5,
-   "title_zh": "不列颠哥伦比亚省一名男子的赡养费拖欠款从122万美元下调至9.6万美元，法院裁定",
-   "summary_zh": "不列颠哥伦比亚省一家法院在审查丹尼斯·佩特克的个人情况后，将其赡养费拖欠款从122万美元下调至9.6万美元，其中包括利息。2008年的一项裁决曾确定每月赡养费为6,852美元，该金额是根据其收入水平约为215,400美元而设定的。法官援引了佩特克的健康状况、工作限制、收入及资产状况",
-   "place_zh": "英国"
-  },
-  {
    "id": "790b32879849e369",
    "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
    "summary": "The state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion. NNPC of Nigeria and Algeria’s Sonatrach are pushing ahead with early construction work, whi",
@@ -9769,26 +9848,6 @@
    "title_zh": "评估古巴军事能力构成的威胁",
    "summary_zh": "唐纳德·特朗普总统于周一为其对古巴海军造船厂的袭击行为辩护，称哈瓦那政府一直在秘密推进一项武器计划，而他称该计划“对我们的祖国构成了直接威胁”。上校……彭博智能公司的韦恩·桑德斯（已退休）对潜在风险进行分析",
    "place_zh": "古巴哈瓦那"
-  },
-  {
-   "id": "e03a1a1f85f85a1f",
-   "title": "Optimum Faces Preferred Shareholder Suit Over Redemption Takeout",
-   "summary": "Preferred equity shareholder Empyrean Investments, LLC filed a lawsuit against Optimum CSC LLC, saying it should be paid more by the bankrupt telecommunication company in relation to its Chapter 11 filing.",
-   "source": "Bloomberg",
-   "channel": "Markets",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/optimum-faces-preferred-shareholder-suit-over-redemption-takeout",
-   "published_at": "2026-12-28T16:11:51Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "Optimum公司面临优先股股东就赎回收购事宜提起的诉讼",
-   "summary_zh": "优先股权益股东Empyrean Investments，LLC已对Optimum CSC LLC提起诉讼，称这家已破产的电信公司应根据其依据《破产法》第11章提出的破产申请，向该股东支付更多款项。",
-   "place_zh": "美国纽约"
   },
   {
    "id": "3bc611d7161188bb",
@@ -10797,6 +10856,26 @@
    "place_zh": "美国华盛顿"
   },
   {
+   "id": "c349176ca784e675",
+   "title": "Americans in Cuba advised to 'shelter in place' following US strike",
+   "summary": "The U.S. Embassy in Havana, Cuba, is advising all Americans on the island to \"shelter in place and remain out of visibility\" following a U.S. strike on Cuba early Monday.",
+   "source": "ABC News",
+   "channel": "Top",
+   "url": "https://abcnews.com/International/americans-cuba-advised-shelter-place-us-strike/story?id=139210882",
+   "published_at": "2026-12-28T15:21:04Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Havana, Cuba",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 23.1,
+   "lon": -82.4,
+   "title_zh": "美国在古巴公民：美国发动打击后，建议“就地避难”",
+   "summary_zh": "美国驻古巴哈瓦那大使馆已建议岛上所有美国公民“就地避难，并尽量避免被发现”；此前美国于周一清晨对古巴发动了打击。",
+   "place_zh": "古巴哈瓦那"
+  },
+  {
    "id": "8e5ca98218ffaee7",
    "title": "Schumer warns Trump: Presidency not a license to wage war",
    "summary": "Senate Minority Leader Chuck Schumer (D-N.Y.) warned President Trump against continuing strikes against Cuba, arguing the presidency isn’t a “license to wage war.” “Donald Trump’s reckless military adventurism has now brought us to the point of attacking a neighboring country wit",
@@ -10915,6 +10994,26 @@
    "title_zh": "强势东北风暴威胁东海岸6000万人，或将引发洪水并带来强风",
    "summary_zh": "一股强大的东北风暴正沿海岸线向北推进，将使北卡罗来纳州至缅因州之间的6000万人进入洪水预警状态。",
    "place_zh": "美国，北卡罗来纳州"
+  },
+  {
+   "id": "2a92107e0b2bb2cc",
+   "title": "‘We’re not finished’: Trump warns Cuba against striking back",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/us-precision-strikes-cuba-havana-donald-trump-f35-drones-diaz-canel-11024553/",
+   "published_at": "2026-12-28T15:07:10Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "“我们还没有结束”：特朗普警告古巴勿采取报复行动",
+   "summary_zh": "",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "b58f20fff694d2d7",
@@ -12504,9 +12603,6 @@
    "region": "非洲",
    "lat": 5.7,
    "lon": 12.3,
-   "also_sources": [
-    "Globe and Mail"
-   ],
    "title_zh": "法国说唱歌手蒂亚科拉喀麦隆演唱会前发生踩踏事件 至少21人死亡",
    "summary_zh": "法国说唱歌手蒂亚科拉 (Tiakola) 演唱会前夕，喀麦隆雅温得发生踩踏事件，造成至少 21 人死亡",
    "place_zh": "喀麦隆"
@@ -12756,6 +12852,26 @@
    "title_zh": "每个州都应当希望看到自己的公民素养评估报告",
    "summary_zh": "各州都将从这些信息中获益，而且获取这些信息完全无需成本。",
    "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "a27d6fd378a50869",
+   "title": "Russia hits out at US for Cuba attack, says ‘violates international law’",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/united-states-attacks-cuba-russia-violates-international-law-yuri-ushakov-pete-hegseth-11024444/",
+   "published_at": "2026-12-28T13:26:51Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Russia",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 61.5,
+   "lon": 105.3,
+   "title_zh": "俄罗斯抨击美国对古巴发动攻击，称此举“违反国际法”",
+   "summary_zh": "",
+   "place_zh": "俄罗斯"
   },
   {
    "id": "2a91eacf3f3069f1",
@@ -13786,6 +13902,26 @@
    "title_zh": "古巴遭打击后，美国股市期货下跌；纳斯达克指数下跌1.18%，道琼斯期货下跌119点",
    "summary_zh": "古巴遭打击后，美国股市期货走低；纳斯达克指数下跌1.18%，道琼斯期货亦下跌。投资者正密切关注全球市场走势、通胀状况及美联储政策。",
    "place_zh": "古巴"
+  },
+  {
+   "id": "b2d9bac1a5cd0268",
+   "title": "After US strikes, Trump hints at plans for Cuba’s leadership, recalls Iraq’s descent into chaos",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/after-us-f35-strikes-on-havana-port-trump-invokes-iraq-isis-and-says-us-has-people-in-mind-to-run-cuba-11024241/",
+   "published_at": "2026-12-28T12:07:19Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "美国发动打击后，特朗普暗示将对古巴领导层采取行动，并回顾伊拉克如何陷入混乱",
+   "summary_zh": "",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "1c50c8719767bfb5",
@@ -15210,6 +15346,7 @@
    "lat": 23.7,
    "lon": 90.4,
    "also_sources": [
+    "Indian Express",
     "The Straits Times",
     "The Japan Times"
    ],
@@ -17898,29 +18035,6 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "ab2fd3db947a2021",
-   "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
-   "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalation, but vowed to defend the country.",
-   "source": "NPR",
-   "channel": "World",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-   "published_at": "2026-12-28T08:20:42Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Havana, Cuba",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 23.1,
-   "lon": -82.4,
-   "also_sources": [
-    "SMH"
-   ],
-   "summary_zh": "特朗普表示，美国对哈瓦那的军事设施实施打击，旨在“摧毁其进攻性无人机及导弹计划”。古巴总统表示，该政权力求避免军事局势升级，但誓言将捍卫国家。",
-   "title_zh": "特朗普表示“我们还没有结束”——美国对古巴发动空袭之后",
-   "place_zh": "古巴哈瓦那"
-  },
-  {
    "id": "1eed8182a27389fb",
    "title": "Police round up 71 in Seoul drug bust",
    "summary": "SEOUL, Dec. 28 (Yonhap) -- Police have caught more than 70 people, including a r...",
@@ -18733,6 +18847,26 @@
    "place_zh": "美国亚利桑那州"
   },
   {
+   "id": "a567a9ba8674b6b6",
+   "title": "‘Precision strikes on naval shipyard with F-35 jets’: How US attacked Cuba",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/us-cuba-tensions-trump-strike-attack-military-action-latest-11023847/",
+   "published_at": "2026-12-28T07:18:01Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Cuba",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 21.5,
+   "lon": -77.8,
+   "title_zh": "“F-35战机对海军造船厂实施精确打击”：美国如何攻击古巴",
+   "summary_zh": "",
+   "place_zh": "古巴"
+  },
+  {
    "id": "83b4b2321902216f",
    "title": "Trump's US launches airstrikes on Cuba in major escalation",
    "summary": "U.S. warplanes struck military targets in Cuba’s capital early Monday to eliminate drones and weapons, President Donald Trump announced, after repeatedly threatening to bring down...",
@@ -19028,6 +19162,9 @@
    "region": "亚洲",
    "lat": 1.35,
    "lon": 103.8,
+   "also_sources": [
+    "NPR"
+   ],
    "title_zh": "Megaspeed 被指控涉嫌非法转移英伟达AI芯片",
    "summary_zh": "新加坡已成为首个对Megaspeed提起诉讼的国家。该公司是美国一项调查的焦点，该调查涉及涉嫌转移AI芯片的行为。",
    "place_zh": "新加坡"
@@ -19051,6 +19188,26 @@
    "title_zh": "仅过去两个月。\n周一简报：「这并不像停火」——加沙地带的日常生活实况",
    "summary_zh": "今日通讯：在有关以色列三年军事攻势的新闻头条背后，是普通民众正努力求生。以下是一位当地居民讲述的亲身经历。早上好。以色列为期三年的军事行动已使加沙地带的日常生活几乎陷入停滞。超过两",
    "place_zh": "以色列"
+  },
+  {
+   "id": "7ae638c344f59317",
+   "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say",
+   "summary": "Six people were hospitalized Sunday after a shooting at Gurdwara Sri Guru Hargobind Sahib ji, a Sikh temple on Manthey Road, according to the San Joaquin County Sheriff's Office.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
+   "published_at": "2026-12-28T06:36:00Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "官员称，圣华金县锡克教寺庙发生枪击事件，6人受伤",
+   "summary_zh": "据圣华金县警长办公室称，周日，在曼泰伊路的一座锡克教寺庙——古尔德瓦拉·斯里·古鲁·哈戈宾德·萨希布·吉寺发生枪击事件后，共有6人被送医治疗。",
+   "place_zh": "美国纽约"
   },
   {
    "id": "73c7e89a3e846414",
@@ -19534,26 +19691,6 @@
    "title_zh": "马来西亚警告考官：在公共场所批改 SPM 考试试卷的行为应受到制止——此前一张相关照片在网络上广泛传播",
    "summary_zh": "此次警告是在一张照片于网络上流传之后发布的。该照片显示一名教师正在电影院内批改 SPM 考试答卷。",
    "place_zh": "马来西亚"
-  },
-  {
-   "id": "51e87bc2f770aafe",
-   "title": "About 2,100 South Korean students rally against chief justice’s impeachment",
-   "summary": "The turnout was more than double the 1,000 participants initially reported to the police.",
-   "source": "The Straits Times",
-   "channel": "Asia",
-   "url": "https://www.straitstimes.com/asia/east-asia/about-2100-south-korean-students-rally-against-chief-justices-impeachment",
-   "published_at": "2026-12-28T05:25:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "South Korea",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.5,
-   "lon": 127.9,
-   "title_zh": "约2100名韩国学生集会反对弹劾首席大法官",
-   "summary_zh": "参加人数是最初向警方报告的 1,000 人的两倍多。",
-   "place_zh": "韩国"
   },
   {
    "id": "f876ed0433272ca0",
@@ -20119,6 +20256,26 @@
    "place_zh": "美国"
   },
   {
+   "id": "4d1d3fb3fb581422",
+   "title": "Shooting in gurdwara: At least 6 injured in California, 1 suspect arrested",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/california-gurdwara-shooting-joaquin-county-11023627/",
+   "published_at": "2026-12-28T04:24:28Z",
+   "category": "冲突",
+   "importance": 4,
+   "expiry_minutes": 480,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "古尔德瓦拉清真寺发生枪击事件：加利福尼亚州至少6人受伤，1名嫌疑人已被逮捕",
+   "summary_zh": "",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
    "id": "b916ea44f70ea058",
    "title": "Lee confers certificates of appointment on interior minister, others",
    "summary": "SEOUL, Dec. 28 (Yonhap) -- President Lee Jae Myung on Monday presented certifica...",
@@ -20299,206 +20456,6 @@
    "place_zh": "新西兰惠灵顿"
   },
   {
-   "id": "7ae86c4223d3ce13",
-   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-   "source": "CNBC",
-   "channel": "World",
-   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "published_at": "2026-12-28T03:51:54Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "South Korea",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.5,
-   "lon": 127.9,
-   "title_zh": "从KOSPI指数飙升到K-pop人工智能：技术如何重塑2026年的韩国",
-   "summary_zh": "韩国人工智能热潮重塑了芯片行业从业者的薪酬格局，吸引学生选择半导体专业，并将人工智能引入公共服务领域与流行文化。",
-   "place_zh": "韩国"
-  },
-  {
-   "id": "e159c1d07b1c2971",
-   "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush",
-   "summary": "Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a pack of Hong Kong initial public offerings in the year’s final trading week, capping a blowout year for first-time share sales in the city.",
-   "source": "Bloomberg",
-   "channel": "Technology",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
-   "published_at": "2026-12-28T03:49:15Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Hong Kong",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 22.3,
-   "lon": 114.2,
-   "title_zh": "人工智能供应链企业涌入香港，参与年末IPO热潮",
-   "summary_zh": "芯片供应商Alkaidsemi Technologies Corp.与 XTX Technology Inc.正引领一批企业在今年最后一个交易周于香港进行首次公开募股，为香港今年的首次股票发行市场画上一个极为亮眼的句号。",
-   "place_zh": "香港"
-  },
-  {
-   "id": "17740a16f25bea78",
-   "title": "Hundreds gather in Indian city ahead of Hasina's planned return to Bangladesh",
-   "summary": "KOLKATA — Hundreds of supporters of ousted Bangladesh prime minister Sheikh Hasina gathered in the Indian city of Kolkata on Monday, saying they were determined to accompany their leader back to her home country.",
-   "source": "Bangkok Post",
-   "channel": "World",
-   "url": "https://www.bangkokpost.com/world/3379317/hundreds-gather-in-indian-city-ahead-of-hasinas-planned-return-to-bangladesh",
-   "published_at": "2026-12-28T03:45:00Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Bangladesh",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 23.7,
-   "lon": 90.4,
-   "title_zh": "数百人聚集在印度城市，迎接哈西娜计划返回孟加拉国",
-   "summary_zh": "加尔各答——数百名被罢免的孟加拉国总理谢赫·哈西娜的支持者于周一聚集在印度加尔各答市。他们表示，决心陪同领袖返回其祖国。",
-   "place_zh": "孟加拉国"
-  },
-  {
-   "id": "5c3dc5450f7cb5cc",
-   "title": "Japan executes care home mass murderer",
-   "summary": "TOKYO - Japan hanged two death-row inmates on Monday including a man convicted of stabbing 19 people to death in a grisly 2016 rampage at a care home, the government said.",
-   "source": "Bangkok Post",
-   "channel": "World",
-   "url": "https://www.bangkokpost.com/world/3379320/japan-executes-care-home-mass-murderer",
-   "published_at": "2026-12-28T03:45:00Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Japan",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.2,
-   "lon": 138.3,
-   "title_zh": "日本处决养老院大规模杀人犯",
-   "summary_zh": "东京——日本政府表示，日本于周一对两名死刑犯执行了绞刑，其中包括一名男子；该男子被判犯下于2016年在一家养老院内实施的骇人听闻的暴行，期间刺死19人。",
-   "place_zh": "日本"
-  },
-  {
-   "id": "542692702fd64a27",
-   "title": "Short-term farmed bluefin tuna gaining popularity in Japan",
-   "summary": "Such fish are caught in the wild as adults in early summer and fattened for about half a year before being shipped primarily in winter.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/short-term-farmed-bluefiin-tuna/",
-   "published_at": "2026-12-28T03:40:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Japan",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.2,
-   "lon": 138.3,
-   "title_zh": "短期养殖蓝鳍金枪鱼在日本正日益受到欢迎",
-   "summary_zh": "这类鱼类在夏初以成鱼形态从自然水域捕捞，随后进行育肥，约需半年时间；之后主要在冬季运输出口。",
-   "place_zh": "日本"
-  },
-  {
-   "id": "9a4728f76a772612",
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "source": "BBC",
-   "channel": "World",
-   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-28T03:37:58Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Singapore",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 1.35,
-   "lon": 103.8,
-   "title_zh": "新加坡成为首个对英伟达芯片丑闻中的Megaspeed公司提起诉讼的国家",
-   "summary_zh": "该公司正面临调查，指控其涉嫌走私芯片，且一名前高管与詹森·黄之间存在婚外情。",
-   "place_zh": "新加坡"
-  },
-  {
-   "id": "cdb5355db56d91da",
-   "title": "Iran says clear protocol must for bombed nuclear sites inspection",
-   "summary": "TEHRAN: The Iranian Atomic Energy Organisation chief affirmed on Sunday that any inspection of nuclear facilities, which were jointly bombed by US and Israel, must be based on a clear and specific protocol. “Current security and wartime conditions do not permit inspections to tak",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2054289/iran-says-clear-protocol-must-for-bombed-nuclear-sites-inspection",
-   "published_at": "2026-12-28T03:24:55Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Iran",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 32.4,
-   "lon": 53.7,
-   "title_zh": "伊朗表示，对遭轰炸的核设施进行检查必须依据明确且具体的协议",
-   "summary_zh": "德黑兰：伊朗原子能组织负责人周日确认，对那些由美国与以色列联合轰炸的核设施进行任何检查，都必须基于一项明确且具体的协议。“当前的安全形势及战时环境并不允许开展检查",
-   "place_zh": "伊朗"
-  },
-  {
-   "id": "b7e6dc7b1fa2f5d2",
-   "title": "How the Iran war tested China, Trump and Asia: top 10 SCMP analysis pieces from 2026",
-   "summary": "Catch up on SCMP’s in-depth reporting and analyses on the US-Israel war on Iran and its far-reaching impact across China, Asia and the world. If you would like to see more of our reporting, please consider subscribing. 1. Trump left with ‘no good options’ to end Iran war after US",
-   "source": "SCMP",
-   "channel": "World",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378443/how-iran-war-tested-china-trump-and-asia-top-10-scmp-analysis-pieces-2026",
-   "published_at": "2026-12-28T03:20:08Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "title_zh": "伊朗战争如何考验中国、特朗普与亚洲：2026年十大 SCMP 分析文章",
-   "summary_zh": "敬请关注 SCMP 对美以两国对伊朗战争及其深远影响的深度报道与分析——这场战争的影响遍及中国、亚洲乃至全球。若您希望阅读更多我们的报道，请考虑订阅。1. 特朗普离开时表示，在美国之后，结束伊朗战争“已无好的选择”",
-   "place_zh": "以色列"
-  },
-  {
-   "id": "7cc0e79ae2d8235e",
-   "title": "Traders urge govt to refine, renegotiate several free-trade agreements",
-   "summary": "LAHORE: The Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to review and renegotiate various free-trade agreements (FTAs), saying several of them were not negotiated properly and needed to be improved in the national interest. Speaking t",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2054290/traders-urge-govt-to-refine-renegotiate-several-free-trade-agreements",
-   "published_at": "2026-12-28T03:17:20Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Pakistan",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 30.4,
-   "lon": 69.3,
-   "title_zh": "贸易商呼吁政府修订并重新协商多项自由贸易协定",
-   "summary_zh": "拉合尔：巴基斯坦工商会联合会（FPCCI）已呼吁政府重新审视并重新协商多项自由贸易协定（FTA），并指出其中若干协定的谈判过程并不妥当，有必要根据国家利益对其进行改进。在发言中",
-   "place_zh": "巴基斯坦"
-  },
-  {
-   "id": "a4f375a6e1635d9c",
-   "title": "Nat­ional Highway Authority teams mobilised to clear roads",
-   "summary": "ISLAMABAD: The Nat­ional Highway Authority (NHA) and the Gilgit-Baltistan (GB) authorities are scrambling manpower and machinery for clearing roads covered by snow so that the locals and tourists in Khyber Pakhtunkhwa (KP) and GB do not face travel disruptions. On the directives ",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2054293/national-highway-authority-teams-mobilised-to-clear-roads",
-   "published_at": "2026-12-28T03:12:38Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Islamabad, Pakistan",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 33.7,
-   "lon": 73.1,
-   "title_zh": "国家公路管理局已调派工作组，负责清理道路",
-   "summary_zh": "伊斯兰堡：国家公路管理局（NHA）与吉尔吉特—巴尔蒂斯坦（GB）当局正紧急调配人力与机械设备，以清理被积雪覆盖的道路，确保开伯尔-普什图赫瓦省（KP）及吉尔吉特—巴尔蒂斯坦地区的当地居民与游客不会遭遇交通中断。根据相关指令",
-   "place_zh": "巴基斯坦伊斯兰堡"
-  },
-  {
    "id": "c3697ca0b5928efe",
    "title": "Ousted PM Hasina barred from entering Bangladesh, 7 killed in clashes",
    "summary": "Hasina reached the border’s zero line in a golf cart before stepping out and walking towards Bangladesh.",
@@ -20516,6 +20473,26 @@
    "lon": 90.4,
    "title_zh": "遭罢免的总理哈西娜被禁止进入孟加拉国；冲突中7人死亡",
    "summary_zh": "哈西娜乘坐高尔夫球车抵达边境零点线后，随即下车并向孟加拉国方向步行。",
+   "place_zh": "孟加拉国"
+  },
+  {
+   "id": "737401c3d06f4e4f",
+   "title": "2 killed at pro-Hasina march, army deployed in Bangladesh: 10 points",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/awami-league-leaders-sheikh-hasina-return-to-bangladesh-kolkata-india-petrapole-border-dhaka-on-high-alert-11023410/",
+   "published_at": "2026-12-28T01:52:09Z",
+   "category": "社会",
+   "importance": 4,
+   "expiry_minutes": 480,
+   "place": "Bangladesh",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 23.7,
+   "lon": 90.4,
+   "title_zh": "支持哈西娜的游行中至少2人死亡；孟加拉国部署军队：10点",
+   "summary_zh": "",
    "place_zh": "孟加拉国"
   },
   {
@@ -20594,6 +20571,9 @@
    "region": "非洲",
    "lat": 5.7,
    "lon": 12.3,
+   "also_sources": [
+    "Globe and Mail"
+   ],
    "title_zh": "喀麦隆某说唱歌手演唱会发生人群挤压事故，至少21人死亡",
    "summary_zh": "该演唱会原定于周六（2026年12月26日）晚间在首都雅温德的一座军事体育场举行",
    "place_zh": "喀麦隆"
@@ -20719,6 +20699,26 @@
    "place_zh": "厄瓜多尔"
   },
   {
+   "id": "558f5be9622ea3b5",
+   "title": "4 killed after helicopter carrying construction material crashes in Nepal’s Dolakha",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/four-bodies-found-simrik-air-helicopter-crashes-nepal-dolakha-zipline-11022602/",
+   "published_at": "2026-12-27T06:24:26Z",
+   "category": "社会",
+   "importance": 4,
+   "expiry_minutes": 480,
+   "place": "Nepal",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 28.4,
+   "lon": 84.1,
+   "title_zh": "尼泊尔多拉卡县一架运送建筑材料的直升机坠毁，造成4人死亡",
+   "summary_zh": "",
+   "place_zh": "尼泊尔"
+  },
+  {
    "id": "3e3beadc6fcef13e",
    "title": "Hezbollah confirms its top military commander was assassinated by Israel",
    "summary": "The Israeli Defense Forces assassinated Hezbollah's top military commander in an air strike on Saturday, two Israeli officials said. Why it matters: The strike is the most significant the IDF has conducted since the new Israeli government, led by Gadi Eisenkot, took office earlie",
@@ -20740,6 +20740,11 @@
   }
  ],
  "translation_failures": {
+  "94ac04b3a907ea0d": [
+   1798494332.7131684,
+   "rahulgandhiinsultedtribalsbycallingthemvanvasisaysministerjualoram",
+   2
+  ],
   "05f1b812cdc75e70": [
    1798493733.4476762,
    "southfloridareactionstousmilitarystrikeincuba",
@@ -20748,6 +20753,11 @@
   "bb1a88952511643b": [
    1798493733.4477093,
    "cubanpresidentdeniesustalkswarnsofbeingdraggedintowar",
+   2
+  ],
+  "2af104d7e050ceeb": [
+   1798494332.713232,
+   "werenotfinishedtrumpsaysafterstrikeoncuba",
    2
   ],
   "aa4e7b8542a603ee": [
@@ -20763,6 +20773,11 @@
   "93aeb6aafc9c833f": [
    1798485951.2782676,
    "strikesoncubahighlightlatinamericassplitoveruspolicy",
+   2
+  ],
+  "fd68882da14fd09d": [
+   1798494332.7133865,
+   "bewareofroamingtigerarunachaltownwarned",
    2
   ]
  }
