@@ -1,7 +1,8 @@
 "use strict";
 const $ = (s) => document.querySelector(s);
 const CATS = ["政治","经济","市场","冲突","灾害","科技","社会","气候"];
-const CAT_COLORS = {"政治":"#0a84ff","经济":"#ffd60a","市场":"#ff453a","冲突":"#ff375f","灾害":"#ff9f0a","科技":"#64d2ff","社会":"#bf5af2","气候":"#30d158"};
+const CAT_COLORS = {"政治":"#007aff","经济":"#ff9500","市场":"#ff3b30","冲突":"#af52de","灾害":"#ff6b00","科技":"#32ade6","社会":"#ff2d55","气候":"#34c759"}; /* iOS system colors, dots only */
+const REDUCED_MOTION = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const REGIONS = ["亚洲","欧洲","北美","南美","中东","非洲","大洋洲","全球"];
 let DATA = {items:[], markets:[], sources:[], generated_at:null};
 let state = {view:"home", cat:"全部", region:"全部", imp:0, query:"", selected:null,
@@ -93,7 +94,7 @@ function drawGlobe(canvas){
   const grad=ctx.createRadialGradient(gx,gy,R*.1,cx,cy,R*1.25);
   grad.addColorStop(0,"#1d4e79"); grad.addColorStop(.45,"#123a63"); grad.addColorStop(.72,"#0a1f3d"); grad.addColorStop(1,"#050d1f");
   ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fillStyle=grad;ctx.fill();
-  ctx.strokeStyle="rgba(125,211,252,.35)";ctx.lineWidth=1.2;ctx.stroke();
+  ctx.strokeStyle="rgba(160,200,240,.28)";ctx.lineWidth=1;ctx.stroke();
   // graticule
   ctx.strokeStyle="rgba(148,197,255,.10)";ctx.lineWidth=1;
   for(let lon=-180;lon<180;lon+=30){ctx.beginPath();let started=false;
@@ -111,7 +112,7 @@ function drawGlobe(canvas){
     ctx.beginPath();ctx.arc(p.x,p.y,dotR,0,7);ctx.fill();
   }
   // news light points
-  const hits=[], pulse=1+.25*Math.sin(Date.now()/420);
+  const hits=[], pulse=REDUCED_MOTION?1:1+.22*Math.sin(Date.now()/460);
   for(const item of DATA.items){
     if(!activeAt(item,when)) continue;
     const p=project(item.lon,item.lat,cx,cy,R); if(!p) continue;
@@ -140,7 +141,7 @@ function newsRow(item){
     <span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>
     <span class="news-main"><span class="news-title">${esc(item.title)}</span>
     <span class="news-meta"><span class="imp">${"●".repeat(item.importance)}</span>
-    <span>${esc(item.source)}</span><span>${item.place?esc(item.place):"全球"}</span>
+    <span class="src">${esc(item.source)}</span><span>${item.place?esc(item.place):"全球"}</span>
     <span>${fmtBJ.format(p)} 北京时间 · ${relTime(p,now)}</span></span></span>
     <span class="chev">›</span></button>`;
 }
@@ -165,9 +166,17 @@ function renderHome(){
   const list=(top.length?top:DATA.items.slice(0,6));
   $("#topStories").innerHTML=list.map(newsRow).join("")||'<div class="empty">暂无要闻</div>';
   bindRows($("#topStories"));
+  const hero=list[0], hs=$("#heroStory");
+  if(hero&&hs){
+    hs.hidden=false;
+    hs.innerHTML=`<span class="hs-kicker">头条 · ${esc(hero.category)}</span>
+      <span class="hs-title">${esc(hero.title)}</span>
+      <span class="hs-meta">${esc(hero.source)}${hero.place?" · "+esc(hero.place):""} · ${relTime(new Date(hero.published_at),now)}</span>`;
+    hs.onclick=()=>openDetail(hero);
+  } else if(hs){ hs.hidden=true; }
   $("#marketStrip").innerHTML=DATA.markets.map(m=>
-    `<div class="market-chip"><span>${esc(m.name)}</span><b>${m.price.toLocaleString()}</b>
-     <span class="${m.change_pct>=0?"up":"down"}">${m.change_pct>=0?"▲":"▼"} ${Math.abs(m.change_pct)}%</span></div>`).join("");
+    `<div class="market-chip"><span class="m-name">${esc(m.name)}</span><b>${m.price.toLocaleString()}</b>
+     <span class="m-chg ${m.change_pct>=0?"up":"down"}">${m.change_pct>=0?"▲":"▼"} ${Math.abs(m.change_pct)}%</span></div>`).join("");
   $("#catGrid").innerHTML=CATS.map(c=>{
     const n=DATA.items.filter(i=>i.category===c).length;
     return `<button class="cat-tile" data-cat="${c}"><b><span class="cat-dot" style="display:inline-block;background:${CAT_COLORS[c]}"></span> ${c}</b><span>${n} 条快讯</span></button>`;
@@ -207,11 +216,16 @@ function drawTimeline(){
     if(age>=0&&age<24) buckets[47-Math.floor(age*2)]++;
   }
   const max=Math.max(1,...buckets), bw=w/48;
+  const cursorFrac=(+$("#timeline").value)/1440;
   buckets.forEach((v,i)=>{
-    ctx.fillStyle="rgba(10,132,255,.75)";
+    ctx.fillStyle=(i+.5)/48<=cursorFrac?"rgba(0,122,255,.85)":"rgba(120,120,128,.3)";
     const bh=Math.max(2,v/max*(h-6));
     ctx.beginPath();ctx.roundRect(i*bw+1,h-bh,bw-2,bh,2);ctx.fill();
   });
+  if(cursorFrac<1){
+    ctx.fillStyle="#ff3b30";
+    ctx.fillRect(cursorFrac*w-1,0,2,h);
+  }
 }
 function renderMarket(){
   $("#marketList").innerHTML=DATA.markets.map(m=>
@@ -228,8 +242,10 @@ function openDetail(item){
   const localT=item.lon!=null?new Date(p.getTime()+Math.round(item.lon/15)*3600000):null;
   const related=DATA.items.filter(i=>i.id!==item.id&&(i.region===item.region||i.category===item.category)).slice(0,5);
   $("#detailBody").innerHTML=`
-    <span class="tag">${item.category} · 重要性 ${item.importance}/5</span>
+    <div class="detail-head">
+    <span class="tag" style="color:${CAT_COLORS[item.category]}"><span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>${item.category} · 重要性 ${item.importance}/5</span>
     <h1>${esc(item.title)}</h1>
+    </div>
     <p class="detail-summary">${esc(item.summary||"（该来源未提供摘要，请阅读原文。）")}</p>
     <div class="card info-card">
       <div class="info-row"><span>来源</span><b>${esc(item.source)} · ${esc(item.channel)}</b></div>
@@ -240,7 +256,7 @@ function openDetail(item){
     </div>
     <div class="detail-actions">
       <a class="primary-btn" href="${esc(item.url)}" target="_blank" rel="noopener">阅读原文 ↗</a>
-      ${item.lat!=null?'<button class="secondary-btn" id="locateBtn">🌍 在地球仪查看</button>':""}
+      ${item.lat!=null?'<button class="secondary-btn" id="locateBtn">在地球仪查看</button>':""}
     </div>
     <h2 class="section-title">相关新闻</h2>
     <div class="card list-card" id="relatedList">${related.map(newsRow).join("")}</div>`;
@@ -253,8 +269,10 @@ function flyTo(lon,lat){ globe.targetLon=lon; globe.targetLat=Math.max(-55,Math.
 function showView(view, keepNav){
   if(view!=="detail") state.view=view;
   document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id==="view-"+view));
-  document.querySelectorAll("#mainNav button,#tabbar button").forEach(b=>
-    b.classList.toggle("active",b.dataset.view===(view==="detail"?state.lastView:view)));
+  document.querySelectorAll("#mainNav button,#tabbar button").forEach(b=>{
+    const on=b.dataset.view===(view==="detail"?state.lastView:view);
+    b.classList.toggle("active",on); b.setAttribute("aria-pressed",on);
+  });
   window.scrollTo({top:0});
   if(view==="home")renderHome(); if(view==="news")renderNews();
   if(view==="globe")renderGlobePage(); if(view==="market")renderMarket();
@@ -263,13 +281,13 @@ function setCat(c){state.cat=c;syncChips();renderNews();}
 function setRegion(r){state.region=r;syncChips();renderNews();}
 function syncChips(){
   $("#catChips").innerHTML=["全部",...CATS].map(c=>
-    `<button class="chip ${state.cat===c?"active":""}" data-c="${c}">${c}</button>`).join("");
+    `<button class="chip ${state.cat===c?"active":""}" aria-pressed="${state.cat===c}" data-c="${c}">${c}</button>`).join("");
   $("#regionChips").innerHTML=["全部",...REGIONS].map(r=>
-    `<button class="chip ${state.region===r?"active":""}" data-r="${r}">${r}</button>`).join("");
+    `<button class="chip ${state.region===r?"active":""}" aria-pressed="${state.region===r}" data-r="${r}">${r}</button>`).join("");
   $("#sideCats").innerHTML=CATS.map(c=>
-    `<button data-c="${c}" class="${state.cat===c?"active":""}">${c}<span class="n">${DATA.items.filter(i=>i.category===c).length}</span></button>`).join("");
+    `<button data-c="${c}" aria-pressed="${state.cat===c}" class="${state.cat===c?"active":""}">${c}<span class="n">${DATA.items.filter(i=>i.category===c).length}</span></button>`).join("");
   $("#sideRegions").innerHTML=REGIONS.map(r=>
-    `<button data-r="${r}" class="${state.region===r?"active":""}">${r}<span class="n">${DATA.items.filter(i=>i.region===r).length}</span></button>`).join("");
+    `<button data-r="${r}" aria-pressed="${state.region===r}" class="${state.region===r?"active":""}">${r}<span class="n">${DATA.items.filter(i=>i.region===r).length}</span></button>`).join("");
   document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{setCat(b.dataset.c);showView("news");});
   document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{setRegion(b.dataset.r);showView("news");});
 }
@@ -314,7 +332,7 @@ function animate(){
     let d=((globe.targetLon-globe.lon+540)%360)-180;
     globe.lon+=d*.07; globe.lat+=(globe.targetLat-globe.lat)*.07;
     if(Math.abs(d)<.4) globe.targetLon=null;
-  } else if(!globe.dragging && !state.cursor && state.view!=="detail"){
+  } else if(!REDUCED_MOTION && !globe.dragging && !state.cursor && state.view!=="detail"){
     globe.lon+=.018; // slow idle rotation in live mode
   }
   drawGlobe($("#homeGlobe")); drawGlobe($("#mainGlobe"));
@@ -327,7 +345,7 @@ function initControls(){
   $("#searchBox").addEventListener("input",e=>{state.query=e.target.value;renderNews();});
   document.querySelectorAll("#impSeg button").forEach(b=>b.onclick=()=>{
     state.imp=+b.dataset.imp;
-    document.querySelectorAll("#impSeg button").forEach(x=>x.classList.toggle("active",x===b));
+    document.querySelectorAll("#impSeg button").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-pressed",x===b);});
     renderNews();
   });
   const tl=$("#timeline");

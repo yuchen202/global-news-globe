@@ -1,111 +1,315 @@
+/* Global News Globe — Apple Human Interface Guidelines
+   Clarity / Deference / Depth.
+   Light iOS grouped background; the dark globe card is the only
+   dramatic element. One accent (systemBlue). No gradients, no glow,
+   no glass-everywhere: material blur only on sidebar / tab bar,
+   where iOS itself uses it. Type scale follows HIG:
+   Large Title 34 · Title1 28 · Title2 22 · Headline 17 semibold ·
+   Body 17 · Subheadline 15 · Footnote 13 · Caption 12. */
 :root{
-  --bg:#050914; --bg2:#0a1122; --card:rgba(255,255,255,.06); --card2:rgba(255,255,255,.09);
-  --text:#f5f7fa; --muted:#9aa7bd; --line:rgba(255,255,255,.09); --blue:#0a84ff;
-  --red:#ff453a; --green:#30d158; --amber:#ffd60a; --radius:20px;
-  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;
+  /* iOS semantic colors (light) */
+  --system-bg:#f2f2f7;                 /* systemGroupedBackground */
+  --card:#ffffff;                      /* secondarySystemGroupedBackground */
+  --fill:rgba(120,120,128,.12);        /* tertiarySystemFill (search/segmented) */
+  --fill-2:rgba(120,120,128,.18);
+  --label:#000000;
+  --secondary-label:rgba(60,60,67,.78); /* darkened slightly for contrast */
+  --tertiary-label:rgba(60,60,67,.48);
+  --separator:rgba(60,60,67,.16);
+  --blue:#007aff;                      /* systemBlue — the single accent */
+  --red:#ff3b30; --green:#34c759; --amber:#ff9500;
+  --globe-bg:#0b1a30;                  /* dark hero card only */
+  --r-card:14px; --r-control:10px;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;
 }
-*{box-sizing:border-box} html,body{margin:0;padding:0}
-body{background:radial-gradient(1100px 700px at 75% -10%,#14305e 0%,transparent 55%),radial-gradient(900px 600px at -10% 30%,#0d2b3a 0%,transparent 50%),linear-gradient(180deg,var(--bg2),var(--bg));color:var(--text);min-height:100vh}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-#app{display:flex;max-width:1440px;margin:0 auto;min-height:100vh}
-/* Sidebar (tablet / desktop) */
-#sidebar{width:248px;flex:0 0 248px;padding:26px 16px;position:sticky;top:0;height:100vh;overflow:auto;border-right:1px solid var(--line);backdrop-filter:blur(20px);background:rgba(10,16,32,.55)}
-.brand{display:flex;gap:12px;align-items:center;padding:4px 8px 22px}
-.brand-globe{font-size:34px}.brand strong{display:block;font-size:18px}.brand span{color:var(--muted);font-size:12px}
-#mainNav{display:grid;gap:6px}
-#mainNav button{text-align:left;padding:12px 14px;border-radius:14px;font-size:16px;color:var(--text)}
-#mainNav button.active{background:var(--blue);color:#fff;font-weight:600}
-#mainNav button:hover:not(.active){background:var(--card2)}
-.side-group{margin-top:26px}.side-group h3{color:var(--muted);font-size:12px;letter-spacing:.08em;margin:0 8px 8px}
-.side-group button{display:flex;justify-content:space-between;width:100%;text-align:left;padding:9px 12px;border-radius:11px;color:var(--text);font-size:14px}
-.side-group button:hover{background:var(--card2)}.side-group button.active{background:rgba(10,132,255,.22)}
-.side-group .n{color:var(--muted);font-variant-numeric:tabular-nums}
-.side-note{color:var(--muted);font-size:12px;padding:18px 8px;line-height:1.6}
-/* Content */
-#content{flex:1;min-width:0;padding:30px 34px 90px}
-.view{display:none}.view.active{display:block;animation:fade .35s ease}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.large-title{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:18px}
-.large-title h1{font-size:36px;margin:0;letter-spacing:-.02em}
-.large-title p{color:var(--muted);margin:6px 0 0;font-size:14px}
-.live-clock{text-align:right}.live-clock span{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums}
-.live-clock small{display:block;color:var(--muted)}
-.clocks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
-.clock{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;backdrop-filter:blur(14px)}
-.clock b{font-size:20px;font-variant-numeric:tabular-nums}.clock span{display:block;color:var(--muted);font-size:12px;margin-top:2px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);backdrop-filter:blur(16px)}
-.globe-card{position:relative;overflow:hidden;padding:10px}
-.globe-card canvas{width:100%;display:block;touch-action:none;cursor:grab}
-#homeGlobe{height:min(52vh,520px)} #mainGlobe{height:min(68vh,680px)}
-.globe-legend{display:flex;gap:16px;flex-wrap:wrap;align-items:center;padding:10px 12px 4px;color:var(--muted);font-size:13px}
-.globe-legend strong{margin-left:auto;color:var(--text)}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
-.dot.day{background:#7dd3fc}.dot.term{background:var(--amber)}.dot.night{background:#334155;box-shadow:0 0 6px #fbbf24}
-.globe-open{position:absolute;right:18px;top:18px;background:rgba(10,132,255,.9);color:#fff;padding:9px 14px;border-radius:999px;font-weight:600}
-.market-strip{display:flex;gap:12px;overflow-x:auto;padding:16px 2px 4px;scrollbar-width:none}
-.market-chip{flex:0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;min-width:132px}
-.market-chip span{color:var(--muted);font-size:12px}.market-chip b{display:block;font-size:19px;margin:3px 0;font-variant-numeric:tabular-nums}
-.up{color:var(--red)}.down{color:var(--green)} /* 红涨绿跌 */
-.section-title{font-size:21px;margin:28px 4px 12px}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--font);background:var(--system-bg);color:var(--label);
+  min-height:100vh;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+::selection{background:rgba(0,122,255,.22)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
+svg{width:22px;height:22px;flex:0 0 auto}
+#app{display:flex;max-width:1460px;margin:0 auto;min-height:100vh}
+
+/* ---------- Sidebar (iPad / desktop, iOS sidebar material) ---------- */
+#sidebar{
+  width:264px;flex:0 0 264px;padding:24px 12px 20px;
+  position:sticky;top:0;height:100vh;overflow-y:auto;overscroll-behavior:contain;
+  border-right:1px solid var(--separator);
+  background:rgba(249,249,251,.82);
+  backdrop-filter:blur(20px) saturate(1.6);-webkit-backdrop-filter:blur(20px) saturate(1.6);
+  scrollbar-width:thin;scrollbar-color:rgba(60,60,67,.25) transparent;
+}
+.brand{display:flex;gap:12px;align-items:center;padding:4px 12px 24px}
+.brand-globe{
+  width:40px;height:40px;border-radius:10px;display:grid;place-items:center;
+  background:var(--blue);color:#fff;
+}
+.brand-globe svg{width:24px;height:24px}
+.brand strong{display:block;font-size:17px;font-weight:600;letter-spacing:-.01em}
+.brand span{color:var(--secondary-label);font-size:12px}
+#mainNav{display:grid;gap:2px}
+#mainNav button{
+  display:flex;align-items:center;gap:12px;min-height:44px;
+  text-align:left;padding:10px 12px;border-radius:10px;
+  font-size:17px;color:var(--label);transition:background .15s ease;
+}
+#mainNav button svg{width:22px;height:22px;color:var(--blue)}
+#mainNav button:hover:not(.active){background:rgba(120,120,128,.1)}
+#mainNav button.active{background:rgba(120,120,128,.16);font-weight:600}
+.side-group{margin-top:28px}
+.side-group h3{color:var(--secondary-label);font-size:13px;font-weight:400;margin:0 12px 6px}
+.side-group button{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  width:100%;min-height:44px;text-align:left;padding:10px 12px;border-radius:10px;
+  font-size:15px;color:var(--label);transition:background .15s ease;
+}
+.side-group button:hover{background:rgba(120,120,128,.1)}
+.side-group button.active{background:rgba(120,120,128,.16);font-weight:600}
+.side-group .n{color:var(--tertiary-label);font-size:13px;font-variant-numeric:tabular-nums}
+.side-note{color:var(--secondary-label);font-size:12px;padding:24px 12px 0;line-height:1.6}
+
+/* ---------- Content scaffold ---------- */
+#content{flex:1;min-width:0;width:100%;max-width:980px;margin:0 auto;padding:28px 24px 80px}
+.view{display:none}
+.view.active{display:block;animation:view-in .25s ease}
+@keyframes view-in{from{opacity:0}to{opacity:1}}
+
+.large-title{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:20px}
+.large-title h1{font-size:34px;line-height:1.12;margin:0;font-weight:700;letter-spacing:-.02em} /* Large Title */
+.large-title p{color:var(--secondary-label);margin:4px 0 0;font-size:15px}                    /* Subheadline */
+.live-clock{text-align:right;flex:0 0 auto}
+.live-clock span{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}            /* Title2 */
+.live-clock small{display:block;color:var(--secondary-label);font-size:12px;margin-top:2px}     /* Caption */
+.section-title{font-size:22px;font-weight:700;letter-spacing:-.01em;margin:32px 0 12px}        /* Title2 */
+
+.card{background:var(--card);border-radius:var(--r-card)}
+
+/* ---------- Globe hero (the one dark element) ---------- */
+.globe-card{background:var(--globe-bg);overflow:hidden;padding:8px 8px 4px}
+.globe-card canvas{width:100%;display:block;touch-action:none;cursor:grab;border-radius:8px}
+.globe-card canvas:active{cursor:grabbing}
+#homeGlobe{height:min(52vh,520px)}
+#mainGlobe{height:min(66vh,660px)}
+.globe-legend{
+  display:flex;gap:16px;flex-wrap:wrap;align-items:center;
+  padding:10px 12px 10px;color:rgba(235,235,245,.66);font-size:13px;
+}
+.globe-legend strong{margin-left:auto;color:#fff;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.dot.day{background:#7dd3fc}.dot.term{background:#ffd60a}.dot.night{background:#3a4a63;box-shadow:inset 0 0 0 1px rgba(255,214,10,.5)}
+.globe-open{
+  position:absolute;right:20px;top:20px;min-height:44px;
+  display:inline-flex;align-items:center;gap:1px;
+  background:rgba(255,255,255,.92);color:var(--blue);
+  padding:10px 14px;border-radius:999px;font-size:15px;font-weight:600;
+  transition:background .15s ease;
+}
+.globe-card{position:relative}
+.globe-open svg{width:15px;height:15px}
+.globe-open:hover{background:#fff}
+.globe-open:active{opacity:.75}
+/* Top story: plain editorial block under the globe, no glass overlay */
+.hero-story{
+  display:block;width:calc(100% - 8px);margin:4px;text-align:left;
+  padding:14px 14px 12px;border-radius:10px;background:rgba(255,255,255,.06);
+  transition:background .15s ease;
+}
+.hero-story:hover{background:rgba(255,255,255,.1)}
+.hero-story .hs-kicker{font-size:12px;font-weight:700;letter-spacing:.08em;color:#ff9f0a;text-transform:uppercase}
+.hero-story .hs-title{display:block;margin-top:5px;font-size:17px;font-weight:600;line-height:1.42;color:#fff}
+.hero-story .hs-meta{display:block;margin-top:5px;font-size:13px;color:rgba(235,235,245,.66)}
+
+/* ---------- World clocks: one grouped card, hairline dividers ---------- */
+.clocks{
+  display:grid;grid-template-columns:repeat(4,1fr);margin-top:16px;
+  background:var(--card);border-radius:var(--r-card);overflow:hidden;
+}
+.clock{padding:14px 16px;position:relative}
+.clock+.clock::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:1px;background:var(--separator)}
+.clock b{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.clock span{display:block;color:var(--secondary-label);font-size:12px;margin-top:3px}
+
+/* ---------- Market strip: Stocks-app style, static scroll ---------- */
+.market-strip{
+  margin-top:12px;display:flex;overflow-x:auto;background:var(--card);
+  border-radius:var(--r-card);scrollbar-width:none;-webkit-overflow-scrolling:touch;
+}
+.market-strip::-webkit-scrollbar{display:none}
+.market-chip{
+  flex:0 0 auto;display:flex;align-items:baseline;gap:8px;min-height:52px;
+  padding:14px 16px;position:relative;font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.market-chip+.market-chip::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:1px;background:var(--separator)}
+.market-chip .m-name{color:var(--secondary-label);font-size:13px}
+.market-chip b{font-size:16px;font-weight:600}
+.market-chip .m-chg{font-size:13px;font-weight:600}
+.up{color:var(--red)} .down{color:#248a3d} /* 红涨绿跌; green darkened for light bg */
+
+/* ---------- Grouped news list (inset grouped, hairlines) ---------- */
 .list-card{overflow:hidden}
-.news-row{display:flex;gap:12px;width:100%;text-align:left;padding:15px 18px;border-bottom:1px solid var(--line);align-items:flex-start}
-.news-row:last-child{border-bottom:0}.news-row:hover{background:var(--card2)}
-.cat-dot{width:10px;height:10px;border-radius:50%;margin-top:7px;flex:0 0 10px}
-.news-main{flex:1;min-width:0}.news-title{font-size:16px;line-height:1.45;font-weight:600}
-.news-meta{color:var(--muted);font-size:12.5px;margin-top:5px;display:flex;gap:10px;flex-wrap:wrap}
-.imp{color:var(--amber);letter-spacing:1px}.chev{color:var(--muted);align-self:center}
+.news-row{
+  display:flex;gap:12px;width:100%;min-height:56px;text-align:left;
+  padding:14px 16px;align-items:flex-start;position:relative;
+  transition:background .12s ease;
+}
+.news-row+.news-row::before,.hour-head+.news-row::before{
+  content:"";position:absolute;left:37px;right:0;top:0;height:1px;background:var(--separator);
+}
+.news-row:hover{background:rgba(120,120,128,.06)}
+.news-row:active{background:rgba(120,120,128,.14)}
+.cat-dot{width:8px;height:8px;border-radius:50%;margin-top:8px;flex:0 0 8px}
+.news-main{flex:1;min-width:0}
+.news-title{display:block;font-size:17px;line-height:1.4;font-weight:600;letter-spacing:-.01em} /* Headline */
+.news-meta{color:var(--secondary-label);font-size:13px;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-variant-numeric:tabular-nums} /* Footnote */
+.news-meta .src{font-weight:600;color:var(--label)}
+.imp{color:var(--amber);font-size:7px;letter-spacing:2.5px}
+.chev{color:var(--tertiary-label);align-self:center;font-size:18px;line-height:1}
+.hour-head{padding:18px 16px 6px;color:var(--secondary-label);font-size:13px;font-weight:600}
+.empty{padding:40px 20px;text-align:center;color:var(--secondary-label);font-size:15px}
+
+/* ---------- Category tiles: plain grouped cells ---------- */
 .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.cat-tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:left}
-.cat-tile b{font-size:17px}.cat-tile span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
-/* News view */
-#searchBox{width:100%;padding:14px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px;outline:none}
-.segmented{display:flex;background:rgba(255,255,255,.08);border-radius:13px;padding:3px;margin:14px 0}
-.segmented button{flex:1;padding:9px;border-radius:10px;color:var(--muted);font-weight:600}
-.segmented button.active{background:rgba(255,255,255,.16);color:var(--text)}
-.chip-row{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
-.chip{flex:0 0 auto;padding:8px 15px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px}
-.chip.active{background:var(--blue);color:#fff;border-color:transparent}
-.hour-head{padding:14px 18px 4px;color:var(--muted);font-size:13px;font-weight:700}
-/* Timeline */
+.cat-tile{
+  min-height:80px;text-align:left;padding:16px;border-radius:var(--r-card);
+  background:var(--card);transition:background .12s ease;
+}
+.cat-tile:hover{background:#fbfbfc}
+.cat-tile:active{background:rgba(120,120,128,.14)}
+.cat-tile b{font-size:17px;font-weight:600;display:flex;align-items:center;gap:8px}
+.cat-tile b .cat-dot{margin:0}
+.cat-tile span{display:block;color:var(--secondary-label);font-size:13px;margin-top:6px;font-variant-numeric:tabular-nums}
+
+/* ---------- News controls (iOS search field / segmented / pills) ---------- */
+.search-wrap{position:relative}
+.search-wrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--secondary-label);pointer-events:none}
+#searchBox{
+  width:100%;min-height:44px;padding:11px 16px 11px 38px;border-radius:var(--r-control);
+  border:0;background:var(--fill);color:var(--label);font-size:17px;outline:none;
+}
+#searchBox::placeholder{color:var(--secondary-label)}
+#searchBox:focus{background:var(--fill-2)}
+.segmented{display:flex;background:var(--fill);border-radius:9px;padding:2px;margin:16px 0 12px}
+.segmented button{
+  flex:1;min-height:40px;padding:8px;border-radius:7px;
+  color:var(--label);font-size:15px;font-weight:500;transition:background .15s ease;
+}
+.segmented button.active{background:#fff;font-weight:600;box-shadow:0 3px 8px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04)}
+.chip-row{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chip-row::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;min-height:44px;padding:10px 16px;border-radius:999px;
+  background:var(--fill);font-size:15px;color:var(--label);transition:background .12s ease,color .12s ease;
+}
+.chip:hover{background:var(--fill-2)}
+.chip.active{background:var(--label);color:#fff;font-weight:600}
+
+/* ---------- Timeline ---------- */
 .timeline-card{margin-top:16px;padding:18px}
 .timeline-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.timeline-head span{color:var(--muted);font-variant-numeric:tabular-nums}
-.pill-btn{margin-left:auto;background:rgba(10,132,255,.2);color:#7cc0ff;padding:8px 14px;border-radius:999px;font-weight:600}
+.timeline-head strong{font-size:17px;font-weight:600}
+.timeline-head span{color:var(--secondary-label);font-size:13px;font-variant-numeric:tabular-nums}
+.pill-btn{
+  margin-left:auto;min-height:44px;background:var(--fill);color:var(--blue);
+  padding:10px 16px;border-radius:999px;font-size:15px;font-weight:600;
+}
+.pill-btn:hover{background:var(--fill-2)}
+.pill-btn:active{opacity:.7}
+.pill-btn.ghost{color:var(--label)}
 .pill-btn+.pill-btn{margin-left:0}
-#timelineBars{width:100%;display:block;margin-top:12px}
-#timeline{width:100%;accent-color:var(--blue);height:34px}
-.timeline-scale{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
-.hint{color:var(--muted);font-size:13px;line-height:1.6;margin:10px 0 0}
-/* Market */
-.market-row{display:flex;align-items:center;gap:14px;padding:16px 18px;border-bottom:1px solid var(--line)}
-.market-row:last-child{border-bottom:0}.market-row b{font-size:17px}
-.market-row .price{margin-left:auto;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
-.market-row .chg{width:86px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
-/* Detail */
-.back-btn{color:var(--blue);font-size:17px;font-weight:600;padding:8px 0 16px}
-#detailBody h1{font-size:30px;line-height:1.3;margin:8px 0 14px}
-.detail-summary{font-size:17px;line-height:1.7;color:#dbe4f2}
+#timelineBars{width:100%;display:block;margin-top:14px}
+#timeline{width:100%;accent-color:var(--blue);height:44px;cursor:pointer}
+.timeline-scale{display:flex;justify-content:space-between;color:var(--secondary-label);font-size:12px}
+.hint{color:var(--secondary-label);font-size:13px;line-height:1.6;margin:12px 0 0}
+
+/* ---------- Market list ---------- */
+.market-row{display:flex;align-items:center;gap:14px;min-height:56px;padding:12px 16px;position:relative}
+.market-row+.market-row::before{content:"";position:absolute;left:16px;right:0;top:0;height:1px;background:var(--separator)}
+.market-row b{font-size:17px;font-weight:600}
+.market-row .price{margin-left:auto;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+.market-row .chg{
+  min-width:80px;text-align:center;padding:4px 8px;border-radius:6px;color:#fff;
+  font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;
+}
+.market-row .chg.up{background:var(--red)}
+.market-row .chg.down{background:var(--green)}
+
+/* ---------- Detail (Apple News article style) ---------- */
+#view-detail{max-width:760px;margin:0 auto}
+.back-btn{
+  display:inline-flex;align-items:center;gap:1px;min-height:44px;
+  color:var(--blue);font-size:17px;padding:8px 10px 8px 0;margin-bottom:8px;
+}
+.back-btn svg{width:20px;height:20px}
+.detail-head{background:var(--card);border-radius:var(--r-card);padding:22px;margin-bottom:16px}
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.tag .cat-dot{margin:0}
+#detailBody h1{font-size:28px;line-height:1.28;font-weight:700;letter-spacing:-.02em;margin:10px 0 0} /* Title1 */
+.detail-summary{font-size:17px;line-height:1.65;color:var(--label);margin:0 2px}                      /* Body */
 .info-card{margin:20px 0;overflow:hidden}
-.info-row{display:flex;justify-content:space-between;gap:20px;padding:14px 18px;border-bottom:1px solid var(--line);font-size:15px}
-.info-row:last-child{border-bottom:0}.info-row span{color:var(--muted)}
+.info-row{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:52px;padding:12px 16px;position:relative;font-size:15px}
+.info-row+.info-row::before{content:"";position:absolute;left:16px;right:0;top:0;height:1px;background:var(--separator)}
+.info-row span{color:var(--secondary-label);flex:0 0 auto}
+.info-row b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
 .detail-actions{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
-.primary-btn{background:var(--blue);color:#fff;padding:13px 22px;border-radius:14px;font-weight:700;text-decoration:none;display:inline-block}
-.secondary-btn{background:var(--card2);padding:13px 22px;border-radius:14px;font-weight:600}
-.tag{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(10,132,255,.2);color:#7cc0ff;font-size:13px;font-weight:600}
-footer{color:var(--muted);font-size:12.5px;line-height:1.7;margin-top:44px}
-.empty{padding:36px;text-align:center;color:var(--muted)}
-/* Tab bar (phone) */
+.primary-btn,.secondary-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:50px;
+  padding:13px 22px;border-radius:12px;font-size:17px;font-weight:600;text-decoration:none;
+  transition:opacity .12s ease,background .12s ease;
+}
+.primary-btn{background:var(--blue);color:#fff}
+.primary-btn:hover{opacity:.88}
+.secondary-btn{background:var(--fill);color:var(--blue)}
+.secondary-btn:hover{background:var(--fill-2)}
+.primary-btn:active,.secondary-btn:active{opacity:.7}
+
+footer{color:var(--secondary-label);font-size:12px;line-height:1.65;margin-top:40px}
+
+/* ---------- Tab bar (phone, iOS material) ---------- */
 #tabbar{display:none}
+@media (max-width:1100px){
+  #content{padding:24px 20px 80px}   /* tablet margin 20 */
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+}
 @media (max-width:860px){
   #sidebar{display:none}
-  #content{padding:20px 16px 110px}
-  .large-title h1{font-size:30px}.live-clock span{font-size:21px}
-  .clocks{grid-template-columns:repeat(2,1fr)}
+  #content{padding:20px 16px 108px}  /* phone margin 16 */
+  .large-title{margin-bottom:16px}
+  #homeGlobe{height:min(42vh,420px)}
+  #mainGlobe{height:min(54vh,560px)}
+  .globe-open{right:16px;top:16px}
+  .clocks{grid-template-columns:repeat(4,1fr)}
+  .clock{padding:12px 8px;text-align:center}
+  .clock b{font-size:16px}
+  .clock span{font-size:12px}
   .cat-grid{grid-template-columns:repeat(2,1fr)}
-  #homeGlobe{height:44vh}#mainGlobe{height:56vh}
-  #tabbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;
-    background:rgba(16,24,44,.78);backdrop-filter:blur(22px);border:1px solid var(--line);border-radius:24px;padding:8px}
-  #tabbar button{flex:1;display:grid;gap:2px;justify-items:center;padding:7px 0;border-radius:16px;color:var(--muted);font-size:11px}
-  #tabbar button span{font-size:21px}
-  #tabbar button.active{color:#fff;background:rgba(10,132,255,.35)}
+  .section-title{margin-top:28px}
+  #detailBody h1{font-size:25px}
+  .detail-head{padding:18px}
+  #tabbar{
+    display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;
+    padding:6px 12px calc(6px + env(safe-area-inset-bottom));
+    background:rgba(249,249,251,.86);
+    backdrop-filter:blur(20px) saturate(1.6);-webkit-backdrop-filter:blur(20px) saturate(1.6);
+    border-top:1px solid var(--separator);
+  }
+  #tabbar button{
+    flex:1;min-height:52px;display:grid;gap:2px;justify-items:center;align-content:center;
+    padding:6px 0;border-radius:10px;color:var(--secondary-label);font-size:11px;font-weight:500;
+  }
+  #tabbar button svg{width:24px;height:24px}
+  #tabbar button.active{color:var(--blue)}
+}
+@media (max-width:420px){
+  .live-clock{display:none} /* phone first screen: title, globe, headlines */
+  .clock b{font-size:15px}
+  .market-row .chg{min-width:70px}
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
