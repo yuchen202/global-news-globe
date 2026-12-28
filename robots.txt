@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuchen202.github.io/global-news-globe/sitemap.xml

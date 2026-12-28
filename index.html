@@ -4,12 +4,66 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f2f2f7">
-<title>环球新闻地图 · Global News Globe</title>
-<meta name="description" content="在地球仪上看全球新闻：晨昏线、限时新闻光点、时间线回放、世界时钟与行情。">
+<title>环球新闻地图 – 在地球仪上看全球快讯 | Global News Globe</title>
+<meta name="description" content="环球新闻地图把全球快讯标在可旋转的地球仪上：真实晨昏线区分白昼与黑夜，新闻光点限时停留后消失，支持 24 小时时间线回放，并提供世界时钟与全球市场行情。中英文一键切换，每 30 分钟自动更新。">
+<meta name="keywords" content="环球新闻,全球快讯,新闻地图,地球仪,晨昏线,世界时钟,全球行情,Global News Globe">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://yuchen202.github.io/global-news-globe/">
+<link rel="alternate" hreflang="zh-CN" href="https://yuchen202.github.io/global-news-globe/">
+<link rel="alternate" hreflang="x-default" href="https://yuchen202.github.io/global-news-globe/">
+<!-- Open Graph / Twitter Card -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="环球新闻地图">
+<meta property="og:title" content="环球新闻地图 – 在地球仪上看全球快讯">
+<meta property="og:description" content="全球快讯标在地球仪上：真实晨昏线、限时新闻光点、24 小时时间线回放、世界时钟与全球行情，中英文切换，每 30 分钟更新。">
+<meta property="og:url" content="https://yuchen202.github.io/global-news-globe/">
+<meta property="og:image" content="https://yuchen202.github.io/global-news-globe/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="环球新闻地图：带晨昏线与新闻光点的地球仪">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="环球新闻地图 – 在地球仪上看全球快讯">
+<meta name="twitter:description" content="全球快讯标在地球仪上：晨昏线、限时光点、时间线回放、世界时钟与行情。">
+<meta name="twitter:image" content="https://yuchen202.github.io/global-news-globe/assets/og.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="环球新闻地图">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://yuchen202.github.io/global-news-globe/#website",
+      "url": "https://yuchen202.github.io/global-news-globe/",
+      "name": "环球新闻地图",
+      "alternateName": "Global News Globe",
+      "description": "把全球快讯标在可旋转地球仪上的新闻地图：真实晨昏线、限时新闻光点、24 小时时间线回放、世界时钟与全球市场行情。",
+      "inLanguage": ["zh-CN", "en"]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "环球新闻地图",
+      "alternateName": "Global News Globe",
+      "url": "https://yuchen202.github.io/global-news-globe/",
+      "applicationCategory": "NewsApplication",
+      "operatingSystem": "Web",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": ["zh-CN", "en"],
+      "image": "https://yuchen202.github.io/global-news-globe/assets/og.png",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": ["地球仪新闻光点", "真实晨昏线与昼夜半球", "新闻光点限时消失", "24 小时时间线回放", "世界时钟", "全球市场行情", "中英文切换"]
+    }
+  ]
+}
+</script>
 <link rel="stylesheet" href="styles.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%2364d2ff'/><stop offset='1' stop-color='%235e5ce6'/></linearGradient></defs><circle cx='50' cy='50' r='42' fill='%23007aff'/><circle cx='36' cy='40' r='7' fill='%23ffd60a'/></svg>">
 </head>
 <body>
+<a class="skip-link" href="#content">跳到主要内容</a>
 <!-- SF-Symbols-style line icons (inline sprite, no emoji UI icons) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -46,13 +100,20 @@
     <div class="mobile-lang"><div class="lang-switch segmented" role="group" aria-label="Language / 语言">
         <button data-lang="zh" class="active" aria-pressed="true">中文</button><button data-lang="en" aria-pressed="false">EN</button>
       </div></div>
+    <noscript>
+      <div class="card noscript-card">
+        <h2>环球新闻地图 · Global News Globe</h2>
+        <p>环球新闻地图把来自 BBC、The Guardian、Al Jazeera、DW、纽约时报、CNBC 等全球媒体的快讯，标在可旋转的地球仪上。地球仪按真实太阳位置显示晨昏线，白昼与黑夜半球一目了然；每条新闻以光点标记事发地，普通新闻停留约 30–60 分钟、重要新闻 3 小时、重大新闻 6 小时后自动消失。</p>
+        <p>本站还提供 24 小时时间线回放、北京/东京/伦敦/纽约世界时钟、全球主要指数与黄金原油行情，新闻标题与摘要支持中文与英文一键切换，每 30 分钟自动更新。请启用 JavaScript 以使用交互式地球仪与快讯列表。</p>
+      </div>
+    </noscript>
     <!-- HOME -->
     <section class="view active" id="view-home">
       <header class="large-title"><div><h1 data-i18n="homeTitle">全球快讯</h1><p id="todayLine"></p></div><div class="live-clock"><span id="beijingClock">--:--:--</span><small data-i18n="beijingTime">北京时间</small></div></header>
       <div class="card globe-card hero">
-        <canvas id="homeGlobe" aria-label="带晨昏线和新闻光点的地球仪"></canvas>
-        <button class="hero-story" id="heroStory" hidden></button>
+        <canvas id="homeGlobe" role="img" aria-label="带晨昏线和新闻光点的地球仪"></canvas>
         <div class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜 · 城市灯光</span></span><strong id="activeCount"></strong></div>
+        <button class="hero-story" id="heroStory" hidden></button>
         <button class="globe-open" data-goto="globe"><span data-i18n="openGlobe">打开地球页</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
       </div>
       <div class="clocks" id="worldClocks" aria-label="世界时钟"></div>
@@ -65,7 +126,7 @@
 
     <!-- NEWS -->
     <section class="view" id="view-news">
-      <header class="large-title"><div><h1 data-i18n="nav_news">快讯</h1><p id="newsCount"></p></div></header>
+      <header class="large-title"><div><h2 data-i18n="nav_news">快讯</h2><p id="newsCount"></p></div></header>
       <div class="search-wrap">
         <svg aria-hidden="true"><use href="#i-search"/></svg>
         <input id="searchBox" type="search" placeholder="搜索标题、地点、来源…" data-i18n-ph="searchPh" aria-label="搜索快讯" data-i18n-aria="searchLabel">
@@ -80,9 +141,9 @@
 
     <!-- GLOBE -->
     <section class="view" id="view-globe">
-      <header class="large-title"><div><h1 data-i18n="nav_globe">地球</h1><p data-i18n="globeHint">拖拽旋转 · 点光点看新闻 · 光点到期自动消失</p></div></header>
+      <header class="large-title"><div><h2 data-i18n="nav_globe">地球</h2><p data-i18n="globeHint">拖拽旋转 · 点光点看新闻 · 光点到期自动消失</p></div></header>
       <div class="card globe-card big">
-        <canvas id="mainGlobe" aria-label="可旋转的新闻地球仪"></canvas>
+        <canvas id="mainGlobe" role="img" aria-label="可旋转的新闻地球仪"></canvas>
         <div class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜 · 城市灯光</span></span><strong id="activeCount2"></strong></div>
       </div>
       <div class="card timeline-card">
@@ -93,15 +154,15 @@
         <div class="timeline-scale"><span data-i18n="h24ago">24 小时前</span><span data-i18n="h12ago">12 小时前</span><span data-i18n="now">现在</span></div>
         <p class="hint" data-i18n="expiryHint">普通新闻光点停留约 30–60 分钟，重要新闻 3 小时，重大新闻 6 小时；回放会重现该时刻的光点与晨昏线。</p>
       </div>
-      <h2 class="section-title" data-i18n="activePoints">当前光点</h2>
+      <h3 class="section-title" data-i18n="activePoints">当前光点</h3>
       <div class="card list-card" id="activeList"></div>
     </section>
 
     <!-- MARKET -->
     <section class="view" id="view-market">
-      <header class="large-title"><div><h1 data-i18n="nav_market">市场</h1><p data-i18n="marketSub">全球主要指数、黄金、原油与比特币</p></div></header>
+      <header class="large-title"><div><h2 data-i18n="nav_market">市场</h2><p data-i18n="marketSub">全球主要指数、黄金、原油与比特币</p></div></header>
       <div class="card list-card" id="marketList"></div>
-      <h2 class="section-title" data-i18n="marketNews">市场与经济快讯</h2>
+      <h3 class="section-title" data-i18n="marketNews">市场与经济快讯</h3>
       <div class="card list-card" id="marketNews"></div>
     </section>
 

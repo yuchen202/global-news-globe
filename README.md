@@ -38,3 +38,16 @@ python3 -m http.server 8000            # 打开 http://localhost:8000
 `https://<用户名>.github.io/global-news-globe/` 访问。
 Actions 定时任务会在仓库有活动后自动运行（也可在 Actions 页手动触发
 `Update news data`）。
+
+## SEO 与搜索引擎收录
+
+- `index.html` 含中文 title / meta description、canonical、Open Graph /
+  Twitter Card（分享图 `assets/og.png`，1200×630）与 JSON-LD 结构化数据
+  （WebSite + WebApplication），并有 `<noscript>` 站点介绍供爬虫理解。
+- `robots.txt` 允许全部抓取并指向 `sitemap.xml`（首页，hourly）。
+- Bing 收录：根目录 IndexNow key 文件
+  `de6159cf8e739b7fd59853f146e565c0.txt` 已就位，部署后向
+  `https://api.indexnow.org/indexnow` POST 提交首页 URL（带 `keyLocation`
+  指向该文件）即可主动推送；也可在 Bing Webmaster Tools 添加站点。
+- Google 收录无法强制：需在 Google Search Console 用站点所有者账号添加
+  URL 前缀资源、通过 HTML 标签/文件验证后提交 sitemap；之后等待抓取。

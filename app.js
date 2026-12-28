@@ -200,7 +200,7 @@ function newsRow(item){
     <span class="news-main"><span class="news-title">${esc(itemTitle(item))}</span>
     <span class="news-meta"><span class="imp">${"●".repeat(item.importance)}</span>
     <span class="src">${esc(item.source)}</span><span>${item.place?esc(itemPlace(item)):t("global")}</span>
-    <span>${fmtBJ.format(p)} ${t("beijingSuffix")} · ${relTime(p,now)}</span></span></span>
+    <span><time datetime="${item.published_at}">${fmtBJ.format(p)} ${t("beijingSuffix")}</time> · ${relTime(p,now)}</span></span></span>
     <span class="chev">›</span></button>`;
 }
 function bindRows(el){
@@ -237,7 +237,7 @@ function renderHome(){
      <span class="m-chg ${m.change_pct>=0?"up":"down"}">${m.change_pct>=0?"▲":"▼"} ${Math.abs(m.change_pct)}%</span></div>`).join("");
   $("#catGrid").innerHTML=CATS.map(c=>{
     const n=DATA.items.filter(i=>i.category===c).length;
-    return `<button class="cat-tile" data-cat="${c}"><b><span class="cat-dot" style="display:inline-block;background:${CAT_COLORS[c]}"></span> ${catLabel(c)}</b><span>${t("catCount",{n})}</span></button>`;
+    return `<button class="cat-tile" data-cat="${c}"><span class="tile-chev" aria-hidden="true">›</span><b><span class="cat-dot" style="display:inline-block;background:${CAT_COLORS[c]}"></span> ${catLabel(c)}</b><span>${t("catCount",{n})}</span></button>`;
   }).join("");
   document.querySelectorAll(".cat-tile").forEach(b=>b.onclick=()=>{setCat(b.dataset.cat);showView("news");});
 }
@@ -303,9 +303,10 @@ function openDetail(item){
   $("#detailBody").innerHTML=`
     <div class="detail-head">
     <span class="tag" style="color:${CAT_COLORS[item.category]}"><span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>${catLabel(item.category)} · ${t("importance")} ${item.importance}/5</span>
-    <h1>${esc(itemTitle(item))}</h1>
-    </div>
+    <h2>${esc(itemTitle(item))}</h2>
+    <p class="detail-meta">${esc(item.source)}${item.place?" · "+esc(itemPlace(item)):""} · <time datetime="${item.published_at}">${fmtBJ.format(p)} ${t("beijingSuffix")}</time> · ${relTime(p,new Date())}</p>
     <p class="detail-summary">${esc(itemSummary(item)||t("noSummary"))}</p>
+    </div>
     <div class="card info-card">
       <div class="info-row"><span>${t("source")}</span><b>${esc(item.source)} · ${esc(item.channel)}</b></div>
       <div class="info-row"><span>${t("place")}</span><b>${esc(item.place?itemPlace(item):t("global"))}</b></div>
@@ -317,7 +318,7 @@ function openDetail(item){
       <a class="primary-btn" href="${esc(item.url)}" target="_blank" rel="noopener">${t("readOriginal")}</a>
       ${item.lat!=null?'<button class="secondary-btn" id="locateBtn">'+t("locate")+'</button>':""}
     </div>
-    <h2 class="section-title">${t("related")}</h2>
+    <h3 class="section-title">${t("related")}</h3>
     <div class="card list-card" id="relatedList">${related.map(newsRow).join("")}</div>`;
   showView("detail", true);
   bindRows($("#relatedList"));
@@ -411,7 +412,7 @@ function applyLang(lang, rerender=true){
   LANG = lang==="en" ? "en" : "zh";
   localStorage.setItem("gng-lang", LANG);
   document.documentElement.lang = LANG==="en" ? "en" : "zh-CN";
-  document.title = LANG==="en" ? "Global News Globe · 环球新闻地图" : "环球新闻地图 · Global News Globe";
+  document.title = LANG==="en" ? "Global News Globe – Live headlines on a rotating globe" : "环球新闻地图 – 在地球仪上看全球快讯 | Global News Globe";
   document.querySelectorAll("[data-i18n]").forEach(el=>{ el.textContent=t(el.dataset.i18n); });
   document.querySelectorAll("[data-i18n-ph]").forEach(el=>{ el.placeholder=t(el.dataset.i18nPh); });
   document.querySelectorAll("[data-i18n-aria]").forEach(el=>{ el.setAttribute("aria-label",t(el.dataset.i18nAria)); });
