@@ -23,19 +23,99 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "news.json"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; GlobalNewsGlobe/1.0; +https://github.com/)"}
 
+# ~83 public RSS channels across ~50 outlets (all probed live 2026-12-28;
+# AP/Reuters/FT/Economist/Independent/France24/Euronews/CBC etc. returned
+# 403/timeout/invalid XML from the fetch environment and are excluded).
+# Feeds are fetched in parallel; duplicates across sections/outlets are
+# removed by URL, exact title and near-duplicate title matching.
 FEEDS = [
     ("BBC", "World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
     ("BBC", "Business", "https://feeds.bbci.co.uk/news/business/rss.xml"),
+    ("BBC", "Politics", "https://feeds.bbci.co.uk/news/politics/rss.xml"),
+    ("BBC", "Technology", "https://feeds.bbci.co.uk/news/technology/rss.xml"),
+    ("BBC", "Science", "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"),
+    ("BBC", "Asia", "https://feeds.bbci.co.uk/news/world/asia/rss.xml"),
+    ("BBC", "Europe", "https://feeds.bbci.co.uk/news/world/europe/rss.xml"),
+    ("BBC", "US & Canada", "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"),
+    ("BBC", "Middle East", "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"),
+    ("BBC", "Africa", "https://feeds.bbci.co.uk/news/world/africa/rss.xml"),
+    ("BBC", "Latin America", "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml"),
     ("The Guardian", "World", "https://www.theguardian.com/world/rss"),
+    ("The Guardian", "US", "https://www.theguardian.com/us-news/rss"),
+    ("The Guardian", "Australia", "https://www.theguardian.com/australia-news/rss"),
+    ("The Guardian", "Business", "https://www.theguardian.com/business/rss"),
+    ("The Guardian", "Environment", "https://www.theguardian.com/environment/rss"),
+    ("The Guardian", "Politics", "https://www.theguardian.com/politics/rss"),
     ("Al Jazeera", "All", "https://www.aljazeera.com/xml/rss/all.xml"),
     ("DW", "All", "https://rss.dw.com/rdf/rss-en-all"),
+    ("DW", "World", "https://rss.dw.com/rdf/rss-en-world"),
     ("The New York Times", "World", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"),
+    ("The New York Times", "US", "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"),
+    ("The New York Times", "Business", "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"),
+    ("The New York Times", "Europe", "https://rss.nytimes.com/services/xml/rss/nyt/Europe.xml"),
+    ("The New York Times", "Asia Pacific", "https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml"),
+    ("The New York Times", "Middle East", "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"),
+    ("The New York Times", "Americas", "https://rss.nytimes.com/services/xml/rss/nyt/Americas.xml"),
+    ("The New York Times", "Africa", "https://rss.nytimes.com/services/xml/rss/nyt/Africa.xml"),
     ("CNBC", "Top News", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"),
+    ("CNBC", "World", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362"),
+    ("CNBC", "Technology", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910"),
+    ("CNBC", "Economy", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"),
     ("NPR", "News", "https://feeds.npr.org/1001/rss.xml"),
+    ("NPR", "World", "https://feeds.npr.org/1004/rss.xml"),
+    ("NPR", "Politics", "https://feeds.npr.org/1014/rss.xml"),
     ("The Japan Times", "All", "https://www.japantimes.co.jp/feed/"),
     ("The Straits Times", "World", "https://www.straitstimes.com/news/world/rss.xml"),
+    ("The Straits Times", "Asia", "https://www.straitstimes.com/news/asia/rss.xml"),
+    ("The Straits Times", "Business", "https://www.straitstimes.com/news/business/rss.xml"),
     ("SCMP", "China", "https://www.scmp.com/rss/91/feed"),
+    ("SCMP", "World", "https://www.scmp.com/rss/5/feed"),
+    ("SCMP", "Business", "https://www.scmp.com/rss/92/feed"),
     ("Times of India", "World", "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms"),
+    ("CBS News", "Main", "https://www.cbsnews.com/latest/rss/main"),
+    ("CBS News", "World", "https://www.cbsnews.com/latest/rss/world"),
+    ("ABC News", "Top", "https://feeds.abcnews.com/abcnews/topstories"),
+    ("ABC News", "International", "https://feeds.abcnews.com/abcnews/internationalheadlines"),
+    ("NBC News", "News", "https://feeds.nbcnews.com/nbcnews/public/news"),
+    ("Washington Post", "World", "https://feeds.washingtonpost.com/rss/world"),
+    ("The Hill", "News", "https://thehill.com/feed/"),
+    ("Axios", "News", "https://api.axios.com/feed/"),
+    ("Politico", "Congress", "https://rss.politico.com/congress.xml"),
+    ("MarketWatch", "Top", "https://feeds.marketwatch.com/marketwatch/topstories/"),
+    ("Bloomberg", "Markets", "https://feeds.bloomberg.com/markets/news.rss"),
+    ("Bloomberg", "Politics", "https://feeds.bloomberg.com/politics/news.rss"),
+    ("Bloomberg", "Technology", "https://feeds.bloomberg.com/technology/news.rss"),
+    ("Sky News", "World", "https://feeds.skynews.com/feeds/rss/world.xml"),
+    ("Sky News", "Business", "https://feeds.skynews.com/feeds/rss/business.xml"),
+    ("ABC Australia", "Just In", "https://www.abc.net.au/news/feed/51120/rss.xml"),
+    ("SMH", "World", "https://www.smh.com.au/rss/world.xml"),
+    ("RNZ", "News", "https://www.rnz.co.nz/rss/news.xml"),
+    ("The Hindu", "International", "https://www.thehindu.com/news/international/feeder/default.rss"),
+    ("The Hindu", "National", "https://www.thehindu.com/news/national/feeder/default.rss"),
+    ("Indian Express", "World", "https://indianexpress.com/section/world/feed/"),
+    ("Hindustan Times", "World", "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml"),
+    ("NDTV", "World", "https://feeds.feedburner.com/ndtvnews-world-news"),
+    ("Dawn", "Home", "https://www.dawn.com/feeds/home"),
+    ("Arab News", "News", "https://www.arabnews.com/rss.xml"),
+    ("The Moscow Times", "News", "https://www.themoscowtimes.com/rss/news"),
+    ("Daily Sabah", "Home", "https://www.dailysabah.com/rssFeed/homepage"),
+    ("UN News", "All", "https://news.un.org/feed/subscribe/en/news/all/rss.xml"),
+    ("Channel NewsAsia", "World", "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311"),
+    ("Bangkok Post", "World", "https://www.bangkokpost.com/rss/data/world.xml"),
+    ("Yonhap", "News", "https://en.yna.co.kr/RSS/news.xml"),
+    ("The Diplomat", "News", "https://thediplomat.com/feed/"),
+    ("VNExpress", "News", "https://e.vnexpress.net/rss/news.rss"),
+    ("Malay Mail", "World", "https://www.malaymail.com/feed/rss/world"),
+    ("Premium Times", "News", "https://www.premiumtimesng.com/feed"),
+    ("Mexico News Daily", "News", "https://mexiconewsdaily.com/feed/"),
+    ("MercoPress", "News", "https://en.mercopress.com/rss"),
+    ("Globe and Mail", "World", "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/"),
+    ("National Post", "News", "https://nationalpost.com/feed/"),
+    ("Global News", "News", "https://globalnews.ca/feed/"),
+    ("Defense One", "All", "https://www.defenseone.com/rss/all/"),
+    ("TechCrunch", "News", "https://techcrunch.com/feed/"),
+    ("Wired", "News", "https://www.wired.com/feed/rss"),
+    ("OilPrice", "News", "https://oilprice.com/rss/main"),
 ]
 
 # name -> (lat, lon, place label, region)
@@ -361,6 +441,44 @@ SOURCE_FALLBACK = {
     "The Straits Times": (1.35, 103.8, "Singapore"),
     "SCMP": (22.3, 114.2, "Hong Kong"),
     "Times of India": (28.6, 77.2, "New Delhi, India"),
+    "CBS News": (40.7, -74.0, "New York, USA"),
+    "ABC News": (40.7, -74.0, "New York, USA"),
+    "NBC News": (40.7, -74.0, "New York, USA"),
+    "Washington Post": (38.9, -77.0, "Washington, USA"),
+    "The Hill": (38.9, -77.0, "Washington, USA"),
+    "Axios": (38.9, -77.0, "Washington, USA"),
+    "Politico": (38.9, -77.0, "Washington, USA"),
+    "MarketWatch": (40.7, -74.0, "New York, USA"),
+    "Bloomberg": (40.7, -74.0, "New York, USA"),
+    "Sky News": (51.5, -0.1, "London, UK"),
+    "ABC Australia": (-35.3, 149.1, "Canberra, Australia"),
+    "SMH": (-33.9, 151.2, "Sydney, Australia"),
+    "RNZ": (-41.3, 174.8, "Wellington, New Zealand"),
+    "The Hindu": (13.1, 80.3, "Chennai, India"),
+    "Indian Express": (28.6, 77.2, "New Delhi, India"),
+    "Hindustan Times": (28.6, 77.2, "New Delhi, India"),
+    "NDTV": (28.6, 77.2, "New Delhi, India"),
+    "Dawn": (24.9, 67.0, "Karachi, Pakistan"),
+    "Arab News": (24.7, 46.7, "Riyadh, Saudi Arabia"),
+    "The Moscow Times": (55.8, 37.6, "Moscow, Russia"),
+    "Daily Sabah": (41.0, 29.0, "Istanbul, Türkiye"),
+    "UN News": (40.7, -74.0, "New York, USA"),
+    "Channel NewsAsia": (1.35, 103.8, "Singapore"),
+    "Bangkok Post": (13.8, 100.5, "Bangkok, Thailand"),
+    "Yonhap": (37.6, 127.0, "Seoul, South Korea"),
+    "The Diplomat": (38.9, -77.0, "Washington, USA"),
+    "VNExpress": (21.0, 105.9, "Hanoi, Vietnam"),
+    "Malay Mail": (3.1, 101.7, "Kuala Lumpur, Malaysia"),
+    "Premium Times": (9.1, 7.5, "Abuja, Nigeria"),
+    "Mexico News Daily": (19.4, -99.1, "Mexico City, Mexico"),
+    "MercoPress": (-34.9, -56.2, "Montevideo, Uruguay"),
+    "Globe and Mail": (43.7, -79.4, "Toronto, Canada"),
+    "National Post": (43.7, -79.4, "Toronto, Canada"),
+    "Global News": (43.7, -79.4, "Toronto, Canada"),
+    "Defense One": (38.9, -77.0, "Washington, USA"),
+    "TechCrunch": (37.8, -122.4, "San Francisco, USA"),
+    "Wired": (37.8, -122.4, "San Francisco, USA"),
+    "OilPrice": (51.5, -0.1, "London, UK"),
 }
 
 CATEGORY_KEYWORDS = [
@@ -473,7 +591,7 @@ def expiry_minutes(imp):
 
 def fetch_feed(source, channel, url, now):
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=25) as resp:
+    with urllib.request.urlopen(req, timeout=15) as resp:
         raw = resp.read()
     root = ET.fromstring(raw)
     items = []
@@ -514,7 +632,8 @@ def fetch_feed(source, channel, url, now):
             "lat": lat,
             "lon": lon,
         })
-    return items
+    items.sort(key=lambda x: x["published_at"], reverse=True)
+    return items[:50]  # per-channel cap; some feeds list 100-200 entries
 
 
 # ---------- English -> Chinese translation ----------
@@ -523,11 +642,18 @@ def fetch_feed(source, channel, url, now):
 # Fallbacks: MyMemory, then Google's public gtx endpoint. Every provider is
 # best-effort: any failure falls back to the English original and must never
 # fail the whole fetch. Translations from the previous news.json are reused
-# (matched by id/url) so each 30-minute run only translates new items.
+# (matched by id/url) so each 5-minute run only translates new items.
+# Items are batched (several title+summary pairs per request, capped by
+# character budget — the provider 500s on ~2000+ char requests) which
+# makes a normal 5-minute increment take seconds. Anything not translated
+# within the deadline stays English this round and is retried next round
+# (the cache only stores genuinely-Chinese translations).
 SEP = "\n@@@\n"
 CJK = re.compile(r"[\u4e00-\u9fff]")
 TRANSLATE_WORKERS = 4
-TRANSLATE_DEADLINE_S = 12 * 60  # hard budget so a slow provider can't stall cron
+TRANSLATE_DEADLINE_S = 180  # hard budget so a slow provider can't stall cron
+TRANSLATE_BATCH_CHARS = 1400
+TRANSLATE_BATCH_ITEMS = 5
 
 
 def _get_json(url, timeout=25):
@@ -597,61 +723,154 @@ def translate_pair(title, summary):
     return title, summary
 
 
+def translate_batch(batch):
+    """Translate several items in one request.
+
+    batch: [(item, need_title, need_summary)]. Returns True when every
+    requested field was filled from the batch response; on any mismatch
+    the caller falls back to per-item translation.
+    """
+    fields = []  # (item, field_name, text)
+    for item, need_title, need_summary in batch:
+        if need_title:
+            fields.append((item, "title_zh", item["title"]))
+        if need_summary and item["summary"]:
+            fields.append((item, "summary_zh", item["summary"]))
+    if not fields:
+        return True
+    out = _tr_iciba(SEP.join(text for _, _, text in fields))
+    parts = [p.strip() for p in out.split("@@@")]
+    if len(parts) != len(fields):
+        return False
+    for (item, field, original), translated in zip(fields, parts):
+        item[field] = translated if _valid_zh(translated) else original
+    return True
+
+
 def load_translation_cache():
-    """Reuse title_zh/summary_zh/place_zh from the previous news.json."""
+    """Reuse title_zh/summary_zh/place_zh from the previous news.json.
+
+    Only genuinely-Chinese fields are cached, so an item left in English
+    by a deadline/rate-limit is retried (补译) on the next run — including
+    the case where the title translated but the summary did not.
+    """
     by_id, by_url, places = {}, {}, {}
     try:
         prev = json.loads(OUT.read_text(encoding="utf-8"))
     except Exception:
-        return by_id, by_url, places
+        return by_id, by_url, places, {}
+    failures = prev.get("translation_failures") or {}
     for item in prev.get("items", []):
-        if item.get("title_zh") and _valid_zh(item["title_zh"]):
-            entry = (item.get("title"), item["title_zh"], item.get("summary_zh") or "")
+        title_zh = item.get("title_zh") if _valid_zh(item.get("title_zh") or "") else ""
+        summary_zh = item.get("summary_zh") if _valid_zh(item.get("summary_zh") or "") else ""
+        if title_zh or summary_zh:
+            entry = (item.get("title"), title_zh, item.get("summary"), summary_zh)
             by_id[item.get("id")] = entry
             by_url[item.get("url")] = entry
         if item.get("place") and item.get("place_zh") and _valid_zh(item["place_zh"]):
             places[item["place"]] = item["place_zh"]
-    return by_id, by_url, places
+    return by_id, by_url, places, failures
+
+
+TRANSLATE_RETRY_AFTER_S = 6 * 3600  # negative-cache filtered items
 
 
 def translate_items(items):
-    by_id, by_url, place_cache = load_translation_cache()
-    todo = []
+    """Returns {item_id: [failed_at_epoch, title_key]} for items the
+    provider keeps rejecting, so 5-minute runs do not retry them
+    (and burn the deadline) every round."""
+    by_id, by_url, place_cache, prev_failures = load_translation_cache()
+    todo = []  # (item, need_title, need_summary)
     for item in items:
         cached = by_id.get(item["id"]) or by_url.get(item["url"])
-        if cached and cached[0] == item["title"]:
+        need_title = need_summary = True
+        if cached and cached[0] == item["title"] and cached[1]:
             item["title_zh"] = cached[1]
-            item["summary_zh"] = cached[2] or item["summary"]
-        else:
-            todo.append(item)
-    print(f"translation: {len(items) - len(todo)} cached, {len(todo)} new")
-    deadline = time.time() + TRANSLATE_DEADLINE_S
-    done = 0
-    if todo and not os.environ.get("NO_TRANSLATE"):
+            need_title = False
+        if cached and cached[2] == item["summary"] and cached[3]:
+            item["summary_zh"] = cached[3]
+            need_summary = False
+        if not item["summary"]:
+            need_summary = False
+        if need_title or need_summary:
+            failed = prev_failures.get(item["id"])
+            if (failed and failed[1] == title_key(item["title"])
+                    and time.time() - failed[0] < TRANSLATE_RETRY_AFTER_S):
+                continue  # provider-filtered recently; retry in 6h
+            todo.append((item, need_title, need_summary))
+    print(f"translation: {len(items) - len(todo)} fully cached, {len(todo)} to translate")
+    # Most important / freshest first, so a deadline cut hits the tail.
+    todo.sort(key=lambda x: (x[0]["importance"], x[0]["published_at"]), reverse=True)
+    batches, batch, chars = [], [], 0
+    for entry in todo:
+        item, need_title, need_summary = entry
+        size = (len(item["title"]) if need_title else 0) + \
+               (len(item["summary"]) if need_summary else 0) + 10
+        if batch and (chars + size > TRANSLATE_BATCH_CHARS
+                      or len(batch) >= TRANSLATE_BATCH_ITEMS):
+            batches.append(batch)
+            batch, chars = [], 0
+        batch.append(entry)
+        chars += size
+    if batch:
+        batches.append(batch)
+    deadline = time.time() + int(os.environ.get("TRANSLATE_DEADLINE_S",
+                                                 TRANSLATE_DEADLINE_S))
+    if batches and not os.environ.get("NO_TRANSLATE"):
+        def run_batch(b):
+            if time.time() > deadline:
+                return  # leave English; next run retries
+            try:
+                if translate_batch(b):
+                    return
+            except Exception:
+                pass
+            if len(b) > 1:
+                # The iciba engine 500s on some content (certain conflict /
+                # politics terms); one filtered item poisons the whole
+                # batch, so split recursively to isolate it instead of
+                # paying per-item retries for every item in the batch.
+                mid = len(b) // 2
+                run_batch(b[:mid])
+                run_batch(b[mid:])
+                return
+            item, need_title, need_summary = b[0]
+            # Single filtered item: one cheap fallback attempt (Google gtx
+            # may work from GitHub Actions IPs), else leave English and
+            # retry next run. No retry storms — they starve the deadline.
+            try:
+                if need_title:
+                    t_zh = _tr_google(item["title"])
+                    if _valid_zh(t_zh):
+                        item["title_zh"] = t_zh
+                if need_summary and item["summary"]:
+                    s_zh = _tr_google(item["summary"])
+                    if _valid_zh(s_zh):
+                        item["summary_zh"] = s_zh
+            except Exception:
+                pass
         with ThreadPoolExecutor(TRANSLATE_WORKERS) as pool:
-            futures = {pool.submit(translate_pair, i["title"], i["summary"]): i
-                       for i in todo}
-            for fut in as_completed(futures):
-                item = futures[fut]
-                try:
-                    item["title_zh"], item["summary_zh"] = fut.result()
-                except Exception:
-                    item["title_zh"], item["summary_zh"] = item["title"], item["summary"]
-                done += 1
-                if time.time() > deadline:
-                    print("translation deadline reached; rest fall back to English",
-                          file=sys.stderr)
-                    for other in todo:
-                        other.setdefault("title_zh", other["title"])
-                        other.setdefault("summary_zh", other["summary"])
-                    break
+            list(pool.map(run_batch, batches))
+        if time.time() > deadline:
+            print("translation deadline reached; remainder stays English "
+                  "and will be retried next run", file=sys.stderr)
     for item in items:  # fields always present; English is the fallback
         item.setdefault("title_zh", item["title"])
         item.setdefault("summary_zh", item["summary"])
     ok = sum(1 for i in items if _valid_zh(i["title_zh"]))
+    ok_s = sum(1 for i in items if not i["summary"] or _valid_zh(i["summary_zh"]))
     print(f"translation: title_zh {ok}/{len(items)} "
-          f"({ok / max(1, len(items)):.0%}) contain Chinese")
+          f"({ok / max(1, len(items)):.0%}), summary_zh {ok_s}/{len(items)} "
+          f"({ok_s / max(1, len(items)):.0%}) contain Chinese")
     translate_places(items, place_cache)
+    failures = {}
+    for item in items:
+        if not _valid_zh(item["title_zh"]) or (
+                item["summary"] and not _valid_zh(item["summary_zh"])):
+            prev = prev_failures.get(item["id"])
+            ts = prev[0] if prev and prev[1] == title_key(item["title"]) else time.time()
+            failures[item["id"]] = [ts, title_key(item["title"])]
+    return failures
 
 
 def translate_places(items, cache):
@@ -673,58 +892,185 @@ def translate_places(items, cache):
         item["place_zh"] = cache.get(item.get("place")) or item.get("place")
 
 
+def _fetch_market(entry):
+    name, symbol = entry
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?interval=1d&range=5d"
+    try:
+        req = urllib.request.Request(url, headers=UA)
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            data = json.load(resp)
+        meta = data["chart"]["result"][0]["meta"]
+        price = meta.get("regularMarketPrice")
+        prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+        if price is None:
+            return None
+        change = ((price - prev) / prev * 100) if prev else 0.0
+        return {"name": name, "price": round(price, 2), "change_pct": round(change, 2)}
+    except Exception as exc:  # keep page working if a quote fails
+        print(f"market {name} failed: {exc}", file=sys.stderr)
+        return None
+
+
 def fetch_markets():
-    out = []
-    for name, symbol in MARKETS:
-        url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?interval=1d&range=5d"
-        try:
-            req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                data = json.load(resp)
-            meta = data["chart"]["result"][0]["meta"]
-            price = meta.get("regularMarketPrice")
-            prev = meta.get("chartPreviousClose") or meta.get("previousClose")
-            if price is None:
+    with ThreadPoolExecutor(len(MARKETS)) as pool:
+        return [m for m in pool.map(_fetch_market, MARKETS) if m]
+
+
+# ---------- deduplication ----------
+# 1) normalised URL (tracking params / amp / www / scheme stripped)
+# 2) exact normalised title
+# 3) near-duplicate title: token-set Jaccard >= 0.62 (or >= 0.85
+#    containment) within 24h and with identical numeric tokens, so the
+#    same event reported by several outlets collapses to one item.
+# The keeper is the most important, then freshest, report; the other
+# outlets are recorded in also_sources and shown on the detail page.
+_TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid", "output", "ref", "cmpid"}
+_STOPWORDS = {"the", "a", "an", "and", "or", "of", "to", "in", "on", "for",
+              "with", "as", "at", "by", "from", "after", "over", "says",
+              "say", "said", "new", "live", "updates", "update", "how",
+              "why", "what", "who", "will", "has", "have", "had", "is",
+              "are", "was", "were", "be", "been", "it", "its", "this",
+              "that", "than", "more", "into", "about", "amid", "ahead"}
+
+
+def normalize_url(url):
+    try:
+        parts = urllib.parse.urlsplit(url.strip())
+    except Exception:
+        return url.strip().lower()
+    host = parts.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    path = re.sub(r"/(amp|amp\.html?)$", "", parts.path.rstrip("/").lower())
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query)
+             if not k.lower().startswith("utm_") and k.lower() not in _TRACKING_PARAMS]
+    return host + path + ("?" + urllib.parse.urlencode(sorted(query)) if query else "")
+
+
+def title_key(title):
+    return re.sub(r"[^a-z0-9]+", "", title.lower())[:120]
+
+
+def title_tokens(title):
+    words = re.findall(r"[a-z0-9]+", title.lower())
+    tokens = {w for w in words if len(w) > 2 and w not in _STOPWORDS}
+    numbers = {w for w in words if any(ch.isdigit() for ch in w)}
+    return tokens, numbers
+
+
+def dedupe(all_items):
+    ranked = sorted(all_items,
+                    key=lambda x: (x["importance"], x["published_at"],
+                                   len(x["summary"])),
+                    reverse=True)
+    keepers, by_url, by_title = [], {}, {}
+    token_index = {}  # token -> [keeper indexes]
+    exact_dropped = near_dropped = 0
+
+    def merge_into(keeper, item):
+        if item["source"] != keeper["source"]:
+            also = keeper.setdefault("also_sources", [])
+            if item["source"] not in also and len(also) < 6:
+                also.append(item["source"])
+
+    for item in ranked:
+        url_key, t_key = normalize_url(item["url"]), title_key(item["title"])
+        keeper = by_url.get(url_key) or by_title.get(t_key)
+        if keeper is not None:
+            exact_dropped += 1
+            merge_into(keeper, item)
+            continue
+        tokens, numbers = title_tokens(item["title"])
+        item["_tokens"], item["_numbers"] = tokens, numbers
+        candidates = {}
+        for tok in tokens:
+            for idx in token_index.get(tok, ()):
+                candidates[idx] = candidates.get(idx, 0) + 1
+        matched = None
+        for idx, shared in candidates.items():
+            if shared < 3:
                 continue
-            change = ((price - prev) / prev * 100) if prev else 0.0
-            out.append({"name": name, "price": round(price, 2), "change_pct": round(change, 2)})
-        except Exception as exc:  # keep page working if a quote fails
-            print(f"market {name} failed: {exc}", file=sys.stderr)
-    return out
+            other = keepers[idx]
+            if other["_numbers"] != numbers:
+                continue  # different figures = different update, keep both
+            union = len(tokens | other["_tokens"])
+            jaccard = shared / union if union else 0
+            containment = shared / max(1, min(len(tokens), len(other["_tokens"])))
+            if jaccard >= 0.62 or (containment >= 0.85 and min(len(tokens), len(other["_tokens"])) >= 4):
+                hours = abs((datetime.fromisoformat(item["published_at"].replace("Z", "+00:00"))
+                             - datetime.fromisoformat(other["published_at"].replace("Z", "+00:00"))
+                             ).total_seconds()) / 3600
+                if hours <= 24:
+                    matched = other
+                    break
+        if matched is not None:
+            near_dropped += 1
+            merge_into(matched, item)
+            continue
+        idx = len(keepers)
+        keepers.append(item)
+        by_url[url_key] = item
+        by_title[t_key] = item
+        for tok in tokens:
+            token_index.setdefault(tok, []).append(idx)
+    for item in keepers:
+        item.pop("_tokens", None)
+        item.pop("_numbers", None)
+    return keepers, exact_dropped, near_dropped
 
 
 def main():
+    started = time.time()
     now = datetime.now(timezone.utc)
     all_items, status = [], []
-    for source, channel, url in FEEDS:
+
+    def fetch_one(feed):
+        source, channel, url = feed
         try:
-            try:
-                got = fetch_feed(source, channel, url, now)
-            except Exception:
-                got = fetch_feed(source, channel, url, now)  # one retry for slow feeds
+            got = fetch_feed(source, channel, url, now)
+        except Exception:
+            got = fetch_feed(source, channel, url, now)  # one retry for slow feeds
+        return feed, got, None
+
+    def fetch_guarded(feed):
+        try:
+            return fetch_one(feed)
+        except Exception as exc:
+            return feed, [], exc
+
+    with ThreadPoolExecutor(20) as pool:  # ~83 channels in parallel
+        results = list(pool.map(fetch_guarded, FEEDS))
+    for (source, channel, _url), got, exc in results:
+        if exc is None:
             all_items.extend(got)
             status.append({"source": source, "channel": channel, "ok": True, "count": len(got)})
             print(f"{source} {channel}: {len(got)}")
-        except Exception as exc:
+        else:
             status.append({"source": source, "channel": channel, "ok": False, "count": 0, "error": str(exc)[:160]})
             print(f"{source} {channel}: FAILED {exc}", file=sys.stderr)
+    print(f"feeds: {sum(1 for s in status if s['ok'])}/{len(status)} ok, "
+          f"{len(all_items)} raw items in {time.time() - started:.1f}s")
 
-    seen, unique = set(), []
-    for item in sorted(all_items, key=lambda x: x["published_at"], reverse=True):
-        key = re.sub(r"[^a-z0-9]+", "", item["title"].lower())[:90]
-        if key in seen:
-            continue
-        seen.add(key)
-        unique.append(item)
+    deduped, exact_dropped, near_dropped = dedupe(all_items)
+    print(f"dedupe: {len(all_items)} raw -> {len(deduped)} "
+          f"(exact URL/title -{exact_dropped}, near-duplicate title -{near_dropped})")
+    # Selection: important stories first, then freshest; per-outlet cap
+    # stops one prolific source flooding the map/list.
+    selection = sorted(deduped,
+                       key=lambda x: (x["importance"] >= 4, x["published_at"]),
+                       reverse=True)
     capped, per_source = [], {}
-    for item in unique:
-        if per_source.get(item["source"], 0) >= 32:
+    for item in selection:
+        if per_source.get(item["source"], 0) >= 60:
             continue
         per_source[item["source"]] = per_source.get(item["source"], 0) + 1
         capped.append(item)
-    unique = capped[:300]
+        if len(capped) >= 1000:
+            break
+    unique = sorted(capped, key=lambda x: x["published_at"], reverse=True)
+    translation_failures = {}
     try:
-        translate_items(unique)
+        translation_failures = translate_items(unique) or {}
     except Exception as exc:  # translation must never sink the fetch
         print(f"translation step failed, keeping English: {exc}", file=sys.stderr)
         for item in unique:
@@ -732,21 +1078,39 @@ def main():
             item.setdefault("summary_zh", item["summary"])
             item.setdefault("place_zh", item.get("place"))
 
+    if not unique:
+        raise SystemExit("No news items fetched; refusing to publish empty data")
     payload = {
         "generated_at": now.isoformat().replace("+00:00", "Z"),
         "sources": status,
         "markets": fetch_markets(),
         "items": unique,
+        "translation_failures": translation_failures,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    # Skip the write when nothing but the timestamp changed, so the
+    # 5-minute cron does not create a commit every run for no reason.
+    try:
+        prev = json.loads(OUT.read_text(encoding="utf-8"))
+    except Exception:
+        prev = None
+    if prev and all(prev.get(k) == payload[k] for k in ("sources", "markets", "items")):
+        print("data unchanged apart from timestamp; keeping previous file")
+    else:
+        OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     located = sum(1 for i in unique if i["lat"] is not None)
     named = sum(1 for i in unique if i["place_precision"] != "source")
+    active = sum(
+        1 for i in unique
+        if datetime.fromisoformat(i["published_at"].replace("Z", "+00:00")) <= now
+        < datetime.fromisoformat(i["published_at"].replace("Z", "+00:00"))
+        + timedelta(minutes=EXPIRY_MINUTES[i["importance"]]))
     print(f"Wrote {OUT}: {len(unique)} items, {located} on globe "
-          f"({named} place-named, {located - named} source-base fallback), "
-          f"{len(payload['markets'])} markets")
-    if not unique:
-        raise SystemExit("No news items fetched; refusing to publish empty data")
+          f"({named} place-named {named / len(unique):.0%}, "
+          f"{located - named} source-base fallback), "
+          f"{active} light points active now, "
+          f"{len(payload['markets'])} markets, "
+          f"total {time.time() - started:.1f}s")
 
 
 if __name__ == "__main__":
