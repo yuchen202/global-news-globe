@@ -14,7 +14,7 @@ const STRINGS = {
   zh:{brand:"环球新闻地图",brandSub:"Global News Globe",nav_home:"首页",nav_news:"快讯",nav_globe:"地球",nav_market:"市场",
     categories:"分类",regions:"地区",homeTitle:"全球快讯",beijingTime:"北京时间",topStories:"今日要闻",catEntry:"分类入口",
     openGlobe:"打开地球页",day:"白昼",terminator:"晨昏线",night:"黑夜 · 城市灯光",searchPh:"搜索标题、地点、来源…",searchLabel:"搜索快讯",
-    impAll:"全部",impImportant:"重要",impMajor:"重大",globeHint:"拖拽旋转 · 点光点看新闻 · 光点到期自动消失",timeline:"时间线",
+    impAll:"全部",impImportant:"重要",impMajor:"重大",globeHint:"拖拽旋转 · 点光点预览新闻 · 光点到期自动消失",timeline:"时间线",
     backToLive:"回到现在",h24ago:"24 小时前",h12ago:"12 小时前",now:"现在",
     expiryHint:"普通新闻光点停留约 30–60 分钟，重要新闻 3 小时，重大新闻 6 小时；回放会重现该时刻的光点与晨昏线。",
     activePoints:"当前光点",marketSub:"全球主要指数、黄金、原油与比特币",marketNews:"市场与经济快讯",back:"返回",
@@ -26,12 +26,12 @@ const STRINGS = {
     noNews:"没有符合条件的快讯",activeLive:"实时光点 {n} 个",activeAt:"该时刻光点 {n} 个",liveLabel:"现在 · 实时",
     noActive:"该时刻没有仍在停留的光点",replay:"▶ 回放",pause:"⏸ 暂停",noMarket:"行情暂时不可用",noMarketNews:"暂无市场快讯",
     importance:"重要性",source:"来源",place:"事发地",publishedBJ:"发布时间（北京时间）",localTime:"事发地约当地时间",
-    lightUntil:"地球光点停留至",readOriginal:"阅读原文 ↗",locate:"在地球仪查看",related:"相关新闻",
+    lightUntil:"地球光点停留至",readOriginal:"阅读原文 ↗",locate:"在地球仪查看",related:"相关新闻",viewDetail:"查看详情",close:"关闭",
     noSummary:"（该来源未提供摘要，请阅读原文。）",all:"全部"},
   en:{brand:"Global News Globe",brandSub:"环球新闻地图",nav_home:"Home",nav_news:"News",nav_globe:"Globe",nav_market:"Markets",
     categories:"Categories",regions:"Regions",homeTitle:"Global News",beijingTime:"Beijing time",topStories:"Top Stories",catEntry:"Categories",
     openGlobe:"Open globe",day:"Day",terminator:"Terminator",night:"Night · City lights",searchPh:"Search headlines, places, sources…",searchLabel:"Search news",
-    impAll:"All",impImportant:"Important",impMajor:"Major",globeHint:"Drag to rotate · Tap a light point · Points expire automatically",timeline:"Timeline",
+    impAll:"All",impImportant:"Important",impMajor:"Major",globeHint:"Drag to rotate · Tap a light point for a preview · Points expire automatically",timeline:"Timeline",
     backToLive:"Back to live",h24ago:"24h ago",h12ago:"12h ago",now:"Now",
     expiryHint:"Ordinary light points stay 30–60 minutes, important ones 3 hours, major ones 6 hours. Replay restores the points and terminator of that moment.",
     activePoints:"Active light points",marketSub:"Global indices, gold, oil and Bitcoin",marketNews:"Market & economy news",back:"Back",
@@ -43,7 +43,7 @@ const STRINGS = {
     noNews:"No headlines match your filters",activeLive:"{n} live light points",activeAt:"{n} light points then",liveLabel:"Now · Live",
     noActive:"No light points were active at that moment",replay:"▶ Replay",pause:"⏸ Pause",noMarket:"Market data unavailable",noMarketNews:"No market news yet",
     importance:"Importance",source:"Source",place:"Location",publishedBJ:"Published (Beijing)",localTime:"Approx. local time",
-    lightUntil:"Light point stays until",readOriginal:"Read original ↗",locate:"View on globe",related:"Related news",
+    lightUntil:"Light point stays until",readOriginal:"Read original ↗",locate:"View on globe",related:"Related news",viewDetail:"View details",close:"Close",
     noSummary:"(No summary from this source — please read the original.)",all:"All"}
 };
 const CAT_EN = {"政治":"Politics","经济":"Economy","市场":"Markets","冲突":"Conflict","灾害":"Disasters","科技":"Technology","社会":"Society","气候":"Climate","全部":"All"};
@@ -326,7 +326,80 @@ function openDetail(item){
   if(lb) lb.onclick=()=>{showView("globe");flyTo(item.lon,item.lat);};
 }
 function flyTo(lon,lat){ globe.targetLon=lon; globe.targetLat=Math.max(-55,Math.min(65,lat)); }
+
+/* ---------- light-point preview popover ----------
+   Tap a point -> small preview card near it (bottom sheet on phones).
+   Idle auto-rotation pauses while it is open so it can be read; during
+   drag / fly-to / timeline replay it follows the point each frame and
+   closes when the point rotates behind the globe or expires. */
+let preview=null; /* {item, canvas, h} */
+const popEl=document.createElement("div");
+popEl.className="globe-pop"; popEl.setAttribute("role","dialog"); popEl.setAttribute("aria-live","polite");
+function renderPreview(){
+  if(!preview) return;
+  const item=preview.item, p=new Date(item.published_at), summary=itemSummary(item);
+  popEl.setAttribute("aria-label",itemTitle(item));
+  popEl.innerHTML=`
+    <span class="pop-arrow" aria-hidden="true"></span>
+    <div class="pop-head">
+      <span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>
+      <span class="pop-cat" style="color:${CAT_COLORS[item.category]}">${esc(catLabel(item.category))}</span>
+      <span class="pop-imp" title="${t("importance")} ${item.importance}/5">${"●".repeat(item.importance)}<b>${item.importance}/5</b></span>
+    </div>
+    <button class="pop-close" aria-label="${t("close")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    <span class="pop-title">${esc(itemTitle(item))}</span>
+    ${summary?`<p class="pop-summary">${esc(summary)}</p>`:""}
+    <div class="pop-meta"><span class="src">${esc(item.source)}</span>${item.place?" · "+esc(itemPlace(item)):""} · <time datetime="${item.published_at}">${relTime(p,new Date())}</time></div>
+    <div class="pop-foot"><button class="pop-detail"><span>${t("viewDetail")}</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button></div>`;
+  popEl.querySelector(".pop-close").onclick=()=>closePreview();
+  popEl.querySelector(".pop-detail").onclick=()=>{ const it=preview.item; closePreview(false); openDetail(it); };
+  preview.h=popEl.offsetHeight;
+}
+function openPreview(item,canvas){
+  state.selected=item;
+  preview={item,canvas,h:0};
+  canvas.parentElement.appendChild(popEl);
+  if(!matchMedia("(max-width:640px)").matches)
+    popEl.style.width=Math.min(320,canvas.clientWidth-24)+"px";
+  renderPreview();
+  positionPreview();
+  void popEl.offsetWidth; /* restart the fade/scale transition */
+  popEl.classList.add("open");
+}
+function closePreview(clearSelection=true){
+  if(!preview) return;
+  preview=null;
+  popEl.classList.remove("open");
+  popEl.remove();
+  if(clearSelection) state.selected=null;
+}
+function positionPreview(){
+  if(!preview) return;
+  const {item,canvas}=preview;
+  if(!canvas.offsetParent || !activeAt(item,cursorDate())){ closePreview(); return; }
+  const w=canvas.clientWidth, h=canvas.clientHeight;
+  const p=project(item.lon,item.lat,w/2,h/2,Math.min(w,h)/2-14);
+  if(!p){ closePreview(); return; } /* rotated behind the globe */
+  if(matchMedia("(max-width:640px)").matches){ /* bottom sheet via CSS */
+    popEl.classList.remove("above","below"); return;
+  }
+  const pw=Math.min(320,w-24);
+  popEl.style.width=pw+"px";
+  const ph=preview.h||popEl.offsetHeight; preview.h=ph;
+  const gap=14;
+  let above=p.y-gap-ph>=10;
+  if(!above && p.y+gap+ph>h-10) above=p.y>h/2; /* neither side fits: roomier side */
+  const top=Math.max(10,Math.min(above?p.y-gap-ph:p.y+gap,h-ph-10));
+  const left=Math.max(12,Math.min(p.x-pw/2,w-pw-12));
+  popEl.style.left=left+"px"; popEl.style.top=top+"px";
+  popEl.classList.toggle("above",above);
+  popEl.classList.toggle("below",!above);
+  const arrow=popEl.querySelector(".pop-arrow");
+  if(arrow) arrow.style.left=Math.max(22,Math.min(p.x-left,pw-22))+"px";
+}
+
 function showView(view, keepNav){
+  closePreview(view!=="detail"); /* keep selection ring when entering detail */
   if(view!=="detail") state.view=view;
   document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id==="view-"+view));
   document.querySelectorAll("#mainNav button,#tabbar button").forEach(b=>{
@@ -369,24 +442,35 @@ function bindGlobe(canvas){
   if(!canvas) return;
   canvas.addEventListener("pointerdown",e=>{
     globe.dragging=true;globe.moved=0;globe.lastX=e.clientX;globe.lastY=e.clientY;
+    globe.startX=e.clientX;globe.startY=e.clientY;
     globe.targetLon=null;canvas.setPointerCapture(e.pointerId);canvas.style.cursor="grabbing";
   });
   canvas.addEventListener("pointermove",e=>{
     if(!globe.dragging) return;
     const dx=e.clientX-globe.lastX, dy=e.clientY-globe.lastY;
-    globe.moved+=Math.abs(dx)+Math.abs(dy);
+    globe.moved=Math.max(globe.moved,Math.hypot(e.clientX-globe.startX,e.clientY-globe.startY));
     globe.lon-=dx*.28; globe.lat=Math.max(-60,Math.min(70,globe.lat+dy*.22));
     globe.lastX=e.clientX;globe.lastY=e.clientY;
   });
+  canvas.addEventListener("pointercancel",()=>{
+    globe.dragging=false;canvas.style.cursor="grab";
+  });
   canvas.addEventListener("pointerup",e=>{
     globe.dragging=false;canvas.style.cursor="grab";
-    if(globe.moved>6) return;
+    if(globe.moved>8) return; /* it was a drag-rotate, not a tap */
     const rect=canvas.getBoundingClientRect(), x=e.clientX-rect.left, y=e.clientY-rect.top;
-    let best=null,bd=26;
-    for(const hit of (canvas._hits||[])){
-      const d=Math.hypot(hit.x-x,hit.y-y); if(d<bd){bd=d;best=hit;}
-    }
-    if(best) openDetail(best.item);
+    /* forgiving 26px hit radius; among overlapping points (within 10px of
+       the nearest) prefer the most important, then the newest */
+    const cands=(canvas._hits||[])
+      .map(hit=>({hit,d:Math.hypot(hit.x-x,hit.y-y)}))
+      .filter(c=>c.d<=26);
+    if(!cands.length){ closePreview(); return; } /* tap on empty globe */
+    const dmin=Math.min(...cands.map(c=>c.d));
+    const best=cands.filter(c=>c.d<=dmin+10).sort((a,b)=>
+      b.hit.item.importance-a.hit.item.importance ||
+      new Date(b.hit.item.published_at)-new Date(a.hit.item.published_at) ||
+      a.d-b.d)[0];
+    openPreview(best.hit.item,canvas);
   });
 }
 function animate(){
@@ -394,10 +478,11 @@ function animate(){
     let d=((globe.targetLon-globe.lon+540)%360)-180;
     globe.lon+=d*.07; globe.lat+=(globe.targetLat-globe.lat)*.07;
     if(Math.abs(d)<.4) globe.targetLon=null;
-  } else if(!REDUCED_MOTION && !globe.dragging && !state.cursor && state.view!=="detail"){
-    globe.lon+=.018; // slow idle rotation in live mode
+  } else if(!REDUCED_MOTION && !globe.dragging && !state.cursor && state.view!=="detail" && !preview){
+    globe.lon+=.018; // slow idle rotation in live mode (paused while previewing)
   }
   drawGlobe($("#homeGlobe")); drawGlobe($("#mainGlobe"));
+  if(preview) positionPreview(); /* follow the point; closes on expiry/behind-globe */
   requestAnimationFrame(animate);
 }
 
@@ -427,6 +512,7 @@ function applyLang(lang, rerender=true){
   if (state.selected && $("#view-detail").classList.contains("active")){
     const keep=state.lastView; openDetail(state.selected); state.lastView=keep;
   }
+  if (preview){ renderPreview(); positionPreview(); }
 }
 function initControls(){
   document.querySelectorAll("#mainNav button,#tabbar button").forEach(b=>b.onclick=()=>showView(b.dataset.view));
@@ -460,7 +546,14 @@ function initControls(){
     renderGlobePage();
   },120);
   bindGlobe($("#homeGlobe")); bindGlobe($("#mainGlobe"));
-  addEventListener("resize",()=>{drawTimeline();});
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape") closePreview(); });
+  document.addEventListener("pointerdown",e=>{
+    /* tap outside closes — except on the globe itself (tap logic there),
+       the language switch and timeline controls (preview follows those) */
+    if(preview && !popEl.contains(e.target) && e.target!==preview.canvas &&
+       !e.target.closest(".lang-switch,.timeline-card")) closePreview();
+  });
+  addEventListener("resize",()=>{drawTimeline(); if(preview){preview.h=0; positionPreview();}});
 }
 async function load(){
   initControls(); applyLang(LANG,false); tickClocks(); setInterval(tickClocks,1000);

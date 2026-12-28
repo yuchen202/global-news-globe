@@ -8,6 +8,7 @@
 <meta name="description" content="环球新闻地图把全球快讯标在可旋转的地球仪上：真实晨昏线区分白昼与黑夜，新闻光点限时停留后消失，支持 24 小时时间线回放，并提供世界时钟与全球市场行情。中英文一键切换，每 30 分钟自动更新。">
 <meta name="keywords" content="环球新闻,全球快讯,新闻地图,地球仪,晨昏线,世界时钟,全球行情,Global News Globe">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="If78WTDAIoD6U0BejMnBOpvWJrDLNItXsiDCndqzyUI" />
 <link rel="canonical" href="https://yuchen202.github.io/global-news-globe/">
 <link rel="alternate" hreflang="zh-CN" href="https://yuchen202.github.io/global-news-globe/">
 <link rel="alternate" hreflang="x-default" href="https://yuchen202.github.io/global-news-globe/">
@@ -111,7 +112,7 @@
     <section class="view active" id="view-home">
       <header class="large-title"><div><h1 data-i18n="homeTitle">全球快讯</h1><p id="todayLine"></p></div><div class="live-clock"><span id="beijingClock">--:--:--</span><small data-i18n="beijingTime">北京时间</small></div></header>
       <div class="card globe-card hero">
-        <canvas id="homeGlobe" role="img" aria-label="带晨昏线和新闻光点的地球仪"></canvas>
+        <div class="globe-stage"><canvas id="homeGlobe" role="img" aria-label="带晨昏线和新闻光点的地球仪"></canvas></div>
         <div class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜 · 城市灯光</span></span><strong id="activeCount"></strong></div>
         <button class="hero-story" id="heroStory" hidden></button>
         <button class="globe-open" data-goto="globe"><span data-i18n="openGlobe">打开地球页</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
@@ -141,9 +142,9 @@
 
     <!-- GLOBE -->
     <section class="view" id="view-globe">
-      <header class="large-title"><div><h2 data-i18n="nav_globe">地球</h2><p data-i18n="globeHint">拖拽旋转 · 点光点看新闻 · 光点到期自动消失</p></div></header>
+      <header class="large-title"><div><h2 data-i18n="nav_globe">地球</h2><p data-i18n="globeHint">拖拽旋转 · 点光点预览新闻 · 光点到期自动消失</p></div></header>
       <div class="card globe-card big">
-        <canvas id="mainGlobe" role="img" aria-label="可旋转的新闻地球仪"></canvas>
+        <div class="globe-stage"><canvas id="mainGlobe" role="img" aria-label="可旋转的新闻地球仪"></canvas></div>
         <div class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜 · 城市灯光</span></span><strong id="activeCount2"></strong></div>
       </div>
       <div class="card timeline-card">
