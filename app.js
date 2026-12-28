@@ -7,14 +7,17 @@ const REGIONS = ["亚洲","欧洲","北美","南美","中东","非洲","大洋�
 let DATA = {items:[], markets:[], sources:[], generated_at:null};
 let state = {view:"home", cat:"全部", region:"全部", imp:0, query:"", selected:null,
              cursor:null /* Date or null=live */, playing:false, lastView:"home"};
-let globe = {lon:105, lat:24, targetLon:null, targetLat:null, dragging:false, lastX:0, lastY:0, moved:0};
+let globe = {lon:105, lat:24, targetLon:null, targetLat:null, dragging:false, lastX:0, lastY:0, moved:0,
+             zoom:1, targetZoom:null};
+const ZOOM_MIN=1, ZOOM_MAX=4, GLOBE_HOME={lon:105,lat:24};
+function clampZoom(z){ return Math.max(ZOOM_MIN,Math.min(ZOOM_MAX,z)); }
 /* ---------- i18n: 中文 / English ---------- */
 let LANG = localStorage.getItem("gng-lang") === "en" ? "en" : "zh";
 const STRINGS = {
   zh:{brand:"环球新闻地图",brandSub:"Global News Globe",nav_home:"首页",nav_news:"快讯",nav_globe:"地球",nav_market:"市场",
     categories:"分类",regions:"地区",homeTitle:"全球快讯",beijingTime:"北京时间",topStories:"今日要闻",catEntry:"分类入口",
     openGlobe:"打开地球页",day:"白昼",terminator:"晨昏线",night:"黑夜",searchPh:"搜索标题、地点、来源…",searchLabel:"搜索快讯",
-    impAll:"全部",impImportant:"重要",impMajor:"重大",globeHint:"拖拽旋转 · 点光点预览新闻 · 光点按重要程度停留 4–24 小时",timeline:"时间线",
+    impAll:"全部",impImportant:"重要",impMajor:"重大",globeHint:"一指滑动旋转 · 双指捏合缩放 · 点光点预览新闻",zoomIn:"放大地球",zoomOut:"缩小地球",zoomReset:"复位地球视角",timeline:"时间线",
     backToLive:"回到现在",h24ago:"24 小时前",h12ago:"12 小时前",now:"现在",
     expiryHint:"光点停留：普通新闻约 4 小时，重要新闻约 8 小时，重大新闻约 24 小时，越新越亮、临近到期淡出。未提及地点的新闻标在来源媒体所在地。回放会重现该时刻的光点与晨昏线。",
     activePoints:"当前光点",marketSub:"全球主要指数、黄金、原油与比特币",marketNews:"市场与经济快讯",back:"返回",
@@ -31,7 +34,7 @@ const STRINGS = {
   en:{brand:"Global News Globe",brandSub:"环球新闻地图",nav_home:"Home",nav_news:"News",nav_globe:"Globe",nav_market:"Markets",
     categories:"Categories",regions:"Regions",homeTitle:"Global News",beijingTime:"Beijing time",topStories:"Top Stories",catEntry:"Categories",
     openGlobe:"Open globe",day:"Day",terminator:"Terminator",night:"Night",searchPh:"Search headlines, places, sources…",searchLabel:"Search news",
-    impAll:"All",impImportant:"Important",impMajor:"Major",globeHint:"Drag to rotate · Tap a light point for a preview · Points stay 4–24 hours by importance",timeline:"Timeline",
+    impAll:"All",impImportant:"Important",impMajor:"Major",globeHint:"Drag to rotate · Pinch or scroll to zoom · Tap a point to preview",zoomIn:"Zoom in",zoomOut:"Zoom out",zoomReset:"Reset globe view",timeline:"Timeline",
     backToLive:"Back to live",h24ago:"24h ago",h12ago:"12h ago",now:"Now",
     expiryHint:"Light points stay about 4 hours (ordinary), 8 hours (important) or 24 hours (major); fresher points are brighter and fade before expiring. Stories naming no place are pinned at the outlet\u2019s home base. Replay restores the points and terminator of that moment.",
     activePoints:"Active light points",marketSub:"Global indices, gold, oil and Bitcoin",marketNews:"Market & economy news",back:"Back",
@@ -100,6 +103,18 @@ const COUNTRY_LABELS=[ /* [en, zh, lon, lat, tier] — tier 1 largest first */
   ["Madagascar","马达加斯加",46.9,-19.9,3],["Morocco","摩洛哥",-6,31.8,3],["Ghana","加纳",-1.2,7.9,3],
   ["New Zealand","新西兰",172.8,-41.8,3],["Papua New Guinea","巴布亚新几内亚",147,-6.3,3],
   ["North Korea","朝鲜",127.5,40.3,3],["Taiwan","台湾",121,23.7,3],["Singapore","新加坡",103.8,1.35,3],
+  ["Cambodia","柬埔寨",105,12.7,4],["Laos","老挝",104.5,19.8,4],["Brunei","文莱",114.9,4.7,4],
+  ["Bhutan","不丹",90.4,27.5,4],["Azerbaijan","阿塞拜疆",47.6,40.3,4],["Georgia","格鲁吉亚",43.7,42,4],
+  ["Armenia","亚美尼亚",44.8,40.3,4],["Qatar","卡塔尔",51.2,25.3,4],["Kuwait","科威特",47.5,29.3,4],
+  ["Oman","阿曼",56.5,21.5,4],["Jordan","约旦",36.6,31.2,4],["Lebanon","黎巴嫩",35.9,33.9,4],
+  ["Cyprus","塞浦路斯",33,35.1,4],["Slovakia","斯洛伐克",19.7,48.7,4],["Croatia","克罗地亚",16.4,45.3,4],
+  ["Serbia","塞尔维亚",20.8,44,4],["Bulgaria","保加利亚",25.5,42.8,4],["Lithuania","立陶宛",23.9,56,4],
+  ["Latvia","拉脱维亚",24.9,56.9,4],["Estonia","爱沙尼亚",25,58.8,4],["Switzerland","瑞士",8.2,46.8,4],
+  ["Austria","奥地利",14.1,47.6,4],["Belgium","比利时",4.6,50.6,4],["Tunisia","突尼斯",9.6,33.9,4],
+  ["Cameroon","喀麦隆",12.4,5.7,4],["Uganda","乌干达",32.4,1.4,4],["Zambia","赞比亚",27.9,-14.3,4],
+  ["Mozambique","莫桑比克",35.5,-17.3,4],["Ecuador","厄瓜多尔",-78.2,-1.8,4],["Bolivia","玻利维亚",-64.7,-17.1,4],
+  ["Paraguay","巴拉圭",-58.4,-23.4,4],["Uruguay","乌拉圭",-55.8,-32.5,4],["Guatemala","危地马拉",-90.4,15.5,4],
+  ["Panama","巴拿马",-80.8,8.4,4],["Dominican Rep.","多米尼加",-70.2,18.7,4],["Haiti","海地",-72.4,19,4],
 ];
 function toVec(lon,lat){
   const r=Math.PI/180, la=lat*r, lo=lon*r;
@@ -185,13 +200,88 @@ function project(lon,lat,cx,cy,R){
   return {x:cx+R*Math.cos(la)*Math.sin(dLon),
           y:cy-R*(Math.cos(la0)*Math.sin(la)-Math.sin(la0)*Math.cos(la)*Math.cos(dLon)), cosc};
 }
-/* Consulting-report palette: deep navy ink, pale ocean, white land,
-   one bright-blue accent, amber terminator. Flat fills, hairlines. */
-const GLOBE_STYLE={ocean:"#e9eff5",land:"#fbfcfe",border:"rgba(5,28,44,.42)",
-  coast:"rgba(5,28,44,.65)",graticule:"rgba(5,28,44,.09)",night:"rgba(5,28,44,.34)",
-  terminator:"#c77400",label:"#051c2c",rim:"rgba(5,28,44,.55)"};
-const POINT_COLORS={"政治":"#2251ff","经济":"#007a87","市场":"#b54708","冲突":"#b42318",
-  "灾害":"#dc6803","科技":"#175cd3","社会":"#363f72","气候":"#027a48"};
+/* Inverse orthographic projection: screen offset from disc centre ->
+   lon/lat, or null outside the disc. Pure, so it can be unit-checked. */
+function inverseProject(lon0,lat0,dx,dy,R){
+  const x=dx/R, y=-dy/R, rho=Math.hypot(x,y);
+  if(rho>1) return null;
+  if(rho<1e-9) return {lon:lon0,lat:lat0};
+  const rad=Math.PI/180, c=Math.asin(rho), la0=lat0*rad;
+  const lat=Math.asin(Math.cos(c)*Math.sin(la0)+y*Math.sin(c)*Math.cos(la0)/rho)/rad;
+  const lon=lon0+Math.atan2(x*Math.sin(c),
+    rho*Math.cos(la0)*Math.cos(c)-y*Math.sin(la0)*Math.sin(c))/rad;
+  return {lon:((lon+540)%360)-180,lat};
+}
+/* Zoom by `factor`, anchored at canvas point (px,py): the geographic
+   point under the fingers/cursor stays under them (centre moves toward
+   the anchor by 1-1/k of the offset — exact on the centre axis, a close
+   approximation off-axis). Outside the disc it zooms about the centre. */
+function anchorZoom(canvas,px,py,factor){
+  const old=globe.zoom, next=clampZoom(old*factor);
+  if(Math.abs(next-old)<1e-6) return;
+  const w=canvas.clientWidth, h=canvas.clientHeight;
+  const R=(Math.min(w,h)/2-14)*old;
+  const anchor=inverseProject(globe.lon,globe.lat,px-w/2,py-h/2,R);
+  globe.zoom=next; globe.targetZoom=null; globe.targetLon=null;
+  if(anchor){
+    const f=1-old/next;
+    let dLon=((anchor.lon-globe.lon+540)%360)-180;
+    globe.lon+=dLon*f;
+    globe.lat=Math.max(-60,Math.min(70,globe.lat+(anchor.lat-globe.lat)*f));
+    /* Newton refinement: nudge the centre until the anchor projects
+       back onto the exact finger/cursor point (sub-pixel) */
+    const R2=(Math.min(w,h)/2-14)*next;
+    for(let i=0;i<4;i++){
+      const p=project(anchor.lon,anchor.lat,w/2,h/2,R2);
+      if(!p) break;
+      const ex=px-p.x, ey=py-p.y;
+      if(Math.hypot(ex,ey)<.25) break;
+      const e=.01, lon0=globe.lon, lat0=globe.lat;
+      globe.lon=lon0+e; const px1=project(anchor.lon,anchor.lat,w/2,h/2,R2);
+      globe.lon=lon0; globe.lat=lat0+e;
+      const py1=project(anchor.lon,anchor.lat,w/2,h/2,R2);
+      globe.lat=lat0;
+      if(!px1||!py1) break;
+      const jxx=(px1.x-p.x)/e, jxy=(py1.x-p.x)/e,
+            jyx=(px1.y-p.y)/e, jyy=(py1.y-p.y)/e;
+      const det=jxx*jyy-jxy*jyx;
+      if(Math.abs(det)<1e-6) break;
+      globe.lon=lon0+(ex*jyy-ey*jxy)/det;
+      globe.lat=Math.max(-60,Math.min(70,lat0+(ey*jxx-ex*jyx)/det));
+    }
+  }
+}
+/* Button zoom: smooth (log-space) animation toward the target level,
+   about the centre; instant under prefers-reduced-motion. */
+function animateZoom(factor){
+  const next=clampZoom((globe.targetZoom||globe.zoom)*factor);
+  if(REDUCED_MOTION){ globe.zoom=next; globe.targetZoom=null; return; }
+  globe.targetZoom=next;
+}
+function resetGlobeView(){
+  flyTo(GLOBE_HOME.lon,GLOBE_HOME.lat);
+  if(REDUCED_MOTION){ globe.zoom=1; globe.targetZoom=null; }
+  else globe.targetZoom=1;
+}
+let zoomBtnState="";
+function syncZoomButtons(){
+  const key=(globe.zoom<=ZOOM_MIN+.001?"min":"")+(globe.zoom>=ZOOM_MAX-.001?"max":"");
+  if(key===zoomBtnState) return;
+  zoomBtnState=key;
+  document.querySelectorAll('.globe-zoom button[data-zoom="out"]')
+    .forEach(b=>{b.disabled=key.includes("min");});
+  document.querySelectorAll('.globe-zoom button[data-zoom="in"]')
+    .forEach(b=>{b.disabled=key.includes("max");});
+}
+/* Morgan Stanley palette: deep navy ink (#002b49), white, pale blue-grey
+   ocean, one restrained blue accent (#187aba), muted brass terminator.
+   Flat fills, hairlines, no gradients or glow. */
+const GLOBE_STYLE={ocean:"#e6eef4",land:"#ffffff",border:"rgba(0,43,73,.38)",
+  coast:"rgba(0,43,73,.6)",graticule:"rgba(0,43,73,.08)",night:"rgba(0,43,73,.36)",
+  terminator:"#a86e14",label:"#002b49",rim:"rgba(0,43,73,.5)"};
+/* investment-bank chart palette: distinguishable but muted */
+const POINT_COLORS={"政治":"#0b5fa5","经济":"#1b7a6e","市场":"#b7791f","冲突":"#a4262c",
+  "灾害":"#c05621","科技":"#2b7cd3","社会":"#5b5ea6","气候":"#2f7d32"};
 function slerp(a,b,t){
   const d=Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2]));
   const th=Math.acos(d); if(th<1e-6) return a;
@@ -203,7 +293,7 @@ function drawGlobe(canvas){
   const dpr=Math.min(devicePixelRatio||1,2), w=canvas.clientWidth, h=canvas.clientHeight;
   if (canvas.width!==Math.round(w*dpr)){canvas.width=w*dpr;canvas.height=h*dpr;}
   const ctx=canvas.getContext("2d"); ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,w,h);
-  const cx=w/2, cy=h/2, R=Math.min(w,h)/2-14, when=cursorDate(), sun=sunPosition(when);
+  const cx=w/2, cy=h/2, R=(Math.min(w,h)/2-14)*globe.zoom, when=cursorDate(), sun=sunPosition(when);
   /* view basis: r = screen right, u = screen up, v = toward viewer */
   const rad=Math.PI/180, lo=globe.lon*rad, la=globe.lat*rad;
   const r=[-Math.sin(lo),Math.cos(lo),0];
@@ -234,10 +324,11 @@ function drawGlobe(canvas){
       prev=q;
     }
   };
-  for(let lon=-180;lon<180;lon+=20){
+  const gratStep=globe.zoom>=2.2?10:20;
+  for(let lon=-180;lon<180;lon+=gratStep){
     const pts=[];for(let lat=-80;lat<=80;lat+=4)pts.push(toVec(lon,lat));gratLine(pts);
   }
-  for(let lat=-60;lat<=60;lat+=20){
+  for(let lat=-60;lat<=60;lat+=gratStep){
     const pts=[];for(let lon=-180;lon<=180;lon+=4)pts.push(toVec(lon,lat));gratLine(pts);
   }
   ctx.stroke();
@@ -286,7 +377,7 @@ function drawGlobe(canvas){
     ctx.fillStyle=GLOBE_STYLE.land;ctx.fill(fill,"evenodd");
     /* night hemisphere + terminator (exact great-circle construction) */
     drawNight(ctx,cx,cy,R,proj,v,sun);
-    ctx.strokeStyle=GLOBE_STYLE.border;ctx.lineWidth=.7;ctx.stroke(stroke);
+    ctx.strokeStyle=GLOBE_STYLE.border;ctx.lineWidth=globe.zoom>=2?.85:.7;ctx.stroke(stroke);
   }else{
     drawNight(ctx,cx,cy,R,proj,v,sun);
   }
@@ -295,12 +386,12 @@ function drawGlobe(canvas){
   ctx.strokeStyle=GLOBE_STYLE.rim;ctx.lineWidth=1;ctx.stroke();
   /* country labels: front-facing only, tier order, rectangle collision skip */
   if(WORLD){
-    const maxTier=w<480?2:3;
+    const maxTier=Math.min(4,(w<480?2:3)+(globe.zoom>=1.7?1:0));
     const cands=[];
     for(const [en,zh,lon,lat,tier] of COUNTRY_LABELS){
       if(tier>maxTier) continue;
       const q=proj(toVec(lon,lat));
-      if(q[2]<.30) continue; /* too close to the limb */
+      if(q[2]<Math.max(.06,.30/globe.zoom)) continue; /* too close to the limb */
       cands.push({text:LANG==="en"?en:zh,x:q[0],y:q[1],depth:q[2],tier,
                   night:sunCos(lon,lat,sun)<0});
     }
@@ -308,14 +399,14 @@ function drawGlobe(canvas){
     const placed=[], fontFamily=getComputedStyle(document.body).fontFamily;
     ctx.textAlign="center";ctx.textBaseline="middle";
     for(const c of cands){
-      const size=c.tier===1?12:c.tier===2?11:10;
+      const size=c.tier===1?12:c.tier===2?11:c.tier===3?10:9.5;
       ctx.font=`600 ${size}px ${fontFamily}`;
       const tw=ctx.measureText(c.text).width, th=size+4;
       const rect=[c.x-tw/2-3,c.y-th/2,c.x+tw/2+3,c.y+th/2];
       if(placed.some(o=>rect[0]<o[2]&&rect[2]>o[0]&&rect[1]<o[3]&&rect[3]>o[1])) continue;
       placed.push(rect);
       ctx.globalAlpha=(.5+.5*c.depth)*(c.night?.8:1);
-      ctx.lineWidth=3;ctx.strokeStyle="rgba(244,247,250,.85)";
+      ctx.lineWidth=3;ctx.strokeStyle="rgba(246,249,251,.88)";
       ctx.strokeText(c.text,c.x,c.y);
       ctx.fillStyle=GLOBE_STYLE.label;ctx.fillText(c.text,c.x,c.y);
     }
@@ -329,8 +420,8 @@ function drawGlobe(canvas){
     const pos=jitterOf(item);
     const q=proj(toVec(pos.lon,pos.lat));
     if(q[2]<.015) continue;
-    const fade=fadeOf(item,when), col=POINT_COLORS[item.category]||"#2251ff";
-    const base=(2.1+item.importance*.78)*(item.importance>=4?pulse:1);
+    const fade=fadeOf(item,when), col=POINT_COLORS[item.category]||"#0b5fa5";
+    const base=(2.1+item.importance*.78)*(1+.07*(globe.zoom-1))*(item.importance>=4?pulse:1);
     if(item.importance>=4){
       ctx.globalAlpha=.16*fade;ctx.fillStyle=col;
       ctx.beginPath();ctx.arc(q[0],q[1],base*2.3,0,7);ctx.fill();
@@ -466,12 +557,12 @@ function drawTimeline(){
   const max=Math.max(1,...buckets), bw=w/48;
   const cursorFrac=(+$("#timeline").value)/1440;
   buckets.forEach((v,i)=>{
-    ctx.fillStyle=(i+.5)/48<=cursorFrac?"#2251ff":"rgba(5,28,44,.22)";
+    ctx.fillStyle=(i+.5)/48<=cursorFrac?"#187aba":"rgba(0,43,73,.20)";
     const bh=Math.max(2,v/max*(h-6));
     ctx.beginPath();ctx.roundRect(i*bw+1,h-bh,bw-2,bh,2);ctx.fill();
   });
   if(cursorFrac<1){
-    ctx.fillStyle="#c77400";
+    ctx.fillStyle="#a86e14";
     ctx.fillRect(cursorFrac*w-1,0,2,h);
   }
 }
@@ -568,8 +659,10 @@ function positionPreview(){
   if(!canvas.offsetParent || !activeAt(item,cursorDate())){ closePreview(); return; }
   const w=canvas.clientWidth, h=canvas.clientHeight;
   const pos=jitterOf(item);
-  const p=project(pos.lon,pos.lat,w/2,h/2,Math.min(w,h)/2-14);
-  if(!p){ closePreview(); return; } /* rotated behind the globe */
+  const p=project(pos.lon,pos.lat,w/2,h/2,(Math.min(w,h)/2-14)*globe.zoom);
+  if(!p || p.x<-8 || p.x>w+8 || p.y<-8 || p.y>h+8){
+    closePreview(); return; /* behind the globe or zoomed/panned off-canvas */
+  }
   if(matchMedia("(max-width:640px)").matches){ /* bottom sheet via CSS */
     popEl.classList.remove("above","below"); return;
   }
@@ -630,27 +723,75 @@ function tickClocks(){
 /* ---------- interaction ---------- */
 function bindGlobe(canvas){
   if(!canvas) return;
+  /* Pointer Events state machine:
+     1 finger / mouse drag = rotate · 2 fingers = pinch zoom (+ pan by
+     midpoint) · tap (<=8px, never pinched) = preview nearest point.
+     touch-action:none on the canvas keeps the browser from scrolling
+     or pinch-zooming the page itself. */
+  const pointers=new Map(); /* pointerId -> {x,y} */
+  let pinching=false, pinchDist=0, pinchZoom=1, lastMid=null, suppressTap=false;
+  const dragScale=()=>Math.pow(globe.zoom,.7); /* slower rotation when zoomed */
   canvas.addEventListener("pointerdown",e=>{
-    globe.dragging=true;globe.moved=0;globe.lastX=e.clientX;globe.lastY=e.clientY;
-    globe.startX=e.clientX;globe.startY=e.clientY;
-    globe.targetLon=null;canvas.setPointerCapture(e.pointerId);canvas.style.cursor="grabbing";
+    pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    try{canvas.setPointerCapture(e.pointerId);}catch(_){}
+    globe.dragging=true; globe.targetLon=null; canvas.style.cursor="grabbing";
+    if(pointers.size===1){
+      globe.moved=0; globe.lastX=e.clientX; globe.lastY=e.clientY;
+      globe.startX=e.clientX; globe.startY=e.clientY;
+    }else if(pointers.size===2){
+      pinching=true; suppressTap=true; /* a pinch is never a tap */
+      const [a,b]=[...pointers.values()];
+      pinchDist=Math.hypot(a.x-b.x,a.y-b.y)||1;
+      pinchZoom=globe.zoom;
+      lastMid={x:(a.x+b.x)/2,y:(a.y+b.y)/2};
+    }
   });
   canvas.addEventListener("pointermove",e=>{
-    if(!globe.dragging) return;
+    if(!pointers.has(e.pointerId)) return;
+    pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pinching && pointers.size>=2){
+      const [a,b]=[...pointers.values()];
+      const dist=Math.hypot(a.x-b.x,a.y-b.y)||1;
+      const mid={x:(a.x+b.x)/2,y:(a.y+b.y)/2};
+      const rect=canvas.getBoundingClientRect();
+      /* zoom about the pinch midpoint, then pan with midpoint movement */
+      anchorZoom(canvas,mid.x-rect.left,mid.y-rect.top,
+                 clampZoom(pinchZoom*dist/pinchDist)/globe.zoom);
+      if(lastMid){
+        globe.lon-=(mid.x-lastMid.x)*.28/dragScale();
+        globe.lat=Math.max(-60,Math.min(70,globe.lat+(mid.y-lastMid.y)*.22/dragScale()));
+      }
+      lastMid=mid;
+      return;
+    }
+    if(!globe.dragging || pointers.size!==1) return;
     const dx=e.clientX-globe.lastX, dy=e.clientY-globe.lastY;
     globe.moved=Math.max(globe.moved,Math.hypot(e.clientX-globe.startX,e.clientY-globe.startY));
-    globe.lon-=dx*.28; globe.lat=Math.max(-60,Math.min(70,globe.lat+dy*.22));
+    globe.lon-=dx*.28/dragScale();
+    globe.lat=Math.max(-60,Math.min(70,globe.lat+dy*.22/dragScale()));
     globe.lastX=e.clientX;globe.lastY=e.clientY;
   });
-  canvas.addEventListener("pointercancel",()=>{
-    globe.dragging=false;canvas.style.cursor="grab";
-  });
-  canvas.addEventListener("pointerup",e=>{
-    globe.dragging=false;canvas.style.cursor="grab";
-    if(globe.moved>8) return; /* it was a drag-rotate, not a tap */
+  const endPointer=e=>{
+    const wasPinching=pinching;
+    pointers.delete(e.pointerId);
+    if(pointers.size<2){ pinching=false; lastMid=null; }
+    if(pointers.size===1){
+      /* one finger lifted mid-pinch: continue rotating from the remaining
+         finger's current position — no jump, and no tap on release */
+      const [p]=[...pointers.values()];
+      globe.lastX=p.x; globe.lastY=p.y; globe.startX=p.x; globe.startY=p.y;
+      globe.moved=999; suppressTap=true;
+      return;
+    }
+    if(pointers.size>0) return;
+    globe.dragging=false; canvas.style.cursor="grab";
+    const tapOk=!suppressTap && !wasPinching && globe.moved<=8 && e.type==="pointerup";
+    suppressTap=false;
+    if(!tapOk) return; /* drag-rotate / pinch / cancel: not a tap */
     const rect=canvas.getBoundingClientRect(), x=e.clientX-rect.left, y=e.clientY-rect.top;
-    /* forgiving 26px hit radius; among overlapping points (within 10px of
-       the nearest) prefer the most important, then the newest */
+    /* forgiving 26px hit radius (screen-constant at any zoom); among
+       overlapping points (within 10px of the nearest) prefer the most
+       important, then the newest */
     const cands=(canvas._hits||[])
       .map(hit=>({hit,d:Math.hypot(hit.x-x,hit.y-y)}))
       .filter(c=>c.d<=26);
@@ -661,15 +802,34 @@ function bindGlobe(canvas){
       new Date(b.hit.item.published_at)-new Date(a.hit.item.published_at) ||
       a.d-b.d)[0];
     openPreview(best.hit.item,canvas);
+  };
+  canvas.addEventListener("pointerup",endPointer);
+  canvas.addEventListener("pointercancel",endPointer);
+  /* desktop wheel zoom about the cursor; page must not scroll */
+  canvas.addEventListener("wheel",e=>{
+    e.preventDefault();
+    const rect=canvas.getBoundingClientRect();
+    anchorZoom(canvas,e.clientX-rect.left,e.clientY-rect.top,
+               Math.exp(-e.deltaY*.0016));
+  },{passive:false});
+  canvas.addEventListener("dblclick",e=>{
+    const rect=canvas.getBoundingClientRect();
+    anchorZoom(canvas,e.clientX-rect.left,e.clientY-rect.top,e.shiftKey?1/1.7:1.7);
   });
 }
 function animate(){
+  if(globe.targetZoom!=null){
+    const d=Math.log(globe.targetZoom)-Math.log(globe.zoom);
+    globe.zoom=clampZoom(globe.zoom*Math.exp(d*.16));
+    if(Math.abs(d)<.01){globe.zoom=globe.targetZoom;globe.targetZoom=null;}
+  }
+  syncZoomButtons();
   if(globe.targetLon!=null){
     let d=((globe.targetLon-globe.lon+540)%360)-180;
     globe.lon+=d*.07; globe.lat+=(globe.targetLat-globe.lat)*.07;
     if(Math.abs(d)<.4) globe.targetLon=null;
-  } else if(!REDUCED_MOTION && !globe.dragging && !state.cursor && state.view!=="detail" && !preview){
-    globe.lon+=.018; // slow idle rotation in live mode (paused while previewing)
+  } else if(!REDUCED_MOTION && !globe.dragging && !state.cursor && state.view!=="detail" && !preview && globe.zoom<=1.05){
+    globe.lon+=.018; /* slow idle rotation; paused while previewing or zoomed in */
   }
   drawGlobe($("#homeGlobe")); drawGlobe($("#mainGlobe"));
   if(preview) positionPreview(); /* follow the point; closes on expiry/behind-globe */
@@ -736,12 +896,18 @@ function initControls(){
     renderGlobePage();
   },120);
   bindGlobe($("#homeGlobe")); bindGlobe($("#mainGlobe"));
+  document.querySelectorAll(".globe-zoom button").forEach(b=>b.onclick=()=>{
+    if(b.dataset.zoom==="in") animateZoom(1.45);
+    else if(b.dataset.zoom==="out") animateZoom(1/1.45);
+    else resetGlobeView();
+  });
+  syncZoomButtons();
   document.addEventListener("keydown",e=>{ if(e.key==="Escape") closePreview(); });
   document.addEventListener("pointerdown",e=>{
     /* tap outside closes — except on the globe itself (tap logic there),
        the language switch and timeline controls (preview follows those) */
     if(preview && !popEl.contains(e.target) && e.target!==preview.canvas &&
-       !e.target.closest(".lang-switch,.timeline-card")) closePreview();
+       !e.target.closest(".lang-switch,.timeline-card,.globe-zoom")) closePreview();
   });
   addEventListener("resize",()=>{drawTimeline(); if(preview){preview.h=0; positionPreview();}});
 }
