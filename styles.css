@@ -329,7 +329,7 @@ footer p{margin:0 0 6px;max-width:640px}
   #tabbar button.active{color:var(--blue);font-weight:600}
 }
 @media (max-width:640px){
-  .live-clock{display:none} /* phone first screen: title, globe, headlines; lang switch sits top-right */
+  .live-clock span{font-size:17px}
 }
 @media (max-width:420px){
   .clock b{font-size:15px}
@@ -514,3 +514,10 @@ footer p{margin:0 0 6px;max-width:640px}
 .globe-zoom button:active:not(:disabled){background:rgba(24,122,186,.14)}
 .globe-zoom button:disabled{color:rgba(0,43,73,.3);cursor:default}
 @media (max-width:860px){.globe-zoom{right:12px;bottom:12px}}
+
+.side-clock{margin:14px 4px 4px;padding:10px 12px;border:1px solid var(--separator);border-radius:10px;background:var(--card)}
+.side-clock .local-clock-time{display:block;font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.side-clock small{color:var(--secondary-label);font-size:12px}
+.globe-head{position:relative}
+.globe-clock{position:absolute;top:0;right:0}
+@media (max-width:640px){.globe-clock{position:static;text-align:left;margin-top:6px}}

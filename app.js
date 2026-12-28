@@ -876,7 +876,11 @@ function syncChips(){
 }
 function tickClocks(){
   const now=new Date();
-  $("#beijingClock").textContent=new Intl.DateTimeFormat(locale(),{timeZone:"Asia/Shanghai",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(now);
+  const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";
+  const tzCity=tz.split("/").pop().replace(/_/g," ");
+  const localT=new Intl.DateTimeFormat(locale(),{hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(now);
+  document.querySelectorAll(".local-clock-time").forEach(el=>el.textContent=localT);
+  document.querySelectorAll(".local-clock-label").forEach(el=>el.textContent=(LANG==="en"?"Local time":"本地时间")+(tzCity?" · "+tzCity:""));
   const zones=LANG==="en"
     ? [["Beijing","Asia/Shanghai"],["Tokyo","Asia/Tokyo"],["London","Europe/London"],["New York","America/New_York"]]
     : [["北京","Asia/Shanghai"],["东京","Asia/Tokyo"],["伦敦","Europe/London"],["纽约","America/New_York"]];

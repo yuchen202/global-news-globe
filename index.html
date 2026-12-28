@@ -83,6 +83,7 @@
       <div class="brand-globe" aria-hidden="true"><svg><use href="#i-globe"/></svg></div>
       <div><strong data-i18n="brand">环球新闻地图</strong><span data-i18n="brandSub">Global News Globe</span></div>
     </div>
+    <div class="side-clock"><span class="local-clock-time">--:--:--</span><small class="local-clock-label">本地时间</small></div>
     <nav id="mainNav" aria-label="主菜单">
       <button data-view="home" class="active" aria-pressed="true"><svg aria-hidden="true"><use href="#i-home"/></svg><span data-i18n="nav_home">首页</span></button>
       <button data-view="news" aria-pressed="false"><svg aria-hidden="true"><use href="#i-bolt"/></svg><span data-i18n="nav_news">快讯</span></button>
@@ -110,7 +111,7 @@
     </noscript>
     <!-- HOME -->
     <section class="view active" id="view-home">
-      <header class="large-title"><div><h1 data-i18n="homeTitle">全球快讯</h1><p id="todayLine"></p></div><div class="live-clock"><span id="beijingClock">--:--:--</span><small data-i18n="beijingTime">北京时间</small></div></header>
+      <header class="large-title"><div><h1 data-i18n="homeTitle">全球快讯</h1><p id="todayLine"></p></div><div class="live-clock"><span class="local-clock-time">--:--:--</span><small class="local-clock-label">本地时间</small></div></header>
       <div class="card globe-card hero">
         <div class="globe-stage"><canvas id="homeGlobe" role="img" aria-label="带国家边界、晨昏线和新闻光点的地球仪"></canvas>
         <div class="globe-zoom" role="group" aria-label="地球缩放 / Globe zoom">
@@ -151,6 +152,7 @@
         <p class="globe-kicker" data-i18n="globeKicker">环球新闻地图 · 实时地球</p>
         <h2 data-i18n="globeTitle">地球</h2>
         <p class="globe-hint" data-i18n="globeHint">一指滑动旋转 · 双指捏合缩放 · 点光点预览新闻</p>
+        <div class="live-clock globe-clock"><span class="local-clock-time">--:--:--</span><small class="local-clock-label">本地时间</small></div>
       </header>
       <figure class="card globe-card big">
         <div class="globe-stage"><canvas id="mainGlobe" role="img" aria-label="可旋转的新闻地球仪，带国家边界与晨昏线"></canvas>
