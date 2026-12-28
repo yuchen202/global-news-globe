@@ -26,46 +26,52 @@
   <aside id="sidebar">
     <div class="brand">
       <div class="brand-globe" aria-hidden="true"><svg><use href="#i-globe"/></svg></div>
-      <div><strong>环球新闻地图</strong><span>Global News Globe</span></div>
+      <div><strong data-i18n="brand">环球新闻地图</strong><span data-i18n="brandSub">Global News Globe</span></div>
     </div>
     <nav id="mainNav" aria-label="主菜单">
-      <button data-view="home" class="active" aria-pressed="true"><svg aria-hidden="true"><use href="#i-home"/></svg>首页</button>
-      <button data-view="news" aria-pressed="false"><svg aria-hidden="true"><use href="#i-bolt"/></svg>快讯</button>
-      <button data-view="globe" aria-pressed="false"><svg aria-hidden="true"><use href="#i-globe"/></svg>地球</button>
-      <button data-view="market" aria-pressed="false"><svg aria-hidden="true"><use href="#i-chart"/></svg>市场</button>
+      <button data-view="home" class="active" aria-pressed="true"><svg aria-hidden="true"><use href="#i-home"/></svg><span data-i18n="nav_home">首页</span></button>
+      <button data-view="news" aria-pressed="false"><svg aria-hidden="true"><use href="#i-bolt"/></svg><span data-i18n="nav_news">快讯</span></button>
+      <button data-view="globe" aria-pressed="false"><svg aria-hidden="true"><use href="#i-globe"/></svg><span data-i18n="nav_globe">地球</span></button>
+      <button data-view="market" aria-pressed="false"><svg aria-hidden="true"><use href="#i-chart"/></svg><span data-i18n="nav_market">市场</span></button>
     </nav>
-    <div class="side-group"><h3>分类</h3><div id="sideCats"></div></div>
-    <div class="side-group"><h3>地区</h3><div id="sideRegions"></div></div>
+    <div class="side-group"><h3 data-i18n="categories">分类</h3><div id="sideCats"></div></div>
+    <div class="side-group"><h3 data-i18n="regions">地区</h3><div id="sideRegions"></div></div>
+    <div class="lang-switch segmented" role="group" aria-label="Language / 语言">
+        <button data-lang="zh" class="active" aria-pressed="true">中文</button><button data-lang="en" aria-pressed="false">EN</button>
+      </div>
     <p class="side-note" id="updatedAt">数据加载中…</p>
   </aside>
 
   <main id="content">
+    <div class="mobile-lang"><div class="lang-switch segmented" role="group" aria-label="Language / 语言">
+        <button data-lang="zh" class="active" aria-pressed="true">中文</button><button data-lang="en" aria-pressed="false">EN</button>
+      </div></div>
     <!-- HOME -->
     <section class="view active" id="view-home">
-      <header class="large-title"><div><h1>全球快讯</h1><p id="todayLine"></p></div><div class="live-clock"><span id="beijingClock">--:--:--</span><small>北京时间</small></div></header>
+      <header class="large-title"><div><h1 data-i18n="homeTitle">全球快讯</h1><p id="todayLine"></p></div><div class="live-clock"><span id="beijingClock">--:--:--</span><small data-i18n="beijingTime">北京时间</small></div></header>
       <div class="card globe-card hero">
         <canvas id="homeGlobe" aria-label="带晨昏线和新闻光点的地球仪"></canvas>
         <button class="hero-story" id="heroStory" hidden></button>
-        <div class="globe-legend"><span><i class="dot day"></i>白昼</span><span><i class="dot term"></i>晨昏线</span><span><i class="dot night"></i>黑夜 · 城市灯光</span><strong id="activeCount"></strong></div>
-        <button class="globe-open" data-goto="globe">打开地球页<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜 · 城市灯光</span></span><strong id="activeCount"></strong></div>
+        <button class="globe-open" data-goto="globe"><span data-i18n="openGlobe">打开地球页</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
       </div>
       <div class="clocks" id="worldClocks" aria-label="世界时钟"></div>
       <div class="market-strip" id="marketStrip" aria-label="市场行情概览"></div>
-      <h2 class="section-title">今日要闻</h2>
+      <h2 class="section-title" data-i18n="topStories">今日要闻</h2>
       <div class="card list-card" id="topStories"></div>
-      <h2 class="section-title">分类入口</h2>
+      <h2 class="section-title" data-i18n="catEntry">分类入口</h2>
       <div class="cat-grid" id="catGrid"></div>
     </section>
 
     <!-- NEWS -->
     <section class="view" id="view-news">
-      <header class="large-title"><div><h1>快讯</h1><p id="newsCount"></p></div></header>
+      <header class="large-title"><div><h1 data-i18n="nav_news">快讯</h1><p id="newsCount"></p></div></header>
       <div class="search-wrap">
         <svg aria-hidden="true"><use href="#i-search"/></svg>
-        <input id="searchBox" type="search" placeholder="搜索标题、地点、来源…" aria-label="搜索快讯">
+        <input id="searchBox" type="search" placeholder="搜索标题、地点、来源…" data-i18n-ph="searchPh" aria-label="搜索快讯" data-i18n-aria="searchLabel">
       </div>
       <div class="segmented" id="impSeg" role="group" aria-label="重要程度筛选">
-        <button data-imp="0" class="active" aria-pressed="true">全部</button><button data-imp="3" aria-pressed="false">重要</button><button data-imp="4" aria-pressed="false">重大</button>
+        <button data-imp="0" class="active" aria-pressed="true" data-i18n="impAll">全部</button><button data-imp="3" aria-pressed="false" data-i18n="impImportant">重要</button><button data-imp="4" aria-pressed="false" data-i18n="impMajor">重大</button>
       </div>
       <div class="chip-row" id="catChips" aria-label="分类筛选"></div>
       <div class="chip-row" id="regionChips" aria-label="地区筛选"></div>
@@ -74,48 +80,48 @@
 
     <!-- GLOBE -->
     <section class="view" id="view-globe">
-      <header class="large-title"><div><h1>地球</h1><p>拖拽旋转 · 点光点看新闻 · 光点到期自动消失</p></div></header>
+      <header class="large-title"><div><h1 data-i18n="nav_globe">地球</h1><p data-i18n="globeHint">拖拽旋转 · 点光点看新闻 · 光点到期自动消失</p></div></header>
       <div class="card globe-card big">
         <canvas id="mainGlobe" aria-label="可旋转的新闻地球仪"></canvas>
-        <div class="globe-legend"><span><i class="dot day"></i>白昼</span><span><i class="dot term"></i>晨昏线</span><span><i class="dot night"></i>黑夜 · 城市灯光</span><strong id="activeCount2"></strong></div>
+        <div class="globe-legend"><span><i class="dot day"></i><span data-i18n="day">白昼</span></span><span><i class="dot term"></i><span data-i18n="terminator">晨昏线</span></span><span><i class="dot night"></i><span data-i18n="night">黑夜 · 城市灯光</span></span><strong id="activeCount2"></strong></div>
       </div>
       <div class="card timeline-card">
-        <div class="timeline-head"><strong>时间线</strong><span id="cursorLabel">现在 · 实时</span>
-          <button id="playBtn" class="pill-btn">▶ 回放</button><button id="liveBtn" class="pill-btn ghost">回到现在</button></div>
+        <div class="timeline-head"><strong data-i18n="timeline">时间线</strong><span id="cursorLabel">现在 · 实时</span>
+          <button id="playBtn" class="pill-btn">▶ 回放</button><button id="liveBtn" class="pill-btn ghost" data-i18n="backToLive">回到现在</button></div>
         <canvas id="timelineBars" height="44" aria-hidden="true"></canvas>
         <input id="timeline" type="range" min="0" max="1440" value="1440" step="5" aria-label="时间线游标（过去24小时）">
-        <div class="timeline-scale"><span>24 小时前</span><span>12 小时前</span><span>现在</span></div>
-        <p class="hint">普通新闻光点停留约 30–60 分钟，重要新闻 3 小时，重大新闻 6 小时；回放会重现该时刻的光点与晨昏线。</p>
+        <div class="timeline-scale"><span data-i18n="h24ago">24 小时前</span><span data-i18n="h12ago">12 小时前</span><span data-i18n="now">现在</span></div>
+        <p class="hint" data-i18n="expiryHint">普通新闻光点停留约 30–60 分钟，重要新闻 3 小时，重大新闻 6 小时；回放会重现该时刻的光点与晨昏线。</p>
       </div>
-      <h2 class="section-title">当前光点</h2>
+      <h2 class="section-title" data-i18n="activePoints">当前光点</h2>
       <div class="card list-card" id="activeList"></div>
     </section>
 
     <!-- MARKET -->
     <section class="view" id="view-market">
-      <header class="large-title"><div><h1>市场</h1><p>全球主要指数、黄金、原油与比特币</p></div></header>
+      <header class="large-title"><div><h1 data-i18n="nav_market">市场</h1><p data-i18n="marketSub">全球主要指数、黄金、原油与比特币</p></div></header>
       <div class="card list-card" id="marketList"></div>
-      <h2 class="section-title">市场与经济快讯</h2>
+      <h2 class="section-title" data-i18n="marketNews">市场与经济快讯</h2>
       <div class="card list-card" id="marketNews"></div>
     </section>
 
     <!-- DETAIL -->
     <section class="view" id="view-detail">
-      <button id="backBtn" class="back-btn"><svg aria-hidden="true"><use href="#i-back"/></svg>返回</button>
+      <button id="backBtn" class="back-btn"><svg aria-hidden="true"><use href="#i-back"/></svg><span data-i18n="back">返回</span></button>
       <article id="detailBody"></article>
     </section>
 
     <footer>
-      <p>新闻标题与摘要来自各媒体公开 RSS，版权归原媒体所有；本站只做聚合索引，点击阅读原文。</p>
+      <p data-i18n="footerNote">新闻标题与摘要来自各媒体公开 RSS，版权归原媒体所有；本站只做聚合索引，点击阅读原文。</p>
       <p id="sourceLine"></p>
     </footer>
   </main>
 
   <nav id="tabbar" aria-label="主菜单">
-    <button data-view="home" class="active" aria-pressed="true"><svg aria-hidden="true"><use href="#i-home"/></svg>首页</button>
-    <button data-view="news" aria-pressed="false"><svg aria-hidden="true"><use href="#i-bolt"/></svg>快讯</button>
-    <button data-view="globe" aria-pressed="false"><svg aria-hidden="true"><use href="#i-globe"/></svg>地球</button>
-    <button data-view="market" aria-pressed="false"><svg aria-hidden="true"><use href="#i-chart"/></svg>市场</button>
+    <button data-view="home" class="active" aria-pressed="true"><svg aria-hidden="true"><use href="#i-home"/></svg><span data-i18n="nav_home">首页</span></button>
+    <button data-view="news" aria-pressed="false"><svg aria-hidden="true"><use href="#i-bolt"/></svg><span data-i18n="nav_news">快讯</span></button>
+    <button data-view="globe" aria-pressed="false"><svg aria-hidden="true"><use href="#i-globe"/></svg><span data-i18n="nav_globe">地球</span></button>
+    <button data-view="market" aria-pressed="false"><svg aria-hidden="true"><use href="#i-chart"/></svg><span data-i18n="nav_market">市场</span></button>
   </nav>
 </div>
 <script src="app.js"></script>

@@ -8,6 +8,59 @@ let DATA = {items:[], markets:[], sources:[], generated_at:null};
 let state = {view:"home", cat:"全部", region:"全部", imp:0, query:"", selected:null,
              cursor:null /* Date or null=live */, playing:false, lastView:"home"};
 let globe = {lon:105, lat:24, targetLon:null, targetLat:null, dragging:false, lastX:0, lastY:0, moved:0};
+/* ---------- i18n: 中文 / English ---------- */
+let LANG = localStorage.getItem("gng-lang") === "en" ? "en" : "zh";
+const STRINGS = {
+  zh:{brand:"环球新闻地图",brandSub:"Global News Globe",nav_home:"首页",nav_news:"快讯",nav_globe:"地球",nav_market:"市场",
+    categories:"分类",regions:"地区",homeTitle:"全球快讯",beijingTime:"北京时间",topStories:"今日要闻",catEntry:"分类入口",
+    openGlobe:"打开地球页",day:"白昼",terminator:"晨昏线",night:"黑夜 · 城市灯光",searchPh:"搜索标题、地点、来源…",searchLabel:"搜索快讯",
+    impAll:"全部",impImportant:"重要",impMajor:"重大",globeHint:"拖拽旋转 · 点光点看新闻 · 光点到期自动消失",timeline:"时间线",
+    backToLive:"回到现在",h24ago:"24 小时前",h12ago:"12 小时前",now:"现在",
+    expiryHint:"普通新闻光点停留约 30–60 分钟，重要新闻 3 小时，重大新闻 6 小时；回放会重现该时刻的光点与晨昏线。",
+    activePoints:"当前光点",marketSub:"全球主要指数、黄金、原油与比特币",marketNews:"市场与经济快讯",back:"返回",
+    footerNote:"新闻标题与摘要来自各媒体公开 RSS，版权归原媒体所有；本站只做聚合索引，点击阅读原文。中文标题与摘要为机器翻译。",
+    loading:"数据加载中…",loadFail:"新闻数据加载失败，请稍后刷新。",loadFailShort:"新闻数据加载失败",
+    updated:"数据更新于 {time} 北京时间，每 30 分钟自动刷新。",sources:"新闻源：{list}（公开 RSS）。",
+    todayCount:"{n} 条全球快讯",noTop:"暂无要闻",heroKicker:"头条",catCount:"{n} 条快讯",global:"全球",
+    beijingSuffix:"北京时间",newsCount:"共 {n} 条 · {cat} · {region}",hourHead:"{h} 点档（北京时间）",
+    noNews:"没有符合条件的快讯",activeLive:"实时光点 {n} 个",activeAt:"该时刻光点 {n} 个",liveLabel:"现在 · 实时",
+    noActive:"该时刻没有仍在停留的光点",replay:"▶ 回放",pause:"⏸ 暂停",noMarket:"行情暂时不可用",noMarketNews:"暂无市场快讯",
+    importance:"重要性",source:"来源",place:"事发地",publishedBJ:"发布时间（北京时间）",localTime:"事发地约当地时间",
+    lightUntil:"地球光点停留至",readOriginal:"阅读原文 ↗",locate:"在地球仪查看",related:"相关新闻",
+    noSummary:"（该来源未提供摘要，请阅读原文。）",all:"全部"},
+  en:{brand:"Global News Globe",brandSub:"环球新闻地图",nav_home:"Home",nav_news:"News",nav_globe:"Globe",nav_market:"Markets",
+    categories:"Categories",regions:"Regions",homeTitle:"Global News",beijingTime:"Beijing time",topStories:"Top Stories",catEntry:"Categories",
+    openGlobe:"Open globe",day:"Day",terminator:"Terminator",night:"Night · City lights",searchPh:"Search headlines, places, sources…",searchLabel:"Search news",
+    impAll:"All",impImportant:"Important",impMajor:"Major",globeHint:"Drag to rotate · Tap a light point · Points expire automatically",timeline:"Timeline",
+    backToLive:"Back to live",h24ago:"24h ago",h12ago:"12h ago",now:"Now",
+    expiryHint:"Ordinary light points stay 30–60 minutes, important ones 3 hours, major ones 6 hours. Replay restores the points and terminator of that moment.",
+    activePoints:"Active light points",marketSub:"Global indices, gold, oil and Bitcoin",marketNews:"Market & economy news",back:"Back",
+    footerNote:"Headlines and summaries come from public RSS feeds; copyright belongs to the original outlets. This site is an index only — tap through to read the original. Chinese headlines are machine-translated.",
+    loading:"Loading data…",loadFail:"Failed to load news data. Please refresh later.",loadFailShort:"Failed to load news data",
+    updated:"Updated {time} Beijing time · refreshes every 30 minutes.",sources:"Sources: {list} (public RSS).",
+    todayCount:"{n} global headlines",noTop:"No top stories yet",heroKicker:"Top story",catCount:"{n} headlines",global:"Global",
+    beijingSuffix:"Beijing",newsCount:"{n} headlines · {cat} · {region}",hourHead:"{h}:00 (Beijing)",
+    noNews:"No headlines match your filters",activeLive:"{n} live light points",activeAt:"{n} light points then",liveLabel:"Now · Live",
+    noActive:"No light points were active at that moment",replay:"▶ Replay",pause:"⏸ Pause",noMarket:"Market data unavailable",noMarketNews:"No market news yet",
+    importance:"Importance",source:"Source",place:"Location",publishedBJ:"Published (Beijing)",localTime:"Approx. local time",
+    lightUntil:"Light point stays until",readOriginal:"Read original ↗",locate:"View on globe",related:"Related news",
+    noSummary:"(No summary from this source — please read the original.)",all:"All"}
+};
+const CAT_EN = {"政治":"Politics","经济":"Economy","市场":"Markets","冲突":"Conflict","灾害":"Disasters","科技":"Technology","社会":"Society","气候":"Climate","全部":"All"};
+const REGION_EN = {"亚洲":"Asia","欧洲":"Europe","北美":"North America","南美":"South America","中东":"Middle East","非洲":"Africa","大洋洲":"Oceania","全球":"Global","极地":"Polar","全部":"All"};
+const MARKET_EN = {"标普500":"S&P 500","纳斯达克":"Nasdaq","道琼斯":"Dow Jones","恒生指数":"Hang Seng","日经225":"Nikkei 225","黄金":"Gold","原油WTI":"WTI Crude","比特币":"Bitcoin"};
+function t(key, vars){
+  let out = (STRINGS[LANG] && STRINGS[LANG][key]) || STRINGS.zh[key] || key;
+  if (vars) for (const k in vars) out = out.split("{"+k+"}").join(vars[k]);
+  return out;
+}
+function catLabel(c){ return LANG==="en" ? (CAT_EN[c]||c) : c; }
+function regionLabel(r){ return LANG==="en" ? (REGION_EN[r]||r) : r; }
+function marketLabel(n){ return LANG==="en" ? (MARKET_EN[n]||n) : n; }
+function itemTitle(i){ return LANG==="zh" ? (i.title_zh||i.title) : i.title; }
+function itemSummary(i){ return LANG==="zh" ? (i.summary_zh||i.summary) : i.summary; }
+function itemPlace(i){ return LANG==="zh" ? (i.place_zh||i.place) : i.place; }
+
 
 /* ---------- land polygons (rough coastlines, [lon,lat]) ---------- */
 const LAND = [
@@ -45,10 +98,15 @@ for (let lat=-56; lat<=82; lat+=1.7){
   }
 }
 /* ---------- time helpers ---------- */
-const fmtBJ = new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
-const fmtBJFull = new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",year:"numeric",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
+function locale(){ return LANG==="en" ? "en-US" : "zh-CN"; }
+const fmtBJ = {format:d=>new Intl.DateTimeFormat(locale(),{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false}).format(d)};
+const fmtBJFull = {format:d=>new Intl.DateTimeFormat(locale(),{timeZone:"Asia/Shanghai",year:"numeric",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(d)};
 function relTime(d, now){
   const m = Math.round((now-d)/60000);
+  if (LANG==="en"){
+    if (m<1) return "just now"; if (m<60) return m+"m ago";
+    const h = Math.floor(m/60); if (h<24) return h+"h ago"; return Math.floor(h/24)+"d ago";
+  }
   if (m<1) return "刚刚"; if (m<60) return m+" 分钟前";
   const h = Math.floor(m/60); if (h<24) return h+" 小时前"; return Math.floor(h/24)+" 天前";
 }
@@ -139,10 +197,10 @@ function newsRow(item){
   const now=new Date(), p=new Date(item.published_at);
   return `<button class="news-row" data-id="${item.id}">
     <span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>
-    <span class="news-main"><span class="news-title">${esc(item.title)}</span>
+    <span class="news-main"><span class="news-title">${esc(itemTitle(item))}</span>
     <span class="news-meta"><span class="imp">${"●".repeat(item.importance)}</span>
-    <span class="src">${esc(item.source)}</span><span>${item.place?esc(item.place):"全球"}</span>
-    <span>${fmtBJ.format(p)} 北京时间 · ${relTime(p,now)}</span></span></span>
+    <span class="src">${esc(item.source)}</span><span>${item.place?esc(itemPlace(item)):t("global")}</span>
+    <span>${fmtBJ.format(p)} ${t("beijingSuffix")} · ${relTime(p,now)}</span></span></span>
     <span class="chev">›</span></button>`;
 }
 function bindRows(el){
@@ -156,52 +214,53 @@ function filtered(){
     (state.cat==="全部"||i.category===state.cat) &&
     (state.region==="全部"||i.region===state.region) &&
     i.importance>=state.imp &&
-    (!q || (i.title+" "+(i.place||"")+" "+i.source).toLowerCase().includes(q)));
+    (!q || (i.title+" "+(i.title_zh||"")+" "+(i.summary||"")+" "+(i.summary_zh||"")+" "+(i.place||"")+" "+(i.place_zh||"")+" "+i.source+" "+i.category+" "+catLabel(i.category)).toLowerCase().includes(q)));
 }
 function renderHome(){
   const now=new Date();
-  $("#todayLine").textContent=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",month:"long",day:"numeric",weekday:"long"}).format(now)
-    +" · "+DATA.items.length+" 条全球快讯";
+  $("#todayLine").textContent=new Intl.DateTimeFormat(locale(),{timeZone:"Asia/Shanghai",month:"long",day:"numeric",weekday:"long"}).format(now)
+    +" · "+t("todayCount",{n:DATA.items.length});
   const top=[...DATA.items].filter(i=>i.importance>=4).slice(0,6);
   const list=(top.length?top:DATA.items.slice(0,6));
-  $("#topStories").innerHTML=list.map(newsRow).join("")||'<div class="empty">暂无要闻</div>';
+  $("#topStories").innerHTML=list.map(newsRow).join("")||'<div class="empty">'+t("noTop")+'</div>';
   bindRows($("#topStories"));
   const hero=list[0], hs=$("#heroStory");
   if(hero&&hs){
     hs.hidden=false;
-    hs.innerHTML=`<span class="hs-kicker">头条 · ${esc(hero.category)}</span>
-      <span class="hs-title">${esc(hero.title)}</span>
-      <span class="hs-meta">${esc(hero.source)}${hero.place?" · "+esc(hero.place):""} · ${relTime(new Date(hero.published_at),now)}</span>`;
+    hs.innerHTML=`<span class="hs-kicker">${t("heroKicker")} · ${esc(catLabel(hero.category))}</span>
+      <span class="hs-title">${esc(itemTitle(hero))}</span>
+      <span class="hs-meta">${esc(hero.source)}${hero.place?" · "+esc(itemPlace(hero)):""} · ${relTime(new Date(hero.published_at),now)}</span>`;
     hs.onclick=()=>openDetail(hero);
   } else if(hs){ hs.hidden=true; }
   $("#marketStrip").innerHTML=DATA.markets.map(m=>
-    `<div class="market-chip"><span class="m-name">${esc(m.name)}</span><b>${m.price.toLocaleString()}</b>
+    `<div class="market-chip"><span class="m-name">${esc(marketLabel(m.name))}</span><b>${m.price.toLocaleString()}</b>
      <span class="m-chg ${m.change_pct>=0?"up":"down"}">${m.change_pct>=0?"▲":"▼"} ${Math.abs(m.change_pct)}%</span></div>`).join("");
   $("#catGrid").innerHTML=CATS.map(c=>{
     const n=DATA.items.filter(i=>i.category===c).length;
-    return `<button class="cat-tile" data-cat="${c}"><b><span class="cat-dot" style="display:inline-block;background:${CAT_COLORS[c]}"></span> ${c}</b><span>${n} 条快讯</span></button>`;
+    return `<button class="cat-tile" data-cat="${c}"><b><span class="cat-dot" style="display:inline-block;background:${CAT_COLORS[c]}"></span> ${catLabel(c)}</b><span>${t("catCount",{n})}</span></button>`;
   }).join("");
   document.querySelectorAll(".cat-tile").forEach(b=>b.onclick=()=>{setCat(b.dataset.cat);showView("news");});
 }
 function renderNews(){
   const items=filtered();
-  $("#newsCount").textContent=`共 ${items.length} 条 · ${state.cat} · ${state.region}`;
+  $("#newsCount").textContent=t("newsCount",{n:items.length,cat:catLabel(state.cat),region:regionLabel(state.region)});
   let html="", lastHour="";
   for(const item of items.slice(0,120)){
-    const hour=fmtBJ.format(new Date(item.published_at)).replace(/:\d\d$/,"")+" 点档";
-    if(hour!==lastHour){html+=`<div class="hour-head">${hour}（北京时间）</div>`;lastHour=hour;}
+    const bjHour=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",hour12:false}).format(new Date(item.published_at));
+    const hour=bjHour;
+    if(hour!==lastHour){html+=`<div class="hour-head">${t("hourHead",{h:hour})}</div>`;lastHour=hour;}
     html+=newsRow(item);
   }
-  $("#newsList").innerHTML=html||'<div class="empty">没有符合条件的快讯</div>';
+  $("#newsList").innerHTML=html||'<div class="empty">'+t("noNews")+'</div>';
   bindRows($("#newsList"));
 }
 function renderGlobePage(){
   const when=cursorDate();
   const act=DATA.items.filter(i=>activeAt(i,when));
-  const label=state.cursor?`该时刻光点 ${act.length} 个`:`实时光点 ${act.length} 个`;
+  const label=state.cursor?t("activeAt",{n:act.length}):t("activeLive",{n:act.length});
   $("#activeCount").textContent=label; $("#activeCount2").textContent=label;
-  $("#cursorLabel").textContent=state.cursor?fmtBJFull.format(when)+" 北京时间":"现在 · 实时";
-  $("#activeList").innerHTML=act.slice(0,30).map(newsRow).join("")||'<div class="empty">该时刻没有仍在停留的光点</div>';
+  $("#cursorLabel").textContent=state.cursor?fmtBJFull.format(when)+" "+t("beijingSuffix"):t("liveLabel");
+  $("#activeList").innerHTML=act.slice(0,30).map(newsRow).join("")||'<div class="empty">'+t("noActive")+'</div>';
   bindRows($("#activeList"));
   drawTimeline();
 }
@@ -229,11 +288,11 @@ function drawTimeline(){
 }
 function renderMarket(){
   $("#marketList").innerHTML=DATA.markets.map(m=>
-    `<div class="market-row"><b>${esc(m.name)}</b><span class="price">${m.price.toLocaleString()}</span>
+    `<div class="market-row"><b>${esc(marketLabel(m.name))}</b><span class="price">${m.price.toLocaleString()}</span>
      <span class="chg ${m.change_pct>=0?"up":"down"}">${m.change_pct>=0?"+":""}${m.change_pct}%</span></div>`).join("")
-    ||'<div class="empty">行情暂时不可用</div>';
+    ||'<div class="empty">'+t("noMarket")+'</div>';
   const items=DATA.items.filter(i=>i.category==="市场"||i.category==="经济").slice(0,20);
-  $("#marketNews").innerHTML=items.map(newsRow).join("")||'<div class="empty">暂无市场快讯</div>';
+  $("#marketNews").innerHTML=items.map(newsRow).join("")||'<div class="empty">'+t("noMarketNews")+'</div>';
   bindRows($("#marketNews"));
 }
 function openDetail(item){
@@ -243,22 +302,22 @@ function openDetail(item){
   const related=DATA.items.filter(i=>i.id!==item.id&&(i.region===item.region||i.category===item.category)).slice(0,5);
   $("#detailBody").innerHTML=`
     <div class="detail-head">
-    <span class="tag" style="color:${CAT_COLORS[item.category]}"><span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>${item.category} · 重要性 ${item.importance}/5</span>
-    <h1>${esc(item.title)}</h1>
+    <span class="tag" style="color:${CAT_COLORS[item.category]}"><span class="cat-dot" style="background:${CAT_COLORS[item.category]}"></span>${catLabel(item.category)} · ${t("importance")} ${item.importance}/5</span>
+    <h1>${esc(itemTitle(item))}</h1>
     </div>
-    <p class="detail-summary">${esc(item.summary||"（该来源未提供摘要，请阅读原文。）")}</p>
+    <p class="detail-summary">${esc(itemSummary(item)||t("noSummary"))}</p>
     <div class="card info-card">
-      <div class="info-row"><span>来源</span><b>${esc(item.source)} · ${esc(item.channel)}</b></div>
-      <div class="info-row"><span>事发地</span><b>${esc(item.place||"全球")}</b></div>
-      <div class="info-row"><span>发布时间（北京时间）</span><b>${fmtBJFull.format(p)}</b></div>
-      ${localT?`<div class="info-row"><span>事发地约当地时间</span><b>${localT.getUTCMonth()+1}月${localT.getUTCDate()}日 ${String(localT.getUTCHours()).padStart(2,"0")}:${String(localT.getUTCMinutes()).padStart(2,"0")}</b></div>`:""}
-      <div class="info-row"><span>地球光点停留至</span><b>${fmtBJFull.format(exp)} 北京时间</b></div>
+      <div class="info-row"><span>${t("source")}</span><b>${esc(item.source)} · ${esc(item.channel)}</b></div>
+      <div class="info-row"><span>${t("place")}</span><b>${esc(item.place?itemPlace(item):t("global"))}</b></div>
+      <div class="info-row"><span>${t("publishedBJ")}</span><b>${fmtBJFull.format(p)}</b></div>
+      ${localT?`<div class="info-row"><span>${t("localTime")}</span><b>${new Intl.DateTimeFormat(locale(),{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"UTC"}).format(localT)}</b></div>`:""}
+      <div class="info-row"><span>${t("lightUntil")}</span><b>${fmtBJFull.format(exp)} ${t("beijingSuffix")}</b></div>
     </div>
     <div class="detail-actions">
-      <a class="primary-btn" href="${esc(item.url)}" target="_blank" rel="noopener">阅读原文 ↗</a>
-      ${item.lat!=null?'<button class="secondary-btn" id="locateBtn">在地球仪查看</button>':""}
+      <a class="primary-btn" href="${esc(item.url)}" target="_blank" rel="noopener">${t("readOriginal")}</a>
+      ${item.lat!=null?'<button class="secondary-btn" id="locateBtn">'+t("locate")+'</button>':""}
     </div>
-    <h2 class="section-title">相关新闻</h2>
+    <h2 class="section-title">${t("related")}</h2>
     <div class="card list-card" id="relatedList">${related.map(newsRow).join("")}</div>`;
   showView("detail", true);
   bindRows($("#relatedList"));
@@ -281,23 +340,25 @@ function setCat(c){state.cat=c;syncChips();renderNews();}
 function setRegion(r){state.region=r;syncChips();renderNews();}
 function syncChips(){
   $("#catChips").innerHTML=["全部",...CATS].map(c=>
-    `<button class="chip ${state.cat===c?"active":""}" aria-pressed="${state.cat===c}" data-c="${c}">${c}</button>`).join("");
+    `<button class="chip ${state.cat===c?"active":""}" aria-pressed="${state.cat===c}" data-c="${c}">${catLabel(c)}</button>`).join("");
   $("#regionChips").innerHTML=["全部",...REGIONS].map(r=>
-    `<button class="chip ${state.region===r?"active":""}" aria-pressed="${state.region===r}" data-r="${r}">${r}</button>`).join("");
+    `<button class="chip ${state.region===r?"active":""}" aria-pressed="${state.region===r}" data-r="${r}">${regionLabel(r)}</button>`).join("");
   $("#sideCats").innerHTML=CATS.map(c=>
-    `<button data-c="${c}" aria-pressed="${state.cat===c}" class="${state.cat===c?"active":""}">${c}<span class="n">${DATA.items.filter(i=>i.category===c).length}</span></button>`).join("");
+    `<button data-c="${c}" aria-pressed="${state.cat===c}" class="${state.cat===c?"active":""}">${catLabel(c)}<span class="n">${DATA.items.filter(i=>i.category===c).length}</span></button>`).join("");
   $("#sideRegions").innerHTML=REGIONS.map(r=>
-    `<button data-r="${r}" aria-pressed="${state.region===r}" class="${state.region===r?"active":""}">${r}<span class="n">${DATA.items.filter(i=>i.region===r).length}</span></button>`).join("");
+    `<button data-r="${r}" aria-pressed="${state.region===r}" class="${state.region===r?"active":""}">${regionLabel(r)}<span class="n">${DATA.items.filter(i=>i.region===r).length}</span></button>`).join("");
   document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{setCat(b.dataset.c);showView("news");});
   document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{setRegion(b.dataset.r);showView("news");});
 }
 function tickClocks(){
   const now=new Date();
-  $("#beijingClock").textContent=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(now);
-  const zones=[["北京","Asia/Shanghai"],["东京","Asia/Tokyo"],["伦敦","Europe/London"],["纽约","America/New_York"]];
+  $("#beijingClock").textContent=new Intl.DateTimeFormat(locale(),{timeZone:"Asia/Shanghai",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(now);
+  const zones=LANG==="en"
+    ? [["Beijing","Asia/Shanghai"],["Tokyo","Asia/Tokyo"],["London","Europe/London"],["New York","America/New_York"]]
+    : [["北京","Asia/Shanghai"],["东京","Asia/Tokyo"],["伦敦","Europe/London"],["纽约","America/New_York"]];
   $("#worldClocks").innerHTML=zones.map(([name,tz])=>{
-    const t=new Intl.DateTimeFormat("zh-CN",{timeZone:tz,hour:"2-digit",minute:"2-digit",hour12:false}).format(now);
-    const d=new Intl.DateTimeFormat("zh-CN",{timeZone:tz,month:"numeric",day:"numeric",weekday:"short"}).format(now);
+    const t=new Intl.DateTimeFormat(locale(),{timeZone:tz,hour:"2-digit",minute:"2-digit",hour12:false}).format(now);
+    const d=new Intl.DateTimeFormat(locale(),{timeZone:tz,month:"numeric",day:"numeric",weekday:"short"}).format(now);
     return `<div class="clock"><b>${t}</b><span>${name} · ${d}</span></div>`;
   }).join("");
 }
@@ -338,8 +399,37 @@ function animate(){
   drawGlobe($("#homeGlobe")); drawGlobe($("#mainGlobe"));
   requestAnimationFrame(animate);
 }
+
+/* ---------- language switching ---------- */
+function renderMeta(){
+  if (!DATA.generated_at) { $("#updatedAt").textContent=t("loading"); return; }
+  $("#updatedAt").textContent=t("updated",{time:fmtBJFull.format(new Date(DATA.generated_at))});
+  const ok=DATA.sources.filter(x=>x.ok).map(x=>x.source);
+  $("#sourceLine").textContent=t("sources",{list:[...new Set(ok)].join(LANG==="en"?", ":"、")});
+}
+function applyLang(lang, rerender=true){
+  LANG = lang==="en" ? "en" : "zh";
+  localStorage.setItem("gng-lang", LANG);
+  document.documentElement.lang = LANG==="en" ? "en" : "zh-CN";
+  document.title = LANG==="en" ? "Global News Globe · 环球新闻地图" : "环球新闻地图 · Global News Globe";
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ el.textContent=t(el.dataset.i18n); });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{ el.placeholder=t(el.dataset.i18nPh); });
+  document.querySelectorAll("[data-i18n-aria]").forEach(el=>{ el.setAttribute("aria-label",t(el.dataset.i18nAria)); });
+  document.querySelectorAll(".lang-switch button").forEach(b=>{
+    const on=b.dataset.lang===LANG;
+    b.classList.toggle("active",on); b.setAttribute("aria-pressed",on);
+  });
+  $("#playBtn").textContent=state.playing?t("pause"):t("replay");
+  renderMeta(); tickClocks();
+  if (!rerender) return;
+  syncChips(); renderHome(); renderNews(); renderGlobePage(); renderMarket();
+  if (state.selected && $("#view-detail").classList.contains("active")){
+    const keep=state.lastView; openDetail(state.selected); state.lastView=keep;
+  }
+}
 function initControls(){
   document.querySelectorAll("#mainNav button,#tabbar button").forEach(b=>b.onclick=()=>showView(b.dataset.view));
+  document.querySelectorAll(".lang-switch button").forEach(b=>b.onclick=()=>applyLang(b.dataset.lang));
   document.querySelectorAll("[data-goto]").forEach(b=>b.onclick=()=>showView(b.dataset.goto));
   $("#backBtn").onclick=()=>showView(state.lastView||"home");
   $("#searchBox").addEventListener("input",e=>{state.query=e.target.value;renderNews();});
@@ -354,10 +444,10 @@ function initControls(){
     state.cursor=minsAgo<=0?null:new Date(Date.now()-minsAgo*60000);
     renderGlobePage();
   });
-  $("#liveBtn").onclick=()=>{state.cursor=null;state.playing=false;tl.value=1440;$("#playBtn").textContent="▶ 回放";renderGlobePage();};
+  $("#liveBtn").onclick=()=>{state.cursor=null;state.playing=false;tl.value=1440;$("#playBtn").textContent=t("replay");renderGlobePage();};
   $("#playBtn").onclick=()=>{
     state.playing=!state.playing;
-    $("#playBtn").textContent=state.playing?"⏸ 暂停":"▶ 回放";
+    $("#playBtn").textContent=state.playing?t("pause"):t("replay");
     if(state.playing && +tl.value>=1440) tl.value=0;
   };
   setInterval(()=>{
@@ -365,27 +455,24 @@ function initControls(){
     tl.value=Math.min(1440,+tl.value+6);
     const minsAgo=1440-(+tl.value);
     state.cursor=minsAgo<=0?null:new Date(Date.now()-minsAgo*60000);
-    if(minsAgo<=0){state.playing=false;$("#playBtn").textContent="▶ 回放";}
+    if(minsAgo<=0){state.playing=false;$("#playBtn").textContent=t("replay");}
     renderGlobePage();
   },120);
   bindGlobe($("#homeGlobe")); bindGlobe($("#mainGlobe"));
   addEventListener("resize",()=>{drawTimeline();});
 }
 async function load(){
-  initControls(); tickClocks(); setInterval(tickClocks,1000);
+  initControls(); applyLang(LANG,false); tickClocks(); setInterval(tickClocks,1000);
   try{
     const resp=await fetch("data/news.json",{cache:"no-cache"});
     if(!resp.ok) throw new Error(resp.status);
     DATA=await resp.json();
   }catch(e){
-    $("#updatedAt").textContent="新闻数据加载失败，请稍后刷新。";
-    $("#topStories").innerHTML='<div class="empty">新闻数据加载失败</div>';
+    $("#updatedAt").textContent=t("loadFail");
+    $("#topStories").innerHTML='<div class="empty">'+t("loadFailShort")+'</div>';
     return;
   }
-  const gen=new Date(DATA.generated_at);
-  $("#updatedAt").textContent="数据更新于 "+fmtBJFull.format(gen)+" 北京时间，每 30 分钟自动刷新。";
-  const ok=DATA.sources.filter(s=>s.ok).map(s=>s.source);
-  $("#sourceLine").textContent="新闻源："+[...new Set(ok)].join("、")+"（公开 RSS）。";
+  renderMeta();
   syncChips(); renderHome(); renderNews(); renderGlobePage(); renderMarket();
   // centre the globe on the most important live light point
   const hot=DATA.items.find(i=>i.importance>=4&&activeAt(i,new Date()))||DATA.items.find(i=>activeAt(i,new Date()));
