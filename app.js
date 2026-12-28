@@ -23,7 +23,7 @@ const STRINGS = {
     activePoints:"当前光点",marketSub:"全球主要指数、黄金、原油与比特币",marketNews:"市场与经济快讯",back:"返回",
     footerNote:"新闻标题与摘要来自各媒体公开 RSS，版权归原媒体所有；本站只做聚合索引，点击阅读原文。中文标题与摘要为机器翻译。",
     loading:"数据加载中…",loadFail:"新闻数据加载失败，请稍后刷新。",loadFailShort:"新闻数据加载失败",
-    updated:"数据更新于 {time} 北京时间，每 5 分钟自动刷新。",loadMore:"加载更多（还有 {n} 条）",alsoReported:"其他报道媒体",sources:"新闻源：{list}（公开 RSS）。",
+    updated:"数据更新于 {time} 北京时间，每 2 分钟自动刷新。",loadMore:"加载更多（还有 {n} 条）",alsoReported:"其他报道媒体",sources:"新闻源：{list}（公开 RSS）。",
     todayCount:"{n} 条全球快讯",noTop:"暂无要闻",heroKicker:"头条",catCount:"{n} 条快讯",global:"全球",
     beijingSuffix:"北京时间",newsCount:"共 {n} 条 · {cat} · {region}",hourHead:"{h} 点档（北京时间）",
     noNews:"没有符合条件的快讯",activeLive:"实时光点 {n} 个",activeAt:"该时刻光点 {n} 个",liveLabel:"现在 · 实时",
@@ -40,7 +40,7 @@ const STRINGS = {
     activePoints:"Active light points",marketSub:"Global indices, gold, oil and Bitcoin",marketNews:"Market & economy news",back:"Back",
     footerNote:"Headlines and summaries come from public RSS feeds; copyright belongs to the original outlets. This site is an index only — tap through to read the original. Chinese headlines are machine-translated.",
     loading:"Loading data…",loadFail:"Failed to load news data. Please refresh later.",loadFailShort:"Failed to load news data",
-    updated:"Updated {time} Beijing time · refreshes every 5 minutes.",loadMore:"Load more ({n} remaining)",alsoReported:"Also reported by",sources:"Sources: {list} (public RSS).",
+    updated:"Updated {time} Beijing time · refreshes every 2 minutes.",loadMore:"Load more ({n} remaining)",alsoReported:"Also reported by",sources:"Sources: {list} (public RSS).",
     todayCount:"{n} global headlines",noTop:"No top stories yet",heroKicker:"Top story",catCount:"{n} headlines",global:"Global",
     beijingSuffix:"Beijing",newsCount:"{n} headlines · {cat} · {region}",hourHead:"{h}:00 (Beijing)",
     noNews:"No headlines match your filters",activeLive:"{n} live light points",activeAt:"{n} light points then",liveLabel:"Now · Live",
@@ -1090,13 +1090,25 @@ function initControls(){
 }
 let lastDataFetch=0;
 async function fetchData(){
-  const resp=await fetch("data/news.json",{cache:"no-cache"});
-  if(!resp.ok) throw new Error(resp.status);
-  DATA=await resp.json();
+  /* Prefer the Cloudflare Worker aggregate (refreshed every 2 min);
+     fall back to the GitHub-hosted snapshot if it is unreachable/empty. */
+  let data=null;
+  try{
+    const ctl=new AbortController(); const to=setTimeout(()=>ctl.abort(),8000);
+    const r=await fetch("https://global-news-globe-api.chenyijia202.workers.dev/news.json",{signal:ctl.signal});
+    clearTimeout(to);
+    if(r.ok){ const d=await r.json(); if(d && d.items && d.items.length>=100) data=d; }
+  }catch(e){}
+  if(!data){
+    const resp=await fetch("data/news.json",{cache:"no-cache"});
+    if(!resp.ok) throw new Error(resp.status);
+    data=await resp.json();
+  }
+  DATA=data;
   prepareItems();
   lastDataFetch=Date.now();
 }
-/* Data refreshes every 5 minutes server-side; pull it in without a page
+/* Data refreshes every 2 minutes server-side; pull it in without a page
    reload, preserving view, filters, globe position and any open preview. */
 async function refreshData(){
   const prevGenerated=DATA.generated_at;
@@ -1128,9 +1140,9 @@ async function load(){
   if(hot) flyTo(hot.lon,hot.lat);
   animate();
   setInterval(()=>{ if(state.view==="globe") renderGlobePage(); },60000);
-  setInterval(()=>{ if(!document.hidden) refreshData(); },5*60000);
+  setInterval(()=>{ if(!document.hidden) refreshData(); },2*60000);
   document.addEventListener("visibilitychange",()=>{
-    if(!document.hidden && Date.now()-lastDataFetch>=5*60000) refreshData();
+    if(!document.hidden && Date.now()-lastDataFetch>=2*60000) refreshData();
   });
 }
 load();
