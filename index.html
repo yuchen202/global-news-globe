@@ -61,7 +61,19 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261228-1642">
+<style>/* critical mobile header layout: never squeeze the title */
+@media (max-width:860px){
+  .mobile-lang{position:static!important;display:flex;justify-content:flex-end;margin-bottom:10px}
+  .mobile-lang .lang-switch{width:124px}
+  .large-title{padding-right:0!important;min-height:0;align-items:flex-end}
+  .large-title>div:first-child{flex:1 1 auto;min-width:0}
+  .large-title h1,.large-title h2{font-size:30px;white-space:nowrap}
+  .large-title p{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .live-clock{flex:0 0 auto}
+  .live-clock span{font-size:19px}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#content">跳到主要内容</a>
@@ -203,6 +215,6 @@
     <button data-view="market" aria-pressed="false"><svg aria-hidden="true"><use href="#i-chart"/></svg><span data-i18n="nav_market">市场</span></button>
   </nav>
 </div>
-<script src="app.js"></script>
+<script src="app.js?v=20261228-1642"></script>
 </body>
 </html>
