@@ -2,7 +2,7 @@ name: Update news data
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes (UTC)
+    - cron: "*/5 * * * *"   # every 5 minutes (UTC); GitHub may delay scheduled runs
   workflow_dispatch: {}
 
 permissions:
@@ -10,12 +10,14 @@ permissions:
 
 concurrency:
   group: update-news
+  # Queue rather than cancel: a run is normally ~1-2 min, and cancelling
+  # mid-translation would throw away progress. GitHub keeps one pending run.
   cancel-in-progress: false
 
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
