@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:44:08.700886Z",
+ "generated_at": "2026-12-29T16:46:03.751217Z",
  "sources": [
   {
    "source": "BBC",
@@ -529,18 +529,18 @@
  "markets": [
   {
    "name": "标普500",
-   "price": 7398.63,
-   "change_pct": 0.67
+   "price": 7399.83,
+   "change_pct": 0.69
   },
   {
    "name": "纳斯达克",
-   "price": 25031.97,
+   "price": 25033.03,
    "change_pct": 0.06
   },
   {
    "name": "道琼斯",
-   "price": 50419.32,
-   "change_pct": 1.24
+   "price": 50431.3,
+   "change_pct": 1.27
   },
   {
    "name": "恒生指数",
@@ -554,21 +554,64 @@
   },
   {
    "name": "黄金",
-   "price": 3569.4,
-   "change_pct": -1.36
+   "price": 3570.0,
+   "change_pct": -1.34
   },
   {
    "name": "原油WTI",
-   "price": 79.45,
-   "change_pct": -2.26
+   "price": 79.56,
+   "change_pct": -2.13
   },
   {
    "name": "比特币",
-   "price": 48089.81,
-   "change_pct": -3.54
+   "price": 48135.65,
+   "change_pct": -3.45
   }
  ],
  "items": [
+  {
+   "id": "f31cf5e58f0bd5fc",
+   "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+   "summary": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
+   "source": "The New York Times",
+   "channel": "World",
+   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "published_at": "2026-12-29T16:44:27Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "实时更新：世界各国领导人质疑美国对古巴发动袭击的正当性",
+   "summary_zh": "英国首相表示，其国家“无法支持”此次空袭，但并未直接批评美国。联合国安全理事会正召开紧急会议，讨论美国对哈瓦那发动的袭击。",
+   "place_zh": "美国"
+  },
+  {
+   "id": "0314763112002838",
+   "title": "AI CEOs to testify before Congress in February",
+   "summary": "Five CEOs of leading artificial intelligence firms will testify before Congress in February, the House Energy and Commerce Committee announced on Tuesday.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+   "published_at": "2026-12-29T16:40:19Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "also_sources": [
+    "Globe and Mail"
+   ],
+   "title_zh": "人工智能领域首席执行官将于2月在国会作证",
+   "summary_zh": "众议院能源与商业委员会周二宣布，五家领先的人工智能企业首席执行官将于2月在国会作证。",
+   "place_zh": "美国纽约"
+  },
   {
    "id": "128f7549e149660c",
    "title": "Blizzards Hit the Pacific Northwest, Nor'easter Eases in the East",
@@ -630,6 +673,26 @@
    "place_zh": "美国纽约"
   },
   {
+   "id": "301ce50a0cf658f5",
+   "title": "'Expect both sides to honour': Trump announces 1,400 Russia-Ukraine prisoner swap before New Year",
+   "summary": "US President Donald Trump said those released are set to return \"HOME in time for the New Year,\" pointing to diplomacy led by his administration.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/expect-both-sides-to-honour-trump-announces-1-400-russia-ukraine-prisoner-swap-before-new-year-101798562181974.html",
+   "published_at": "2026-12-29T16:38:46Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Ukraine",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 48.4,
+   "lon": 31.2,
+   "title_zh": "“期待双方都能履行承诺”：特朗普宣布在新年之前实现俄乌双方1,400名战俘互换",
+   "summary_zh": "美国总统唐纳德·特朗普表示，获释者将“及时返回家园，赶上新年”，并指出此次外交行动由其政府主导。",
+   "place_zh": "乌克兰"
+  },
+  {
    "id": "e34ebf06558893cd",
    "title": "Live updates: Waltz defends Cuba strikes amid criticism at UN Security Council emergency meeting",
    "summary": "Mike Waltz, the U.S. ambassador to the United Nations, firmly backed up President Trump’s strikes on Cuba at a U.N. Security Council emergency meeting on Tuesday. “President Trump did his duty. He did his duty as commander-in-chief of the United States,” Waltz said. “The American",
@@ -688,26 +751,6 @@
    "title_zh": "无人机警务助力埃卢鲁警方于2026年侦测出935起案件",
    "summary_zh": "该地区犯罪率下降了33.4%；警方对赌博及非法酒类经营活动开展了逾300次突击行动，警方发言人表示。",
    "place_zh": "印度钦奈"
-  },
-  {
-   "id": "f31cf5e58f0bd5fc",
-   "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-   "summary": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "published_at": "2026-12-29T16:37:31Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United States",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 39.8,
-   "lon": -98.6,
-   "title_zh": "实时更新：世界各国领导人质疑美国对古巴发动袭击的正当性",
-   "summary_zh": "英国首相表示，其国家“无法支持”此次空袭，但并未直接批评美国。联合国安全理事会正召开紧急会议，讨论美国对哈瓦那发动的袭击。",
-   "place_zh": "美国"
   },
   {
    "id": "7f3776ef76610ed7",
@@ -788,26 +831,6 @@
    "title_zh": "从选举公正性到儿童互联网接入权：2026年最高法院具有里程碑意义的判决",
    "summary_zh": "有些裁决旨在解决争议；另一些则确立司法先例，而这些先例的影响力唯有时间才能验证。2026年的十项具有重大影响的裁决，展现了当前案件审理清单如何重塑印度法律与治理格局  ...",
    "place_zh": "印度"
-  },
-  {
-   "id": "bf979655382a1363",
-   "title": "AI executives to testify before Congress in February",
-   "summary": "U.S. House Energy and Commerce Committee hearing to feature CEOs of Alphabet, Meta, Anthropic, OpenAI and SpaceX",
-   "source": "Globe and Mail",
-   "channel": "World",
-   "url": "https://www.theglobeandmail.com/business/article-ai-executives-called-to-testify-before-congress-in-february/",
-   "published_at": "2026-12-29T16:35:12Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United States",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 39.8,
-   "lon": -98.6,
-   "title_zh": "人工智能企业高管将于2月在国会作证",
-   "summary_zh": "美国众议院能源与商业委员会听证会将邀请Alphabet、Meta、Anthropic、OpenAI和SpaceX的首席执行官出席",
-   "place_zh": "美国"
   },
   {
    "id": "21783a7691495561",
@@ -4493,7 +4516,9 @@
    "lon": 34.9,
    "also_sources": [
     "SCMP",
-    "Channel NewsAsia"
+    "Globe and Mail",
+    "Channel NewsAsia",
+    "The Hindu"
    ],
    "title_zh": "加沙死亡人数已突破7.5万人，卫生部表示",
    "summary_zh": "据加沙卫生部数据，自以色列与哈马斯于2025年10月达成停火协议以来，已有超过1,850人丧生。",
@@ -6321,7 +6346,8 @@
    "lat": 40.7,
    "lon": -74.0,
    "also_sources": [
-    "SCMP"
+    "SCMP",
+    "The Straits Times"
    ],
    "title_zh": "教宗利奥欢迎新小狗马克斯加入他的家庭",
    "summary_zh": "梵蒂冈公布了新小狗的照片：这只小狗是赠予教宗利奥十四世的，目前正在这座城邦风景如画的花园中漫步。",
@@ -6365,7 +6391,6 @@
    "lon": -74.0,
    "also_sources": [
     "ABC Australia",
-    "The Straits Times",
     "Globe and Mail",
     "BBC"
    ],
@@ -6672,26 +6697,6 @@
    "title_zh": "Shopify股价因对人工智能购物应用前景持乐观态度而反弹，创下历史新高",
    "summary_zh": "Shopify Inc.在加拿大的股票本月大幅上涨，创下历史新高；推动该股上涨的因素包括在线销售额上升，以及市场普遍乐观地认为人工智能将为这家电子商务公司带来巨大助力。",
    "place_zh": "加拿大"
-  },
-  {
-   "id": "2f3cf53cfd80f913",
-   "title": "1 person dead in Sikh temple shooting, officials say",
-   "summary": "One of the six people taken to the hospital after a shooting at a Sikh temple in Northern California has died, officials said. Police are still investigating the motive behind the attack. Carter Evans reports.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/video/1-person-dead-in-sikh-temple-shooting-officials-say/",
-   "published_at": "2026-12-29T13:39:10Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "California, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 36.8,
-   "lon": -119.4,
-   "title_zh": "官员称，锡克教寺庙枪击事件已造成1人死亡",
-   "summary_zh": "官员表示，在加利福尼亚州北部一座锡克教寺庙发生枪击事件后，共有6人被送往医院，其中1人已死亡。警方仍在调查此次袭击的动机。卡特·埃文斯报道。",
-   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "3b9d97aee737c830",
@@ -8058,6 +8063,26 @@
    "title_zh": "在俄罗斯，美国对古巴的打击行动很快成为乌克兰战争议题的讨论焦点",
    "summary_zh": "当一些俄罗斯人以幽默的方式调侃唐纳德·特朗普总统所宣称的“和平缔造者”形象时，另一些人则将此次打击行动解读为赋予莫斯科继续动用武力的行为以合法性。",
    "place_zh": "乌克兰"
+  },
+  {
+   "id": "1be9a5ee90ac284e",
+   "title": "Romania’s dancing bears pound the streets as ancient ritual returns for New Year",
+   "summary": "In northeast Romania, people clad in bearskins march and dance through the streets for the annual Dancing Bears Festival",
+   "source": "ABC News",
+   "channel": "International",
+   "url": "https://abcnews.com/International/wireStory/romanias-dancing-bears-pound-streets-ancient-ritual-returns-139228599",
+   "published_at": "2026-12-29T12:42:16Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Romania",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 45.9,
+   "lon": 25.0,
+   "title_zh": "罗马尼亚舞熊在街头欢腾起舞：古老仪式为迎接新年回归",
+   "summary_zh": "在罗马尼亚东北部，人们身披熊皮，在街头游行并翩然起舞，参加一年一度的“舞熊节”",
+   "place_zh": "罗马尼亚"
   },
   {
    "id": "4516b537f6c22146",
@@ -11584,8 +11609,8 @@
    "region": "北美",
    "lat": 56.1,
    "lon": -106.3,
-   "summary_zh": "魁北克省围绕向国王宣誓的争议，以及总督对以色列发表的评论，可能损害王室在加拿大的声望——加拿大研究协会主席杰克·杰德瓦布如是表示",
    "title_zh": "民意调查：大多数加拿大人认为君主制已无存在必要",
+   "summary_zh": "魁北克省围绕向国王宣誓的争议，以及总督对以色列发表的评论，可能损害王室在加拿大的声望——加拿大研究协会主席杰克·杰德瓦布如是表示",
    "place_zh": "加拿大"
   },
   {
@@ -13359,9 +13384,6 @@
    "region": "欧洲",
    "lat": 61.9,
    "lon": 25.7,
-   "also_sources": [
-    "SMH"
-   ],
    "title_zh": "普京表示，俄罗斯导弹无意间进入了芬兰领空",
    "summary_zh": "俄罗斯总统弗拉基米尔·普京于周一承认，一枚俄罗斯导弹进入了芬兰领空，并称该事件“并非有意为之”。",
    "place_zh": "芬兰"
@@ -14122,8 +14144,8 @@
    "region": "北美",
    "lat": 39.8,
    "lon": -98.6,
-   "summary_zh": "武器专家表示，特朗普总统发布的图像似乎显示的是一些短程至中程系统，这些系统不太可能立即对美国本土构成安全威胁。",
    "title_zh": "古巴无人机拍摄的照片由特朗普发布；武器专家表示，这些照片并不表明存在迫在眉睫的安全风险",
+   "summary_zh": "武器专家表示，特朗普总统发布的图像似乎显示的是一些短程至中程系统，这些系统不太可能立即对美国本土构成安全威胁。",
    "place_zh": "美国"
   },
   {
@@ -14788,10 +14810,6 @@
    "region": "中东",
    "lat": 31.9,
    "lon": 35.2,
-   "also_sources": [
-    "Globe and Mail",
-    "The Hindu"
-   ],
    "title_zh": "以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达到7.5万人",
    "summary_zh": "加沙卫生部周一表示，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达到7.5万人。以色列方面表示，其目标是哈马斯及其他构成威胁的武装分子，并正在对违反停火协议的行为采取回应措施。",
    "place_zh": "巴勒斯坦领土"
@@ -15099,6 +15117,7 @@
    "lat": 61.9,
    "lon": 25.7,
    "also_sources": [
+    "SMH",
     "The Hindu"
    ],
    "title_zh": "普京承认俄罗斯导弹在一次“非故意”事件中进入芬兰境内",
@@ -17118,26 +17137,6 @@
    "title_zh": "特朗普将对古巴打击行动称为“第一阶段”；与此同时，官员们对无人机行动的合理性提出质疑",
    "summary_zh": "此外，伊朗挫败了华盛顿最新的试图结束这场战争的努力；市政债券则正以远低于风险的代价，提供类似股票的回报。",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "2b26a5d20bcda293",
-   "title": "The Online Gig Economy Is Supercharging Organized Crime",
-   "summary": "Teenage hit men and freelancers are being recruited via social networks for violence and drug offenses.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/the-online-gig-economy-is-supercharging-organized-crime-101798517036480.html",
-   "published_at": "2026-12-29T04:04:34Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New Delhi, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 28.6,
-   "lon": 77.2,
-   "title_zh": "在线零工经济正为有组织犯罪注入强劲动力",
-   "summary_zh": "青少年杀手与自由职业者正通过社交网络被招募，参与暴力犯罪及涉毒犯罪。",
-   "place_zh": "印度，新德里"
   },
   {
    "id": "b6ee1a9ca500b03b",
