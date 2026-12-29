@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-29T08:44:37.393175Z",
+ "generated_at": "2026-12-29T09:04:35.225857Z",
  "sources": [
   {
    "source": "BBC",
    "channel": "World",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "source": "BBC",
@@ -59,7 +59,7 @@
    "source": "BBC",
    "channel": "Africa",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "BBC",
@@ -233,7 +233,7 @@
    "source": "The Straits Times",
    "channel": "Business",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "source": "SCMP",
@@ -293,7 +293,7 @@
    "source": "Washington Post",
    "channel": "World",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "source": "The Hill",
@@ -554,21 +554,384 @@
   },
   {
    "name": "黄金",
-   "price": 3632.1,
-   "change_pct": 0.37
+   "price": 3631.1,
+   "change_pct": 0.35
   },
   {
    "name": "原油WTI",
-   "price": 80.5,
-   "change_pct": -0.97
+   "price": 80.87,
+   "change_pct": -0.52
   },
   {
    "name": "比特币",
-   "price": 48773.58,
-   "change_pct": -2.17
+   "price": 48702.63,
+   "change_pct": -2.31
   }
  ],
  "items": [
+  {
+   "id": "782ed922e369073c",
+   "title": "ST Headstart: Decoding stock market jargon",
+   "summary": "Test yourself on your investing knowledge.",
+   "source": "The Straits Times",
+   "channel": "Business",
+   "url": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon",
+   "published_at": "2026-12-29T09:00:43Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Singapore",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 1.35,
+   "lon": 103.8,
+   "title_zh": "ST Headstart：解读股市术语",
+   "summary_zh": "测试你的投资知识水平。",
+   "place_zh": "新加坡"
+  },
+  {
+   "id": "e26f5f76d8f7ac29",
+   "title": "China retreat? Booking.com halts domestic hotel bookings for mainland customers",
+   "summary": "Global online travel platform Booking.com plans to stop accepting reservations for accommodation in mainland China from new mainland customers from January 1, as the firm focuses on cross-border travel amid fierce local competition in the Chinese market. The Amsterdam-based compa",
+   "source": "SCMP",
+   "channel": "Business",
+   "url": "https://www.scmp.com/business/china-business/article/3379642/china-retreat-bookingcom-halts-domestic-hotel-bookings-mainland-customers",
+   "published_at": "2026-12-29T09:00:09Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Amsterdam, Netherlands",
+   "place_precision": "city",
+   "region": "欧洲",
+   "lat": 52.4,
+   "lon": 4.9,
+   "title_zh": "中国市场退潮？Booking.com暂停中国大陆客户在国内酒店的预订服务",
+   "summary_zh": "全球在线旅游平台Booking.com计划从1月1日起停止接受中国大陆新客户在大陆地区的住宿预订。随着该公司在中国市场面临激烈的本土竞争，其正将重心转向跨境旅行业务。这家总部位于阿姆斯特丹的公司……",
+   "place_zh": "荷兰阿姆斯特丹"
+  },
+  {
+   "id": "978887994d2894cb",
+   "title": "Police arrest 18 suspects over kidnapping, fuel theft, other crimes in Niger",
+   "summary": "The Niger State Police Command says it arrested 18 suspects over kidnapping, vehicle theft, fuel diversion, cultism and other offences, and rescued an abducted man. The post Police arrest 18 suspects over kidnapping, fuel theft, other crimes in Niger appeared first on Premium Tim",
+   "source": "Premium Times",
+   "channel": "News",
+   "url": "https://www.premiumtimesng.com/regional/north-central/935415-police-arrest-18-suspects-over-kidnapping-fuel-theft-other-crimes-in-niger.html",
+   "published_at": "2026-12-29T08:57:42Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Niger",
+   "place_precision": "country",
+   "region": "非洲",
+   "lat": 16.6,
+   "lon": 9.7,
+   "title_zh": "警方在尼日尔逮捕18名嫌疑人，涉绑架、燃油盗窃及其他罪行",
+   "summary_zh": "尼日尔州警察指挥部表示，警方已逮捕18名嫌疑人，涉案罪行包括绑架、车辆盗窃、燃油非法转移、邪教活动及其他违法行为，并成功解救了一名遭绑架的男子。《警方逮捕18名嫌疑人，涉嫌在尼日尔犯下绑架、燃油盗窃及其他罪行》一文最初发表于Premium Tim",
+   "place_zh": "尼日尔"
+  },
+  {
+   "id": "adee523e5c6130a5",
+   "title": "Drone attack kills Indian seafarer in Strait of Hormuz",
+   "summary": "MUMBAI, Dec 29 - A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
+   "source": "The Straits Times",
+   "channel": "Asia",
+   "url": "https://www.straitstimes.com/asia/drone-attack-kills-indian-seafarer-in-strait-of-hormuz",
+   "published_at": "2026-12-29T08:57:35Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Strait of Hormuz",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 26.6,
+   "lon": 56.3,
+   "title_zh": "无人机袭击致霍尔木兹海峡一名印度籍海员死亡",
+   "summary_zh": "MUMBAI ，12月29日——印度周二表示，在霍尔木兹海峡，一架无人机袭击了一艘悬挂安提瓜和巴布达国旗的商船，导致一名印度籍海员死亡。与此同时，中东地区的紧张局势持续升级。",
+   "place_zh": "霍尔木兹海峡"
+  },
+  {
+   "id": "0ae7f5853e57a1d5",
+   "title": "Pakistan records deadliest year since 2015, 6th consecutive year of rising violence: report",
+   "summary": "ISLAMABAD: Pakistan saw its most violent year in over a decade and its sixth consecutive year of escalating violence in 2026, according to a report by the Centre for Research and Security Studies (CRSS). Data collected by the CRSS until Dec 28, as part of its annual security repo",
+   "source": "Dawn",
+   "channel": "Home",
+   "url": "https://www.dawn.com/news/2054548/pakistan-records-deadliest-year-since-2015-6th-consecutive-year-of-rising-violence-report",
+   "published_at": "2026-12-29T08:56:22Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Islamabad, Pakistan",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 33.7,
+   "lon": 73.1,
+   "title_zh": "巴基斯坦记录下自2015年以来最致命的一年；暴力事件持续上升，已连续第六年：报告称",
+   "summary_zh": "伊斯兰堡：据安全与研究研究中心（CRSS）发布的报告，巴基斯坦在2026年经历了十余年来暴力事件最严重的一年，且暴力局势已连续第六年不断升级。该数据由 CRSS 于12月28日前收集，作为其年度安全报告的一部分",
+   "place_zh": "巴基斯坦伊斯兰堡"
+  },
+  {
+   "id": "85eebcefcf07437a",
+   "title": "Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live",
+   "summary": "UK foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Within hours of Monday’s attack",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "published_at": "2026-12-29T08:51:46Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "古巴表示“这里没有人会投降”；特朗普威胁将发动进一步攻击——实时报道",
+   "summary_zh": "英国外交大臣表示，他尚未看到任何证据能够“从国际法的角度证明此次军事行动具有正当性”。完整报告：古巴领导人表示该国不会投降。解析：古巴政府接下来会如何发展？播客：特朗普会走多远？周一袭击发生后数小时内",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "e37080c937e65c44",
+   "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "summary": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
+   "source": "CNBC",
+   "channel": "Top News",
+   "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+   "published_at": "2026-12-29T08:50:57Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "标准普尔500指数期货维持横盘走势；主要股指在2026年最后一个交易周开局之际均以下跌态势起步：实时更新",
+   "summary_zh": "三大主要股指周一收盘均下跌，标志着这个因假期而缩短的交易周在负值区间开启。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "71c0df414595a86c",
+   "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
+   "summary": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday",
+   "source": "ABC News",
+   "channel": "International",
+   "url": "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043",
+   "published_at": "2026-12-29T08:50:31Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "South Korea",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 36.5,
+   "lon": 127.9,
+   "title_zh": "韩国的外国收养人数数十年来首次为零",
+   "summary_zh": "政府官员周二表示，韩国将在 2026 年底前不再将一名儿童送往国外收养，这是七年来的首次",
+   "place_zh": "韩国"
+  },
+  {
+   "id": "b6b67a48fa53c67c",
+   "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
+   "summary": "Mongolia has welcomed an 11-year old-boy as the country’s spiritual leader",
+   "source": "ABC News",
+   "channel": "International",
+   "url": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708",
+   "published_at": "2026-12-29T08:50:31Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Mongolia",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 46.9,
+   "lon": 103.8,
+   "title_zh": "蒙古国拥立一名11岁男孩为新的精神领袖",
+   "summary_zh": "蒙古国已正式迎立一名11岁男孩为该国精神领袖",
+   "place_zh": "蒙古国"
+  },
+  {
+   "id": "49f8b7c851758186",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "summary": "Megaspeed International faces charges in Singapore over alleged illegal transfers of Nvidia AI chips",
+   "source": "ABC News",
+   "channel": "International",
+   "url": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791",
+   "published_at": "2026-12-29T08:50:19Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Singapore",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 1.35,
+   "lon": 103.8,
+   "also_sources": [
+    "NPR"
+   ],
+   "title_zh": "新加坡对Megaspeed提起诉讼，指控其涉嫌非法转移NVIDIA人工智能芯片",
+   "summary_zh": "Megaspeed International在新加坡面临诉讼，指控其涉嫌非法转移NVIDIA人工智能芯片",
+   "place_zh": "新加坡"
+  },
+  {
+   "id": "1cfebd5db8bdf3f3",
+   "title": "Plane crashes in Nigeria, killing 4",
+   "summary": "A plane crash in southeastern Nigeria has killed four people and injured one, according to aviation officials",
+   "source": "ABC News",
+   "channel": "Top",
+   "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
+   "published_at": "2026-12-29T08:50:18Z",
+   "category": "灾害",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Nigeria",
+   "place_precision": "country",
+   "region": "非洲",
+   "lat": 9.6,
+   "lon": 7.5,
+   "title_zh": "尼日利亚发生飞机坠毁事故，4人遇难",
+   "summary_zh": "据航空部门官员称，尼日利亚东南部发生一起飞机坠毁事故，已造成4人死亡、1人受伤",
+   "place_zh": "尼日利亚"
+  },
+  {
+   "id": "fef99f422b9a0f7c",
+   "title": "Troops rescue father, daughter abducted in Kogi",
+   "summary": "The Army says the victims were abandoned by their captors during a joint air and ground operation in Kabba/Bunu. The post Troops rescue father, daughter abducted in Kogi appeared first on Premium Times Nigeria .",
+   "source": "Premium Times",
+   "channel": "News",
+   "url": "https://www.premiumtimesng.com/regional/north-central/935413-troops-rescue-father-daughter-abducted-in-kogi.html",
+   "published_at": "2026-12-29T08:49:15Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Nigeria",
+   "place_precision": "country",
+   "region": "非洲",
+   "lat": 9.6,
+   "lon": 7.5,
+   "title_zh": "军队在科吉州营救遭绑架的父亲与女儿",
+   "summary_zh": "军方表示，在卡巴／布努地区的一次空地联合行动中，绑架者在行动期间遗弃了这两名受害者。该报道《军队在科吉州营救遭绑架的父亲与女儿》最初发表于《Premium Times Nigeria》。",
+   "place_zh": "尼日利亚"
+  },
+  {
+   "id": "e585d0565f8325f3",
+   "title": "China urges Mongolia to heed its views on Dalai Lama",
+   "summary": "BEIJING, Dec 29 - China has urged Mongolia to take seriously Beijing's position on the Dalai Lama and links to the exiled Tibetan spiritual leader, as well as resist external interference after a boy was made Buddhist leader there, the foreign ministry said on Tuesday.",
+   "source": "The Straits Times",
+   "channel": "Asia",
+   "url": "https://www.straitstimes.com/asia/china-urges-mongolia-to-heed-its-views-on-dalai-lama",
+   "published_at": "2026-12-29T08:46:36Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Mongolia",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 46.9,
+   "lon": 103.8,
+   "title_zh": "中国敦促蒙古国重视中方对达赖喇嘛的立场",
+   "summary_zh": "BEIJING, Dec 29 - China has urged Mongolia to take seriously Beijing's position on the Dalai Lama and links to the exiled Tibetan spiritual leader, as well as resist external interference after a boy was made Buddhist leader there, the foreign ministry said on Tuesday.",
+   "place_zh": "蒙古国"
+  },
+  {
+   "id": "796960e80028f8d1",
+   "title": "Pete Hegseth’s father accuses reporter of undermining Trump administration over Cuba strike",
+   "summary": "Jennifer Griffin questioned whether drones cited by the Trump administration could reach the US mainland or posed an imminent threat.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/us-news/pete-hegseth-s-father-accuses-reporter-of-undermining-trump-administration-over-cuba-strike-101798533014765.html",
+   "published_at": "2026-12-29T08:46:25Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "皮特·赫格塞斯的父亲指控一名记者在古巴打击行动问题上破坏特朗普政府的立场",
+   "summary_zh": "詹妮弗·格里芬质疑：特朗普政府所提及的无人机是否能够抵达美国本土，抑或是否已构成迫在眉睫的威胁。",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "08159edfd9356f12",
+   "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
+   "summary": "Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.",
+   "source": "ABC Australia",
+   "channel": "Just In",
+   "url": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
+   "published_at": "2026-12-29T08:46:24Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Canberra, Australia",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": -35.3,
+   "lon": 149.1,
+   "title_zh": "网络攻击发生后，ACT地区伍尔沃斯门店暂停使用面部识别技术",
+   "summary_zh": "在近期发生网络攻击之后，伍尔沃斯已暂停在首都地区两家超市中测试面部识别技术。",
+   "place_zh": "澳大利亚堪培拉"
+  },
+  {
+   "id": "822f22bdd9a4518c",
+   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+   "source": "The New York Times",
+   "channel": "World",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "published_at": "2026-12-29T08:45:36Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Beirut, Lebanon",
+   "place_precision": "city",
+   "region": "中东",
+   "lat": 33.9,
+   "lon": 35.5,
+   "title_zh": "真主党在叙利亚被推翻的阿萨德政权的武器帮助下重建",
+   "summary_zh": "巴沙尔·阿萨德在叙利亚的垮台被视为对黎巴嫩武装分子及其支持者伊朗的打击。 《纽约时报》的一项调查发现，真主党利用政权的废墟进行重建。",
+   "place_zh": "黎巴嫩贝鲁特"
+  },
+  {
+   "id": "0f4fd510f37d2bf3",
+   "title": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
+   "summary": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+   "published_at": "2026-12-29T08:44:59Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "议会冬季会期第六日实时更新：Kharge表示，称原住民为“Dimagi Naxal”是一种侮辱",
+   "summary_zh": "内政事务国务部长尼提亚南德·赖表示，由于预报技术、预警系统得到改进，且应急响应团队的部署速度加快，灾害造成的死亡人数已显著下降",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "4392f66732b8c1cd",
+   "title": "Official in charge of hiring nat'l football team coaches resigns",
+   "summary": "SEOUL, Dec. 29 (Yonhap) -- The lead official of a subcommittee at the national f...",
+   "source": "Yonhap",
+   "channel": "News",
+   "url": "https://en.yna.co.kr/view/AEN20261229009300315",
+   "published_at": "2026-12-29T08:44:17Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Seoul, South Korea",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 37.6,
+   "lon": 127.0,
+   "title_zh": "负责任命国家队教练的官员已辞职",
+   "summary_zh": "首尔，12月29日（韩联社）——国家足球队……一个小组委员会的负责人",
+   "place_zh": "韩国首尔"
+  },
   {
    "id": "1582b5391e44f8b8",
    "title": "Putin admits Russian missile crossed into NATO country",
@@ -588,6 +951,26 @@
    "title_zh": "普京承认俄罗斯导弹已进入北约成员国境内",
    "summary_zh": "俄罗斯总统弗拉基米尔·普京已确认，俄罗斯导弹于上周进入芬兰境内。",
    "place_zh": "芬兰"
+  },
+  {
+   "id": "e21410531cce3f11",
+   "title": "US strikes on Cuba aimed at forcing regime change, but Washington faces hurdles: Analysts",
+   "summary": "Cuba's entrenched political leadership and the potential economic fallout could complicate the US’ efforts to replicate its strategy in Venezuela, according to experts.",
+   "source": "Channel NewsAsia",
+   "channel": "World",
+   "url": "https://www.channelnewsasia.com/world/us-cuba-strikes-trump-analysts-regime-change-6740921",
+   "published_at": "2026-12-29T08:43:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "美国对古巴的打击行动旨在迫使古巴政权更迭，但华盛顿面临重重障碍：分析师指出",
+   "summary_zh": "专家表示，古巴根深蒂固的政治领导层以及可能引发的经济连锁反应，或将使美国难以在委内瑞拉复制其战略。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "eb89b03e22065a2b",
@@ -610,14 +993,54 @@
    "place_zh": "尼日利亚阿布贾"
   },
   {
-   "id": "0f4fd510f37d2bf3",
-   "title": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
-   "summary": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
+   "id": "7e1a516b9afc8623",
+   "title": "China’s Economic Support to Cuba Faces Test After US Strikes",
+   "summary": "Cuba’s economy has been crippled by decades of US sanctions and a recent oil embargo, but one country has helped cushion the blow: China.",
+   "source": "Bloomberg",
+   "channel": "Markets",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
+   "published_at": "2026-12-29T08:42:34Z",
+   "category": "经济",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "China",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 35.0,
+   "lon": 104.9,
+   "title_zh": "美国对古巴采取打击行动后，中国对古巴的经济支持面临考验",
+   "summary_zh": "古巴经济因美国数十年来的制裁以及近期实施的石油禁运而陷入瘫痪，但有一个国家帮助缓解了这一冲击：中国。",
+   "place_zh": "中国"
+  },
+  {
+   "id": "8bf7a5a60f6d53df",
+   "title": "European Stocks Close In on Record High as AI Sentiment Improves",
+   "summary": "European stocks extended gains into an eighth session, lifted by an advance across the global artificial-intelligence complex.",
+   "source": "Bloomberg",
+   "channel": "Markets",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
+   "published_at": "2026-12-29T08:41:14Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "欧洲股市逼近历史最高纪录，人工智能相关情绪回暖",
+   "summary_zh": "欧洲股市延续涨势，已连续第八个交易日上涨；全球人工智能领域整体走高，推动市场上涨。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "70ffb701d5e033a1",
+   "title": "T.N. Minister Vanni Arasu appears before special court in 2008 attack on police sub-inspector case",
+   "summary": "The Koyambedu police had registered a case against 17 persons, including Mr. Vanni Arasu",
    "source": "The Hindu",
    "channel": "National",
-   "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-   "published_at": "2026-12-29T08:40:09Z",
-   "category": "冲突",
+   "url": "https://www.thehindu.com/news/cities/chennai/tn-minister-vanni-arasu-appears-before-special-court-in-2008-attack-on-police-sub-inspector-case/article71867939.ece",
+   "published_at": "2026-12-29T08:40:19Z",
+   "category": "政治",
    "importance": 2,
    "expiry_minutes": 240,
    "place": "Chennai, India",
@@ -625,8 +1048,8 @@
    "region": "全球",
    "lat": 13.1,
    "lon": 80.3,
-   "summary_zh": "内政事务国务部长尼提亚南德·赖表示，由于预报技术、预警系统得到改进，且应急响应团队的部署速度加快，灾害造成的死亡人数已显著下降",
-   "title_zh": "议会冬季会期第六日实时更新：Kharge表示，称原住民为“Dimagi Naxal”是一种侮辱",
+   "title_zh": "泰米尔纳德邦部长瓦尼·阿拉苏就2008年袭击警察副督察一案出庭接受特别法庭审理",
+   "summary_zh": "科亚姆贝杜警方已对17人立案，其中包括瓦尼·阿拉苏先生",
    "place_zh": "印度钦奈"
   },
   {
@@ -693,24 +1116,44 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "85eebcefcf07437a",
-   "title": "Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live",
-   "summary": "UN security council to hold emergency talks later as some world leaders call strikes a violation of international law Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Within hours of Monday’s at",
-   "source": "The Guardian",
+   "id": "68e957f24809c423",
+   "title": "Meet Aarti Shah: Gujarat-educated statistician who joined Eli Lilly in 1994, led its global IT team and now sits on Nvidia's board",
+   "summary": "",
+   "source": "Times of India",
    "channel": "World",
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "published_at": "2026-12-29T08:37:53Z",
-   "category": "政治",
+   "url": "https://timesofindia.indiatimes.com/world/us/indian-origin-executive-aarti-shah-studied-mathematics-and-statistics-in-gujarat-and-joined-eli-lilly-in-1994-she-rose-to-lead-its-global-it-team-joined-nvidias-board-and-has-been-named-for-a-diaspora-honour/articleshow/137130066.cms",
+   "published_at": "2026-12-29T08:38:00Z",
+   "category": "科技",
    "importance": 2,
    "expiry_minutes": 240,
-   "place": "Washington, USA",
+   "place": "Gujarat, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 22.3,
+   "lon": 71.2,
+   "title_zh": "认识一下阿蒂·沙阿：这位在古吉拉特邦接受教育的统计学家于1994年加入礼来公司，曾领导该公司全球IT团队，如今则担任英伟达董事会成员",
+   "summary_zh": "",
+   "place_zh": "印度古吉拉特邦"
+  },
+  {
+   "id": "5e973dcd48e42907",
+   "title": "Toy company hit with $19.7 million judgment after copying claims by rapper T.I. and Tiny",
+   "summary": "A California judge entered a $19.7 million judgment against MGA in the OMG Girlz dispute. The case began in 2020, when T.I. and Tiny accused the company of copying the group's style. Jurors found several dolls infringed trade dress and misused performers' identities, while reject",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/us/a-toy-company-went-to-court-in-2020-after-rapper-t-i-and-his-wife-tiny-accused-it-of-copying-the-look-of-their-pop-group-omg-girlz-six-years-and-four-trials-later-a-judge-has-entered-a-19-7-million-judgment/articleshow/137132214.cms",
+   "published_at": "2026-12-29T08:36:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
    "place_precision": "city",
    "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "古巴表示“这里没有人会投降”；特朗普威胁将发动进一步攻击——实时报道",
-   "summary_zh": "联合国安全理事会将于稍后举行紧急会谈；部分世界领导人称此次打击行动违反国际法。完整报道：古巴领导人表示该国不会投降。解析：古巴政府接下来将走向何方？播客：特朗普会走到哪一步？周一事件发生后数小时内",
-   "place_zh": "美国华盛顿"
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "一家玩具公司因涉嫌抄袭说唱歌手T. I.与Tiny的创作而遭法院判令支付1970万美元赔偿",
+   "summary_zh": "加利福尼亚州一名法官在OMG Girlz纠纷案中裁定， MGA 须支付1970万美元赔偿。该案始于2020年，当时T. I.与Tiny指控该公司抄袭该组合的风格。陪审团认定若干款玩偶侵犯了商业外观权，且不当利用了表演者的身份；而驳回",
+   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "80a1238361eeb3ab",
@@ -797,7 +1240,7 @@
   },
   {
    "id": "9911bca961591837",
-   "title": "UK ‘can’t support’ US strike against Cuba, Ed Miliband says",
+   "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
    "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attacks Cuba – live updates The UK cannot support Donald Trump’s military action in Cuba and has not seen any evidence to legally justify it, the foreign secretary, Ed Miliba",
    "source": "The Guardian",
    "channel": "World",
@@ -811,8 +1254,8 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "title_zh": "英国“无法支持”美国对古巴采取的打击行动，埃德·米利班德表示",
    "summary_zh": "外交大臣表示，他尚未看到任何证据能够“依据国际法为这一军事行动提供正当性”。美国对古巴发动攻击——实时更新：英国无法支持唐纳德·特朗普在古巴采取的军事行动，且尚未看到任何能够从法律上为该行动提供正当性的证据——外交大臣埃德·米利班德表示",
+   "title_zh": "英国“无法支持”美国对古巴采取的打击行动，埃德·米利班德表示",
    "place_zh": "美国华盛顿"
   },
   {
@@ -978,6 +1421,46 @@
    "title_zh": "特朗普已公然践踏国际法。这场冲突或许不会在古巴就此结束",
    "summary_zh": "特朗普的违法行径还带来了另一项、更为严重的后果。无政府状态可能蔓延。",
    "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "a637f3e785272daa",
+   "title": "Man who snatched baby Jesus from nativity scene and smashed it outside Manhattan church faces hate crime charge",
+   "summary": "Tristan Gaynor, 45, was cuffed for the alleged vandalism outside the Saint Anthony de Padua Church just after 2 am, on December 25, according to the NYPD",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/us-news/man-who-snatched-baby-jesus-from-nativity-scene-and-smashed-it-outside-manhattan-church-faces-hate-crime-charge-101798532529019.html",
+   "published_at": "2026-12-29T08:29:40Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Delhi, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 28.6,
+   "lon": 77.2,
+   "title_zh": "一名男子从圣诞马槽场景中抢走耶稣婴儿，并在曼哈顿某教堂外将其砸毁；该男子正面临仇恨犯罪指控",
+   "summary_zh": "据纽约市警察局称，45岁的特里斯坦·盖诺尔于12月25日凌晨2点刚过，在圣安东尼·德帕杜亚教堂外因涉嫌破坏行为被戴上手铐",
+   "place_zh": "印度，新德里"
+  },
+  {
+   "id": "848620d3bcda3450",
+   "title": "‘Very messy situation’: Shashi Tharoor says Bangladesh faces dilemma over Sheikh Hasina’s return",
+   "summary": "Indian sources said Hasina entered India legally, sought to return and was protected amid safety concerns.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/very-messy-situation-shashi-tharoor-says-bangladesh-faces-dilemma-over-sheikh-hasina-s-return-101798532261696.html",
+   "published_at": "2026-12-29T08:28:52Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Bangladesh",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 23.7,
+   "lon": 90.4,
+   "title_zh": "“局势非常混乱”：沙希·塔鲁尔表示，孟加拉国在谢赫·哈西娜返回一事上正面临两难处境",
+   "summary_zh": "印度方面消息人士称，哈西娜已通过合法途径进入印度，随后试图返回；在安全问题引发关注之际，她得到了保护。",
+   "place_zh": "孟加拉国"
   },
   {
    "id": "961299aea9e2c079",
@@ -1674,7 +2157,7 @@
    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
    "source": "BBC",
-   "channel": "Africa",
+   "channel": "World",
    "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
    "published_at": "2026-12-29T07:58:59Z",
    "category": "灾害",
@@ -1865,7 +2348,7 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "title_zh": "How did Chinese social media users respond to the US air strike on Cuba?",
+   "title_zh": "中国社交媒体用户对美国对古巴发动的空袭作出了怎样的反应？",
    "summary_zh": "Chinese social media has been flooded with condemnation of Washington and expressions of solidarity with Havana after the US military strikes on Cuba. At the same time, some commenters have suggested that Beijing should go beyond diplomatic condemnation to support partner countri",
    "place_zh": "美国华盛顿"
   },
@@ -1905,8 +2388,8 @@
    "region": "非洲",
    "lat": 9.6,
    "lon": 7.5,
-   "title_zh": "No plan to postpone 2027 elections -Amupitan",
-   "summary_zh": "Mr Amupitan said major preparatory activities, including procuring and distributing sensitive and non-sensitive election materials, are substantially complete. The post No plan to postpone 2027 elections -Amupitan appeared first on Premium Times Nigeria .",
+   "title_zh": "暂无推迟2027年选举的计划——阿穆皮坦",
+   "summary_zh": "阿穆皮坦表示，主要筹备工作已基本完成，其中包括敏感类与非敏感类选举材料的采购及分发。文章《暂无推迟2027年选举的计划——阿穆皮坦》最初发表于《Premium Times Nigeria》。",
    "place_zh": "尼日利亚"
   },
   {
@@ -1945,8 +2428,8 @@
    "region": "亚洲",
    "lat": 37.6,
    "lon": 127.0,
-   "title_zh": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
-   "summary_zh": "SEOUL, Dec. 29 (Yonhap) -- The U.S. airstrikes on Cuba are likely to deepen Nort...",
+   "title_zh": "古巴遭空袭将加深朝鲜对美国的不信任：朝鲜前外交官",
+   "summary_zh": "首尔，12月29日（韩联社）——美国对古巴发动的空袭很可能进一步加深朝鲜对美国的不信任——北  ...",
    "place_zh": "韩国首尔"
   },
   {
@@ -1968,26 +2451,6 @@
    "title_zh": "美国将中国芯片制造商 CXMT 从其军事黑名单中移除",
    "summary_zh": "据……报道，美国当局决定将中国领先的存储芯片制造商之一 CXMT 从其所谓与中国人民解放军存在关联的公司名单中移除。",
    "place_zh": "中国"
-  },
-  {
-   "id": "b6b67a48fa53c67c",
-   "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
-   "summary": "Mongolia has welcomed an 11-year old-boy as the country’s spiritual leader",
-   "source": "ABC News",
-   "channel": "International",
-   "url": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708",
-   "published_at": "2026-12-29T07:47:51Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Mongolia",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 46.9,
-   "lon": 103.8,
-   "title_zh": "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
-   "summary_zh": "Mongolia has welcomed an 11-year old-boy as the country’s spiritual leader",
-   "place_zh": "蒙古国"
   },
   {
    "id": "b7921b1886144ef6",
@@ -2025,8 +2488,8 @@
    "region": "全球",
    "lat": 13.1,
    "lon": 80.3,
-   "title_zh": "T.N. CM Vijay to attend World Economic Forum conclave in Davos in Jan.",
-   "summary_zh": "He may be the first CM of the State to take part in the WEF conclave",
+   "title_zh": "T.N.邦首席部长维贾伊将于1月出席在达沃斯举行的世界经济论坛会议。",
+   "summary_zh": "他可能是该邦首位参加世界经济论坛会议的首席部长。",
    "place_zh": "印度钦奈"
   },
   {
@@ -2045,8 +2508,8 @@
    "region": "全球",
    "lat": 13.1,
    "lon": 80.3,
-   "title_zh": "Police, Excise officials to check unauthorised sale of liquor on December 31 and January 1 in Mysuru",
-   "summary_zh": "He directed the Excise Department to ensure that liquor outlets sell alcohol only during the hours permitted under their licence, and strictly prohibit its sale to minors",
+   "title_zh": "警方与消费税部门官员将于12月31日及1月1日在迈苏鲁市开展行动，检查是否存在未经许可的酒类销售行为",
+   "summary_zh": "他指示消费税部门确保酒类销售点仅在许可证规定的营业时间内销售酒精饮料，并严格禁止向未成年人销售酒类",
    "place_zh": "印度钦奈"
   },
   {
@@ -2105,8 +2568,8 @@
    "region": "北美",
    "lat": 39.8,
    "lon": -98.6,
-   "title_zh": "China demands halt to US military action against Cuba, warns regional peace is at risk",
-   "summary_zh": "BEIJING, Dec 29 — China called today on the United States to halt military operations against Cuba, warning the situatio...",
+   "title_zh": "中国要求美国停止对古巴采取军事行动，并警告称地区和平正面临风险",
+   "summary_zh": "北京，12月29日——中国今日呼吁美国停止对古巴采取军事行动，并警告称当前局势  ...",
    "place_zh": "美国"
   },
   {
@@ -2125,8 +2588,8 @@
    "region": "亚洲",
    "lat": 21.1,
    "lon": 78.4,
-   "title_zh": "Kurnool school students build CubeSat DyuViksha-1 launched by Chandrababu Naidu",
-   "summary_zh": "The CubeSat was among six built by schools across India and launched at Vignan University",
+   "title_zh": "库尔诺尔市学校学生研制立方体卫星DyuViksha-1；该卫星由钱德拉巴布·奈杜发射",
+   "summary_zh": "该立方体卫星是印度各地学校研制的六颗立方体卫星之一，已在维格南大学发射",
    "place_zh": "印度"
   },
   {
@@ -2145,8 +2608,8 @@
    "region": "中东",
    "lat": 15.6,
    "lon": 47.6,
-   "title_zh": "Children in Yemen’s Sanaa live in fear of going to school",
-   "summary_zh": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
+   "title_zh": "也门萨那市的儿童在上学时始终生活在恐惧之中",
+   "summary_zh": "随着空袭不断升级，萨那的家长将安全置于教育之上，因为这加剧了他们对子女生命安全的担忧。",
    "place_zh": "也门"
   },
   {
@@ -2165,8 +2628,8 @@
    "region": "亚洲",
    "lat": 23.7,
    "lon": 90.4,
-   "title_zh": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
-   "summary_zh": "NEW DELHI/DHAKA, Dec 29 - Sheikh Hasina's failed return to Bangladesh may have averted an explosive political crisis in Dhaka, but India's help in getting her to the border has renewed hostilities and complicated both governments' efforts to repair ties.",
+   "title_zh": "谢赫·哈西娜未能成功返回孟加拉国，此举危及印度与孟加拉国关系的重新定位",
+   "summary_zh": "新德里／达卡，12月29日——谢赫·哈西娜未能成功返回孟加拉国，这一事件或许避免了达卡爆发一场激烈的政治危机；然而，印度在协助她抵达边境的过程中，却使敌对态势再度升温，也令两国政府修复双边关系的努力变得更加复杂。",
    "place_zh": "孟加拉国"
   },
   {
@@ -2185,8 +2648,8 @@
    "region": "欧洲",
    "lat": 48.4,
    "lon": 31.2,
-   "title_zh": "Owerri Plane Crash: Ukrainian pilot, three female crew members killed – Keyamo",
-   "summary_zh": "The aviation minister says the female first officer was the only survivor of the XE Jet aircraft crash near Sam Mbakwe International Cargo Airport, Owerri. The post Owerri Plane Crash: Ukrainian pilot, three female crew members killed – Keyamo appeared first on Premium Times Nige",
+   "title_zh": "奥韦里飞机坠毁：乌克兰飞行员及三名女性机组成员遇难——Keyamo",
+   "summary_zh": "航空部长表示，在奥韦里萨姆姆巴克韦国际货运机场附近发生的XE Jet飞机坠毁事故中，女性副驾驶是唯一的幸存者。文章《奥韦里飞机坠毁：乌克兰飞行员及三名女性机组成员遇难——Keyamo》最初发表于《Premium Times Nigeria》",
    "place_zh": "乌克兰"
   },
   {
@@ -2225,8 +2688,8 @@
    "region": "亚洲",
    "lat": 30.4,
    "lon": 69.3,
-   "title_zh": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces",
-   "summary_zh": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”. His c",
+   "title_zh": "“这并非政治成熟之举”：人民党猛烈抨击针对领导层有关新省区设立言论的“充满仇恨”的反应",
+   "summary_zh": "信德省高级部长沙尔吉尔·伊纳姆·梅蒙周二谴责穆塔希达民族运动—巴基斯坦党（MQM -P）及其他人士近期发表的言论。这些言论涉及人民党领导层反对设立新省区的立场。梅蒙表示，此类言论未能体现“政治成熟”。他的c",
    "place_zh": "巴基斯坦"
   },
   {
@@ -2245,8 +2708,8 @@
    "region": "亚洲",
    "lat": 19.7,
    "lon": 75.7,
-   "title_zh": "Shinde seeks Army help to rescue 20-25 Maharashtra tourists stranded in snow-hit Sonamarg",
-   "summary_zh": "The Deputy Chief Minister said he had contacted the DIG of police, the superintendent of police and the administration to coordinate relief efforts",
+   "title_zh": "辛德寻求陆军协助，救援20至25名滞留于受降雪影响的索纳马格地区的马哈拉施特拉邦游客",
+   "summary_zh": "副首席部长表示，他已联系警方地区调查总监、警察局局长及当地政府管理部门，以协调救援行动",
    "place_zh": "印度马哈拉施特拉邦"
   },
   {
@@ -2265,8 +2728,8 @@
    "region": "亚洲",
    "lat": 36.5,
    "lon": 127.9,
-   "title_zh": "(2nd LD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
-   "summary_zh": "SEOUL, Dec. 29 (Yonhap) -- South Korean stocks rebounded nearly 2 percent Tuesda...",
+   "title_zh": "（第二财经）首尔股市反弹近2%，尽管芯片行业受到限制且古巴发生冲突",
+   "summary_zh": "首尔，12月29日（韩联社）——韩国股市周二反弹近2%……",
    "place_zh": "韩国"
   },
   {
@@ -2305,8 +2768,8 @@
    "region": "中东",
    "lat": 31.9,
    "lon": 35.3,
-   "title_zh": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-   "summary_zh": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+   "title_zh": "《巴勒斯坦周刊》：以色列非法前哨站遭拆除，新政府上台后重新建造",
+   "summary_zh": "在约旦河西岸和加沙地带，现实已开始与以色列新政府的言论渐行渐远。",
    "place_zh": "约旦河西岸"
   },
   {
@@ -2345,29 +2808,9 @@
    "region": "大洋洲",
    "lat": -25.3,
    "lon": 133.8,
-   "title_zh": "Gritty Smith leads Australia's riposte to make a game of MCG Test",
-   "summary_zh": "Down in the series and on the ropes in the match, Australia showed real fighting spirit to drag the MCG Test back on day four, with Steve Smith's dogged innings at the forefront.",
+   "title_zh": "格里特·史密斯领衔澳大利亚队反击，将MCG测试赛变成一场竞技较量",
+   "summary_zh": "在系列赛中处于劣势、在单场比赛中也岌岌可危的澳大利亚队，展现出顽强的斗志，在第四比赛日成功将MCG测试赛的局势扭转——史蒂夫·史密斯的坚韧击球表现尤为突出。",
    "place_zh": "澳大利亚"
-  },
-  {
-   "id": "e37080c937e65c44",
-   "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
-   "summary": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
-   "source": "CNBC",
-   "channel": "Top News",
-   "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-   "published_at": "2026-12-29T07:37:01Z",
-   "category": "市场",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "标准普尔500指数期货维持横盘走势；主要股指在2026年最后一个交易周开局之际均以下跌态势起步：实时更新",
-   "summary_zh": "三大主要股指周一收盘均下跌，标志着这个因假期而缩短的交易周在负值区间开启。",
-   "place_zh": "美国纽约"
   },
   {
    "id": "577b099c08c38ce1",
@@ -2385,8 +2828,8 @@
    "region": "亚洲",
    "lat": 23.7,
    "lon": 121.0,
-   "title_zh": "Taiwan alarmed after Trump describes island as part of China",
-   "summary_zh": "President Donald Trump’s description of Taiwan as part of China has rattled Taipei, prompting the island's opposition party Tuesday to demand answers over a potential shift in Wash...",
+   "title_zh": "特朗普将该岛称为中国的一部分，台湾方面对此表示震惊",
+   "summary_zh": "唐纳德·特朗普总统将台湾称为中国的一部分，这一表述令台北方面感到不安；周二，台湾岛上的在野党因此要求美方就可能发生的政策转向作出解释……",
    "place_zh": "台湾"
   },
   {
@@ -2405,8 +2848,8 @@
    "region": "中东",
    "lat": 26.6,
    "lon": 56.3,
-   "title_zh": "South Korea says expanded naval mission near Hormuz ‘not back-door’ troop push",
-   "summary_zh": "South Korea’s parliament approved on Tuesday an extension of the deployment of its Cheonghae naval unit and a widening of its area of operations to waters south ‌of Oman, closer to the Strait of Hormuz. Passed with 215 votes in favour, 14 against and five abstentions among 234 la",
+   "title_zh": "韩国表示，在霍尔木兹海峡附近扩大海军任务范围“并非通过‘后门’推进军事部署”",
+   "summary_zh": "韩国国会于周二批准延长清海海军部队的部署，并扩大其作战区域，使其延伸至阿曼以南海域，更靠近霍尔木兹海峡。该决议在234名议员中以215票赞成、14票反对、5票弃权的结果获得通过",
    "place_zh": "霍尔木兹海峡"
   },
   {
@@ -2425,8 +2868,8 @@
    "region": "亚洲",
    "lat": 23.7,
    "lon": 90.4,
-   "title_zh": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
-   "summary_zh": "Goods transport had been disrupted in the two South Bengal facilities amid tension over Ms. Hasina’s attempt to return since Sunday.",
+   "title_zh": "南孟加拉邦边境陆路口岸的贸易在哈西娜试图返回孟加拉国未果的次日恢复",
+   "summary_zh": "由于哈西娜女士自周日起试图返回孟加拉国，局势紧张，南孟加拉邦两地口岸的货物运输此前已陷入中断。",
    "place_zh": "孟加拉国"
   },
   {
@@ -2445,8 +2888,8 @@
    "region": "非洲",
    "lat": 9.6,
    "lon": 7.5,
-   "title_zh": "Eterna Oil, May & Baker, GTCO top stock pick this week",
-   "summary_zh": "This is not a buy, sell or hold recommendation but a stock investment guide. You may need to involve your financial advisor before making investment decisions. The post Eterna Oil, May & Baker, GTCO top stock pick this week appeared first on Premium Times Nigeria .",
+   "title_zh": "Eterna Oil、May & Baker： GTCO 本周最佳股票推荐",
+   "summary_zh": "本文并非买入、卖出或持有建议，而是一份股票投资指南。在作出投资决策之前，您可能需要咨询您的财务顾问。本文《Eterna Oil、May & Baker： GTCO 本周最佳股票推荐》最初发表于Premium Times Nigeria。",
    "place_zh": "尼日利亚"
   },
   {
@@ -2465,8 +2908,8 @@
    "region": "亚洲",
    "lat": 37.6,
    "lon": 127.0,
-   "title_zh": "Main opposition launches filibuster in protest of chief justice's impeachment",
-   "summary_zh": "SEOUL, Dec. 29 (Yonhap) -- The main opposition People Power Party (PPP) on Tuesd...",
+   "summary_zh": "首尔，12月29日（韩联社）——主要在野党人民力量党（PPP）于周二……",
+   "title_zh": "主要反对党发起阻挠议事行为，抗议对首席大法官的弹劾",
    "place_zh": "韩国首尔"
   },
   {
@@ -2485,8 +2928,8 @@
    "region": "亚洲",
    "lat": 12.7,
    "lon": 105.0,
-   "title_zh": "S. Korean gov't official indicted in Cambodia over attempt to bring seasonal workers",
-   "summary_zh": "SEOUL, Dec. 29 (Yonhap) -- Two South Korean nationals, including a municipal off...",
+   "title_zh": "韩国政府官员因试图招募季节性劳工而在柬埔寨遭起诉",
+   "summary_zh": "首尔，12月29日（韩联社）——两名韩国国民遭起诉，其中包括一名市级政府官员  ...",
    "place_zh": "柬埔寨"
   },
   {
@@ -2505,8 +2948,8 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "title_zh": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
-   "summary_zh": "The US airstrikes on Cuba have triggered serious concerns over national sovereignty, international law and the possibility of further military escalation. The Hindu’s editorial argues that President Donald Trump’s military action reflects a broader strategy of economic pressure a",
+   "title_zh": "特朗普对古巴的攻击：对主权的危险侵犯 |《印度教徒报》社论",
+   "summary_zh": "美国对古巴的空袭引发了人们对国家主权、国际法以及军事冲突可能进一步升级的严重担忧。《印度教徒报》社论指出，唐纳德·特朗普总统的军事行动反映了更广泛的经济施压战略……",
    "place_zh": "美国华盛顿"
   },
   {
@@ -2609,7 +3052,7 @@
    "lat": -41.3,
    "lon": 174.8,
    "title_zh": "喜爱泡芙的食客们对这座巨型帕夫洛娃甜点赞不绝口",
-   "summary_zh": "Too many egg whites left after Christmas baking? A Lower Hutt bakery has found an answer to the dilemma.",
+   "summary_zh": "圣诞节烘焙后剩下太多蛋白？洛勒哈特的一家面包店为这一难题找到了解决办法。",
    "place_zh": "新西兰惠灵顿"
   },
   {
@@ -2628,8 +3071,8 @@
    "region": "亚洲",
    "lat": 10.9,
    "lon": 76.3,
-   "title_zh": "Girish Kasaravalli to head Kerala State Film Award Jury",
-   "summary_zh": "Editor and filmmaker Appu Bhattathiri and filmmaker and cinematographer P. Sukumar will head the two sub-committees of the preliminary judging panel",
+   "title_zh": "吉里什·卡萨拉瓦利将出任喀拉拉邦电影奖评审团主席",
+   "summary_zh": "编辑兼电影制作人阿普·巴塔塔蒂里与电影制作人兼摄影指导P·苏库马尔将分别担任初审评审团两个分委员会的负责人",
    "place_zh": "印度喀拉拉邦"
   },
   {
@@ -2754,8 +3197,8 @@
   },
   {
    "id": "23f09dda5e7e681e",
-   "title": "German rescuers race to find six in rubble of collapsed building",
-   "summary": "LEVERKUSEN, Germany, Dec 29 - Rescue workers sifted rubble on Tuesday in hopes of finding six people missing after an apartment building in western Germany collapsed following an explosion, a number smaller than initially feared.",
+   "title": "German rescuers race to find six people in rubble of collapsed building after explosion",
+   "summary": "The Leverkusen fire department said the number of missing people had dropped from 10.",
    "source": "The Straits Times",
    "channel": "World",
    "url": "https://www.straitstimes.com/world/europe/german-rescuers-race-to-find-six-in-rubble-of-collapsed-building",
@@ -2768,8 +3211,8 @@
    "region": "欧洲",
    "lat": 51.1,
    "lon": 10.4,
-   "title_zh": "德国救援人员争分夺秒，在倒塌建筑的废墟中搜寻六名失踪者",
-   "summary_zh": "德国勒沃库森，12月29日——救援人员于周二在废墟中搜寻，希望能找到六名失踪者。此前，德国西部一栋公寓楼因爆炸而坍塌，失踪人数少于最初预期。",
+   "title_zh": "德国救援人员正争分夺秒，在爆炸后倒塌的建筑废墟中搜寻六名失踪者",
+   "summary_zh": "莱沃库森消防部门表示，失踪人数已从10人下降。",
    "place_zh": "德国"
   },
   {
@@ -2888,8 +3331,8 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "title_zh": "Raul Castro, former Cuba president and Fidel Castro's brother, instructs family to kill him if US tries to take him alive: Report",
-   "summary_zh": "Raul Castro's instructions to his family comes after US President Donald Trump carried out a prevision strike on Cuba.",
+   "title_zh": "古巴前总统、菲德尔·卡斯特罗的兄弟劳尔·卡斯特罗指示家人：若美国试图将其生擒，便应将其处决——据报道",
+   "summary_zh": "劳尔·卡斯特罗向家人下达这一指示，是在美国总统唐纳德·特朗普对古巴实施预先打击之后。",
    "place_zh": "美国华盛顿"
   },
   {
@@ -3379,6 +3822,26 @@
    "place_zh": "霍尔木兹海峡"
   },
   {
+   "id": "5e29c68eb610b389",
+   "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
+   "summary": "American demand is gradually increasing thanks to the Japanese food boom as well as the shelf-stable product's convenience.",
+   "source": "The Japan Times",
+   "channel": "All",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/companies/japan-packed-rise-us-sale/",
+   "published_at": "2026-12-29T07:03:00Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Japan",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 36.2,
+   "lon": 138.3,
+   "title_zh": "日本生产商将加大向美国出口微波加热型大米包装产品的力度",
+   "summary_zh": "由于日本食品市场热潮以及该产品具有便于储存的便利性，美国市场需求正逐步上升。",
+   "place_zh": "日本"
+  },
+  {
    "id": "942d38f9c614f0ab",
    "title": "U.S.-Cuba tensions escalate: Timeline of key events from 1950s revolution to 2026 strikes",
    "summary": "Before the December 28 strikes, U.S-Cuba relations were already at their lowest point. Here is a look at U.S.-Cuba relations since the 1950s",
@@ -3668,26 +4131,6 @@
    "place_zh": "英国伦敦"
   },
   {
-   "id": "71c0df414595a86c",
-   "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
-   "summary": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday",
-   "source": "ABC News",
-   "channel": "International",
-   "url": "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043",
-   "published_at": "2026-12-29T06:58:18Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "South Korea",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.5,
-   "lon": 127.9,
-   "title_zh": "韩国的外国收养人数数十年来首次为零",
-   "summary_zh": "政府官员周二表示，韩国将在 2026 年底前不再将一名儿童送往国外收养，这是七年来的首次",
-   "place_zh": "韩国"
-  },
-  {
    "id": "95ddbce1f8da19f8",
    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
    "summary": "The President did not elaborate, but in the past has frequently targeted ‌Democratic-led Minnesota with rhetoric that critics have called racially inflammatory and has accused some domestic opponents of ‌being ⁠radicals and communists",
@@ -3746,6 +4189,9 @@
    "region": "中东",
    "lat": 31.9,
    "lon": 35.2,
+   "also_sources": [
+    "The Hindu"
+   ],
    "title_zh": "以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达到7.5万人",
    "summary_zh": "加沙卫生部周一表示，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达到7.5万人。以色列方面表示，其目标是哈马斯及其他构成威胁的武装分子，并正在对违反停火协议的行为采取回应措施。",
    "place_zh": "巴勒斯坦领土"
@@ -4319,6 +4765,9 @@
    "region": "欧洲",
    "lat": 61.9,
    "lon": 25.7,
+   "also_sources": [
+    "The Hindu"
+   ],
    "title_zh": "普京承认俄罗斯导弹在一次“非故意”事件中进入芬兰境内",
    "summary_zh": "俄罗斯总统弗拉基米尔·普京表示，该导弹于上周进入芬兰境内，原因是“技术故障”——这一表态极为罕见，因为这位一向态度强硬的俄罗斯领导人很少公开承认此类失误。",
    "place_zh": "芬兰"
@@ -5012,6 +5461,26 @@
    "place_zh": "印度，新德里"
   },
   {
+   "id": "9b35fc08e2c18e47",
+   "title": "Banks' new top priority: Stepping up cyber defenses",
+   "summary": "A surge in cyberattacks is driving executives at some banks to redirect technology budgets and resources toward cybersecurity as protecting their firms becomes a top priority. That...",
+   "source": "Daily Sabah",
+   "channel": "Home",
+   "url": "https://www.dailysabah.com/business/tech/banks-new-top-priority-stepping-up-cyber-defenses",
+   "published_at": "2026-12-29T05:56:01Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Istanbul, Türkiye",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 41.0,
+   "lon": 29.0,
+   "title_zh": "银行的新首要任务：加强网络防御",
+   "summary_zh": "网络攻击激增，正促使一些银行的高管重新调配技术预算与资源，将重点转向网络安全；保护企业安全已成为这些银行的首要任务。那  ...",
+   "place_zh": "土耳其伊斯坦布尔"
+  },
+  {
    "id": "93df6230458b05bd",
    "title": "Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers",
    "summary": "The vessel was subsequently diverted to Khor Fakkan in the United Arab Emirates, and according to Sonowal, arrangements are underway to repatriate Fernando's remains to India.",
@@ -5388,7 +5857,7 @@
    "lat": 22.3,
    "lon": 114.2,
    "title_zh": "香港人被捕：一名工人在未经许可的边坡工程中遭活埋",
-   "summary_zh": "Hong Kong police have arrested a local man after a 50-year-old mainland Chinese worker was buried alive within two hours of starting his first day at an unauthorised slope project in Fei Ngo Shan, the South China Morning Post has learned. A source said the suspect, surnamed Wong,",
+   "summary_zh": "《南华早报》获悉，香港警方已逮捕一名本地男子。一名50岁的中国大陆籍工人在飞龙山一处未经许可的斜坡工程项目开始工作后的两小时内，被活埋。据消息人士称，嫌疑人姓黄，",
    "place_zh": "香港"
   },
   {
@@ -5672,26 +6141,6 @@
    "place_zh": "美国纽约"
   },
   {
-   "id": "25d8b34ff6469dfa",
-   "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-   "summary": "The strikes in Cuba are accelerating an already contentious fight between Trump and the incoming Democratic majority over the President's use of military force. Democrats have pledged to end Trump's war in Iran",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
-   "published_at": "2026-12-29T05:27:58Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "民主党人誓言：一旦在美国国会取得执政权，将迅速限制特朗普在古巴问题上的行动",
-   "summary_zh": "古巴的打击行动正加速推进一场本已充满争议的较量——这场较量发生在特朗普与即将成为多数派的民主党人之间，焦点在于总统对军事力量的运用。民主党人已承诺终止特朗普在伊朗发动的战争",
-   "place_zh": "美国华盛顿"
-  },
-  {
    "id": "169043ce7d9b2f49",
    "title": "Firebugs could be forced to pay cost of firefighting efforts",
    "summary": "People who deliberately light fires could be forced to repay the cost of fighting them, the Tasmanian Fire Service has warned.",
@@ -5788,7 +6237,7 @@
    "lat": 31.2,
    "lon": 121.5,
    "title_zh": "上海周末短途旅行推广活动推动旅游业创下纪录",
-   "summary_zh": "Inbound visitor numbers have nearly tripled since 2023, led by South Koreans.",
+   "summary_zh": "自2023年以来，入境游客数量已增长近三倍，其中韩国游客是主要推动力。",
    "place_zh": "中国上海"
   },
   {
@@ -5954,7 +6403,7 @@
   {
    "id": "d38310a1a4b461ed",
    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
    "source": "BBC",
    "channel": "World",
    "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
@@ -5968,7 +6417,7 @@
    "lat": 9.1,
    "lon": 40.5,
    "title_zh": "联合国警告称苏丹传来“令人震惊”的报告，随着跨境冲突引发的担忧不断加剧",
-   "summary_zh": "联合国人道主义事务负责人对伤亡情况表示担忧，并指出有数千人正因埃塞俄比亚边境附近的战斗而逃离。",
+   "summary_zh": "联合国人道主义事务负责人就伤亡人数及数千人逃离埃塞俄比亚边境附近战区的情况发出警示。",
    "place_zh": "埃塞俄比亚"
   },
   {
@@ -6192,26 +6641,6 @@
    "place_zh": "美国纽约"
   },
   {
-   "id": "822f22bdd9a4518c",
-   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-   "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-   "published_at": "2026-12-29T05:01:12Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Beirut, Lebanon",
-   "place_precision": "city",
-   "region": "中东",
-   "lat": 33.9,
-   "lon": 35.5,
-   "title_zh": "真主党在叙利亚被推翻的阿萨德政权的武器帮助下重建",
-   "summary_zh": "巴沙尔·阿萨德在叙利亚的垮台被视为对黎巴嫩武装分子及其支持者伊朗的打击。 《纽约时报》的一项调查发现，真主党利用政权的废墟进行重建。",
-   "place_zh": "黎巴嫩贝鲁特"
-  },
-  {
    "id": "3c396ee66b2d5edc",
    "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
    "summary": "Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising on strong investor appetite for the software powering China’s fast-growing robotics sector. The round",
@@ -6390,26 +6819,6 @@
    "title_zh": "在澳大利亚，一种被称为“Happy Water”的极其危险的混合药物首次被查获",
    "summary_zh": "“Happy Water”已在海外导致多人住院，甚至死亡；联邦警方查获的该批次药物中含有高剂量MDMA。订阅我们的突发新闻邮件服务、免费应用或每日新闻播客。一种在东南亚广受欢迎、极具危险性的合成药物混合物，已首次被查获",
    "place_zh": "澳大利亚"
-  },
-  {
-   "id": "1cfebd5db8bdf3f3",
-   "title": "Plane crashes in Nigeria, killing 4",
-   "summary": "Officials in Nigeria say that a plane has crashed while on approach to an airport in the southeastern city of Owerri, killing four people and leaving one injured",
-   "source": "ABC News",
-   "channel": "Top",
-   "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
-   "published_at": "2026-12-29T04:56:03Z",
-   "category": "灾害",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Nigeria",
-   "place_precision": "country",
-   "region": "非洲",
-   "lat": 9.6,
-   "lon": 7.5,
-   "title_zh": "尼日利亚发生飞机坠毁事故，4人遇难",
-   "summary_zh": "尼日利亚官员表示，一架飞机在飞往东南部城市奥韦里机场的过程中坠毁，造成4人死亡，1人受伤",
-   "place_zh": "尼日利亚"
   },
   {
    "id": "c451bdf3f3f8639e",
@@ -6770,8 +7179,8 @@
    "region": "全球",
    "lat": 41.0,
    "lon": 29.0,
-   "title_zh": "AI-made future predictions stir online controversy",
-   "summary_zh": "Artificial intelligence has been a trending topic for some time now. However, recent days have seen yet another outlandish discourse when it comes to high-stakes technology. A seri...",
+   "title_zh": "人工智能生成的未来预测引发网络争议",
+   "summary_zh": "人工智能已持续一段时间成为热门话题。然而，近几日，在关乎重大利益的技术领域，又出现了一场格外离奇的讨论。一场严肃的  ...",
    "place_zh": "土耳其伊斯坦布尔"
   },
   {
@@ -7080,8 +7489,7 @@
     "Globe and Mail",
     "Channel NewsAsia",
     "Hindustan Times",
-    "The Straits Times",
-    "The Hindu"
+    "The Straits Times"
    ],
    "title_zh": "加沙战事死亡人数已达7.5万人，卫生部称",
    "summary_zh": "加沙卫生部周一表示，以色列与哈马斯之间的战事已造成巴勒斯坦人死亡人数达7.5万人。尽管停火协议仍显脆弱，但以军行动仍在新一届以色列政府领导下持续进行，该政府由总理加迪·艾森科特领导。以色列表示，它正在",
@@ -8036,7 +8444,7 @@
   {
    "id": "8d1a62ef9acbcb84",
    "title": "US attacks Cuba LIVE: Iran says US struck to mask ‘strategic failures’ against Tehran; UNSC to hold emergency meeting",
-   "summary": "US strikes Cuba LIVE: Iranian Parliament Speaker Mohammad Bagher Ghalibaf accused the US of targeting Cuba to divert attention from its setbacks in the confrontation with Tehran, news agency ANI reported, citing state broadcaster IRIB.",
+   "summary": "US-Cuba tensions LIVE: Iranian Parliament Speaker Mohammad Bagher Ghalibaf accused the US of targeting Cuba to divert attention from its setbacks in the confrontation with Tehran, news agency ANI reported, citing state broadcaster IRIB.",
    "source": "Hindustan Times",
    "channel": "World",
    "url": "https://www.hindustantimes.com/world-news/us-attacks-cuba-live-updates-trump-havana-naval-shipyard-destroyed-miguel-diaz-canel-pete-hegseth-drone-strikes-protest-101798513794677.html",
@@ -8050,7 +8458,7 @@
    "lat": 32.4,
    "lon": 53.7,
    "title_zh": "US attacks Cuba LIVE: Iran says US struck to mask ‘strategic failures’ against Tehran; UNSC to hold emergency meeting",
-   "summary_zh": "US strikes Cuba LIVE: Iranian Parliament Speaker Mohammad Bagher Ghalibaf accused the US of targeting Cuba to divert attention from its setbacks in the confrontation with Tehran, news agency ANI reported, citing state broadcaster IRIB.",
+   "summary_zh": "US-Cuba tensions LIVE: Iranian Parliament Speaker Mohammad Bagher Ghalibaf accused the US of targeting Cuba to divert attention from its setbacks in the confrontation with Tehran, news agency ANI reported, citing state broadcaster IRIB.",
    "place_zh": "伊朗"
   },
   {
@@ -8092,26 +8500,6 @@
    "title_zh": "查理·柯克曾批评共和党人对古巴问题的立场；在奥巴马推动美古关系正常化之际，他称共和党人“害怕共产主义”",
    "summary_zh": "已故保守派政治评论员查理·柯克曾批评共和党对古巴问题的立场；当时前总统巴拉克·奥巴马正推动美古关系正常化。",
    "place_zh": "古巴"
-  },
-  {
-   "id": "6daefd816c160a3a",
-   "title": "Four-Donor Kidney Swap: Mother’s kidney joins exchange; paired donations help son receive transplant",
-   "summary": "When Ewenn Chrisostomo-Coelho needed a kidney, his mother could not donate directly. Through a same-day paired exchange across hospitals, she donated to a stranger while three other donors enabled Ewenn’s transplant. Living with TRIM-8 syndrome, he had spent about one-third of hi",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
-   "published_at": "2026-12-29T03:31:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New Delhi, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 28.6,
-   "lon": 77.2,
-   "title_zh": "四位捐赠者参与的肾脏交换：母亲的肾脏加入交换网络；配对捐赠助力儿子成功接受移植",
-   "summary_zh": "当埃文·克里斯托斯托莫—科埃略需要肾脏移植时，他的母亲无法直接进行捐赠。通过跨医院当日配对交换机制，她向一名陌生人捐献了肾脏；与此同时，另有三位捐赠者为埃文的移植手术提供了支持。他患有TRIM-8综合征，已在此病症中度过约三分之一的",
-   "place_zh": "印度，新德里"
   },
   {
    "id": "302ce30aa074f75a",
@@ -8232,29 +8620,6 @@
    "title_zh": "德国西部一栋建筑坍塌，至少2人死亡，数人失踪",
    "summary_zh": "莱沃库森消防部门认为，建筑坍塌时楼内共有16人。",
    "place_zh": "德国"
-  },
-  {
-   "id": "26ef205e822b6e1c",
-   "title": "Florida mass stabbing probe reveals suspect's history of domestic violence: Police",
-   "summary": "",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/florida-man-charged-with-fatally-stabbing-estranged-wife-3-children-had-a-history-of-domestic-violence-police/articleshow/137126386.cms",
-   "published_at": "2026-12-29T03:20:25Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Florida, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 27.8,
-   "lon": -81.7,
-   "also_sources": [
-    "The Straits Times"
-   ],
-   "title_zh": "佛罗里达州大规模持刀袭击事件调查显示：嫌疑人有家庭暴力前科——警方表示",
-   "summary_zh": "",
-   "place_zh": "美国佛罗里达州"
   },
   {
    "id": "0e61b70f15d198a3",
@@ -8980,6 +9345,26 @@
    "place_zh": "古巴"
   },
   {
+   "id": "07dbd3143d7eef6b",
+   "title": "Probe of fatal mass stabbing in Florida reveals history of domestic violence",
+   "summary": "Dec 28 - The Florida man charged with murder in the stabbing deaths of his estranged wife and three of their children the day after Christmas had been accused of domestic violence on several past occasions, police and family support officials said on Monday.",
+   "source": "The Straits Times",
+   "channel": "World",
+   "url": "https://www.straitstimes.com/world/probe-of-fatal-mass-stabbing-in-florida-reveals-history-of-domestic-violence",
+   "published_at": "2026-12-29T02:47:10Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Florida, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 27.8,
+   "lon": -81.7,
+   "title_zh": "佛罗里达州致命大规模刺伤案调查揭示家庭暴力历史",
+   "summary_zh": "12月28日——警方及家庭支持服务官员周一表示，这名佛罗里达州男子因涉嫌谋杀而被起诉；案发当天，他刺伤了与自己关系疏远的妻子以及三名子女，而案发时间恰在圣诞节次日。此前，他曾多次被指控实施家庭暴力。",
+   "place_zh": "美国佛罗里达州"
+  },
+  {
    "id": "4f4ba185f668d2ec",
    "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
    "summary": "Aluminum slumped alongside other industrial metals as trading resumed in London after the Christmas break, with US military strikes on Cuba adding to investor caution.",
@@ -9348,7 +9733,7 @@
    "title": "Chip designer Alkaidsemi jumps 94% on Hong Kong debut as Kunlun New Energy falters",
    "summary": "Hong Kong investors showed a strong appetite for semiconductor-related stocks on Tuesday as two mainland Chinese companies made their trading debuts, with shares of chip designer Alkaidsemi opening at double their offering price. Alkaidsemi, a fabless semiconductor designer, clos",
    "source": "SCMP",
-   "channel": "Business",
+   "channel": "China",
    "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
    "published_at": "2026-12-29T02:29:20Z",
    "category": "市场",
@@ -9565,7 +9950,7 @@
   },
   {
    "id": "e2dd8eb973f3113a",
-   "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+   "title": "Strategists Downplay Yen Intervention Risk Despite Weakness",
    "summary": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer.",
    "source": "Bloomberg",
    "channel": "Markets",
@@ -9579,8 +9964,8 @@
    "region": "亚洲",
    "lat": 36.2,
    "lon": 138.3,
-   "title_zh": "战略分析师淡化干预干预的威胁，尽管日元持续走弱",
    "summary_zh": "据战略分析师称，日本当局很可能会等待日元进一步走弱，才会出手支撑日元；即便周一的日元下跌已使该货币接近那些曾在夏季促使日本和美国采取干预行动的水平，当局仍可能暂缓行动。",
+   "title_zh": "战略专家淡化日元干预风险，尽管日元汇率走弱",
    "place_zh": "日本"
   },
   {
@@ -10115,7 +10500,7 @@
   },
   {
    "id": "e5f3c2162a83dd13",
-   "title": "Princess Kako turns 32 with her thoughts on those facing hardships",
+   "title": "Princess Kako turns 32",
    "summary": "When the princess learns about natural disasters and other tragic events across Japan, she mourns the victims, the Imperial Household Agency said.",
    "source": "The Japan Times",
    "channel": "All",
@@ -10129,8 +10514,8 @@
    "region": "亚洲",
    "lat": 36.2,
    "lon": 138.3,
-   "title_zh": "卡科公主年满32岁，并就那些正面临困境的人们分享了自己的看法",
    "summary_zh": "据宫内厅称，当这位公主获悉日本各地发生的自然灾害及其他悲剧性事件时，她会对遇难者表示哀悼。",
+   "title_zh": "加科公主年满32岁",
    "place_zh": "日本"
   },
   {
@@ -10725,26 +11110,6 @@
    "place_zh": "古巴"
   },
   {
-   "id": "bfaf5ad3410f68e4",
-   "title": "As AI raises cyber risks for financial firms, what does it mean for consumers?",
-   "summary": "Financial firms are facing mounting pressure to protect their customers in what industry insiders describe as a near-continuous battle.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/business/2026/12/29/tech/ai-cyber-financial-consumers/",
-   "published_at": "2026-12-29T01:21:00Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Tokyo, Japan",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 35.7,
-   "lon": 139.7,
-   "title_zh": "随着人工智能加剧金融企业面临的网络风险，这对消费者意味着什么？",
-   "summary_zh": "金融企业正面临日益增大的压力，必须保护其客户；业内人士将这场较量形容为一场近乎持续不断的战斗。",
-   "place_zh": "日本东京"
-  },
-  {
    "id": "7202789bfaead899",
    "title": "Putin Confirms Russian Missile Crossed Into Finland Last Week",
    "summary": "Finnish fighter jets shot down the missile over a forested area on Wednesday in an incident that deepened European fears about Moscow's ambitions on the continent. Finland joined NATO in 2023 after decades of military nonalignment.",
@@ -10760,9 +11125,6 @@
    "region": "欧洲",
    "lat": 61.9,
    "lon": 25.7,
-   "also_sources": [
-    "The Hindu"
-   ],
    "title_zh": "普京确认俄罗斯导弹已于上周进入芬兰境内",
    "summary_zh": "芬兰战斗机于周三在一片林区上空击落该导弹。这一事件加剧了欧洲对莫斯科在欧洲大陆所怀抱野心的担忧。在经历了数十年的军事上不结盟立场后，芬兰于2023年加入北约。",
    "place_zh": "芬兰"
@@ -10846,26 +11208,6 @@
    "title_zh": "我哥哥曾收留我们的父亲——如今他却要把我的姐妹们赶出我们的家族住宅。我能怎么办？",
    "summary_zh": "“他已给她们直到2027年3月的期限，要求她们搬离。”",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "8d838f9ce099846f",
-   "title": "US strikes on Cuba disrupt flights across Caribbean, leave travellers stranded",
-   "summary": "Flight cancellations and delays have piled up in Cuba and at major US gateways to the island, including Miami.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/us-strikes-on-cuba-disrupt-flights-across-caribbean-leave-travellers-stranded-101798506611471.html",
-   "published_at": "2026-12-29T01:13:20Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Miami, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 25.8,
-   "lon": -80.2,
-   "title_zh": "美国对古巴发动的打击行动扰乱加勒比地区航班，导致旅客滞留",
-   "summary_zh": "古巴境内及通往该岛的主要美国门户机场——包括迈阿密机场——均出现大量航班取消和延误。",
-   "place_zh": "美国迈阿密"
   },
   {
    "id": "a8df6e6f9833c442",
@@ -11366,46 +11708,6 @@
    "title_zh": "美国为何声称必须对古巴发动打击，以及政权更迭的可能性",
    "summary_zh": "轰炸于当地时间凌晨3点开始，正值夜间最黑暗的时刻",
    "place_zh": "美国"
-  },
-  {
-   "id": "dfb54fc49a8102fe",
-   "title": "(LEAD) Seoul shares open higher despite chip curbs, Cuba strikes",
-   "summary": "SEOUL, Dec. 29 (Yonhap) -- South Korean stocks opened higher Tuesday amid concer...",
-   "source": "Yonhap",
-   "channel": "News",
-   "url": "https://en.yna.co.kr/view/AEN20261229001651320",
-   "published_at": "2026-12-29T00:28:04Z",
-   "category": "市场",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "South Korea",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.5,
-   "lon": 127.9,
-   "title_zh": "（头条）首尔股市开盘上涨，尽管芯片行业受到限制，古巴也遭遇打击",
-   "summary_zh": "首尔，12月29日（韩联社）——韩国股市周二开盘上涨，市场对……的担忧  ...",
-   "place_zh": "韩国"
-  },
-  {
-   "id": "27895ec56f0b4263",
-   "title": "Canada issues 'avoid all travel' advisory for Cuba after US strikes, urges citizens to 'shelter in place'",
-   "summary": "Canada has asked its citizens not to travel to Cuba, while Prime Minister Mark Carney has called for calm and talks after the US strikes.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/canada-issues-avoid-all-travel-advisory-for-cuba-after-us-strikes-urges-citizens-to-shelter-in-place-101798495793257.html",
-   "published_at": "2026-12-29T00:27:12Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Canada",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 56.1,
-   "lon": -106.3,
-   "title_zh": "加拿大在美方发动打击后向古巴发布“避免一切旅行”旅行警示，并呼吁公民“留在住所内避险”",
-   "summary_zh": "加拿大已呼吁其公民勿前往古巴；而在美方发动打击后，总理马克·卡尼则呼吁民众保持冷静并展开对话。",
-   "place_zh": "加拿大"
   },
   {
    "id": "4ada3153908051ad",
@@ -12086,8 +12388,8 @@
    "also_sources": [
     "CNBC"
    ],
-   "title_zh": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-   "summary_zh": "Trump called on the Fed to lower interest rates, just weeks after a rate hike.",
+   "title_zh": "特朗普表示，美联储是美国“最大且最危险的敌人”",
+   "summary_zh": "就在美联储上调利率仅几周之后，特朗普呼吁美联储下调利率。",
    "place_zh": "美国华盛顿"
   },
   {
@@ -12109,26 +12411,6 @@
    "title_zh": "在夜间发生多次强行突袭后，弩箭“险些击中”一名警察",
    "summary_zh": "NT警方已逮捕9人，其中包括6名青少年；据称，在两起强行突袭事件之后，一家达令敦企业内的一批武器——包括弩和箭矢——遭窃。",
    "place_zh": "达尔文，澳大利亚"
-  },
-  {
-   "id": "6f18558214481b1f",
-   "title": "Near misses in Victoria and SA as fire warnings downgraded — as it happened",
-   "summary": "A cool change looms after soaring temperatures and catastrophic fire warnings across much of Victoria and South Australia today.",
-   "source": "ABC Australia",
-   "channel": "Just In",
-   "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
-   "published_at": "2026-12-28T23:48:14Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Australia",
-   "place_precision": "country",
-   "region": "大洋洲",
-   "lat": -25.3,
-   "lon": 133.8,
-   "title_zh": "维多利亚州和南澳大利亚州发生几起险些酿成火灾的事件；与此同时，火灾预警级别已下调——事件实况",
-   "summary_zh": "在今日维多利亚州及南澳大利亚州大部分地区气温飙升、并发布灾难性火灾预警之后，天气即将转凉。",
-   "place_zh": "澳大利亚"
   },
   {
    "id": "f35a59d2a47011f1",
@@ -12646,7 +12928,7 @@
   {
    "id": "abaa933b9059103d",
    "title": "Latest Oil Market News and Analysis for Dec. 29",
-   "summary": "Oil gained as attacks against shipping in the Middle East highlighted risks to supplies, with diplomacy between the US and Iran at an impasse following 10 months of war that’s rocked the global market.",
+   "summary": "Oil edged up as attacks against shipping in the Middle East highlighted the continuing risk to supplies, with US-Iran diplomacy at an impasse following 10 months of war.",
    "source": "Bloomberg",
    "channel": "Markets",
    "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
@@ -12660,7 +12942,7 @@
    "lat": 32.4,
    "lon": 53.7,
    "title_zh": "12月29日最新石油市场新闻与分析",
-   "summary_zh": "油价上涨：中东地区针对航运的袭击凸显了供应风险；在持续了10个月、并令全球市场动荡的冲突之后，美国与伊朗之间的外交谈判陷入僵局。",
+   "summary_zh": "油价小幅上涨，因为中东地区针对航运的袭击凸显出供应仍面临持续风险；而在持续10个月的冲突之后，美伊外交已陷入僵局。",
    "place_zh": "伊朗"
   },
   {
@@ -12699,28 +12981,8 @@
    "region": "北美",
    "lat": 21.5,
    "lon": -77.8,
-   "title_zh": "Protests against US strikes on Cuba spread across the world",
-   "summary_zh": "People have taken to the streets in cities around the world to condemn the US action on Cuba.",
-   "place_zh": "古巴"
-  },
-  {
-   "id": "239e6d932334b9f9",
-   "title": "'We do not engage under pressure': Cuba's Díaz-Canel rejects US claims of talks after strike",
-   "summary": "Although Cuban President Miguel Díaz-Canel made no direct reference to the drones, he maintained that Cuba possesses no “offensive weapons.”",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/we-do-not-engage-under-pressure-cubas-d-az-canel-rejects-us-claims-of-talks-after-strike-101798494868248.html",
-   "published_at": "2026-12-28T23:05:31Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Cuba",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 21.5,
-   "lon": -77.8,
-   "title_zh": "“我们不会在施压之下参与对话”：古巴总统迪亚斯-卡内尔驳斥美方关于打击后将展开对话的说法",
-   "summary_zh": "尽管古巴总统米格尔·迪亚斯-卡内尔并未直接提及无人机，但他坚称古巴并不拥有任何“进攻性武器”。",
+   "title_zh": "反对美国对古巴发动打击的抗议活动已蔓延至全球各地",
+   "summary_zh": "世界各地的城市居民纷纷走上街头，谴责美国对古巴采取的行动。",
    "place_zh": "古巴"
   },
   {
@@ -13082,8 +13344,8 @@
    "region": "北美",
    "lat": 21.5,
    "lon": -77.8,
-   "title_zh": "Do the US strikes on Cuba violate international law?",
-   "summary_zh": "The BBC's Will Vernon looks at whether international law was broken.",
+   "title_zh": "美国对古巴的打击是否违反国际法？",
+   "summary_zh": "BBC记者威尔·弗农探讨了相关行动是否违反了国际法。",
    "place_zh": "古巴"
   },
   {
@@ -13222,8 +13484,8 @@
    "region": "北美",
    "lat": 23.1,
    "lon": -82.4,
-   "title_zh": "'Terrible experience' - Cubans describe moment of US strike",
-   "summary_zh": "The BBC speaks to residents in Havana about the moment a US attack was carried out.",
+   "title_zh": "“极其糟糕的经历”——古巴民众描述美国发动打击的瞬间",
+   "summary_zh": "BBC采访了哈瓦那的居民，了解他们对美国发动攻击那一刻的感受。",
    "place_zh": "古巴哈瓦那"
   },
   {
@@ -13514,26 +13776,6 @@
    "place_zh": "印度"
   },
   {
-   "id": "d9a8be66bcfad945",
-   "title": "An appeal to Africans in 2027: Refuse to be the architect of your own misfortune, By Toyin Falola",
-   "summary": "My main advice to Africans at large in 2027 would be: do not be the authors of your own misfortune. Do not leave your future in the hands of people who have shown themselves incapable of running your present affairs satisfactorily. The post An appeal to Africans in 2027: Refuse t",
-   "source": "Premium Times",
-   "channel": "News",
-   "url": "https://www.premiumtimesng.com/opinion/columns/935329-an-appeal-to-africans-in-2027-refuse-to-be-the-architect-of-your-own-misfortune-by-toyin-falola.html",
-   "published_at": "2026-12-28T22:00:50Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Abuja, Nigeria",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 9.1,
-   "lon": 7.5,
-   "title_zh": "致2027年的非洲人：拒绝成为自己不幸的缔造者——托伊因·法洛拉",
-   "summary_zh": "我对2027年的全体非洲人最主要的建议是：切勿成为自己不幸的制造者。不要将自己的未来交托给那些已证明无力妥善管理你们当下事务的人。这篇帖子《致2027年的非洲人：拒绝……",
-   "place_zh": "尼日利亚阿布贾"
-  },
-  {
    "id": "72e5a7111e2c61d0",
    "title": "How did Germany end up importing more machinery from China than it exports?",
    "summary": "For years, China’s manufacturing sector was known for its ability to produce vast amounts of cheap, low-end goods, while Germany’s was synonymous with high-end engineering and precision manufacturing – with machinery exports serving as a pillar of its economy. But that dynamic ap",
@@ -13652,26 +13894,6 @@
    "title_zh": "评论：在伊朗经历动荡的12个月之后，伊斯兰共和国仍展现出强大的控制力",
    "summary_zh": "一年前，许多人将全国范围内的抗议活动视为一个信号：伊斯兰共和国的末日已近在眼前。然而，过去一年的种种迹象表明，事实并非如此——这位学者如是表示。",
    "place_zh": "伊朗"
-  },
-  {
-   "id": "60e2e320923b385a",
-   "title": "Troops rescue six abducted travellers in Niger community",
-   "summary": "Troops of the Nigerian Army have rescued six people abducted along the Bangi-Mangoro route in Niger State following a gun battle with suspected terrorists in Mariga Local Government Area. The post Troops rescue six abducted travellers in Niger community appeared first on Premium ",
-   "source": "Premium Times",
-   "channel": "News",
-   "url": "https://www.premiumtimesng.com/news/top-news/935354-troops-rescue-six-abducted-travellers-in-niger-community.html",
-   "published_at": "2026-12-28T21:57:03Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Nigeria",
-   "place_precision": "country",
-   "region": "非洲",
-   "lat": 9.6,
-   "lon": 7.5,
-   "title_zh": "军队在尼日尔州一处社区营救出六名遭绑架的旅行者",
-   "summary_zh": "尼日利亚陆军部队已在尼日尔州马里加地方政府区与涉嫌恐怖分子发生枪战后，成功营救出六名在邦吉—曼戈罗路线沿线遭绑架的人员。《军队在尼日尔某社区成功营救六名遭绑架的旅行者》一文首次发表于Premium网站。",
-   "place_zh": "尼日利亚"
   },
   {
    "id": "d24311325a8f880f",
@@ -14372,8 +14594,8 @@
    "region": "全球",
    "lat": 40.7,
    "lon": -74.0,
-   "summary_zh": "一名布鲁克林男子在遭到袭击的指控中被宣告无罪；当局后来发现，他的兄弟曾冒充他，而真正的嫌疑人其实是那位兄弟。一场车祸导致两兄弟均不幸身亡。",
    "title_zh": "地区检察官表示，一名遭错误指控犯有袭击罪的人的兄弟曾冒充该人。",
+   "summary_zh": "一名布鲁克林男子在遭到袭击的指控中被宣告无罪；当局后来发现，他的兄弟曾冒充他，而真正的嫌疑人其实是那位兄弟。一场车祸导致两兄弟均不幸身亡。",
    "place_zh": "美国纽约"
   },
   {
@@ -15126,46 +15348,6 @@
    "place_zh": "俄罗斯"
   },
   {
-   "id": "bd0cc8a369c5128b",
-   "title": "Committee to Protect Journalists urges Pakistan to allow reopening of Al Jazeera's Islamabad bureau",
-   "summary": "The Committee to Protect Journalists (CPJ) on Monday called on Pakistani authorities to reverse their decision to close Al Jazeera’s Islamabad bureau and restore access to its television stream and website. Last week, it emerged that the government had withdrawn permission for Al",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2054389/committee-to-protect-journalists-urges-pakistan-to-allow-reopening-of-al-jazeeras-islamabad-bureau",
-   "published_at": "2026-12-28T20:02:51Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Islamabad, Pakistan",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 33.7,
-   "lon": 73.1,
-   "title_zh": "保护记者委员会呼吁巴基斯坦允许重新开放半岛电视台伊斯兰堡分社",
-   "summary_zh": "保护记者委员会（CPJ）周一呼吁巴基斯坦当局撤销关闭半岛电视台伊斯兰堡分社的决定，并恢复对该电视台电视信号流及网站的访问权限。上周有消息称，政府已撤销对半岛电视台的许可",
-   "place_zh": "巴基斯坦伊斯兰堡"
-  },
-  {
-   "id": "790d3b90ff2baca2",
-   "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
-   "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are planned in several Aus",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-   "published_at": "2026-12-28T20:02:43Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Australia",
-   "place_precision": "country",
-   "region": "大洋洲",
-   "lat": -25.3,
-   "lon": 133.8,
-   "title_zh": "澳大利亚各地计划举行抗议集会；在美国对古巴发动打击之后，各界呼吁终止《奥库斯》协议",
-   "summary_zh": "绿党领袖戴维·舒布里奇谴责此次“犯罪性”袭击；抗议活动将在悉尼、墨尔本、布里斯班和珀斯举行。美国袭击古巴——实时更新。美国为何袭击古巴？订阅我们的突发新闻邮件服务、下载免费应用或收听每日新闻播客。澳大利亚多个城市已计划举行抗议集会",
-   "place_zh": "澳大利亚"
-  },
-  {
    "id": "2773d0519afc0da4",
    "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
@@ -15364,8 +15546,8 @@
    "region": "北美",
    "lat": 21.5,
    "lon": -77.8,
-   "title_zh": "How we got here: 7 moments that explain US-Cuba relations",
-   "summary_zh": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+   "title_zh": "我们是如何走到今天的：七个关键时刻，揭示美古关系的演变",
+   "summary_zh": "在美国对古巴发动打击之后，我们回顾七个关键时刻——正是这些时刻使这两个邻国沦为敌对双方。",
    "place_zh": "古巴"
   },
   {
@@ -15487,6 +15669,26 @@
    "title_zh": "五角大楼一位负责人表示，美国曾试图在古巴袭击事件中降低平民风险",
    "summary_zh": "联合参谋长委员会主席表示，此次夜间袭击使用了较小尺寸的炸弹，袭击是从古巴领空之外发起的。",
    "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "18261180cad08dc7",
+   "title": "London has had biggest exodus of residents among global capitals, says OECD",
+   "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Dev",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+   "published_at": "2026-12-28T19:39:02Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "London, UK",
+   "place_precision": "city",
+   "region": "欧洲",
+   "lat": 51.5,
+   "lon": -0.1,
+   "title_zh": "经合组织称：伦敦是全球首都城市中居民外流最严重的城市",
+   "summary_zh": "经济学家呼吁安迪·伯纳姆支持伦敦振兴计划；伦敦人口净流失180万人，流向英国其他地区。自2006年以来，伦敦已成为工业化国家首都城市中居民外流最严重的城市，经济合作与发展组织……",
+   "place_zh": "英国伦敦"
   },
   {
    "id": "af70ce4530e21099",
@@ -15967,8 +16169,8 @@
    "region": "北美",
    "lat": 21.5,
    "lon": -77.8,
-   "title_zh": "Cuba hopes international pressure will prevent further US attacks",
-   "summary_zh": "Cuba is seeking to capitalise on growing international condemnation of the US strikes.",
+   "title_zh": "古巴希望国际社会施加的压力能阻止美国继续发动攻击",
+   "summary_zh": "古巴正试图借助国际社会对美国此次打击行动日益高涨的谴责，争取有利局面。",
    "place_zh": "古巴"
   },
   {
@@ -17956,26 +18158,6 @@
    "title_zh": "特朗普发布了据称是古巴攻击性无人机的图像",
    "summary_zh": "马可·卢比奥称古巴的无人机计划“危险”，并构成对美国国家安全的“威胁”。",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "ddf9ee785d629776",
-   "title": "Brilliant Bedingham leaves England needing history",
-   "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
-   "source": "BBC",
-   "channel": "Africa",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-28T16:06:35Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "South Africa",
-   "place_precision": "country",
-   "region": "非洲",
-   "lat": -29.0,
-   "lon": 25.0,
-   "title_zh": "布里兰特·贝丁汉姆离队；英格兰队需创造历史",
-   "summary_zh": "在森图里恩公园第三比赛日，大卫·贝丁汉姆以出色的182分表现助力球队后，英格兰队若想战胜南非队、赢得第二场测试赛，就必须创造历史。",
-   "place_zh": "南非"
   },
   {
    "id": "624f9ab0afd8cf14",
@@ -20347,189 +20529,6 @@
    "place_zh": "欧盟布鲁塞尔"
   },
   {
-   "id": "706587131878b9d6",
-   "title": "Miami's Little Havana erupts in celebration after US strikes on Cuba",
-   "summary": "MIAMI, Dec 28 - Waving Cuban and US flags, singing Cuba's national anthem and chanting \\\"long live free Cuba,\\\" crowds of people took to the streets of Miami's Little Havana neighborhood before dawn on Monday to celebrate US military strikes on the communist-run island.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/miamis-little-havana-erupts-in-celebration-after-us-strikes-on-cuba",
-   "published_at": "2026-12-28T12:49:07Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Havana, Cuba",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 23.1,
-   "lon": -82.4,
-   "title_zh": "美国对古巴发动打击后，迈阿密小哈瓦那社区欢庆气氛高涨",
-   "summary_zh": "迈阿密，12月28日——周一黎明前，大批民众走上迈阿密小哈瓦那社区的街头，挥舞古巴和美国国旗，演唱古巴国歌，并高呼“自由古巴万岁”，以庆祝美国对这个由共产党执政的岛屿实施军事打击。",
-   "place_zh": "古巴哈瓦那"
-  },
-  {
-   "id": "769f1537829b99ba",
-   "title": "He leads a beachfront New Jersey town of 3,000 people. Voters sent him to Congress.",
-   "summary": "Zack Mullock, unexpectedly elected in a conservative district, wants the new Democratic Congress to take \"bold action.\"",
-   "source": "Politico",
-   "channel": "Congress",
-   "url": "https://www.politico.com/news/2026/12/28/zack-mullock-cape-may-new-jersey-01223961",
-   "published_at": "2026-12-28T12:45:10Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New Jersey, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 40.2,
-   "lon": -74.7,
-   "title_zh": "他负责领导新泽西州一座临海小镇，当地人口为3,000人。选民选他进入国会。",
-   "summary_zh": "扎克·穆洛克在保守派选区中出人意料地当选，他希望新一届民主党控制的国会能够采取“大胆行动”。",
-   "place_zh": "美国新泽西州"
-  },
-  {
-   "id": "ff9472ff536fd4fb",
-   "title": "At 98, he set a world record by doing 25 push-ups",
-   "summary": "Bill Kober said the first 20 push-ups were easy. The last five? Not so much.",
-   "source": "Washington Post",
-   "channel": "World",
-   "url": "https://www.washingtonpost.com/lifestyle/2026/12/28/98-he-set-world-record-by-doing-25-push-ups/",
-   "published_at": "2026-12-28T12:45:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "98岁高龄的他通过完成25个俯卧撑创下世界纪录",
-   "summary_zh": "比尔·科伯表示，前20个俯卧撑并不难；最后5个呢？就没那么容易了。",
-   "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "3ad113352ea7756f",
-   "title": "Türkiye’s centuries-old watermill keeps traditional rice production alive",
-   "summary": "",
-   "source": "Daily Sabah",
-   "channel": "Home",
-   "url": "https://www.dailysabah.com/gallery/turkiyes-centuries-old-watermill-keeps-traditional-rice-production-alive/images",
-   "published_at": "2026-12-28T12:41:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Türkiye",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 38.9,
-   "lon": 35.2,
-   "title_zh": "土耳其拥有数百年历史的水车磨坊让传统水稻生产得以延续",
-   "summary_zh": "",
-   "place_zh": "土耳其"
-  },
-  {
-   "id": "0ebc85579db48ee8",
-   "title": "Trump met with pushback after calling Taiwan part of China",
-   "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
-   "source": "NBC News",
-   "channel": "News",
-   "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
-   "published_at": "2026-12-28T12:36:22Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Hong Kong",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 22.3,
-   "lon": 114.2,
-   "title_zh": "特朗普称台湾是中国的一部分后，遭遇强烈反对",
-   "summary_zh": "香港——美国总统唐纳德·特朗普在社交媒体发文中称台湾是中国的一部分，此举似乎与美国长期以来对这座被北京主张主权的岛屿所持的政策相悖。",
-   "place_zh": "香港"
-  },
-  {
-   "id": "1c3b5ef963aa85c2",
-   "title": "Türkiye says 'necessary steps' to be taken over EU industrial policies",
-   "summary": "Türkiye will continue negotiations with the European Union over its trade and industrial policies, with the \"necessary steps\" to be taken under the coordination of the country's to...",
-   "source": "Daily Sabah",
-   "channel": "Home",
-   "url": "https://www.dailysabah.com/business/economy/turkiye-says-necessary-steps-to-be-taken-over-eu-industrial-policies",
-   "published_at": "2026-12-28T12:33:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Brussels, EU",
-   "place_precision": "city",
-   "region": "欧洲",
-   "lat": 50.8,
-   "lon": 4.4,
-   "title_zh": "土耳其表示将就欧盟工业政策采取“必要措施”",
-   "summary_zh": "土耳其将继续与欧盟就贸易及工业政策展开谈判；相关“必要措施”将在土耳其的协调下采取，to  ...",
-   "place_zh": "欧盟布鲁塞尔"
-  },
-  {
-   "id": "e7ea8f6919b38b40",
-   "title": "Timeline on how Trump has increased pressure on Cuba since ousting Maduro in Venezuela",
-   "summary": "Trump announces a U.S. strike against Cuba on Monday, sharply escalating a pressure campaign",
-   "source": "Globe and Mail",
-   "channel": "World",
-   "url": "https://www.theglobeandmail.com/world/article-cuba-us-timeline-how-trump-has-increased-pressure/",
-   "published_at": "2026-12-28T12:32:12Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Venezuela",
-   "place_precision": "country",
-   "region": "南美",
-   "lat": 6.4,
-   "lon": -66.6,
-   "also_sources": [
-    "The Straits Times"
-   ],
-   "title_zh": "时间线：自特朗普在委内瑞拉推翻马杜罗以来，他对古巴施加的压力如何不断加大",
-   "summary_zh": "特朗普于周一宣布美国将对古巴发动打击行动，此举大幅升级了对古巴施压的行动",
-   "place_zh": "委内瑞拉"
-  },
-  {
-   "id": "fb37a7c0bc6040d1",
-   "title": "Why some star CEOs get away with breaking the rules",
-   "summary": "On paper, workplace relationship rules are strictest at the top: companies require disclosure and must remove reporting-line conflicts and treat executive concealment as grounds for dismissal. Yet three recent scandals ended very differently. Accenture applied its rules as writte",
-   "source": "SCMP",
-   "channel": "World",
-   "url": "https://www.scmp.com/opinion/world-opinion/article/3379167/why-some-star-ceos-get-away-breaking-rules",
-   "published_at": "2026-12-28T12:30:06Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Hong Kong",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 22.3,
-   "lon": 114.2,
-   "title_zh": "为何某些明星CEO能够无视规则而不受惩罚",
-   "summary_zh": "从纸面上看，职场关系规则在高层最为严格：企业要求必须公开信息，必须消除汇报线冲突，并将高管隐瞒信息的行为视为解雇依据。然而，最近发生的三起丑闻最终却以截然不同的方式收场。埃森哲按照其书面规定的规则执行",
-   "place_zh": "香港"
-  },
-  {
-   "id": "5508dd1d07b0bacc",
-   "title": "Coastal communities deserve a permitting process that works",
-   "summary": "Our mission of protecting marine mammals remains just as important today, but the world has changed considerably since 1972.",
-   "source": "The Hill",
-   "channel": "News",
-   "url": "https://thehill.com/opinion/energy-environment/6280578-modernize-marine-mammal-protection-act/",
-   "published_at": "2026-12-28T12:30:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "沿海社区应当拥有一个切实有效的许可审批流程",
-   "summary_zh": "保护海洋哺乳动物的使命在今天依然至关重要，但自1972年以来，世界已发生了显著变化。",
-   "place_zh": "美国华盛顿"
-  },
-  {
    "id": "f3bc2015083a9c50",
    "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
    "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
@@ -20572,7 +20571,7 @@
   {
    "id": "74526a534e00d5aa",
    "title": "Germany: 2 dead, several missing after apartment building collapses",
-   "summary": "Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen.",
+   "summary": "Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least two people dead.",
    "source": "DW",
    "channel": "All",
    "url": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf",
@@ -20586,7 +20585,7 @@
    "lat": 51.1,
    "lon": 10.4,
    "title_zh": "德国：公寓楼坍塌后造成2人死亡，数人失踪",
-   "summary_zh": "在德国西部城市莱沃库森发生建筑坍塌后，救援人员仍在搜寻幸存者。",
+   "summary_zh": "在德国西部城市莱沃库森发生建筑坍塌事故后，救援人员仍在搜寻幸存者；此次事故已造成至少两人死亡。",
    "place_zh": "德国"
   },
   {
@@ -20754,6 +20753,11 @@
   }
  ],
  "translation_failures": {
+  "e585d0565f8325f3": [
+   1798535152.7239742,
+   "chinaurgesmongoliatoheeditsviewsondalailama",
+   2
+  ],
   "c11fb1b7f4d430db": [
    1798533912.3561146,
    "cubahasnogoodchoices",
@@ -20829,24 +20833,9 @@
    "malaysiasanwarrulesoutzahidreturnasdeputypmoffersnewrole",
    2
   ],
-  "3dd78302305fc6a5": [
-   1798531108.1423454,
-   "noplantopostpone2027electionsamupitan",
-   2
-  ],
   "1363a1773432ad36": [
    1798531729.2664883,
    "pricesof4445foodanddrinkproductssettoriseinfirstquarterof2027",
-   2
-  ],
-  "e4a3c1e70076fe8b": [
-   1798531108.1423554,
-   "cubastrikeswilldeepennkoreasdistrustofusexnkdiplomat",
-   2
-  ],
-  "b6b67a48fa53c67c": [
-   1798531108.1423678,
-   "mongoliaenthronesan11yearoldboyasitsnewspiritualleader",
    2
   ],
   "b7921b1886144ef6": [
@@ -20854,134 +20843,9 @@
    "uslaunchesairstrikesoncuba",
    2
   ],
-  "5568a5f087dca2de": [
-   1798531108.1423783,
-   "tncmvijaytoattendworldeconomicforumconclaveindavosinjan",
-   2
-  ],
-  "13d8a40f8922670a": [
-   1798531108.1423898,
-   "policeexciseofficialstocheckunauthorisedsaleofliquorondecember31andjanuary1inmysuru",
-   2
-  ],
-  "1f90a6e6a87f2230": [
-   1798531108.1424072,
-   "chinademandshalttousmilitaryactionagainstcubawarnsregionalpeaceisatrisk",
-   2
-  ],
-  "03383005d5a83e50": [
-   1798531108.142422,
-   "kurnoolschoolstudentsbuildcubesatdyuviksha1launchedbychandrababunaidu",
-   2
-  ],
-  "b0d94d162c9ab180": [
-   1798531108.1424346,
-   "childreninyemenssanaaliveinfearofgoingtoschool",
-   2
-  ],
-  "00fe1c3c2a111caf": [
-   1798531108.142453,
-   "sheikhhasinasfailedreturnthreatensindiasbangladeshreset",
-   2
-  ],
-  "1d46071f38de6edd": [
-   1798531108.142465,
-   "owerriplanecrashukrainianpilotthreefemalecrewmemberskilledkeyamo",
-   2
-  ],
-  "7f3776ef76610ed7": [
-   1798531108.1424825,
-   "thisisnotpoliticalmaturitypppslamshatefulreactiontoleadershipsremarksonnewprovinces",
-   2
-  ],
-  "0375f9b676959934": [
-   1798531108.1424983,
-   "shindeseeksarmyhelptorescue2025maharashtratouristsstrandedinsnowhitsonamarg",
-   2
-  ],
-  "124d10c3111962d5": [
-   1798531108.1425107,
-   "2ndldseoulsharesreboundnearly2pctdespitechipcurbscubastrikes",
-   2
-  ],
   "376559fdc8e16f40": [
    1798531729.266588,
    "floridadriverkills2womeninheadoncrashfleessceneonfootandshootshimselfdead",
-   2
-  ],
-  "46dc2e2b2ed50baa": [
-   1798531108.1425216,
-   "palestineweeklyillegalisraelioutpostsrazedrebuiltundernewgovt",
-   2
-  ],
-  "b00576bad44080f1": [
-   1798531108.1425335,
-   "grittysmithleadsaustraliasripostetomakeagameofmcgtest",
-   2
-  ],
-  "577b099c08c38ce1": [
-   1798531108.142549,
-   "taiwanalarmedaftertrumpdescribesislandaspartofchina",
-   2
-  ],
-  "de9bc54e3e2daac6": [
-   1798531108.1425588,
-   "southkoreasaysexpandednavalmissionnearhormuznotbackdoortrooppush",
-   2
-  ],
-  "c2d31dde91fc2ec1": [
-   1798531108.1425717,
-   "traderesumesatsouthbengalsborderlandportsdayafterhasinasfailedbidtoreturntobangladesh",
-   2
-  ],
-  "cb37a42881296508": [
-   1798531108.1425877,
-   "eternaoilmaybakergtcotopstockpickthisweek",
-   2
-  ],
-  "7afb449886f5bd8d": [
-   1798531108.142599,
-   "mainoppositionlaunchesfilibusterinprotestofchiefjusticesimpeachment",
-   2
-  ],
-  "539237e615b42d0a": [
-   1798531108.14261,
-   "skoreangovtofficialindictedincambodiaoverattempttobringseasonalworkers",
-   2
-  ],
-  "050fcdd79a9c6b08": [
-   1798531108.1426196,
-   "trumpscubastrikesadangerousviolationofsovereigntythehindueditorial",
-   2
-  ],
-  "78172af33ba52695": [
-   1798531108.1426337,
-   "pudlovingpuntersdelightedbygargantuanpavlova",
-   2
-  ],
-  "520313bf14fc80de": [
-   1798531108.1426413,
-   "girishkasaravallitoheadkeralastatefilmawardjury",
-   2
-  ],
-  "8ca67ce6a13e59f7": [
-   1798531108.1426697,
-   "raulcastroformercubapresidentandfidelcastrosbrotherinstructsfamilytokillhimifustriestotakehimalivereport",
-   2
-  ],
-  "552e8749cfe5af3c": [
-   1798531108.142871,
-   "hongkongerarrestedafterworkerburiedaliveinunauthorisedslopework",
-   2
-  ],
-  "914061c0864ec8bb": [
-   1798531108.1429005,
-   "shanghaisweekendgetawayappealdrivesrecordtourism",
-   2
-  ],
-  "9b6fa6ad6aea4af5": [
-   1798531108.142957,
-   "aimadefuturepredictionsstironlinecontroversy",
    2
   ],
   "8d1a62ef9acbcb84": [
@@ -20989,39 +20853,9 @@
    "usattackscubaliveiransaysusstrucktomaskstrategicfailuresagainsttehranunsctoholdemergencymeeting",
    2
   ],
-  "82862a84d7cc951b": [
-   1798531108.143222,
-   "trumpsaysfederalreserveisthebiggestandmostdangerousenemyoftheus",
-   2
-  ],
-  "b39cef60e32c6fb7": [
-   1798531108.1432567,
-   "protestsagainstusstrikesoncubaspreadacrosstheworld",
-   2
-  ],
   "6f5eed8ebd72f180": [
    1798531729.2671516,
    "wuqings2027challengekeepingchinastocksafloatafterstaterescue",
-   2
-  ],
-  "24c1ff4e30a2514c": [
-   1798531108.1432836,
-   "dotheusstrikesoncubaviolateinternationallaw",
-   2
-  ],
-  "bc95a5a75902b39e": [
-   1798531108.1432965,
-   "terribleexperiencecubansdescribemomentofusstrike",
-   2
-  ],
-  "9990e4ef808b0987": [
-   1798531108.143414,
-   "howwegothere7momentsthatexplainuscubarelations",
-   2
-  ],
-  "ee43b07aced38eca": [
-   1798531108.1434524,
-   "cubahopesinternationalpressurewillpreventfurtherusattacks",
    2
   ]
  }
