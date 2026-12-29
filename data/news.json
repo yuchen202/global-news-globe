@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:19:34.391145Z",
+ "generated_at": "2026-12-29T06:35:00.639392Z",
  "sources": [
   {
    "source": "BBC",
@@ -11,13 +11,13 @@
    "source": "BBC",
    "channel": "Business",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "source": "BBC",
    "channel": "Politics",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "source": "BBC",
@@ -173,13 +173,13 @@
    "source": "CNBC",
    "channel": "Top News",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "source": "CNBC",
    "channel": "World",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "source": "CNBC",
@@ -335,7 +335,7 @@
    "source": "Bloomberg",
    "channel": "Technology",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "source": "Sky News",
@@ -464,7 +464,7 @@
    "source": "Malay Mail",
    "channel": "World",
    "ok": true,
-   "count": 41
+   "count": 40
   },
   {
    "source": "Premium Times",
@@ -545,31 +545,239 @@
   },
   {
    "name": "恒生指数",
-   "price": 22612.3,
-   "change_pct": 1.79
+   "price": 22614.42,
+   "change_pct": 1.8
   },
   {
    "name": "日经225",
-   "price": 60595.07,
-   "change_pct": 0.66
+   "price": 60686.64,
+   "change_pct": 0.81
   },
   {
    "name": "黄金",
-   "price": 3626.3,
-   "change_pct": 0.21
+   "price": 3628.1,
+   "change_pct": 0.26
   },
   {
    "name": "原油WTI",
-   "price": 80.89,
-   "change_pct": -0.49
+   "price": 80.59,
+   "change_pct": -0.86
   },
   {
    "name": "比特币",
-   "price": 48949.17,
-   "change_pct": -1.82
+   "price": 48959.96,
+   "change_pct": -1.8
   }
  ],
  "items": [
+  {
+   "id": "12583d8ea2db6242",
+   "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+   "summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait. At the time of writing, Brent crude was trading at $91.21 p",
+   "source": "OilPrice",
+   "channel": "News",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+   "published_at": "2026-12-29T06:30:00Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Strait of Hormuz",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 26.6,
+   "lon": 56.3,
+   "title_zh": "油价上涨：霍尔穆兹海峡再度遭遇油轮袭击",
+   "summary_zh": "今日原油价格上涨。此前，霍尔穆兹海峡发生两起新的油轮袭击事件；另有报道称，一架伊朗海军无人机在该海峡被美军击毁，美方怀疑该无人机曾试图在海峡内布设水雷。截至本文撰写之时，布伦特原油的交易价格为每桶91.21美元",
+   "place_zh": "霍尔木兹海峡"
+  },
+  {
+   "id": "a4359dd39c12e82e",
+   "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+   "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+   "source": "NPR",
+   "channel": "News",
+   "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+   "published_at": "2026-12-29T06:29:50Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Finland",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 61.9,
+   "lon": 25.7,
+   "also_sources": [
+    "SMH",
+    "Sky News",
+    "The Hindu"
+   ],
+   "title_zh": "普京承认俄罗斯导弹在一次“非故意”事件中进入芬兰境内",
+   "summary_zh": "俄罗斯总统弗拉基米尔·普京表示，该导弹于上周进入芬兰境内，原因是“技术故障”——这一表态极为罕见，因为这位一向态度强硬的俄罗斯领导人很少公开承认此类失误。",
+   "place_zh": "芬兰"
+  },
+  {
+   "id": "b6e64594e936059c",
+   "title": "Cost of living increases raise debt concerns",
+   "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+   "source": "BBC",
+   "channel": "Business",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-29T06:28:44Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "London, UK",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 51.5,
+   "lon": -0.1,
+   "title_zh": "生活成本上升引发对债务问题的担忧",
+   "summary_zh": "一家慈善机构表示，预计将有“创纪录数量的求助者前来登记，寻求帮助”。",
+   "place_zh": "英国伦敦"
+  },
+  {
+   "id": "44ca013b1d2c141c",
+   "title": "Sheikh Hasina’s border appearance sparks fresh diplomatic row between Bangladesh and India",
+   "summary": "DHAKA, Dec 29 — Bangladesh accused India today of possibly facilitating a “carefully staged” border appearance by ousted...",
+   "source": "Malay Mail",
+   "channel": "World",
+   "url": "https://www.malaymail.com/news/world/2026/12/29/sheikh-hasinas-border-appearance-sparks-fresh-diplomatic-row-between-bangladesh-and-india/248853",
+   "published_at": "2026-12-29T06:28:00Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Bangladesh",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 23.7,
+   "lon": 90.4,
+   "title_zh": "谢赫·哈西娜在边境地区的现身引发孟加拉国与印度之间新一轮外交争端",
+   "summary_zh": "达卡，12月29日——孟加拉国今日指责印度可能为被罢黜的……在边境地区的现身提供了便利；该现身行为据称是“经过精心策划”的……",
+   "place_zh": "孟加拉国"
+  },
+  {
+   "id": "7ba2d17d87e438ef",
+   "title": "'Staged event': Bangladesh raises concern over possible India role in Sheikh Hasina's return bid",
+   "summary": "Bangladesh accused India on Tuesday of possibly facilitating a “carefully staged” border appearance by ousted prime minister Sheikh Hasina, warning that the incident had strained already fraught bilateral ties . The Bangladesh foreign ministry said the circumstances around Hasina",
+   "source": "Dawn",
+   "channel": "Home",
+   "url": "https://www.dawn.com/news/2054539/staged-event-bangladesh-raises-concern-over-possible-india-role-in-sheikh-hasinas-return-bid",
+   "published_at": "2026-12-29T06:27:59Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Bangladesh",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 23.7,
+   "lon": 90.4,
+   "also_sources": [
+    "Bloomberg"
+   ],
+   "title_zh": "“精心策划的事件”：孟加拉国对印度可能在谢赫·哈西娜重返政坛的行动中扮演角色表示担忧",
+   "summary_zh": "孟加拉国周二指责印度可能为被罢黜的总理谢赫·哈西娜在边境地区的亮相提供了便利，称该亮相“经过精心策划”；孟加拉国警告称，这一事件已使本已紧张的双边关系进一步恶化。孟加拉国外交部表示，围绕哈西娜的种种情况……",
+   "place_zh": "孟加拉国"
+  },
+  {
+   "id": "b5766ecce684652a",
+   "title": "The many worlds of Chimbudeven: On ‘Navoria’ and reviving forgotten genres",
+   "summary": "The director also speaks about his fascination with comic-book-inspired storytelling, Clint Eastwood’s influence on him, and his plans to adapt literary classics such as ‘Kadal Pura’ and ‘Sivagamiyin Sapatham’",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/entertainment/movies/chimbudeven-interview-navoria-vemal-clint-eastwood-irumbukkottai-murattu-singam-imsai-arasan-24am-pulikesi/article71866312.ece",
+   "published_at": "2026-12-29T06:25:15Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "钦姆布德文的多元世界：论《纳沃里亚》以及重振被遗忘的文学体裁",
+   "summary_zh": "导演还谈到了他对受漫画启发的故事叙述方式的着迷、克林特·伊斯特伍德对他的影响，以及他计划改编《卡达尔·普拉》和《西瓦加米亚因·萨帕塔姆》等文学经典作品。",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "be413f4e0af3d7b9",
+   "title": "Germany news: Several still missing after Leverkusen building collapse",
+   "summary": "Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak. DW has more.",
+   "source": "DW",
+   "channel": "All",
+   "url": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf",
+   "published_at": "2026-12-29T06:24:00Z",
+   "category": "灾害",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Germany",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 51.1,
+   "lon": 10.4,
+   "title_zh": "德国新闻：勒沃库森大楼倒塌后仍有多人失踪",
+   "summary_zh": "勒沃库森一栋公寓楼倒塌，造成至少两人死亡，救援人员正在搜寻几名失踪人员。武装部队专员表示，德国的军事力量仍然太弱。 DW还有更多。",
+   "place_zh": "德国"
+  },
+  {
+   "id": "ea7c31d9234f7d3e",
+   "title": "Weathering the 2026 Storm: Gold and Silver’s Contrasting Journeys",
+   "summary": "Gold's early-year rally gave way to a steep pullback. Silver suffered an even bigger reversal.",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/infographics/2026-12-29/gold-silver-prices-2026-volatile-market-record-highs-steep-lows/index.html",
+   "published_at": "2026-12-29T06:23:30Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "应对2026年风暴：黄金与白银的迥异征程",
+   "summary_zh": "黄金股年初的上涨行情随后遭遇大幅回撤。西尔弗的处境遭遇了更为严重的逆转。",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "d875ebaa02b632da",
+   "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+   "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+   "source": "CNBC",
+   "channel": "Top News",
+   "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+   "published_at": "2026-12-29T06:20:47Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Iran",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 32.4,
+   "lon": 53.7,
+   "title_zh": "从喷气燃料短缺到人工智能热潮：8张图表定义了2026年全球市场格局",
+   "summary_zh": "从石油和喷气燃料，到英伟达、黄金与政府债券：八张图表揭示了2026年伊朗战争与人工智能热潮如何重塑全球市场。",
+   "place_zh": "伊朗"
+  },
+  {
+   "id": "45293bfd2cc2d834",
+   "title": "WATCH: Powerful nor'easter forces 1,000+ flight cancellations",
+   "summary": "More than 60 million people are in the path of a powerful nor'easter – crippling the rush home after Christmas – while an extreme atmospheric river soaks California.",
+   "source": "ABC News",
+   "channel": "Top",
+   "url": "https://abcnews.com/video/139222922/",
+   "published_at": "2026-12-29T06:19:48Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "观看：强盛的东北风暴导致1000多架航班取消",
+   "summary_zh": "超过6000万人正身处一场强盛东北风暴的影响范围内——这场风暴严重扰乱了圣诞节后的返家高峰时段；与此同时，一条极端的“大气河流”正为加利福尼亚州带来充沛降水。",
+   "place_zh": "美国加利福尼亚州"
+  },
   {
    "id": "fc67b5282be8cf4b",
    "title": "No shortcuts",
@@ -632,29 +840,6 @@
    "title_zh": "日本并购交易规模连续第三年创下历史新高",
    "summary_zh": "2026年，日本并购交易数量连续第三年达到历史新高；上市公司、投资基金以及与企业接班相关的交易是推动这一增长的主要力量。",
    "place_zh": "日本"
-  },
-  {
-   "id": "30d38d158333d374",
-   "title": "'Staged event': Bangladesh raises 'concern' over possible India role in Hasina's return bid",
-   "summary": "Bangladesh accused India on Tuesday of possibly facilitating a “carefully staged” border appearance by ousted prime minister Sheikh Hasina, warning that the incident had strained already fraught bilateral ties . The Bangladesh foreign ministry said the circumstances around Hasina",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2054539/staged-event-bangladesh-raises-concern-over-possible-india-role-in-hasinas-return-bid",
-   "published_at": "2026-12-29T06:13:35Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Bangladesh",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 23.7,
-   "lon": 90.4,
-   "also_sources": [
-    "Bloomberg"
-   ],
-   "title_zh": "“精心策划的事件”：孟加拉国对印度可能在哈西娜重返政坛的行动中发挥作用表示“担忧”",
-   "summary_zh": "孟加拉国周二指责印度可能为被罢黜的总理谢赫·哈西娜在边境地区的一次“精心策划”的亮相提供了便利，并警告称该事件已使本已紧张的双边关系进一步恶化。孟加拉国外交部表示，围绕哈西娜的事件背景",
-   "place_zh": "孟加拉国"
   },
   {
    "id": "d90fc97dd10587ba",
@@ -762,6 +947,26 @@
    "place_zh": "韩国首尔"
   },
   {
+   "id": "2d9a4938263d43f0",
+   "title": "A drainage crew working near Kent City, Michigan, in 2022 uncovered bones identified as belonging to a mastodon that died about 13,210 years ago",
+   "summary": "Bones found during Michigan sewer work in 2022 belonged to a young mastodon from 13,210 years ago, offering a glimpse of life near the end of the Ice Age.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/us-news/a-drainage-crew-working-near-kent-city-michigan-in-2022-uncovered-bones-identified-as-belonging-to-a-mastodon-that-died-about-13-210-years-ago-101798464462449.html",
+   "published_at": "2026-12-29T06:11:45Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Michigan, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 44.3,
+   "lon": -85.4,
+   "title_zh": "2022年，在密歇根州肯特市附近从事排水管道维护工作的施工团队，发现了一些骨骼；经鉴定，这些骨骼属于一种乳齿象，该动物约于13,210年前死亡",
+   "summary_zh": "2022年在密歇根州排污管道施工期间发现的骨骼，属于一只约13,210年前的幼年乳齿象，为人们提供了窥见冰河时代末期附近生态环境的一瞥。",
+   "place_zh": "美国密歇根州"
+  },
+  {
    "id": "91adf2b78acb53e9",
    "title": "Top 10 Tamil films of 2026: ’Dorothy, ‘Baththa’, ‘Irandu Vaanam’ and more",
    "summary": "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
@@ -817,9 +1022,6 @@
    "region": "欧洲",
    "lat": 61.9,
    "lon": 25.7,
-   "also_sources": [
-    "Sky News"
-   ],
    "title_zh": "普京承认俄罗斯导弹已进入北约成员国境内",
    "summary_zh": "俄罗斯总统弗拉基米尔·普京已确认，俄罗斯导弹于上周进入芬兰境内。",
    "place_zh": "芬兰"
@@ -983,26 +1185,6 @@
    "title_zh": "水上摩托艇驾驶员在发生碰撞事故后被捕；事故导致两人受重伤",
    "summary_zh": "一名水上摩托艇操作员已被逮捕，并被指控因危险驾驶造成他人伤害。据称，该操作员于周一晚间在默里桥发生碰撞，撞上一艘船，导致两人受伤。",
    "place_zh": "澳大利亚堪培拉"
-  },
-  {
-   "id": "ea7c31d9234f7d3e",
-   "title": "Weathering the 2026 Storm: Gold and Silver’s Contrasting Journeys",
-   "summary": "Gold's early-year rally gave way to a steep pullback. Silver suffered an even bigger reversal.",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/infographics/2026-12-29/gold-silver-prices-2026-volatile-market-record-highs-steep-lows/index.html",
-   "published_at": "2026-12-29T06:03:06Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "应对2026年风暴：黄金与白银的迥异征程",
-   "summary_zh": "黄金股年初的上涨行情随后遭遇大幅回撤。西尔弗的处境遭遇了更为严重的逆转。",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "e65f679f5183c493",
@@ -1226,7 +1408,7 @@
   },
   {
    "id": "95c8d519c02f60da",
-   "title": "German man arrested on suspected drug offences after 32-year-old collapses in flat",
+   "title": "Man arrested on suspected drug offences after 32-year-old collapses in flat",
    "summary": "A man has been arrested on suspicion of drug offences after a younger man he reportedly met on a dating app collapsed and lost consciousness inside a high-end flat in Hong Kong. Police received a report from the German national at around 3pm on Monday, stating that a man had fain",
    "source": "SCMP",
    "channel": "China",
@@ -1241,7 +1423,7 @@
    "lat": 22.3,
    "lon": 114.2,
    "summary_zh": "一名男子因涉嫌涉毒罪名遭逮捕。据报道，他在一款约会应用上结识的一名年轻男子在香港一套高档公寓内突然倒地并失去意识。警方于周一下午约3时收到一名德国公民的报告，称有一名男子已遭",
-   "title_zh": "一名德国男子因涉嫌涉毒罪被逮捕；一名32岁男子在公寓内突然倒下",
+   "title_zh": "一名男子因涉嫌涉毒犯罪而遭逮捕；此前一名32岁男子在公寓内突然倒地",
    "place_zh": "香港"
   },
   {
@@ -2170,7 +2352,7 @@
   {
    "id": "3af214055d1b96cb",
    "title": "Did Cuba’s drones really pose a direct threat to the US? Observers are not so sure",
-   "summary": "Military analysts have questioned whether the drones the United States says it destroyed in Cuba were capable of posing a direct threat to the US homeland, with one of those shown in photographs released by Washington appearing to be a Chinese commercial drone available online as",
+   "summary": "Military analysts have questioned whether the drones the United States says it destroyed in Cuba could pose a direct threat to the US homeland, with one of those shown in photographs released by Washington appearing to be a Chinese commercial drone available online as an airframe",
    "source": "SCMP",
    "channel": "China",
    "url": "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure",
@@ -2184,7 +2366,7 @@
    "lat": 39.8,
    "lon": -98.6,
    "title_zh": "古巴的无人机真的对美国构成了直接威胁吗？观察人士对此并不十分确定",
-   "summary_zh": "军事分析人士对美国所称在古巴击毁的无人机是否足以对美国本土构成直接威胁提出了质疑；在华盛顿公布的照片中，其中一架无人机看起来像是中国制造的商用无人机，可在网上购得",
+   "summary_zh": "军事分析人士对美国声称在古巴击毁的无人机是否可能对美国本土构成直接威胁提出了质疑；在华盛顿公布的照片中，其中一架无人机看起来像是中国制造的商用无人机，其机身可在网上购得",
    "place_zh": "美国"
   },
   {
@@ -2429,6 +2611,26 @@
    "title_zh": "肆无忌惮、危险重重却利润丰厚：走进马来西亚电缆盗窃危机的内部",
    "summary_zh": "仅用了14天。就在上个月，一名获准保释的电缆盗窃嫌疑人便再次在马来西亚落网。他于11月4日在Petaling Jaya的Mutiara Damansara MRT站被捕，随后于11月18日在吉隆坡的Jinjang MRT站再次被抓获。",
    "place_zh": "马来西亚，吉隆坡"
+  },
+  {
+   "id": "e8ffd66244adf77c",
+   "title": "How US college students built a nonprofit delivering 500 million pounds of food",
+   "summary": "",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/us/in-2020-a-group-of-american-college-students-started-connecting-farmers-with-food-banks-their-nonprofit-has-now-delivered-more-than-500-million-pounds-of-fresh-food-to-the-families-facing-food-shortages/articleshow/137128063.cms",
+   "published_at": "2026-12-29T05:04:32Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Delhi, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 28.6,
+   "lon": 77.2,
+   "title_zh": "美国大学生如何共同创立一家非营利组织，为人们提供5亿磅食品",
+   "summary_zh": "",
+   "place_zh": "印度，新德里"
   },
   {
    "id": "e77f20f474ea1eeb",
@@ -2709,6 +2911,26 @@
    "title_zh": "CPI(M)敦促卡纳塔克邦政府在开发法尔古尼河畔两座岛屿以用于旅游开发之前，先举行公众咨询",
    "summary_zh": "卡纳塔克邦海事委员会已发出招标邀请，拟开发该河畔的北岛和南岛，用于旅游开发",
    "place_zh": "印度卡纳塔克邦"
+  },
+  {
+   "id": "d9f4a5dd8d3b5f0a",
+   "title": "MLB star Cole Hamels donates $10 million mansion to children's charity",
+   "summary": "",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/us/mlb-star-cole-hamels-and-his-wife-donated-their-32000-square-foot-mansion-worth-nearly-10-million-to-a-charity-helping-children-with-special-needs/articleshow/137127969.cms",
+   "published_at": "2026-12-29T04:57:49Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Delhi, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 28.6,
+   "lon": 77.2,
+   "title_zh": "MLB球星科尔·哈梅尔斯向儿童慈善机构捐赠价值1,000万美元的豪宅",
+   "summary_zh": "",
+   "place_zh": "印度，新德里"
   },
   {
    "id": "a73c0ff31c805fc0",
@@ -3707,7 +3929,7 @@
   },
   {
    "id": "f413751fae3b0101",
-   "title": "Former footballer charged over alleged one-punch attack",
+   "title": "Man in coma after alleged one-punch assault by former West Coast Eagle",
    "summary": "A man in his 50s remains in a critical condition in hospital, two days after an alleged one-punch assault outside Si Paradiso along Perth's Beaufort Street entertainment strip.",
    "source": "ABC Australia",
    "channel": "Just In",
@@ -3721,8 +3943,8 @@
    "region": "大洋洲",
    "lat": -31.9,
    "lon": 115.9,
-   "title_zh": "前足球运动员因涉嫌实施“一击攻击”而遭起诉",
    "summary_zh": "一名50多岁的男子仍在医院危重监护中。事发两天前，他涉嫌在珀斯博福特街娱乐区外的Si Paradiso附近遭到“一击攻击”。",
+   "title_zh": "一名男子在被指控遭前“西海岸鹰队”队员一拳击中后陷入昏迷",
    "place_zh": "澳大利亚，珀斯"
   },
   {
@@ -4871,8 +5093,8 @@
    "region": "亚洲",
    "lat": 39.9,
    "lon": 116.4,
-   "summary_zh": "美国对古巴发动打击　直播：中国外交部长王毅周二批评美国对古巴发动的军事打击，称其为“任意”使用武力，并重申北京支持这个加勒比岛屿“捍卫其主权”。",
    "title_zh": "美国对古巴发动袭击 实时报道：联合国安理会将在打击行动后召开紧急会议；墨西哥举行声援游行",
+   "summary_zh": "美国对古巴发动打击　直播：中国外交部长王毅周二批评美国对古巴发动的军事打击，称其为“任意”使用武力，并重申北京支持这个加勒比岛屿“捍卫其主权”。",
    "place_zh": "中国北京"
   },
   {
@@ -7916,9 +8138,6 @@
    "region": "欧洲",
    "lat": 61.9,
    "lon": 25.7,
-   "also_sources": [
-    "The Hindu"
-   ],
    "title_zh": "普京确认俄罗斯导弹已于上周进入芬兰境内",
    "summary_zh": "芬兰战斗机于周三在一片林区上空击落该导弹。这一事件加剧了欧洲对莫斯科在欧洲大陆所怀抱野心的担忧。在经历了数十年的军事上不结盟立场后，芬兰于2023年加入北约。",
    "place_zh": "芬兰"
@@ -7942,26 +8161,6 @@
    "title_zh": "“祝贺并感谢您”：迈阿密的古巴流亡者对特朗普对古巴本土发动的打击表示欢呼",
    "summary_zh": "迈阿密，12月29日——在迈阿密标志性场所“凡尔赛咖啡馆”外，位于该市小哈瓦那社区，数十人聚集在一起  ...",
    "place_zh": "古巴哈瓦那"
-  },
-  {
-   "id": "45293bfd2cc2d834",
-   "title": "WATCH: Powerful nor'easter forces 1,000+ flight cancellations",
-   "summary": "More than 60 million people are in the path of a powerful nor'easter – crippling the rush home after Christmas – while an extreme atmospheric river soaks California.",
-   "source": "ABC News",
-   "channel": "Top",
-   "url": "https://abcnews.com/video/139222922/",
-   "published_at": "2026-12-29T01:19:01Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "California, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 36.8,
-   "lon": -119.4,
-   "title_zh": "观看：强盛的东北风暴导致1000多架航班取消",
-   "summary_zh": "超过6000万人正身处一场强盛东北风暴的影响范围内——这场风暴严重扰乱了圣诞节后的返家高峰时段；与此同时，一条极端的“大气河流”正为加利福尼亚州带来充沛降水。",
-   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "918e61b1f103ee64",
@@ -9497,8 +9696,8 @@
   },
   {
    "id": "6f18558214481b1f",
-   "title": "Live: Firefighters respond to fires in Victoria and SA as conditions worsen",
-   "summary": "Soaring temperatures are forecast across Victoria and South Australia today, with residents in several districts of both states warned of catastrophic fire conditions.",
+   "title": "Live: Near misses in Victoria and SA as fire warnings downgraded",
+   "summary": "A cool change looms after soaring temperatures and catastrophic fire warnings across much of Victoria and South Australia today.",
    "source": "ABC Australia",
    "channel": "Just In",
    "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
@@ -9511,8 +9710,8 @@
    "region": "大洋洲",
    "lat": -25.3,
    "lon": 133.8,
-   "title_zh": "实时报道：随着灾情恶化，消防员正赶赴维多利亚州和南澳大利亚州扑救火灾",
-   "summary_zh": "预计今日维多利亚州和南澳大利亚州全境气温将大幅攀升；两地多个地区均已收到警告，表明火灾风险将达到灾难性水平。",
+   "title_zh": "实时报道：维多利亚州与南澳大利亚州发生几起险些酿成事故的事件；火灾预警等级已下调",
+   "summary_zh": "在今日维多利亚州及南澳大利亚州大部分地区气温飙升、并发布灾难性火灾预警之后，天气即将转凉。",
    "place_zh": "澳大利亚"
   },
   {
@@ -10230,7 +10429,7 @@
   },
   {
    "id": "7e865cf9b6357602",
-   "title": "Breaking: AFL star Jarman Impey confirmed dead after Murray River boat crash",
+   "title": "AFL star Jarman Impey confirmed dead after Murray River boat crash",
    "summary": "Hawthorn's president said Jarman Impey was a significant figure at the club whose \"leadership extended beyond football\".",
    "source": "ABC Australia",
    "channel": "Just In",
@@ -10244,8 +10443,8 @@
    "region": "全球",
    "lat": -35.3,
    "lon": 149.1,
-   "title_zh": "突发新闻：AFL球星贾曼·伊姆佩伊在默雷河船只坠毁事故中确认身亡",
    "summary_zh": "霍索恩俱乐部主席表示，贾曼·伊姆佩伊是该俱乐部的重要人物，其“领导力的影响力超越了足球领域”。",
+   "title_zh": "AFL明星球员贾尔曼·伊姆佩伊在默里河船只坠毁事故中确认身亡",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -10427,29 +10626,6 @@
    "title_zh": "胡利安·基尼翁内斯的妻子安娜·加布里埃拉在去世前三天发布了家庭圣诞照片。",
    "summary_zh": "安娜·加布里埃拉的死因至今仍未查明；截至目前，尚未有任何官方细节公布。",
    "place_zh": "印度，新德里"
-  },
-  {
-   "id": "d9287b9d96ef6e13",
-   "title": "Putin admits Russian missile crossed into Finland, says it was ‘unintentional’",
-   "summary": "Finland shot down what it said was a Kh-101 cruise missile in its airspace on December 23, the first reported downing of a Russian cruise missile by a NATO country over its territory since Russia invaded Ukraine.",
-   "source": "SMH",
-   "channel": "World",
-   "url": "https://www.smh.com.au/world/europe/putin-admits-russian-missile-crossed-into-finland-says-it-was-unintentional-20261229-p61p5c.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-   "published_at": "2026-12-28T22:56:24Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Ukraine",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 48.4,
-   "lon": 31.2,
-   "also_sources": [
-    "ABC News"
-   ],
-   "title_zh": "普京承认俄罗斯导弹进入芬兰境内，并称这一事件“并非有意”",
-   "summary_zh": "芬兰于12月23日在其领空内击落了一枚据称为Kh-101巡航导弹的武器。这是自俄罗斯入侵乌克兰以来，首个有报道的案例：北约成员国在其领土上击落俄罗斯巡航导弹。",
-   "place_zh": "乌克兰"
   },
   {
    "id": "c985940de32b7c59",
@@ -11525,6 +11701,26 @@
    "place_zh": "韩国"
   },
   {
+   "id": "366ecf8905c68ed6",
+   "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+   "summary": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\".",
+   "source": "BBC",
+   "channel": "Politics",
+   "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-28T21:49:34Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Havana, Cuba",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 23.1,
+   "lon": -82.4,
+   "title_zh": "跨党派议员敦促伯纳姆谴责美国对古巴的军事打击",
+   "summary_zh": "这一群议员及上议院议员表示，美国对哈瓦那的军事打击“绕过了国际法治”。",
+   "place_zh": "古巴哈瓦那"
+  },
+  {
    "id": "f177e0cc948aed5d",
    "title": "Ohio mom whose 16 kids were removed from squalid home gives birth to 17th child",
    "summary": "An Ohio mother whose 16 kids were removed over the summer from what authorities described as horrifying squalor has given birth to a 17th child, her lawyer says.",
@@ -12107,26 +12303,6 @@
    "title_zh": "杰弗里斯表示，众议院民主党人将于下周推进有关古巴冲突问题的权力行使方案。",
    "summary_zh": "议长指定人选哈基姆·杰弗里斯（民主党，纽约州）表示，众议院民主党人将于下周推进一项冲突权力问题解决方案，该方案将禁止特朗普总统继续对古巴采取敌对行动。杰弗里斯在社交平台X上发布的一段视频中表示：“我们的国家正处于……”",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "07c12f2fed6de04a",
-   "title": "Calcutta High Court directs DIG CID to probe into Rubel Sheikh’s encounter",
-   "summary": "The court has highlighted that there is no document on record to substantiate the allegations over the manner of Rubel’s arrest and then being killed in a police firing. In such circumstances, a report is imperative, said the division bench of the court",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece",
-   "published_at": "2026-12-28T21:18:22Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "加尔各答高等法院指示刑事调查局总监调查鲁贝尔·谢赫遇害事件",
-   "summary_zh": "法院指出，目前并无任何存档文件能够证实有关鲁贝尔被捕后在警方开火中遭杀害的指控。法院合议庭表示，在此种情况下，必须出具调查报告。",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "2af104d7e050ceeb",
@@ -14260,9 +14436,6 @@
    "region": "北美",
    "lat": 39.8,
    "lon": -98.6,
-   "also_sources": [
-    "Hindustan Times"
-   ],
    "title_zh": "强风暴为美国东海岸和西海岸带来强降雨及降雪",
    "summary_zh": "航班追踪服务提供商FlightAware报告称，周一美国境内共有800多架航班取消，逾1,100架航班出现延误。",
    "place_zh": "美国"
@@ -14589,26 +14762,6 @@
    "title_zh": "卢特尼克的部门曾被用于将抖音资金转移至特朗普的项目中。",
    "summary_zh": "民主党参议员表示，这家社交媒体巨头提供了法律解决方案的细节，该解决方案在未经国会批准的情况下被提交给特朗普总统的华盛顿改造。",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "39c2c4a23f39ba6a",
-   "title": "Who is Namrata Patnaik? Indian-origin CEO who has pleaded guilty in $5.6 million H-1B visa fraud case in US",
-   "summary": "",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/who-is-namrata-patnaik-indian-origin-ceo-who-has-pleaded-guilty-in-5-6-million-h-1b-visa-fraud-case-in-us/articleshow/137120631.cms",
-   "published_at": "2026-12-28T18:50:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "India",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 21.1,
-   "lon": 78.4,
-   "title_zh": "南拉塔·帕特奈克是谁？这位印度裔首席执行官已在美国一起金额达560万美元的H-1B签证诈骗案中承认 guilty。",
-   "summary_zh": "",
-   "place_zh": "印度"
   },
   {
    "id": "b21b4a9e6b941c50",
@@ -15074,6 +15227,26 @@
    "place_zh": "挪威"
   },
   {
+   "id": "d3f5e378e3105d0e",
+   "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
+   "summary": "The missile crossed into Finland due to a \"technical malfunction\" Putin says.",
+   "source": "ABC News",
+   "channel": "International",
+   "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+   "published_at": "2026-12-28T18:26:21Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Finland",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 61.9,
+   "lon": 25.7,
+   "title_zh": "普京确认俄罗斯导弹进入芬兰境内，并称该事件为“非故意”",
+   "summary_zh": "普京表示，该导弹因“技术故障”而进入芬兰境内。",
+   "place_zh": "芬兰"
+  },
+  {
    "id": "ad3f3bb7a1e152ba",
    "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba",
    "summary": "Dec 28 - Cuban President Miguel Diaz-Canel said on Monday the US government is seeking to \\\"exterminate\\\" his country and that Cuba's leadership will not stop in defense of their country.",
@@ -15092,26 +15265,6 @@
    "title_zh": "古巴总统迪亚斯-卡内尔称，美国政府正试图“消灭”古巴",
    "summary_zh": "12月28日——古巴总统米格尔·迪亚斯-卡内尔周一表示，美国政府正试图“消灭”古巴；古巴领导层将不会停止捍卫祖国的行动。",
    "place_zh": "古巴"
-  },
-  {
-   "id": "89661bd85efd9049",
-   "title": "Pennsylvania man's estate denied company insurance claim after he died helping crash victim",
-   "summary": "A court rejected Baclit’s estate’s request for additional insurance coverage after he died while helping another driver at a crash scene. He had received $415,000 from three insurers and sought benefits under his trucking company’s commercial auto policy. The court found the poli",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-man-stopped-to-help-a-driver-who-had-crashed-in-2021-and-died-after-falling-from-a-bridge-his-estate-received-415000-but-the-states-top-court-has-rejected-a-claim-on-his-companys-auto-insurance/articleshow/137119885.cms",
-   "published_at": "2026-12-28T18:23:19Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Pennsylvania, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 40.9,
-   "lon": -77.8,
-   "title_zh": "宾夕法尼亚州一名男子在协助车祸受害者时不幸身亡，其遗产继承人随后提出的保险公司理赔请求遭拒",
-   "summary_zh": "法院驳回了巴克利特遗产继承人提出的追加保险保障请求。巴克利特在车祸现场协助另一名驾驶员时不幸身亡。此前，他已从三家保险公司获得41.5万美元赔偿，现其遗产继承人试图依据其卡车运输公司的商业汽车保险单申请额外赔付。法院认定该保险单",
-   "place_zh": "美国宾夕法尼亚州"
   },
   {
    "id": "240663cee72a2312",
@@ -18463,26 +18616,6 @@
    "place_zh": "中国"
   },
   {
-   "id": "4387ec866906da55",
-   "title": "Asia Bargains for Better Term Oil Supply Deals for 2027",
-   "summary": "Refiners across Asia are still dragging their feet on the 2027 term oil supply deals with Middle Eastern producers as some importers want contract clauses freeing them from penalties in case they cancel cargoes or change logistics, anonymous traders involved in the talks told Blo",
-   "source": "OilPrice",
-   "channel": "News",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
-   "published_at": "2026-12-28T14:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "London, UK",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 51.5,
-   "lon": -0.1,
-   "title_zh": "亚洲各国正通过协商争取更优的2027年期原油供应协议",
-   "summary_zh": "亚洲各地炼油商在与中东产油国协商2027年期原油供应协议时仍进展缓慢，因为部分进口商希望在合同条款中加入相关规定，以便在取消装运或变更物流安排时免于承担违约罚金。参与谈判的匿名交易商向《Blo》透露",
-   "place_zh": "英国伦敦"
-  },
-  {
    "id": "875d92b34316155b",
    "title": "Kim Says North Korea Has Strengthened Its Nuclear Posture",
    "summary": "Closing a four-day party meeting, the North Korean leader also said new military units are ready to counter the latest threats.",
@@ -18658,9 +18791,6 @@
    "region": "非洲",
    "lat": 5.7,
    "lon": 12.3,
-   "also_sources": [
-    "Globe and Mail"
-   ],
    "title_zh": "法国说唱歌手蒂亚科拉喀麦隆演唱会前发生踩踏事件 至少21人死亡",
    "summary_zh": "法国说唱歌手蒂亚科拉 (Tiakola) 演唱会前夕，喀麦隆雅温得发生踩踏事件，造成至少 21 人死亡",
    "place_zh": "喀麦隆"
@@ -19999,7 +20129,7 @@
    "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
    "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
    "source": "NPR",
-   "channel": "News",
+   "channel": "Politics",
    "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
    "published_at": "2026-12-28T11:48:20Z",
    "category": "科技",
@@ -20398,146 +20528,6 @@
    "place_zh": "孟加拉国"
   },
   {
-   "id": "9ef93a472f21679b",
-   "title": "What we know so far about US strikes on Cuba",
-   "summary": "Dec 28 - President Donald Trump said on Monday that the US had struck military facilities in Cuba and destroyed offensive drones.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/us-strikes-on-cuba-what-we-know-so-far",
-   "published_at": "2026-12-28T11:01:36Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "截至目前，我们已知的关于美国对古巴实施打击的情况",
-   "summary_zh": "12月28日——总统唐纳德·特朗普周一表示，美国已对古巴军事设施实施打击，并摧毁了攻击性无人机。",
-   "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "a78c9e9283fa2101",
-   "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
-   "summary": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
-   "source": "CNBC",
-   "channel": "Top News",
-   "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
-   "published_at": "2026-12-28T11:00:01Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United States",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 39.8,
-   "lon": -98.6,
-   "title_zh": "专栏文章：美国麻疹疫情再度抬头所隐藏的经济代价",
-   "summary_zh": "杰伊·蒂蒙斯与杰罗姆·亚当斯撰文指出，麻疹在美国的传播不仅威胁公共健康，也对商业活动和经济构成威胁。",
-   "place_zh": "美国"
-  },
-  {
-   "id": "344c6f3fd818bcfd",
-   "title": "Carbon Removal’s New Hero? Big Oil",
-   "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
-   "source": "Wired",
-   "channel": "News",
-   "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
-   "published_at": "2026-12-28T11:00:00Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "碳移除领域的新英雄？大型石油公司",
-   "summary_zh": "过去，科技巨头曾投入数十亿美元用于碳移除，以实现其气候目标。人工智能与特朗普的出现导致相关支出大幅下滑，然而二氧化碳却迎来了一位出人意料的新买家。",
-   "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "6d97dbeb0166771d",
-   "title": "America’s Netflix is better than Canada’s. Here’s why",
-   "summary": "Both countries have a different mix of about 7,850 titles. Missing out on something feels personal, but is probably a rights issue",
-   "source": "National Post",
-   "channel": "News",
-   "url": "https://nationalpost.com/modern-life/americas-netflix-is-better-than-canadas-heres-why/",
-   "published_at": "2026-12-28T11:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United States",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 39.8,
-   "lon": -98.6,
-   "title_zh": "美国的Netflix比加拿大的Netflix更出色。原因如下",
-   "summary_zh": "两国的片库组合各不相同，约各有7,850部作品。错过某部作品会让人感到个人体验上的损失，但这很可能属于版权问题",
-   "place_zh": "美国"
-  },
-  {
-   "id": "99c3722bd437190a",
-   "title": "In Putin’s world, a child’s drawing is tantamount to insurrection",
-   "summary": "The lives of a 12-year-old and her father were turned upside down by an anti-war picture",
-   "source": "Globe and Mail",
-   "channel": "World",
-   "url": "https://www.theglobeandmail.com/world/article-masha-alexey-moskaleva-vladimir-putin-russia-ukraine-war/",
-   "published_at": "2026-12-28T11:00:00Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Moscow, Russia",
-   "place_precision": "city",
-   "region": "欧洲",
-   "lat": 55.8,
-   "lon": 37.6,
-   "title_zh": "在普京的世界里，一个孩子的画作无异于一场叛乱",
-   "summary_zh": "一幅反战画作彻底打乱了一名12岁女孩与她父亲的生活",
-   "place_zh": "莫斯科，俄罗斯"
-  },
-  {
-   "id": "af816d2eb4ce295e",
-   "title": "What did ancient Egyptians look like? These portraits offer a rare glimpse",
-   "summary": "Paintings once tucked into linen wrappings over faces of mummies are on display in Rome",
-   "source": "Globe and Mail",
-   "channel": "World",
-   "url": "https://www.theglobeandmail.com/world/article-ancient-egyptian-faces-fayum-portraits-ara-pacis-museum-rome/",
-   "published_at": "2026-12-28T11:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Rome, Italy",
-   "place_precision": "city",
-   "region": "欧洲",
-   "lat": 41.9,
-   "lon": 12.5,
-   "title_zh": "古埃及人长什么样？这些肖像画为我们提供了难得一见的 glimpse",
-   "summary_zh": "曾被置于亚麻裹布中、覆盖在木乃伊面部的绘画作品，现于罗马展出",
-   "place_zh": "意大利罗马"
-  },
-  {
-   "id": "6e36c039eaa4456d",
-   "title": "Math Drama Is Officially the Sexiest Drama",
-   "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-   "source": "Wired",
-   "channel": "News",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-   "published_at": "2026-12-28T11:00:00Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "San Francisco, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 37.8,
-   "lon": -122.4,
-   "title_zh": "《数学戏剧》正式成为最性感的戏剧",
-   "summary_zh": "2026年，人工智能来袭，目标直指数学家——这引发了一个问题：还有谁是安全的？",
-   "place_zh": "美国旧金山"
-  },
-  {
    "id": "f3bc2015083a9c50",
    "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
    "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
@@ -20713,6 +20703,9 @@
    "region": "非洲",
    "lat": 5.7,
    "lon": 12.3,
+   "also_sources": [
+    "Globe and Mail"
+   ],
    "title_zh": "喀麦隆法国说唱歌手演唱会前发生人群挤压事故，至少21人丧生",
    "summary_zh": "在首都雅温德的一座体育场内，粉丝们正排队等候观看说唱歌手蒂亚科拉的演出，此时现场突然陷入混乱。",
    "place_zh": "喀麦隆"
