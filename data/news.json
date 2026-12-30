@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:34:06.189098Z",
+ "generated_at": "2026-12-30T22:44:34.123441Z",
  "sources": [
   {
    "source": "BBC",
@@ -143,13 +143,13 @@
    "source": "The New York Times",
    "channel": "Europe",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "source": "The New York Times",
    "channel": "Asia Pacific",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "The New York Times",
@@ -161,7 +161,7 @@
    "source": "The New York Times",
    "channel": "Americas",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "source": "The New York Times",
@@ -382,9 +382,8 @@
   {
    "source": "Indian Express",
    "channel": "World",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 18
   },
   {
    "source": "Hindustan Times",
@@ -565,11 +564,31 @@
   },
   {
    "name": "比特币",
-   "price": 49571.17,
-   "change_pct": 0.55
+   "price": 49752.37,
+   "change_pct": 0.92
   }
  ],
  "items": [
+  {
+   "id": "9703dae090e5ed01",
+   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+   "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+   "source": "MarketWatch",
+   "channel": "Top",
+   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T22:42:00Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "网络安全股有望在2027年再度飙升，因为近期与人工智能相关的安全漏洞事件，可能只是“冰山之顶”",
+   "summary_zh": "帕洛阿尔托公司与CrowdStrike公司的股价在2026年均录得三位数百分比涨幅，而Okta的股价则几乎翻了三倍——网络威胁的蔓延速度远超预期",
+   "place_zh": "美国纽约"
+  },
   {
    "id": "7179d0d923ed9d44",
    "title": "FlyDubai co-pilot charged with terrorism over attempted suicide attack on Tel Aviv flight",
@@ -589,6 +608,29 @@
    "title_zh": "FlyDubai副驾驶因在特拉维夫航班上企图实施自杀式袭击而被指控涉嫌恐怖主义",
    "summary_zh": "阿曼籍人士哈马姆·阿尔·哈马米——迪拜当局指控他在澳大利亚居住期间开始走向极端主义——面临多项指控，包括劫持飞机、企图谋杀以及宣扬恐怖主义。",
    "place_zh": "澳大利亚"
+  },
+  {
+   "id": "4662b84e62f54092",
+   "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
+   "summary": "Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.",
+   "source": "The New York Times",
+   "channel": "US",
+   "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html",
+   "published_at": "2026-12-30T22:32:21Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Massachusetts, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 42.3,
+   "lon": -71.8,
+   "also_sources": [
+    "CBS News"
+   ],
+   "title_zh": "法官表示：林赛·克兰西·朱里在重审期间将不会被隔离",
+   "summary_zh": "律师们就是否应进一步设定法庭内的限制措施展开争论——其中包括是否允许穿着粉色服装——该案涉及一名马萨诸塞州女性，她杀害了自己三个年幼的孩子。",
+   "place_zh": "美国马萨诸塞州"
   },
   {
    "id": "f8bfd0480914ffcf",
@@ -638,7 +680,7 @@
    "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
    "summary": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
    "source": "The New York Times",
-   "channel": "Americas",
+   "channel": "World",
    "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
    "published_at": "2026-12-30T22:31:22Z",
    "category": "科技",
@@ -652,6 +694,46 @@
    "title_zh": "厄瓜多尔遭遇网络攻击，引发人们对黑客攻击未来走向动荡的担忧",
    "summary_zh": "官员否认在此次网络攻击中有任何数据遭窃；该攻击导致厄瓜多尔的身份识别与护照服务中断。然而，在人工智能驱动的黑客攻击激增之际，立法者与安全公司纷纷发出警示。",
    "place_zh": "厄瓜多尔"
+  },
+  {
+   "id": "4a15d942fe19c535",
+   "title": "Questions remain about Cuba's weapons capability",
+   "summary": "As the Trump administration continues to defend its strikes against Cuba, questions persist about whether Cuba's weapons actually posed an imminent threat to the U.S. Sarah Kreps, John L. Wetherill professor of the Department of Government at Cornell University, joins CBS News to",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/video/questions-remain-about-cubas-weapons-capability/",
+   "published_at": "2026-12-30T22:31:00Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "古巴的武器能力仍存在诸多疑问",
+   "summary_zh": "随着特朗普政府继续为针对古巴的空袭行动辩护，人们仍对古巴的武器是否真的对美国构成迫在眉睫的威胁存有疑问。康奈尔大学政府系约翰·L·韦瑟里尔教授莎拉·克雷普斯受邀参加CBS新闻节目，",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "b6acfd7b37d8b16f",
+   "title": "LLoyds Bank’s Nunn Joins Formula 1 Star Norris on UK Honors List",
+   "summary": "Lloyds Banking Group Plc Chief Executive Officer Charlie Nunn was knighted in the UK’s annual New Year’s honors list, which also rewarded former Formula 1 World Champion Lando Norris, and Britain’s most successful Paralympian, Sarah Storey.",
+   "source": "Bloomberg",
+   "channel": "Politics",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/lloyds-bank-s-nunn-joins-formula-1-star-norris-on-uk-honors-list",
+   "published_at": "2026-12-30T22:30:00Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United Kingdom",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 54.0,
+   "lon": -2.5,
+   "title_zh": "劳埃德银行集团的努恩加入F1明星诺里斯，共同入选英国年度新年荣誉名单",
+   "summary_zh": "劳埃德银行集团有限公司首席执行官查理·努恩在英国年度新年荣誉名单中获封骑士称号；该名单还表彰了前F1世界冠军兰多·诺里斯，以及英国最成功的残奥会运动员莎拉·斯托里。",
+   "place_zh": "英国"
   },
   {
    "id": "6988efbca6e230bf",
@@ -712,6 +794,46 @@
    "title_zh": "朝鲜金正恩誓言新年前“坚定不移”支持普京",
    "summary_zh": "首尔，12月31日（韩联社）——朝鲜领导人金正恩誓言...",
    "place_zh": "韩国"
+  },
+  {
+   "id": "bef5e91abc799d82",
+   "title": "Brookfield and CDK Reach Debt Revamp Deal Giving It More Time",
+   "summary": "Brookfield Business Partners has reached a deal to subordinate around $1.2 billion of its debt in CDK Global in exchange for a 2 1/2-year maturity extension, according to people familiar with the matter.",
+   "source": "Bloomberg",
+   "channel": "Technology",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/brookfield-and-cdk-reach-debt-revamp-deal-giving-it-more-time",
+   "published_at": "2026-12-30T22:25:04Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "布鲁克菲尔德与 CDK 达成债务重组协议，为该公司争取更多时间",
+   "summary_zh": "据熟悉此事的人士透露，布鲁克菲尔德商业合作伙伴公司已达成一项协议：将其在 CDK Global中的约12亿美元债务转为次级债务，以换取2年半的到期期限延长。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "e9c6fca739b3c71c",
+   "title": "Australian wins A$2,717 for lost luggage after 18-month battle with airline",
+   "summary": "",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/australia/an-australian-spent-18-months-fighting-srilankan-airlines-after-his-luggage-disappeared-during-a-europe-and-us-trip-he-eventually-won-a2717-in-compensation/articleshow/137162726.cms",
+   "published_at": "2026-12-30T22:25:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Australia",
+   "place_precision": "country",
+   "region": "大洋洲",
+   "lat": -25.3,
+   "lon": 133.8,
+   "title_zh": "澳大利亚男子历经18个月与航空公司交涉后，因行李遗失获赔2,717澳元",
+   "summary_zh": "",
+   "place_zh": "澳大利亚"
   },
   {
    "id": "75ca32b63b4d2712",
@@ -976,7 +1098,7 @@
   {
    "id": "f78c329b948e52f1",
    "title": "Brooke Butler named DCCC executive director",
-   "summary": "The Democratic Congressional Campaign Committee (DCCC) has appointed its first Black executive director, Brooke Butler, ahead of the 2028 election cycle. Rep. Greg Stanton (D-Ariz.), who chairs the committee — the official campaign arm for House Democrats, announced Bulter’s new ",
+   "summary": "The Democratic Congressional Campaign Committee (DCCC) has appointed its first Black executive director, Brooke Butler, ahead of the 2028 election cycle. Rep. Greg Stanton (D-Ariz.), who chairs the committee, announced Bulter’s new position in a Wednesday press release. She most ",
    "source": "The Hill",
    "channel": "News",
    "url": "https://thehill.com/homenews/house/6308842-brooke-butler-dccc-campaign-executive-director/",
@@ -990,7 +1112,7 @@
    "lat": 38.9,
    "lon": -77.0,
    "title_zh": "布鲁克·巴特勒 (Brooke Butler) 被任命为 DCCC 执行董事",
-   "summary_zh": "民主党国会竞选委员会 (DCCC) 在 2028 年选举周期之前任命了第一位黑人执行董事布鲁克·巴特勒 (Brooke Butler)。该委员会是众议院民主党的官方竞选机构，该委员会主席是众议员格雷格·斯坦顿（亚利桑那州民主党人），他宣布了布尔特的新政策",
+   "summary_zh": "民主党国会竞选委员会 (DCCC) 在 2028 年选举周期之前任命了第一位黑人执行董事布鲁克·巴特勒 (Brooke Butler)。该委员会主席、亚利桑那州民主党众议员格雷格·斯坦顿在周三的新闻稿中宣布了布尔特的新职位。她最",
    "place_zh": "美国华盛顿"
   },
   {
@@ -1232,8 +1354,8 @@
    "region": "北美",
    "lat": 45.4,
    "lon": -75.7,
-   "summary_zh": "回顾今日我们持续关注的新闻",
    "title_zh": "下午版头版：卡尼被评为中国“年度人物”；许多难民在成为永久居民后，仍长期依赖社会福利；此外还有更多内容",
+   "summary_zh": "回顾今日我们持续关注的新闻",
    "place_zh": "渥太华，加拿大"
   },
   {
@@ -1619,7 +1741,7 @@
   {
    "id": "4e1ea5de12bed6b4",
    "title": "House Foreign Affairs chair: Trump doesn’t need declaration of war to strike Cuba",
-   "summary": "Rep. Brian Mast (R-Fla.), outgoing House Foreign Affairs Committee chair, said he didn’t believe President Trump needed an approved declaration of war to strike Cuba if he believed the island nation posed a threat to national security. Democrats “will bring forward war powers res",
+   "summary": "Rep. Brian Mast (R-Fla.), outgoing House Foreign Affairs Committee chair, said he didn’t think President Trump needed an approved declaration of war to strike Cuba if the president believed the island nation posed a threat to national security. Democrats “will bring forward war p",
    "source": "The Hill",
    "channel": "News",
    "url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
@@ -1633,7 +1755,7 @@
    "lat": 38.9,
    "lon": -77.0,
    "title_zh": "众议院外交事务主席：特朗普无需宣战即可打击古巴",
-   "summary_zh": "即将离任的众议院外交事务委员会主席、佛罗里达州共和党众议员布莱恩·马斯特表示，如果特朗普总统认为古巴对国家安全构成威胁，他认为特朗普总统不需要批准对古巴宣战。民主党人“将提出战争权力",
+   "summary_zh": "众议员即将卸任的众议院外交事务委员会主席布莱恩·马斯特（共和党，佛罗里达州）表示，他认为如果特朗普总统认为这个岛国对国家安全构成威胁，就不必等待获得正式宣战声明，便可对古巴采取行动。民主党人“将会提出战争……",
    "place_zh": "美国华盛顿"
   },
   {
@@ -2962,26 +3084,6 @@
    "title_zh": "蒂利斯：特朗普的“选择之战”是 2028 年大选的“另一场灾难的秘诀”",
    "summary_zh": "即将离任的参议员汤姆·蒂利斯（北卡罗来纳州共和党人）称特朗普总统最近的军事行动是“选择之战”，并警告说，这些行动可能会在 2028 年总统选举中为共和党人带来“另一场灾难”。 “特朗普总统的思维已经 180 度回到 19 世纪，",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "33e68af90fd177aa",
-   "title": "Uganda to begin pumping crude oil exports in January, president says",
-   "summary": "Uganda expects to start pumping crude oil for export in January, the president announced late Wednesday, a major milestone for the East African country that first discovered commercially viable deposits two decades ago",
-   "source": "ABC News",
-   "channel": "International",
-   "url": "https://abcnews.com/International/wireStory/uganda-begin-pumping-crude-oil-exports-january-president-139268629",
-   "published_at": "2026-12-30T20:57:16Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Uganda",
-   "place_precision": "country",
-   "region": "非洲",
-   "lat": 1.4,
-   "lon": 32.4,
-   "title_zh": "乌干达总统表示，该国将于1月开始原油出口输油作业",
-   "summary_zh": "乌干达总统于周三晚间宣布，乌干达预计将于1月开始原油出口输油作业。对这个东非国家而言，这将是重要的里程碑——该国早在二十年前便首次发现了具有商业开发价值的原油储量。",
-   "place_zh": "乌干达"
   },
   {
    "id": "7a28a321e9c3c47c",
@@ -5063,29 +5165,6 @@
    "place_zh": "墨西哥"
   },
   {
-   "id": "4662b84e62f54092",
-   "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
-   "summary": "Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.",
-   "source": "The New York Times",
-   "channel": "US",
-   "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html",
-   "published_at": "2026-12-30T19:30:45Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Massachusetts, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 42.3,
-   "lon": -71.8,
-   "also_sources": [
-    "CBS News"
-   ],
-   "title_zh": "法官表示：林赛·克兰西·朱里在重审期间将不会被隔离",
-   "summary_zh": "律师们就是否应进一步设定法庭内的限制措施展开争论——其中包括是否允许穿着粉色服装——该案涉及一名马萨诸塞州女性，她杀害了自己三个年幼的孩子。",
-   "place_zh": "美国马萨诸塞州"
-  },
-  {
    "id": "d453ebb35dcb5bf6",
    "title": "Huge storm floods northern California – video",
    "summary": "A powerful storm slammed the San Francisco Bay Area, bringing flash floods on Wednesday and threatening to disrupt new year’s plans across California with several more days of soaking rains and powerful winds, and blizzard conditions in mountain areas, expected Huge storm slams C",
@@ -6053,8 +6132,8 @@
   },
   {
    "id": "d8de4f34ebdaf5c6",
-   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-   "summary": "",
+   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over ‘tainted data’ dispute",
+   "summary": "SpaceX engineers had used Anthropic’s models to train their own competing AI system.",
    "source": "The Straits Times",
    "channel": "World",
    "url": "https://www.straitstimes.com/world/united-states/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports",
@@ -6062,14 +6141,14 @@
    "category": "科技",
    "importance": 2,
    "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "《纽约时报》报道称，SpaceX秘密使用Anthropic人工智能来训练Grok模型",
-   "summary_zh": "",
-   "place_zh": "美国纽约"
+   "place": "Singapore",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 1.35,
+   "lon": 103.8,
+   "title_zh": "马斯克表示，因“数据存在瑕疵”争议，他已终止与Anthropic在SpaceX的合作，并终止与特斯拉的合作",
+   "summary_zh": "SpaceX工程师曾利用Anthropic的模型来训练他们自己的、具有竞争关系的人工智能系统。",
+   "place_zh": "新加坡"
   },
   {
    "id": "8a8c27c4a04badb3",
@@ -6190,26 +6269,6 @@
    "title_zh": "古巴总统正面临该国领导人近几十年来所遭遇的最严峻考验",
    "summary_zh": "米格尔·迪亚斯-卡内尔总统作为卡斯特罗家族的继承人，必须作出抉择：是推进古巴改革，还是冒着再次遭受美国打击的风险。",
    "place_zh": "美国"
-  },
-  {
-   "id": "c173ebebb8f7e1a0",
-   "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
-   "summary": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches",
-   "source": "MarketWatch",
-   "channel": "Top",
-   "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
-   "published_at": "2026-12-30T19:01:00Z",
-   "category": "灾害",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "VIX 指数已跌至10月以来的最低水平——这一走势可能预示新年股市将面临困境",
-   "summary_zh": "华尔街“恐惧指数”正显现出一种自满态势，而此时大量经济数据即将陆续公布",
-   "place_zh": "美国纽约"
   },
   {
    "id": "8bdecdf6c126cc4f",
@@ -7174,8 +7233,8 @@
    "region": "全球",
    "lat": -35.3,
    "lon": 149.1,
-   "summary_zh": "一位曾与这位深受喜爱的霍索恩足球运动员共度圣诞节的密友表示，贾曼·伊姆佩伊热爱高速汽车与快艇带来的刺激感，但并不鲁莽行事。",
    "title_zh": "贾曼·伊姆佩伊曾以高速奔跑的方式度过人生，但据其友人称，他并非行事鲁莽。",
+   "summary_zh": "一位曾与这位深受喜爱的霍索恩足球运动员共度圣诞节的密友表示，贾曼·伊姆佩伊热爱高速汽车与快艇带来的刺激感，但并不鲁莽行事。",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -7460,7 +7519,7 @@
   },
   {
    "id": "83443102eb25541e",
-   "title": "Police charge man with murder after 8 die in Germany building blast",
+   "title": "German police charge man with murder after 8 die in building blast",
    "summary": "The suspect is being treated in hospital and is not fit for questioning, police said.",
    "source": "The Straits Times",
    "channel": "World",
@@ -7474,8 +7533,8 @@
    "region": "欧洲",
    "lat": 51.1,
    "lon": 10.4,
-   "title_zh": "德国一栋建筑发生爆炸，8人丧生；警方已对一名男子提出谋杀指控",
    "summary_zh": "警方表示，嫌疑人正在医院接受治疗，目前不适合接受讯问",
+   "title_zh": "德国警方指控一名男子犯谋杀罪：一栋建筑发生爆炸，8人丧生",
    "place_zh": "德国"
   },
   {
@@ -7765,13 +7824,13 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "e6b9d7aeefb2b80a",
+   "id": "fc5481ced23f4d5b",
    "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
    "summary": "At a Florida meeting with Latin American leaders on Tuesday, US Secretary of State Marco Rubio said that Washington's goal is to bring democratic elections.",
    "source": "Channel NewsAsia",
    "channel": "World",
-   "url": "https://www.channelnewsasia.com/world/cuba-vows-never-kneel-us-in-wake-airstrike-6743576",
-   "published_at": "2026-12-30T17:56:33Z",
+   "url": "https://www.channelnewsasia.com/world/cuba-never-kneel-us-airstrike-6743576",
+   "published_at": "2026-12-30T17:56:00Z",
    "category": "冲突",
    "importance": 3,
    "expiry_minutes": 360,
@@ -7783,8 +7842,8 @@
    "also_sources": [
     "The Hindu"
    ],
-   "title_zh": "古巴誓言在空袭事件后绝不向美国“下跪”",
-   "summary_zh": "周二，在佛罗里达州与拉丁美洲各国领导人举行的会议上，美国国务卿马尔科·鲁比奥表示，华盛顿的目标是推动实现民主选举。",
+   "title_zh": "在空袭事件发生后，古巴誓言绝不向美国“下跪”",
+   "summary_zh": "周二，在佛罗里达州举行的一场拉丁美洲领导人会议上，美国国务卿马可·鲁比奥表示，华盛顿的目标是推动实现民主选举。",
    "place_zh": "美国华盛顿"
   },
   {
@@ -10108,6 +10167,26 @@
    "place_zh": "韩国"
   },
   {
+   "id": "d63c5165d402ba29",
+   "title": "From Iran to Cuba: 8 countries where Trump used US military power in 2026 | Immersive",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/donald-trump-us-military-operations-2026-war-map-iran-cuba-middle-east-11027379/",
+   "published_at": "2026-12-30T16:22:30Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "从伊朗到古巴：2026年特朗普使用美国军事力量的8个国家身临其境",
+   "summary_zh": "",
+   "place_zh": "美国华盛顿"
+  },
+  {
    "id": "4f1d020287977656",
    "title": "Gucci apologizes for leaked 'cow' comments about customers",
    "summary": "The Italian fashion brand has had to issue an apology after its parent company CEO compared its highest-paying shoppers to milk cows.",
@@ -10392,7 +10471,7 @@
    "title": "Soccer star killed in boating accident along with mother and infant son",
    "summary": "Santos is captained by Brazilian star Neymar, who had earlier expressed his hope that his teammate would be found alive.",
    "source": "CBS News",
-   "channel": "Main",
+   "channel": "World",
    "url": "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/",
    "published_at": "2026-12-30T16:06:29Z",
    "category": "社会",
@@ -11171,26 +11250,6 @@
    "place_zh": "约旦河西岸"
   },
   {
-   "id": "cc445130c87e3e51",
-   "title": "New York buyer faced losing $18,000 apartment deposit after mortgage lender pulled out; appeals court reverses ruling",
-   "summary": "A New York appeals court has ordered an $18,000 deposit returned to escrow in a dispute over a cooperative apartment. Zaia Lebtahi agreed to buy Kim Whitener’s home for $360,000, paying the deposit. After Novus Home Mortgage withdrew its commitment over insufficient closing funds",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/a-new-york-buyer-put-down-18000-on-a-360000-apartment-and-was-approved-for-a-mortgage-but-the-lender-then-pulled-out-a-judge-ruled-the-deposit-was-lost-and-appeals-judges-have-now-ordered-it-back-into-escrow/articleshow/137167831.cms",
-   "published_at": "2026-12-30T15:33:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "纽约一名购房者面临损失1.8万美元公寓定金的风险，因抵押贷款机构撤回支持；上诉法院推翻了原判",
-   "summary_zh": "纽约一家上诉法院已下令将1.8万美元定金退还至托管账户，此案涉及一套合作式公寓的纠纷。扎亚·莱布塔希同意以36万美元购买金·惠特纳的住宅，并已支付定金。Novus Home Mortgage因交割资金不足而撤回了其承诺",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "7110dee01782a0da",
    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
@@ -11309,6 +11368,26 @@
    "title_zh": "医疗委员会表示，布什拉·比比正面临慢性眼部问题；在有限的体检后，委员会认为其整体健康状况尚可",
    "summary_zh": "伊斯兰堡：一个由资深医疗专家组成的医疗委员会已成立，旨在评估前总理伊姆兰·汗的妻子布什拉·比比的健康状况。据周三公布的一份报告称，该委员会认定她符合医疗上的适任标准，仅存在“慢性眼部并发症”。关于12月1日的报告",
    "place_zh": "伊斯兰阿巴德，巴基斯坦"
+  },
+  {
+   "id": "784f6b07e7a78dac",
+   "title": "Indian-origin pilot attacked: Omani flydubai co-pilot to stand trial over Israel plane plot",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/omani-flydubai-co-pilot-trial-uae-ben-gurion-airport-plot-indian-captain-smit-machchhar-11027206/",
+   "published_at": "2026-12-30T15:27:37Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "印度裔飞行员遭袭击：阿曼籍迪拜航空副驾驶将因涉嫌参与以色列航班阴谋案接受审判",
+   "summary_zh": "",
+   "place_zh": "以色列"
   },
   {
    "id": "4ddad015c1f88d25",
@@ -11878,6 +11957,26 @@
    "title_zh": "暴风雪天气与洪涝灾害袭击加利福尼亚州，而南加州地区正为强降雨做准备",
    "summary_zh": "预计山区将出现降雨、大风、巨浪及降雪。",
    "place_zh": "美国加利福尼亚州"
+  },
+  {
+   "id": "e184362a51e515a2",
+   "title": "Hasina’s failed return bid sparks Bangladesh security operation; crackdown on Awami workers feared",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/bangladesh-nationwide-security-operation-army-deployed-sheikh-hasina-failed-return-violence-11027225/",
+   "published_at": "2026-12-30T14:54:16Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Bangladesh",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 23.7,
+   "lon": 90.4,
+   "title_zh": "哈西娜的返国尝试失败，引发孟加拉国展开安全行动；人们担忧阿瓦迈党工作人员将遭打压",
+   "summary_zh": "",
+   "place_zh": "孟加拉国"
   },
   {
    "id": "8aafe421098e4b6a",
@@ -13958,6 +14057,26 @@
    "place_zh": "也门"
   },
   {
+   "id": "2e6f8a37c735578a",
+   "title": "Why Netanyahu refused to leave official residence as new Israel PM Eisenkot stays in hotel",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/benjamin-netanyahu-refuses-to-vacate-official-residence-pm-gadi-eisenkot-jerusalem-hotel-11027033/",
+   "published_at": "2026-12-30T12:38:37Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Jerusalem",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.8,
+   "lon": 35.2,
+   "title_zh": "为何内塔尼亚胡拒绝离开官方住所？新任以色列总理艾森科特则继续留宿酒店",
+   "summary_zh": "",
+   "place_zh": "耶路撒冷"
+  },
+  {
    "id": "5bff86e524621d5e",
    "title": "MHP leader unveils Ankara-based global peace initiative for 2027",
    "summary": "Nationalist Movement Party (MHP) Chairperson Devlet Bahçeli proposed establishing an Ankara-based \"Global Peace Commission\" bringing together Türkiye, the United States, Russia, Ch...",
@@ -14396,6 +14515,26 @@
    "title_zh": "美国东海岸遭遇风暴，六人死亡；西海岸则正为自身可能面临的混乱局面做准备",
    "summary_zh": "在美国东部部分地区，新一轮极端天气过后，已出现停电、树木倒塌及道路通行受阻等问题。",
    "place_zh": "英国伦敦"
+  },
+  {
+   "id": "51519d96db2dac8f",
+   "title": "China said it wanted improved India ties, then backed Pak in Op Sindoor: US",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/pentagon-report-china-india-ties-yarlung-tsangpo-dam-pakistan-support-op-sindoor-11027113/",
+   "published_at": "2026-12-30T12:01:52Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "China",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 35.0,
+   "lon": 104.9,
+   "title_zh": "中国表示希望改善与印度的关系，随后在“辛杜尔行动”中支持巴基斯坦：美国",
+   "summary_zh": "",
+   "place_zh": "中国"
   },
   {
    "id": "7b6778f609836bc5",
@@ -17367,6 +17506,26 @@
    "place_zh": "新加坡"
   },
   {
+   "id": "17a0c9c0643b657b",
+   "title": "‘I can call myself Muslim in US, but not in Pakistan’: Man describes prison ordeal to Trump",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/pakistani-man-donald-trump-ahmadi-muslim-prison-ordeal-11026729/",
+   "published_at": "2026-12-30T08:45:21Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Pakistan",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 30.4,
+   "lon": 69.3,
+   "title_zh": "“我在美国可以自称穆斯林，但在巴基斯坦却不能”：一名男子向特朗普讲述自己的狱中遭遇",
+   "summary_zh": "",
+   "place_zh": "巴基斯坦"
+  },
+  {
    "id": "86b2d147c5ed2a36",
    "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
    "summary": "Hackers had siphoned millions of yuan from some businesses.",
@@ -18933,29 +19092,6 @@
    "place_zh": "新西兰惠灵顿"
   },
   {
-   "id": "a3d48f35550fb1e4",
-   "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-   "summary": "The U.S. envoy to Syria says no date has been set for new U.S.-mediated talks between Syria and Israel",
-   "source": "ABC News",
-   "channel": "International",
-   "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
-   "published_at": "2026-12-30T06:52:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "also_sources": [
-    "The Hindu"
-   ],
-   "title_zh": "美国特使表示，叙利亚与以色列下一轮会谈尚未确定日期；他正致力于推动建设性对话",
-   "summary_zh": "美国驻叙利亚特使表示，尚未确定由美国斡旋的叙利亚与以色列新一轮会谈的日期",
-   "place_zh": "以色列"
-  },
-  {
    "id": "8183e99c008894f5",
    "title": "Trump’s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran",
    "summary": "Condemnation of the US strikes on Cuba is rippling across Southeast Asia, with a rally planned outside the US embassy in Bangkok on Wednesday evening and foreign ministries from Malaysia to Vietnam denouncing the attack. The US military struck a Havana shipyard on Monday, claimin",
@@ -19516,6 +19652,26 @@
    "place_zh": "韩国首尔"
   },
   {
+   "id": "512dbda1e0f06dd5",
+   "title": "How Trump decided on his ‘warning shot’ at Cuba, and what next",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/us-strikes-cuba-donald-trump-american-forces-11026466/",
+   "published_at": "2026-12-30T06:05:17Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "特朗普如何决定对古巴采取“警告性打击”，以及接下来将如何行动",
+   "summary_zh": "",
+   "place_zh": "美国华盛顿"
+  },
+  {
    "id": "2c78cc68e41b9691",
    "title": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack",
    "summary": "The United States on Tuesday defended its air strike on Havana before the UN Security Council, insisting Cuba poses a \"growing offensive military threat\". Russia and China, which requested the emergency session, condemned the operation, while the United Kingdom, France and German",
@@ -19732,6 +19888,7 @@
    "lat": 38.9,
    "lon": -77.0,
    "also_sources": [
+    "The Straits Times",
     "Channel NewsAsia",
     "The Japan Times"
    ],
@@ -19963,26 +20120,6 @@
    "title_zh": "社交媒体与人工智能助推日本独行旅行热潮",
    "summary_zh": "独行旅行者分享的旅行体验，加上生成式人工智能的进展，使得志趣相投的旅行者能够更轻松地规划行程。",
    "place_zh": "日本"
-  },
-  {
-   "id": "e17fa919f13b2ea9",
-   "title": "China Set to Meet US Soybean Pledge in 2026 Despite New Curbs",
-   "summary": "China is expected to fulfill a key 2026 trade pledge after buying at least 10 cargoes of US soybeans this week — even as Washington expands chip export curbs, straining ties between the world’s two largest economies.",
-   "source": "Bloomberg",
-   "channel": "Politics",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-meet-us-soybean-pledge-in-2026-despite-new-curbs",
-   "published_at": "2026-12-30T05:14:41Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "尽管面临新的限制，中国仍有望在2026年履行对美大豆采购承诺",
-   "summary_zh": "预计中国将在本周采购至少10船美国大豆后，实现其2026年的一项重要贸易承诺——尽管华盛顿正扩大对芯片出口的限制，导致这个世界两大经济体之间的关系承压。",
-   "place_zh": "美国华盛顿"
   },
   {
    "id": "fb9326aa7f6b0097",
@@ -20389,166 +20526,6 @@
    "place_zh": "印度尼西亚"
   },
   {
-   "id": "cfd42e0f322d9429",
-   "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
-   "summary": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
-   "published_at": "2026-12-30T03:55:37Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Florida, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 27.8,
-   "lon": -81.7,
-   "title_zh": "特朗普在佛罗里达州接待拉丁美洲领导人　古巴遭打击行动后次日",
-   "summary_zh": "此次会晤成为对特朗普忠诚度的考验：美国发动的打击行动令世界各国领导人产生分歧。大多数领导人对特朗普先生给予了高度赞誉。有少数人公开发声。",
-   "place_zh": "美国佛罗里达州"
-  },
-  {
-   "id": "8b476adc9787bd2a",
-   "title": "Secret report found U.S. Air Force was unprepared for Iran war",
-   "summary": "The report estimated it would take five to 10 years to replenish the offensive weapons expended in the first weeks of the bombing campaign in Iran.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/secret-report-air-force-iran-war/",
-   "published_at": "2026-12-30T03:55:00Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United States",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 39.8,
-   "lon": -98.6,
-   "title_zh": "一份机密报告指出，美国空军尚未为应对伊朗战争做好准备",
-   "summary_zh": "该报告估计，要补充在伊朗轰炸行动初期数周内耗尽的进攻性武器，将需要5至10年时间。",
-   "place_zh": "美国"
-  },
-  {
-   "id": "9fb733c60ad6e7c2",
-   "title": "Harsh cold drives wildlife into populated areas in Hazara",
-   "summary": "MANSEHRA: Wildlife department workers install plastic sheets at the Dodial Peasantry to protect pheasants from the cold.—Dawn MANSEHRA: The harsh cold spell that has gripped Hazara division for the last couple of weeks has compelled wildlife to leave their natural habitats and mo",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2054698/harsh-cold-drives-wildlife-into-populated-areas-in-hazara",
-   "published_at": "2026-12-30T03:54:10Z",
-   "category": "政治",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Karachi, Pakistan",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 24.9,
-   "lon": 67.0,
-   "title_zh": "严寒迫使野生动物进入哈扎拉地区的居民聚居区",
-   "summary_zh": "曼谢赫拉：野生动物管理部门工作人员在多迪亚尔农民区铺设塑料薄膜，以保护雉鸡免受严寒侵袭。——《黎明报》曼谢赫拉：过去几周来，严寒天气一直笼罩着哈扎拉专区，迫使野生动物离开其自然栖息地，并……",
-   "place_zh": "卡拉奇，巴基斯坦"
-  },
-  {
-   "id": "d78b677060d6b178",
-   "title": "Vietnam urges immediate end to attacks on Cuba at UN Security Council",
-   "summary": "Vietnam urged an immediate halt to all military attacks on Cuba at an emergency U.N. Security Council meeting in New York on Tuesday, a day after a U.S. strike on the country.",
-   "source": "VNExpress",
-   "channel": "News",
-   "url": "https://e.vnexpress.net/news/news/politics/vietnam-urges-immediate-end-to-attacks-on-cuba-at-un-security-council-5161752.html",
-   "published_at": "2026-12-30T03:51:09Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "越南敦促联合国安全理事会立即停止对古巴的攻击",
-   "summary_zh": "在纽约举行的联合国安全理事会紧急会议上，越南敦促立即停止一切针对古巴的军事攻击。此次会议于周二举行，而此前一天，美国对古巴发动了打击。",
-   "place_zh": "美国纽约"
-  },
-  {
-   "id": "d084bdb66b3673a6",
-   "title": "Cubans crave change but fear upheaval after U.S. strikes",
-   "summary": "The White House has sent mixed messages about why it bombed Cuba, and whether there will be more attacks.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/cubans-change-fear-us-strikes/",
-   "published_at": "2026-12-30T03:47:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "古巴民众渴望变革，但担心在美方发动打击后局势会陷入动荡",
-   "summary_zh": "白宫就其对古巴实施轰炸的原因，以及是否还会发生更多攻击，所传达的信息并不一致。",
-   "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "c5be191e2868324c",
-   "title": "International law experts call US attack on Cuba 'manifestly unlawful'",
-   "summary": "WASHINGTON — More than 100 US-based international law scholars, including ​those from institutions such as ‌Harvard, Stanford and Yale, signed a letter on Tuesday saying Monday's US...",
-   "source": "Bangkok Post",
-   "channel": "World",
-   "url": "https://www.bangkokpost.com/world/3379938/international-law-experts-call-us-attack-on-cuba-manifestly-unlawful",
-   "published_at": "2026-12-30T03:40:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "国际法专家称美国对古巴的攻击“明显违法”",
-   "summary_zh": "华盛顿——100多位驻美国的国际法学者于周二联名签署了一封信，其中包括来自哈佛大学、斯坦福大学和耶鲁大学等机构的学者。信中表示，周一美国……  ...",
-   "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "a9618dd2c4f13a1a",
-   "title": "Heavy snow expected along Sea of Japan around New Year’s Day",
-   "summary": "The Japan Meteorological Agency urged people to stay alert for traffic disruptions caused by snow accumulation, as well as blizzards and avalanches.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/snow-forecast-japan-sea-new-year/",
-   "published_at": "2026-12-30T03:37:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Japan",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.2,
-   "lon": 138.3,
-   "title_zh": "元旦前后，日本海沿岸地区预计将出现大雪",
-   "summary_zh": "日本气象厅呼吁公众保持警惕，注意因积雪导致的交通受阻，以及可能发生的暴风雪和雪崩。",
-   "place_zh": "日本"
-  },
-  {
-   "id": "f4f762158683cb7d",
-   "title": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
-   "summary": "Meta’s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other “provocative” language after The New York Times published excerpts from a private meeting he attended last summer. “We’re such retards. Humans are so stupid. A.I. is de",
-   "source": "SCMP",
-   "channel": "World",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
-   "published_at": "2026-12-30T03:36:22Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "Meta人工智能负责人王小轶就“人类真是太愚蠢了”言论泄露事件公开致歉",
-   "summary_zh": "Meta人工智能负责人亚历山大·王于周二就使用带有残障歧视色彩的侮辱性用语及其他“挑衅性”言论表示歉意。此前，《纽约时报》公布了他去年夏天参加的一场非公开会议的片段。“我们真是些白痴。人类真是太愚蠢了。人工智能才是……",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "4ca8dfc4964c711b",
    "title": "Cuba's NZ ambassador says US claims false, a pretext for invasion",
    "summary": "Luis Ernesto Morejón Rodríguez says Cuba has no offensive weapons and poses no threat to US national security.",
@@ -20671,6 +20648,26 @@
    "title_zh": "“他尝到了血腥味”：揭秘特朗普对古巴的攻击计划",
    "summary_zh": "特朗普总统下令对古巴实施美国史上首次导弹打击，其背后有诸多原因，但其中有一项最为突出：因为他有能力这么做。“总统还记得一年前对委内瑞拉采取行动时的感受，他想再次体验那种感觉，”一位与总统交谈过的亲信表示。“他得到了",
    "place_zh": "委内瑞拉"
+  },
+  {
+   "id": "b9da63ee80af9643",
+   "title": "17 dead and Sheikh Hasina ‘hanged’: Violence rocks Bangladesh",
+   "summary": "",
+   "source": "Indian Express",
+   "channel": "World",
+   "url": "https://indianexpress.com/article/world/bangladesh-violence-sheikh-hasina-awami-league-dhaka-tarique-rahman-11025046/",
+   "published_at": "2026-12-29T04:53:07Z",
+   "category": "社会",
+   "importance": 4,
+   "expiry_minutes": 480,
+   "place": "Bangladesh",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 23.7,
+   "lon": 90.4,
+   "title_zh": "17人丧生，谢赫·哈西娜“遭绞刑”：孟加拉国暴力事件频发",
+   "summary_zh": "",
+   "place_zh": "孟加拉国"
   },
   {
    "id": "c9856916739edf00",
