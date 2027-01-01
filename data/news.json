@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:14:11.306293Z",
+ "generated_at": "2027-01-01T04:24:16.391929Z",
  "sources": [
   {
    "source": "BBC",
@@ -281,13 +281,13 @@
    "source": "ABC News",
    "channel": "International",
    "ok": true,
-   "count": 25
+   "count": 19
   },
   {
    "source": "NBC News",
    "channel": "News",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "source": "Washington Post",
@@ -565,11 +565,91 @@
   },
   {
    "name": "比特币",
-   "price": 49154.28,
-   "change_pct": 0.39
+   "price": 49167.3,
+   "change_pct": 0.41
   }
  ],
  "items": [
+  {
+   "id": "f925e8198ec40380",
+   "title": "Authorities face challenge vacating 17 heritage buildings in Karachi set for demolition",
+   "summary": "• SBCA to serve evacuation notices after receiving cabinet’s decision regarding demolition of 17 occupied and 14 vacant colonial-era buildings in Karachi • Cultural heritage body wants any future construction on razed plots monitored KARACHI: A day after the Sindh cabinet approve",
+   "source": "Dawn",
+   "channel": "Home",
+   "url": "https://www.dawn.com/news/2055102/authorities-face-challenge-vacating-17-heritage-buildings-in-karachi-set-for-demolition",
+   "published_at": "2027-01-01T04:23:52Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Karachi, Pakistan",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 24.9,
+   "lon": 67.0,
+   "title_zh": "当局正面临一项挑战：需腾空卡拉奇的17座文化遗产建筑，这些建筑即将被拆除",
+   "summary_zh": "• SBCA 将在收到省内阁关于拆除卡拉奇17座有人居住及14座空置的殖民时期建筑的决定后，发出疏散通知 • 文化遗产管理机构希望对未来在已被拆除地块上进行的任何建设活动实施监督　卡拉奇：在信德省内阁作出决定一天后",
+   "place_zh": "卡拉奇，巴基斯坦"
+  },
+  {
+   "id": "f8fe540374cbdb25",
+   "title": "Rawalpindi moves to identify state land amid talk of Islamabad expansion",
+   "summary": "• DC orders geo-tagging of properties owned by district council, municipal corporation • District administration says exercise has nothing to do with proposed expansion of capital territory RAWALPINDI: Amid ongoing discussion about creation of new provinces and a proposal to turn",
+   "source": "Dawn",
+   "channel": "Home",
+   "url": "https://www.dawn.com/news/2055062/rawalpindi-moves-to-identify-state-land-amid-talk-of-islamabad-expansion",
+   "published_at": "2027-01-01T04:22:48Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Islamabad, Pakistan",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 33.7,
+   "lon": 73.1,
+   "title_zh": "拉瓦尔品迪正着手确认国有土地，与此同时，有关伊斯兰堡扩张的讨论正持续进行",
+   "summary_zh": "• 地区专员下令对地区议会及市政公司所拥有的房产进行地理标记 • 地区行政当局表示，此次行动与拟议中的首都辖区扩张计划毫无关系　拉瓦尔品迪：在关于新省设立的讨论持续进行之际，一项将……",
+   "place_zh": "伊斯兰阿巴德，巴基斯坦"
+  },
+  {
+   "id": "7e37990f04b6c759",
+   "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+   "summary": "The band’s version of the Mexican folk song “La Bamba” topped charts and led to decades of international success, including four Grammy Awards.",
+   "source": "The New York Times",
+   "channel": "Americas",
+   "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+   "published_at": "2027-01-01T04:21:00Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Mexico",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 23.6,
+   "lon": -102.6,
+   "title_zh": "洛斯·洛博斯乐队联合创始人路易·佩雷斯逝世，享年73岁",
+   "summary_zh": "该乐队对墨西哥民歌《拉·班巴》的演绎登顶排行榜，并在国际舞台上取得了长达数十年的成功，其中包括四座格莱美奖。",
+   "place_zh": "墨西哥"
+  },
+  {
+   "id": "abbb53bb91080a1c",
+   "title": "Thousands without power as back-to-back storms wreak havoc in NSW",
+   "summary": "Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.",
+   "source": "ABC Australia",
+   "channel": "Just In",
+   "url": "https://www.abc.net.au/news/2027-01-01/wingham-taree-storm-damage-leaves-many-without-power/107549518",
+   "published_at": "2027-01-01T04:17:55Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Canberra, Australia",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": -35.3,
+   "lon": 149.1,
+   "title_zh": "新南威尔士州接连遭遇风暴，数千人断电，灾情严重",
+   "summary_zh": "当另一股猛烈的天气锋面袭击该地区时，新南威尔士州中北部海岸地区的居民仍在清理风暴造成的破坏。",
+   "place_zh": "澳大利亚堪培拉"
+  },
   {
    "id": "5aebd99fc2c597c0",
    "title": "France New Year bonfire blast injures 20",
@@ -917,6 +997,26 @@
    "place_zh": "澳大利亚"
   },
   {
+   "id": "cc5ba333a3bb75a7",
+   "title": "How Warren Buffett Learned to Face Death in His Final Years",
+   "summary": "“It was a life lesson” says a close friend, who was comforted by the famed investor’s evolution.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/how-warren-buffett-learned-to-face-death-in-his-final-years-101798775723663.html",
+   "published_at": "2027-01-01T03:56:22Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Delhi, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 28.6,
+   "lon": 77.2,
+   "title_zh": "沃伦·巴菲特如何在晚年学会直面死亡",
+   "summary_zh": "“这是一堂人生课，”一位亲密友人表示；这位朋友从这位著名投资者的转变中获得了慰藉。",
+   "place_zh": "印度，新德里"
+  },
+  {
    "id": "9c148cc407a46698",
    "title": "Flames beat the Jets 5-2 to open a home-and-home set",
    "summary": "CALGARY, Alberta (AP) — Mikael Backlund scored twice and had an assist and the Calgary Flames beat the Winnipeg Jets 5-2 on Thursday night to open a home-and-home set.",
@@ -955,6 +1055,26 @@
    "title_zh": "“情况未变，甚至更糟”：委内瑞拉民众质疑马杜罗的被捕",
    "summary_zh": "加拉加斯——当石油业和商界高管正对新的投资机遇摩拳擦掌时，委内瑞拉民众却在自问：美国推翻尼古拉斯·马杜罗总统的行动，是否真的带来了任何实质性的益处？",
    "place_zh": "委内瑞拉加拉加斯"
+  },
+  {
+   "id": "a51674af70eabccb",
+   "title": "Why Miami Is the Epicenter of Medicaid’s Autism Spending Explosion",
+   "summary": "Nearly 1 in 10 Medicaid patients getting autism treatment in the U.S. are in Miami-Dade County. Fraud and “babysitting” contribute to “total anomaly.”",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/us-news/why-miami-is-the-epicenter-of-medicaid-s-autism-spending-explosion-101798775639491.html",
+   "published_at": "2027-01-01T03:54:58Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Miami, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 25.8,
+   "lon": -80.2,
+   "title_zh": "为何迈阿密成为Medicaid计划自闭症治疗支出激增的中心",
+   "summary_zh": "在美国接受自闭症治疗的Medicaid计划患者中，近十分之一来自迈阿密—戴德县。欺诈行为与“代人照看婴儿”等现象，共同导致了这一“异常现象”。",
+   "place_zh": "迈阿密，美国"
   },
   {
    "id": "2f31609fbe9ab43e",
@@ -997,6 +1117,26 @@
    "place_zh": "澳大利亚堪培拉"
   },
   {
+   "id": "ce7d52f7b9b5b897",
+   "title": "They Got Hooked on Farming in Videogames. Now They’re Trying to Do It for Real.",
+   "summary": "Super-realistic games have budding agriculture enthusiasts thinking they can do it for a living. ‘Good luck,’ say actual farmers.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/they-got-hooked-on-farming-in-videogames-now-they-re-trying-to-do-it-for-real-101798775597566.html",
+   "published_at": "2027-01-01T03:53:39Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Delhi, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 28.6,
+   "lon": 77.2,
+   "title_zh": "他们在电子游戏中沉迷于农业模拟。如今，他们正尝试将这一爱好付诸现实。",
+   "summary_zh": "高度写实的游戏让初涉农业领域的爱好者相信，自己可以以此为生。真正的农民则表示：“祝你好运。”",
+   "place_zh": "印度，新德里"
+  },
+  {
    "id": "30ce1662c0a77bc8",
    "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
    "summary": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday.",
@@ -1012,29 +1152,49 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "summary_zh": "一个由总统盟友掌控的委员会于除夕夜召开会议，力求在民主党于周日掌控国会之前，加快推进多个位于华盛顿特区的项目。",
    "title_zh": "规划委员会批准特朗普高尔夫球场项目，并推进其他备受瞩目的项目",
+   "summary_zh": "一个由总统盟友掌控的委员会于除夕夜召开会议，力求在民主党于周日掌控国会之前，加快推进多个位于华盛顿特区的项目。",
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "7e37990f04b6c759",
-   "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
-   "summary": "The band’s version of the Mexican folk song “La Bamba” topped charts and led to decades of international success, including four Grammy Awards.",
-   "source": "The New York Times",
-   "channel": "Americas",
-   "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
-   "published_at": "2027-01-01T03:53:14Z",
-   "category": "冲突",
+   "id": "e8744099ea131518",
+   "title": "The Bar for American Military Intervention Has Been Slipping for Decades",
+   "summary": "Legal experts say the Cuba strikes flout even the loose standards used by past presidents to justify interventions without congressional approval.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/the-bar-for-american-military-intervention-has-been-slipping-for-decades-101798775555679.html",
+   "published_at": "2027-01-01T03:52:57Z",
+   "category": "政治",
    "importance": 2,
    "expiry_minutes": 240,
-   "place": "Mexico",
+   "place": "Cuba",
    "place_precision": "country",
    "region": "北美",
-   "lat": 23.6,
-   "lon": -102.6,
-   "title_zh": "洛斯·洛博斯乐队联合创始人路易·佩雷斯逝世，享年73岁",
-   "summary_zh": "该乐队对墨西哥民歌《拉·班巴》的演绎登顶排行榜，并在国际舞台上取得了长达数十年的成功，其中包括四座格莱美奖。",
-   "place_zh": "墨西哥"
+   "lat": 21.5,
+   "lon": -77.8,
+   "title_zh": "几十年来，美国军事干预的门槛一直在下降",
+   "summary_zh": "法律专家表示，古巴的罢工甚至藐视了前任总统在未经国会批准的情况下为干预行动辩护所使用的宽松标准。",
+   "place_zh": "古巴"
+  },
+  {
+   "id": "3b2e530a81a005a9",
+   "title": "The Biggest U.S. Public Companies Have Become Job Destroyers",
+   "summary": "Even without a much-feared tsunami of AI-driven layoffs, it was a year of major upheaval for American office workers.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/the-biggest-u-s-public-companies-have-become-job-destroyers-101798775271963.html",
+   "published_at": "2027-01-01T03:52:10Z",
+   "category": "灾害",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "美国最大的上市公司已沦为就业杀手",
+   "summary_zh": "即便没有人们深感担忧的人工智能驱动的裁员海啸，对美国办公室职员而言，这一年也经历了巨大的动荡。",
+   "place_zh": "美国"
   },
   {
    "id": "60912d4e154f3800",
@@ -1103,7 +1263,7 @@
   {
    "id": "7699d65f3e3d46e4",
    "title": "Trump says ‘nothing imminent’ planned for Iran, but they’re ‘misbehaving’",
-   "summary": "President Trump said Thursday that there was “nothing imminent” planned regarding renewing strikes and military action against Iran but warned that the country was “misbehaving.” “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump t",
+   "summary": "President Trump said Thursday night there was “nothing imminent” planned for renewed military strikes against Iran but warned the country was “misbehaving.” “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump told NewsNation’s Hanna",
    "source": "The Hill",
    "channel": "News",
    "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
@@ -1117,7 +1277,7 @@
    "lat": 38.9,
    "lon": -77.0,
    "title_zh": "特朗普表示，目前尚未计划对伊朗采取任何“迫在眉睫”的行动，但伊朗方面“行为失当”",
-   "summary_zh": "特朗普总统周四表示，目前尚未计划重启对伊朗的打击行动或采取军事行动，但警告称该国“行为失当”。特朗普表示：“他们行为失当。真的，他们行为失当。目前尚无任何迫在眉睫的行动，但伊朗的行为确实失当。”",
+   "summary_zh": "特朗普总统于周四晚间表示，目前尚未有任何“即将实施”的计划，旨在重启对伊朗的军事打击；但他警告称，伊朗正“行为失当”。特朗普在接受NewsNation记者汉娜采访时说：“他们行为失当。真的，他们行为失当。目前还没有任何即将实施的行动，但伊朗的行为确实失当。”",
    "place_zh": "美国华盛顿"
   },
   {
@@ -1522,8 +1682,8 @@
    "region": "亚洲",
    "lat": 35.0,
    "lon": 104.9,
-   "summary_zh": "该破产裁定涉及恒大集团在大陆的主要房地产开发子公司。",
    "title_zh": "中国法院裁定恒大集团主要房地产业务板块破产",
+   "summary_zh": "该破产裁定涉及恒大集团在大陆的主要房地产开发子公司。",
    "place_zh": "中国"
   },
   {
@@ -3061,21 +3221,21 @@
   {
    "id": "db40ed46cba5c8cb",
    "title": "Mainland Chinese woman dies after being hit by taxi in Hong Kong’s Wan Chai",
-   "summary": "A mainland Chinese woman has died after being hit by a taxi in Hong Kong’s Wan Chai district in the early hours of New Year’s Day. Police said they received a report at 3.41am on Friday of a traffic accident outside the former Wan Chai Police Station at 123 Gloucester Road. The t",
+   "summary": "A mainland Chinese woman has died after being hit by a taxi in Hong Kong’s Wan Chai district in the early hours of New Year’s Day, with the driver arrested on suspicion of causing death by dangerous driving. Police said they received a report of an accident at 3.41am on Friday ou",
    "source": "SCMP",
    "channel": "China",
    "url": "https://www.scmp.com/news/hong-kong/society/article/3380007/mainland-chinese-woman-dies-after-being-hit-taxi-hong-kongs-wan-chai",
    "published_at": "2027-01-01T01:57:27Z",
    "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
+   "importance": 3,
+   "expiry_minutes": 360,
    "place": "Hong Kong",
    "place_precision": "country",
    "region": "亚洲",
    "lat": 22.3,
    "lon": 114.2,
    "title_zh": "香港湾仔一名内地女性在出租车撞击后不幸身亡",
-   "summary_zh": "元旦凌晨，香港湾仔区一名内地女性在遭出租车撞击后不幸身亡。警方表示，周五凌晨3时41分，警方接到报告，称在格洛斯特路123号前湾仔警察局旧址外发生了一起交通事故。该",
+   "summary_zh": "一名内地中国女性于元旦凌晨在香港湾仔区遭出租车撞击后死亡；司机因涉嫌因危险驾驶导致他人死亡而已被逮捕。警方表示，他们收到报告称周五凌晨3时41分发生了一起事故",
    "place_zh": "香港"
   },
   {
@@ -3374,8 +3534,8 @@
    "region": "亚洲",
    "lat": 22.3,
    "lon": 114.2,
-   "summary_zh": "台湾地区领导人赖清德呼吁加强对中国的军事威慑，并以香港经验为警示，提醒人们切勿寄望于北京方面的承诺；同时，他重申愿意开展对话。",
    "title_zh": "台湾地区赖清河呼吁以更坚定的姿态威慑中国，并援引香港事例",
+   "summary_zh": "台湾地区领导人赖清德呼吁加强对中国的军事威慑，并以香港经验为警示，提醒人们切勿寄望于北京方面的承诺；同时，他重申愿意开展对话。",
    "place_zh": "香港"
   },
   {
@@ -4697,8 +4857,8 @@
    "region": "中东",
    "lat": 35.7,
    "lon": 51.4,
-   "summary_zh": "在人们对美伊之间可能再度爆发敌对行动的担忧日益加剧之际，地区外交努力正不断加强。",
    "title_zh": "特朗普释放信号：尚未有迹象表明伊朗将面临迫在眉睫的打击；德黑兰则表示已“准备好迎接战争”",
+   "summary_zh": "在人们对美伊之间可能再度爆发敌对行动的担忧日益加剧之际，地区外交努力正不断加强。",
    "place_zh": "伊朗德黑兰"
   },
   {
@@ -5489,6 +5649,7 @@
    "also_sources": [
     "Hindustan Times",
     "The Guardian",
+    "Al Jazeera",
     "NBC News"
    ],
    "title_zh": "美国环保署署长李·泽尔丁被任命为美国驻联合国大使代理。",
@@ -6274,9 +6435,6 @@
    "region": "北美",
    "lat": 40.7,
    "lon": -74.0,
-   "also_sources": [
-    "Al Jazeera"
-   ],
    "title_zh": "特朗普任命环境保护署署长李·泽尔丁暂任驻联合国特使",
    "summary_zh": "泽尔丁曾是纽约州众议员，并曾在众议院外交事务委员会任职；自2025年1月起，他一直担任环境保护署署长。",
    "place_zh": "美国纽约"
@@ -7821,32 +7979,9 @@
    "region": "非洲",
    "lat": 12.9,
    "lon": 30.0,
-   "also_sources": [
-    "BBC"
-   ],
    "title_zh": "联合国谴责苏丹无人机袭击事件：该袭击导致半岛电视台摄像师身亡",
    "summary_zh": "联合国发言人斯特凡·杜贾里克谴责了在苏丹一家酒店发生的无人机袭击事件；此次袭击导致一名半岛电视台摄像师丧生。",
    "place_zh": "苏丹"
-  },
-  {
-   "id": "f96700d0c9246689",
-   "title": "Cooler change on the way for south-east Queensland",
-   "summary": "Temperatures are set to ease across south-east Queensland this weekend after a sweltering New Year's Day, while the state's north braces for potentially heavy rainfall from two tropical lows.",
-   "source": "ABC Australia",
-   "channel": "Just In",
-   "url": "https://www.abc.net.au/news/2027-01-01/queensland-severe-weather-warnings-across-state-new-years-day/107547120",
-   "published_at": "2026-12-31T21:17:35Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Canberra, Australia",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": -35.3,
-   "lon": 149.1,
-   "title_zh": "昆士兰东南部将迎来更凉爽的天气",
-   "summary_zh": "本周末，昆士兰东南部的气温预计将有所下降；此前的新年第一天则酷热难耐。与此同时，该州北部正严阵以待，准备应对两个热带低压系统可能带来的强降雨。",
-   "place_zh": "澳大利亚堪培拉"
   },
   {
    "id": "fca10e78abe6e018",
@@ -12940,6 +13075,9 @@
    "region": "非洲",
    "lat": 12.9,
    "lon": 30.0,
+   "also_sources": [
+    "BBC"
+   ],
    "title_zh": "半岛电视台摄影师在苏丹一家酒店遭无人机袭击中丧生",
    "summary_zh": "联合国人权事务高级专员谴责此次袭击，并表示必须追究肇事者的责任",
    "place_zh": "苏丹"
@@ -13003,26 +13141,6 @@
    "title_zh": "美国航空公司恢复在古巴大部分领空上空的航班运营",
    "summary_zh": "尽管在美军对哈瓦那发动打击后，美国航空公司已重新恢复在古巴上空飞行，但往返于该岛国的航班仍将继续暂停，直至2027年1月2日。",
    "place_zh": "古巴哈瓦那"
-  },
-  {
-   "id": "6790857a2f7c7205",
-   "title": "Russian tourist rescued in GB's Ghanche after being stranded due to heavy snowfall",
-   "summary": "GILGIT: A Russian tourist, stranded in Hushy Valley of Ghanche district of Gilgit-Baltistan after heavy snowfall, was rescued by the local administration on Thursday. According to a press release, the Ghanche district administration successfully rescued the Russian woman, Pipiako",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2054985/russian-tourist-rescued-in-gbs-ghanche-after-being-stranded-due-to-heavy-snowfall",
-   "published_at": "2026-12-31T15:30:02Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Russia",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 61.5,
-   "lon": 105.3,
-   "title_zh": "在英国控制下的甘切地区，一名俄罗斯游客因强降雪而陷入困境，随后获当地救援",
-   "summary_zh": "GILGIT ：一名俄罗斯游客在吉尔吉特—巴尔蒂斯坦地区甘切县胡希谷地因强降雪而陷入困境，于周四由当地行政部门成功营救。据新闻稿称，甘切县行政部门成功救出了这名俄罗斯女性——皮皮亚科。",
-   "place_zh": "俄罗斯"
   },
   {
    "id": "0fff52b722428440",
@@ -14688,26 +14806,6 @@
    "title_zh": "俄罗斯与乌克兰进入为期两天的新年停火期，双方预计将交换更多战俘",
    "summary_zh": "俄罗斯与乌克兰已启动为期48小时的停火协议，以庆祝新年，并互换释放了700名战俘",
    "place_zh": "乌克兰"
-  },
-  {
-   "id": "b7c2ad67465ca2fb",
-   "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
-   "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
-   "source": "ABC News",
-   "channel": "International",
-   "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
-   "published_at": "2026-12-31T13:06:14Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Hungary",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 47.2,
-   "lon": 19.5,
-   "title_zh": "匈牙利一名男子涉嫌因种族主义威胁，在匈牙利射杀一名9岁罗姆女孩，致其死亡",
-   "summary_zh": "一名56岁男子在匈牙利西南部射杀了一名9岁罗姆女孩",
-   "place_zh": "匈牙利"
   },
   {
    "id": "030e7237ad787945",
@@ -17058,26 +17156,6 @@
    "title_zh": "中期选举的意外之喜、AI引发的反弹，以及风靡全球的游戏：2026年回顾新闻问答",
    "summary_zh": "2026年是充满变局的一年——从全球政治、AI竞赛，到好莱坞票房，处处皆是动荡。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "a057da1935538812",
-   "title": "New year brings rain, snowfall forecast for parts of Pakistan under westerly wave",
-   "summary": "The Pakistan Meteorological Department (PMD) said on Thursday that a westerly wave is likely to bring rain and snowfall to western and upper parts of the country on Jan 2 and 3. The wave, currently located over Iran, is likely to enter western parts of the country on Friday night",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
-   "published_at": "2026-12-31T10:13:45Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Pakistan",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 30.4,
-   "lon": 69.3,
-   "title_zh": "新年伊始，巴基斯坦部分地区预计将出现降雨和降雪——受西风波影响",
-   "summary_zh": "巴基斯坦气象局（PMD）周四表示，西风波很可能在1月2日和3日为该国西部及北部地区带来降雨和降雪。该波浪目前位于伊朗上空，预计将于周五晚间进入该国西部地区",
-   "place_zh": "巴基斯坦"
   },
   {
    "id": "7118bb3f949fb4d7",
@@ -19666,26 +19744,6 @@
    "place_zh": "新加坡"
   },
   {
-   "id": "05bc3f084c681b70",
-   "title": "Horse racetrack construction in Florida unearthed rhino fossils in 1984, yielding 480 specimens",
-   "summary": "Moss Acres preserved Aphelops rhinos, diverse Miocene horses and an early record of one-toed horses in North America.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/horse-racetrack-construction-in-florida-unearthed-rhino-fossils-in-1984-yielding-480-specimens-101798635959792.html",
-   "published_at": "2026-12-31T05:45:16Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Florida, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 27.8,
-   "lon": -81.7,
-   "title_zh": "1984年，在佛罗里达州的一处赛马场建设工程中，人们发现了犀牛化石，共出土480件标本",
-   "summary_zh": "莫斯阿克尔斯遗址保存了阿费洛普斯犀牛、多种中新世马类，以及北美地区早期单趾马的记录。",
-   "place_zh": "美国佛罗里达州"
-  },
-  {
    "id": "29024c0e7b78af87",
    "title": "Is 2027 the year the economy gets better?",
    "summary": "We survived until 2025. We stayed in the mix until 2026. But what about the coming 12 months?",
@@ -19706,26 +19764,6 @@
    "place_zh": "新西兰惠灵顿"
   },
   {
-   "id": "51f5fbc6b900f80e",
-   "title": "Pentagon seeks refined plans for possible Cuba attack on Guantanamo Bay after Trump's strike: Report",
-   "summary": "About 3,000 US troops are at the Guantanamo naval base, as per the Defence Department.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/pentagon-seeks-refined-plans-for-possible-cuba-attack-on-guantanamo-bay-after-trumps-strike-report-101798691134810.html",
-   "published_at": "2026-12-31T05:42:47Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.1,
-   "title_zh": "据报道，五角大楼正寻求制定更完善的计划，以应对特朗普发动打击后可能对关塔那摩湾发动的古巴攻击",
-   "summary_zh": "据国防部称，约有3,000名美军士兵驻扎在关塔那摩海军基地。",
-   "place_zh": "美国华盛顿"
-  },
-  {
    "id": "b59ef4f44ad77ea5",
    "title": "The Lives They Lived",
    "summary": "Remembering six people we lost in 2026 who changed how we see, hear and live.",
@@ -19744,46 +19782,6 @@
    "title_zh": "他们所经历的人生",
    "summary_zh": "缅怀2026年我们失去的六位人士——他们改变了我们看待世界、聆听世界以及生活的视角。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "3af855a994abb60f",
-   "title": "British woman who went missing in Los Angeles without phone or passport found safe; placed on mental health hold",
-   "summary": "Danielle “Dannii” Weightman, 25, was on a trip to Los Angeles from the UK when she vanished on December 24.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/british-woman-who-went-missing-in-los-angeles-without-phone-or-passport-found-safe-placed-on-mental-health-hold-101798694947149.html",
-   "published_at": "2026-12-31T05:41:34Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Los Angeles, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 34.1,
-   "lon": -118.2,
-   "title_zh": "在洛杉矶失踪、且未携带手机或护照的英国女性已被确认安全；目前处于心理健康状况观察管理状态",
-   "summary_zh": "25岁的丹妮尔·“丹妮伊”·韦特曼当时正从英国前往洛杉矶旅行，于12月24日失踪。",
-   "place_zh": "美国洛杉矶"
-  },
-  {
-   "id": "20e3aef4eb47f5f9",
-   "title": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
-   "summary": "Eltayib Hassan was in his room at the Al-Rabwa hotel when it was hit by a succession of drones, the Qatari broadcaster reported.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
-   "published_at": "2026-12-31T05:39:34Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Sudan",
-   "place_precision": "country",
-   "region": "非洲",
-   "lat": 12.9,
-   "lon": 30.0,
-   "title_zh": "半岛电视台称，一名摄影师在苏丹一家酒店遭无人机袭击中丧生",
-   "summary_zh": "据卡塔尔广播电视台报道，埃尔泰伊布·哈桑当时正在拉布瓦酒店的房间内，酒店随后遭到多架无人机接连袭击。",
-   "place_zh": "苏丹"
   },
   {
    "id": "c711e957d21f96ea",
