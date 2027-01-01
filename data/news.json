@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:29:43.962845Z",
+ "generated_at": "2027-01-01T06:44:13.938455Z",
  "sources": [
   {
    "source": "BBC",
@@ -11,7 +11,7 @@
    "source": "BBC",
    "channel": "Business",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "source": "BBC",
@@ -29,7 +29,7 @@
    "source": "BBC",
    "channel": "Science",
    "ok": true,
-   "count": 21
+   "count": 23
   },
   {
    "source": "BBC",
@@ -233,7 +233,7 @@
    "source": "The Straits Times",
    "channel": "Business",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "source": "SCMP",
@@ -245,13 +245,13 @@
    "source": "SCMP",
    "channel": "World",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "source": "SCMP",
    "channel": "Business",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "source": "Times of India",
@@ -281,7 +281,7 @@
    "source": "ABC News",
    "channel": "International",
    "ok": true,
-   "count": 25
+   "count": 18
   },
   {
    "source": "NBC News",
@@ -323,7 +323,7 @@
    "source": "Bloomberg",
    "channel": "Markets",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "source": "Bloomberg",
@@ -335,7 +335,7 @@
    "source": "Bloomberg",
    "channel": "Technology",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "source": "Sky News",
@@ -565,11 +565,234 @@
   },
   {
    "name": "比特币",
-   "price": 49272.23,
-   "change_pct": 0.63
+   "price": 49320.92,
+   "change_pct": 0.73
   }
  ],
  "items": [
+  {
+   "id": "22b7e829ae7916d7",
+   "title": "Why it's getting easier to end your subscriptions",
+   "summary": "Why it's getting easier to end your subscriptions",
+   "source": "BBC",
+   "channel": "Business",
+   "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T06:41:47Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "London, UK",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 51.5,
+   "lon": -0.1,
+   "title_zh": "为何取消订阅服务正变得越来越容易",
+   "summary_zh": "为何取消订阅服务正变得越来越容易",
+   "place_zh": "英国伦敦"
+  },
+  {
+   "id": "d36a5fc19ad3f5c3",
+   "title": "Zheng Qinwen’s AI start-up investment; IShowSpeed visits Malaysia: SCMP’s 7 highlights",
+   "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1. Chinese tennis",
+   "source": "SCMP",
+   "channel": "China",
+   "url": "https://www.scmp.com/news/world/article/3380037/zheng-qinwens-ai-start-investment-ishowspeed-visits-malaysia-scmps-7-highlights",
+   "published_at": "2027-01-01T06:41:29Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Hong Kong",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 22.3,
+   "lon": 114.2,
+   "title_zh": "郑钦文的人工智能初创企业获得投资；iShowSpeed访问马来西亚： SCMP 的7大亮点",
+   "summary_zh": "我们从本周香港、中国大陆、更广泛的亚洲地区及其他地区新闻中精选了七篇报道；这些报道引起了读者的共鸣，并为当前热点议题提供了视角。如果您想阅读更多我们的报道，请考虑订阅。1. 中国网球",
+   "place_zh": "香港"
+  },
+  {
+   "id": "f7cac6157775b2ea",
+   "title": "Meteor shower to light up sky",
+   "summary": "Meteor shower lights up sky",
+   "source": "BBC",
+   "channel": "Science",
+   "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T06:39:03Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "London, UK",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 51.5,
+   "lon": -0.1,
+   "title_zh": "流星雨将点亮夜空",
+   "summary_zh": "流星雨点亮夜空",
+   "place_zh": "英国伦敦"
+  },
+  {
+   "id": "97fd57bb8516fff9",
+   "title": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
+   "summary": "This is to be done in the first phase of the scheme; government has given administrative sanction for ₹555 crore",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-model-schools-in-10-districts-to-be-upgraded-as-perunthalaivar-kamarajar-school-of-excellence/article71879285.ece",
+   "published_at": "2027-01-01T06:37:40Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Tamil Nadu, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 11.1,
+   "lon": 78.7,
+   "title_zh": "泰米尔纳德邦政府示范学校将在这10个县升级为“佩伦塔拉伊瓦尔·卡马拉贾尔卓越学校”",
+   "summary_zh": "该升级工作将在该计划的第一阶段实施；政府已批准相关行政预算，金额为55.5亿卢比",
+   "place_zh": "印度泰米尔纳德邦"
+  },
+  {
+   "id": "c4167d483d797226",
+   "title": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+   "summary": "At least 26 others are reported missing; avalanche warnings have been issued for 12 J&K districts",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+   "published_at": "2027-01-01T06:36:45Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "查谟和克什米尔雪崩事件实时更新：8支陆军小队历经10小时徒步，抵达受雪崩影响的古雷兹村；107人获救",
+   "summary_zh": "另有至少26人被报告失踪；已向查谟和克什米尔12个县发布雪崩预警",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "c09e1a86f36c2a72",
+   "title": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
+   "summary": "The newly appointed JD(U) chief, however, added that the party will hold discussions and subsequently “things will move forward accordingly” in regard to the timing of his elevation and role",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/bihar/nishant-kumar-doing-well-as-bihar-health-minister-will-lead-party-in-future-jdu-chief-sanjay-jha/article71879297.ece",
+   "published_at": "2027-01-01T06:35:43Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Bihar, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 25.1,
+   "lon": 85.3,
+   "title_zh": "尼尚特·库马尔在比哈尔邦卫生部长任上表现良好，未来将领导该党：印度人民党（民主）党主席桑杰·贾表示",
+   "summary_zh": "不过，新任人民民主党（乌姆）党主席补充称，该党将就此展开讨论，随后“相关事宜将据此推进”——涉及其晋升时间及职责安排",
+   "place_zh": "印度比哈尔邦"
+  },
+  {
+   "id": "16d0f0ab4c011e1f",
+   "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
+   "summary": "In October, Home Minister ordered a probe into Divya’s decision as former Kannur district panchayat president to contract a private firm to construct modular toilets for ₹12 crore, allegedly without inviting open tenders",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece",
+   "published_at": "2027-01-01T06:34:13Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "监察部门就一起腐败案件传唤印度共产党（马克思主义）党领导人P.P.迪维亚",
+   "summary_zh": "10月，内政部长下令对迪维亚的决定展开调查：迪维亚曾以坎努尔县潘查亚特主席的身份，决定与一家私营公司签约，以12亿卢比建造模块化厕所；据称，该决定是在未公开招标的情况下作出的",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "8dd3e812b7e47e31",
+   "title": "Indian Presidential election to Assembly polls: Major upcoming events in 2027",
+   "summary": "Major national and global events in 2027: While India will witness Presidential election and Assembly polls in seven States, United Nations will see a new Secretary-General at its helm next year",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece",
+   "published_at": "2027-01-01T06:32:25Z",
+   "category": "政治",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "New York, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "印度总统选举与州议会选举：2027年即将发生的重大事件",
+   "summary_zh": "2027年的重大国内外事件：印度将举行总统选举，并在七个邦举行州议会选举；而联合国则将在明年迎来一位新任秘书长",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "fa5f3004915171a0",
+   "title": "Suicide by woman in Belagavi triggers demand for action against private finance companies that ‘harass farmers for loan repayment’",
+   "summary": "Shobha Hiremath (52), a resident of Kokatanur village in Belagavi district, was found dead in her home on December 31",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/karnataka/suicide-by-woman-in-belagavi-triggers-demand-for-action-against-private-finance-companies-that-harass-farmers-for-loan-repayment/article71876672.ece",
+   "published_at": "2027-01-01T06:30:59Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "贝拉加维一名女性自杀事件引发公众呼吁：应采取行动打击私人金融公司——这些公司“骚扰农民，迫使他们偿还贷款”",
+   "summary_zh": "肖巴·希雷马特（52岁）是贝拉加维县科卡塔努尔村的居民，于12月31日在家中被发现身亡",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "e9881d7389a2700c",
+   "title": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
+   "summary": "Hong Kong commercial banks could increase interest rates again in 2027, while the US Federal Reserve is expected to press ahead with an interest-rate increase of up to half a percentage point this year, which is set to raise the city’s cost of funding, according to analysts. The ",
+   "source": "SCMP",
+   "channel": "Business",
+   "url": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+   "published_at": "2027-01-01T06:30:09Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "分析师称，香港预计2027年将出现更多次利率上调，融资成本也将随之上升",
+   "summary_zh": "分析师表示，香港商业银行可能于2027年再次上调利率；与此同时，美国联邦储备委员会预计将在今年继续推进加息，幅度最高可达0.5个百分点。此举预计将推高香港的融资成本。",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "c3d8c40b49056869",
+   "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "summary": "One exploit could steal web traffic data that might allow hackers to log into a target's accounts without a password or additional authentication.",
+   "source": "The Japan Times",
+   "channel": "All",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "published_at": "2027-01-01T06:30:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Tokyo, Japan",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 35.7,
+   "lon": 139.7,
+   "also_sources": [
+    "The Straits Times"
+   ],
+   "title_zh": "研究人员表示，黑客正争相将近期发现的iOS漏洞转化为攻击武器",
+   "summary_zh": "其中一种漏洞利用手段可能窃取网络流量数据，从而使黑客能够在无需密码或额外身份验证的情况下登录目标账户。",
+   "place_zh": "日本东京"
+  },
   {
    "id": "7e37990f04b6c759",
    "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
@@ -589,6 +812,46 @@
    "title_zh": "洛斯·洛博斯乐队联合创始人路易·佩雷斯逝世，享年73岁",
    "summary_zh": "这支乐队最为人熟知的是其对墨西哥民歌《拉·班巴》的演绎——该版本曾登顶音乐排行榜。数十年来，该乐队凭借能够诠释墨西哥裔美国人生存体验的音乐取得了巨大成功。",
    "place_zh": "墨西哥"
+  },
+  {
+   "id": "53d1f340aa20b772",
+   "title": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
+   "summary": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, that those deployed in combat zones be immediately withdrawn, and that families be provided regular and transparent information about their whereabouts",
+   "source": "The Hindu",
+   "channel": "International",
+   "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece",
+   "published_at": "2027-01-01T06:25:32Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Russia",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 61.5,
+   "lon": 105.3,
+   "summary_zh": "抗议者要求查明所有受影响的印度人的下落并确保其安全；要求立即撤出部署在战斗地区的人员；并要求家属能够获得关于亲人下落的定期且透明的信息。",
+   "title_zh": "被困于俄罗斯军队服役中的印度人亲属在德里拉姆利拉广场举行抗议，呼吁其亲人安全返回",
+   "place_zh": "俄罗斯"
+  },
+  {
+   "id": "2f31609fbe9ab43e",
+   "title": "Bank holiday today: Are banks open or closed on January 1?",
+   "summary": "Bank branches will remain closed in eight states on January 1, 2027. Read further to check the list.",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
+   "published_at": "2027-01-01T06:25:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "今天是银行假日：1月1日银行会营业还是停业？",
+   "summary_zh": "2027年1月1日，八个州的银行网点将继续关闭。请继续阅读以查看该清单。",
+   "place_zh": "印度钦奈"
   },
   {
    "id": "8e585b6ca01637b0",
@@ -631,26 +894,6 @@
    "place_zh": "英国英格兰"
   },
   {
-   "id": "53d1f340aa20b772",
-   "title": "Families of Indians trapped in Russian military service protest at Ramlila Maidan, seek safe return of loved ones",
-   "summary": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, that those deployed in combat zones be immediately withdrawn, and that families be provided regular and transparent information about their whereabouts",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece",
-   "published_at": "2027-01-01T06:17:23Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Russia",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 61.5,
-   "lon": 105.3,
-   "title_zh": "被困在俄罗斯军队服役中的印度人家属在拉姆利拉广场举行抗议，呼吁让亲人安全返回",
-   "summary_zh": "抗议者要求查明所有受影响的印度人的下落并确保其安全；要求立即撤出部署在战斗地区的人员；并要求家属能够获得关于亲人下落的定期且透明的信息。",
-   "place_zh": "俄罗斯"
-  },
-  {
    "id": "d2a1a93d2423f510",
    "title": "See how the world’s biggest cities rang in the new year",
    "summary": "From Beijing to Berlin, London to Los Angeles, revellers around the world welcomed 2027 with fireworks and, in the case of Ukraine and Russia, a new year ceasefire.",
@@ -689,6 +932,26 @@
    "title_zh": "2027年可能撼动华尔街的不可预见风险",
    "summary_zh": "过去12个月里，战争、政治动荡与企业丑闻令投资者感到不安。2027年，哪些不可预见的风险可能撼动华尔街？奥利维亚·莱维厄对此作出解读。（来源：彭博社）",
    "place_zh": "美国纽约"
+  },
+  {
+   "id": "e3b9f48a9fa031dd",
+   "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+   "summary": "India had about 1.8 crore D-PNG connection households until October 31, 2026",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
+   "published_at": "2027-01-01T06:15:15Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "India",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 21.1,
+   "lon": 78.4,
+   "title_zh": "对于每户未达到规定目标的室内管道燃气连接户，CGD将被处以750卢比的罚款",
+   "summary_zh": "截至2026年10月31日，印度拥有D-PNG连接的家庭约为1.8千万户",
+   "place_zh": "印度"
   },
   {
    "id": "d8b89d6eef756bbc",
@@ -832,26 +1095,6 @@
    "title_zh": "喀拉拉邦一位神父的基层住房援助事业正如何扩展至恰蒂斯加尔邦",
    "summary_zh": "伊杜基地区的加普钦会神父吉乔·库里安神父及其团队，在2018年8月喀拉拉邦洪灾之后发起了这项住房援助运动",
    "place_zh": "印度钦奈"
-  },
-  {
-   "id": "e3b9f48a9fa031dd",
-   "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
-   "summary": "India had about 1.8 crore D-PNG connection households until October 31, 202",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
-   "published_at": "2027-01-01T06:10:18Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "India",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 21.1,
-   "lon": 78.4,
-   "title_zh": "对于每户未达到规定目标的室内管道燃气连接户，CGD将被处以750卢比的罚款",
-   "summary_zh": "截至202年10月31日，印度约有180万户已接入室内管道燃气的家庭",
-   "place_zh": "印度"
   },
   {
    "id": "ec0531b15f074dde",
@@ -1762,26 +2005,6 @@
    "title_zh": "（第三LD）韩国12月月度出口额达1413亿美元，芯片销量创历史新高",
    "summary_zh": "韩联社首尔1月1日电韩国出口额同比增长一倍多",
    "place_zh": "韩国"
-  },
-  {
-   "id": "37cb33b650603af0",
-   "title": "RBI Ramps Up Cybersecurity Measures to Shield Indian Banks",
-   "summary": "India’s central bank is stepping up efforts to shield the nation’s financial system from cyberattacks, conducting simulated attacks and helping smaller lenders strengthen their defenses.",
-   "source": "Bloomberg",
-   "channel": "Technology",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-ramps-up-cybersecurity-measures-to-shield-indian-banks",
-   "published_at": "2027-01-01T05:38:21Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "India",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 21.1,
-   "lon": 78.4,
-   "title_zh": "印度储备银行加强网络安全措施，以保护印度银行",
-   "summary_zh": "印度中央银行正加大力度，旨在保护该国金融体系免受网络攻击；银行正在开展模拟攻击演练，并协助规模较小的贷款机构强化防御能力。",
-   "place_zh": "印度"
   },
   {
    "id": "385ae243d797dd6d",
@@ -3369,26 +3592,6 @@
    "place_zh": "伊斯兰阿巴德，巴基斯坦"
   },
   {
-   "id": "c4167d483d797226",
-   "title": "J&K avalanche LIVE updates: Army teams reach avalanche-hit Gurez; death toll at 31",
-   "summary": "At least 25 others are reported missing; avalanche warnings have been issued for 12 J&K districts",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-   "published_at": "2027-01-01T04:22:36Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "查谟和克什米尔雪崩实时更新：陆军小队抵达受雪崩影响的古雷兹；死亡人数已达31人",
-   "summary_zh": "另有至少25人被报告失踪；已向查谟和克什米尔12个地区发布雪崩预警",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "1fc15fe1994d74e6",
    "title": "NZ companies not treating data like the taonga it is, Māori cyber security expert says",
    "summary": "Non-profit organisations are particularly struggling to deal with cyber attacks, Duat Security founder Denise Carter-Bennett says.",
@@ -3510,7 +3713,7 @@
   },
   {
    "id": "5aebd99fc2c597c0",
-   "title": "France New Year bonfire blast injures 20",
+   "title": "France New Year bonfire blast injures 23",
    "summary": "The injuries were caused by “flying glass or ruptured eardrums”, said the prefecture.",
    "source": "The Straits Times",
    "channel": "World",
@@ -3524,11 +3727,8 @@
    "region": "欧洲",
    "lat": 46.6,
    "lon": 2.5,
-   "also_sources": [
-    "Hindustan Times"
-   ],
-   "title_zh": "法国新年篝火晚会发生爆炸，20人受伤",
    "summary_zh": "省府表示，伤势系“飞溅的玻璃碎片或鼓膜破裂”所致。",
+   "title_zh": "法国新年篝火庆典发生爆炸，23人受伤",
    "place_zh": "法国"
   },
   {
@@ -3590,6 +3790,26 @@
    "title_zh": "斯塔克将专注于白球板球赛事，测试赛仍是其优先事项",
    "summary_zh": "米切尔·斯塔克已宣布，他希望至少继续参加至明年夏季的测试赛；此前，这位快速投球手透露，计划在本届世界杯结束后退出一日制国际赛。",
    "place_zh": "澳大利亚堪培拉"
+  },
+  {
+   "id": "81bf1295eafbcfcd",
+   "title": "France New Year bonfire blast injures 20, six in critical condition",
+   "summary": "The blast shattered windows in buildings surrounding a sports field in Montataire around 70 kilometres (40 miles) north of Paris.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/france-new-year-bonfire-blast-injures-20-six-in-critical-condition-101798776315065.html",
+   "published_at": "2027-01-01T04:10:05Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "France",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 46.6,
+   "lon": 2.5,
+   "title_zh": "法国新年篝火庆典发生爆炸，20人受伤，其中6人伤势危重",
+   "summary_zh": "爆炸发生于蒙塔泰里一处体育场周边的建筑物中，爆炸冲击波震碎了这些建筑的窗户。该地位于巴黎以北约70公里（40英里）处。",
+   "place_zh": "法国"
   },
   {
    "id": "4dad684349fe4e47",
@@ -3816,7 +4036,7 @@
   },
   {
    "id": "b9c856600e8373d6",
-   "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+   "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
    "source": "BBC",
    "channel": "Science",
@@ -3830,8 +4050,8 @@
    "region": "全球",
    "lat": 51.5,
    "lon": -0.1,
-   "title_zh": "“埃里克”风暴将带来降雪与强风；新年当天，英国部分地区已发布相关预警",
    "summary_zh": "在人们庆祝新年之际，预报显示将出现降雪、结冰及强风天气。",
+   "title_zh": "“埃里克”风暴带来降雪并伴有强风；英国部分地区已于新年当天发布预警",
    "place_zh": "英国伦敦"
   },
   {
@@ -4096,26 +4316,6 @@
    "title_zh": "为何迈阿密成为Medicaid计划自闭症治疗支出激增的中心",
    "summary_zh": "在美国接受自闭症治疗的Medicaid计划患者中，近十分之一来自迈阿密—戴德县。欺诈行为与“代人照看婴儿”等现象，共同导致了这一“异常现象”。",
    "place_zh": "迈阿密，美国"
-  },
-  {
-   "id": "2f31609fbe9ab43e",
-   "title": "Bank holiday today: Are banks open or closed on January 1?",
-   "summary": "Bank branches will remain closed in eight cities on January 1, 2027. Read further to check the list.",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
-   "published_at": "2027-01-01T03:54:46Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "今天是银行假日：1月1日银行会营业还是停业？",
-   "summary_zh": "2027年1月1日，八座城市的银行分支机构将保持关闭。请继续阅读以查看具体名单。",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "94ce050978de6ede",
@@ -4892,26 +5092,6 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "7bdd342e5cce1dad",
-   "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
-   "summary": "India’s economy is strong enough to withstand December’s jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown.",
-   "source": "Bloomberg",
-   "channel": "Markets",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
-   "published_at": "2027-01-01T03:11:59Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "India",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 21.1,
-   "lon": 78.4,
-   "title_zh": "印度储备银行行长认为，利率上调对印度经济增长的影响有限",
-   "summary_zh": "印度储备银行行长桑贾伊·马尔霍特拉表示，印度经济实力足以应对12月的大幅利率上调；他淡化了有关经济增长可能放缓的担忧。",
-   "place_zh": "印度"
-  },
-  {
    "id": "fd3f081bc98ba2a8",
    "title": "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission",
    "summary": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
@@ -5306,26 +5486,6 @@
    "place_zh": "克什米尔"
   },
   {
-   "id": "fd8df03d41846a33",
-   "title": "Firing incidents, extortion and death threats put Bollywood’s security under spotlight in 2026",
-   "summary": "From attacks targeting Rohit Shetty, Tiger Shroff and Ekta Kapoor’s Balaji Telefilms to extortion demands against prominent actors, the year saw several incidents allegedly linked to the Lawrence Bishnoi syndicate",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/maharashtra/firing-incidents-extortion-and-death-threats-put-bollywoods-security-under-spotlight-in-2026/article71877713.ece",
-   "published_at": "2027-01-01T02:43:46Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "枪击事件、勒索行为及死亡威胁：2026年，宝莱坞安保问题成为关注焦点",
-   "summary_zh": "从针对罗希特·谢蒂、泰格·肖夫以及埃克塔·卡普尔旗下Balaji Telefilms的袭击，到针对知名演员的勒索要求，这一年发生了多起事件，据称均与劳伦斯·比什诺伊犯罪集团有关",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "f2b60a4d59ed883e",
    "title": "California's Rose Parade postponed for first time ever over relentless storm",
    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
@@ -5447,26 +5607,6 @@
    "title_zh": "特朗普将美国对加拿大汽车及汽车零部件的关税上调至35%",
    "summary_zh": "特朗普总统表示，提高关税旨在应对加拿大对美国汽车产业征收的关税。",
    "place_zh": "加拿大"
-  },
-  {
-   "id": "e4dcd3f8029d1315",
-   "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
-   "summary": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
-   "published_at": "2027-01-01T02:34:27Z",
-   "category": "经济",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "USTR Greer指出，与印度达成贸易协议是2026年取得的若干切实成果之一",
-   "summary_zh": "印度总理纳伦德拉·莫迪与特朗普先生于12月14日在迈阿密G20峰会期间宣布，双边临时贸易协定谈判已基本达成共识。",
-   "place_zh": "美国华盛顿"
   },
   {
    "id": "eae72e41d25db7d4",
@@ -5607,26 +5747,6 @@
    "title_zh": "特朗普将加拿大汽车关税上调至35%；马克·卡尼誓言将采取报复性措施",
    "summary_zh": "该公告发布之际，白宫本周已接连采取一系列举措，提高对进口商品的贸易壁垒，且这些举措可能推高美国消费者的成本。",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "b6cabd45537deef7",
-   "title": "December avalanches unusual for J&K’s Gurez; 65% of past incidents occurred in February–March: Expert",
-   "summary": "He said Gurez and adjoining areas have historically been vulnerable to snow avalanches owing to their peculiar topography, steep slopes and heavy winter snow",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/december-avalanches-unusual-for-gurez-with-65incidents-reported-in-feb-march-in-past-prof-romshoo/article71877589.ece",
-   "published_at": "2027-01-01T02:25:38Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "专家指出：12月发生雪崩在克什米尔-查谟和拉克什纳地区的古雷兹地区实属罕见；过去发生的雪崩事件中，有65%发生在2月至3月期间。",
-   "summary_zh": "他表示，古雷兹及邻近地区历来易受雪崩威胁，这源于该地区独特的地形、陡峭的坡面以及冬季积雪量大",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "5c2a08e289407159",
@@ -5853,26 +5973,6 @@
    "place_zh": "韩国"
   },
   {
-   "id": "ae0ce3d4cb4f497e",
-   "title": "Maharashtra Census 2027: self-registration from January 10, enumerator visits from January 25",
-   "summary": "For families that do not use self-enumeration, enumerators will collect information during visits at homes, Dr. Nirupama Dange, Director of Census Operations for Maharashtra, said",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-census-2027-self-registration-from-january-10-enumerator-visits-from-january-25/article71875943.ece",
-   "published_at": "2027-01-01T02:00:44Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Maharashtra, India",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 19.7,
-   "lon": 75.7,
-   "title_zh": "马哈拉施特拉邦2027年人口普查：自报登记将于1月10日开始，普查员上门访问将于1月25日开始",
-   "summary_zh": "对于不采用自报登记方式的家庭，普查员将在上门访问期间收集信息，马哈拉施特拉邦人口普查运营主任尼鲁帕玛·丹格博士表示。",
-   "place_zh": "印度马哈拉施特拉邦"
-  },
-  {
    "id": "ed942f3a1fac3971",
    "title": "Ambition, tragedy, reforms and the milestones that defined the year in Hong Kong",
    "summary": "Hong Kong made substantial strides last year, from drafting its first five-year plan and posting solid economic growth to breaking ground on major Northern Metropolis infrastructure. Some breakthroughs grew out of ambition, while others were forged in tragedy and crisis. The Sout",
@@ -5951,29 +6051,6 @@
    "title_zh": "工作犬的“魔法”让这位昆士兰州牧牛女的生活更轻松",
    "summary_zh": "来认识一下阿曼达·洛德——这位来自昆士兰中部的牧牛女。她正将对工作犬的热情从牧场带入电视荧屏，成为ABC电视台《Muster Dogs》第五季的参赛者之一。",
    "place_zh": "澳大利亚堪培拉"
-  },
-  {
-   "id": "10604b1905d0fa77",
-   "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-   "summary": "The next steps for evacuating U.S. Embassy staff are unclear, and Cuban Deputy Foreign Minister Cossío said that he was unaware of any plans by the U.S. government to send a military plane to evacuate embassy personnel",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
-   "published_at": "2027-01-01T02:00:00Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Havana, Cuba",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 23.1,
-   "lon": -82.4,
-   "also_sources": [
-    "Globe and Mail"
-   ],
-   "title_zh": "古巴发出信号，表明在美国发动打击之后对话的可能性正在显现；与此同时，哈瓦那地区的军事存在正日益增强",
-   "summary_zh": "关于撤离美国大使馆工作人员的后续步骤，目前尚不明确；古巴副外长科西奥表示，他尚未获悉美国政府有任何派遣军用飞机来撤离大使馆工作人员的计划",
-   "place_zh": "古巴哈瓦那"
   },
   {
    "id": "2df8c54ec18c4912",
@@ -6380,7 +6457,7 @@
    "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
    "summary": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht.",
    "source": "Bloomberg",
-   "channel": "Markets",
+   "channel": "Politics",
    "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
    "published_at": "2027-01-01T01:23:40Z",
    "category": "政治",
@@ -7636,26 +7713,6 @@
    "place_zh": "丹麦"
   },
   {
-   "id": "bcb7060c9d869c47",
-   "title": "Energy bills rise for millions as new price cap kicks in",
-   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-   "source": "BBC",
-   "channel": "Business",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2027-01-01T00:03:35Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "London, UK",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 51.5,
-   "lon": -0.1,
-   "title_zh": "随着新的价格上限正式生效，数百万人的能源账单将上涨",
-   "summary_zh": "费用将上涨26%，但将有超过2000万户家庭获得一笔100英镑的一次性补助。",
-   "place_zh": "英国伦敦"
-  },
-  {
    "id": "0a3e7a7970193728",
    "title": "Top headlines in major S. Korean newspapers",
    "summary": "SEOUL, Jan. 1 (Yonhap) -- The following are the top headlines in major South Kor...",
@@ -8180,6 +8237,7 @@
    "also_sources": [
     "Hindustan Times",
     "The Guardian",
+    "Al Jazeera",
     "NBC News"
    ],
    "title_zh": "美国环保署署长李·泽尔丁被任命为美国驻联合国大使代理。",
@@ -9147,7 +9205,6 @@
    "lat": 40.7,
    "lon": -74.0,
    "also_sources": [
-    "Al Jazeera",
     "Axios"
    ],
    "title_zh": "特朗普任命李·泽尔丁暂任联合国大使",
@@ -10246,6 +10303,9 @@
    "region": "非洲",
    "lat": 12.9,
    "lon": 30.0,
+   "also_sources": [
+    "BBC"
+   ],
    "title_zh": "联合国谴责苏丹无人机袭击事件：该袭击导致半岛电视台摄像师身亡",
    "summary_zh": "联合国发言人斯特凡·杜贾里克谴责了在苏丹一家酒店发生的无人机袭击事件；此次袭击导致一名半岛电视台摄像师丧生。",
    "place_zh": "苏丹"
@@ -12304,6 +12364,26 @@
    "title_zh": "以色列军队军官因加沙“人盾”指控而接受质询",
    "summary_zh": "以色列当局从未承认过这种做法，但表示过去曾因此类指控启动过数起调查。",
    "place_zh": "以色列"
+  },
+  {
+   "id": "4c0bab2f2f886636",
+   "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+   "summary": "The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal Reserve interest-rate increases.",
+   "source": "Bloomberg",
+   "channel": "Markets",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
+   "published_at": "2026-12-31T18:54:30Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "美元继续上涨，升至2025年3月以来最高水平",
+   "summary_zh": "在这一年最后一天，美元继续上涨，达到2025年3月以来的最高水平。油价飙升加剧了人们对通胀的担忧，并进一步强化了市场对美联储将再度上调利率的预期。",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "b4a902b8bb9a915a",
@@ -14554,9 +14634,6 @@
    "region": "非洲",
    "lat": 12.9,
    "lon": 30.0,
-   "also_sources": [
-    "BBC"
-   ],
    "title_zh": "半岛电视台摄影师在苏丹一家酒店遭无人机袭击中丧生",
    "summary_zh": "联合国人权事务高级专员谴责此次袭击，并表示必须追究肇事者的责任",
    "place_zh": "苏丹"
@@ -14580,26 +14657,6 @@
    "title_zh": "特朗普对精炼铜进口商品征收15%的关税",
    "summary_zh": "白宫周三宣布，美国将于2027年对精炼铜进口商品征收15%的关税，并补充表示该关税税率将于2028年上调至30%。白宫援引对美国依赖海外铜精炼产业的担忧，宣布",
    "place_zh": "美国"
-  },
-  {
-   "id": "db6651940c5e387d",
-   "title": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say",
-   "summary": "The exploits could compromise the security of hundreds of millions of iPhones, say researchers.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/united-states/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-researchers-say",
-   "published_at": "2026-12-31T15:35:00Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Singapore",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 1.35,
-   "lon": 103.8,
-   "title_zh": "研究人员表示，黑客正竞相将近期发现的iOS漏洞转化为攻击武器",
-   "summary_zh": "研究人员表示，这些漏洞利用手段可能危及数亿部iPhone的安全。",
-   "place_zh": "新加坡"
   },
   {
    "id": "f6857b5c17d1995b",
@@ -14780,26 +14837,6 @@
    "title_zh": "观看：纽约市警察局加强安保部署，确保新年庆祝活动安全有序",
    "summary_zh": "时代广场及纽约市各处已设置路障，并实施道路封闭；警方与相关部门正准备确保新年庆祝活动安全进行。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "fde840c2dc30c2d1",
-   "title": "France’s ID Card Agency Suspends Site After Cyberattack",
-   "summary": "France’s Interior Ministry suspended services on the website of the agency that manages identification documents on Thursday after the latest in a wave of cyberattacks enabled by AI.",
-   "source": "Bloomberg",
-   "channel": "Politics",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
-   "published_at": "2026-12-31T15:20:54Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "France",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 46.6,
-   "lon": 2.5,
-   "title_zh": "法国身份证件管理局在遭遇网络攻击后暂停网站服务",
-   "summary_zh": "法国内政部于周四暂停了负责管理身份证明文件的法国身份证件管理局网站服务。此次事件是近期一系列由人工智能驱动的网络攻击中的最新一例。",
-   "place_zh": "法国"
   },
   {
    "id": "74784d527d6f4442",
@@ -16102,26 +16139,6 @@
    "title_zh": "俄罗斯与乌克兰进入为期两天的新年停火期，双方预计将交换更多战俘",
    "summary_zh": "俄罗斯与乌克兰已启动为期48小时的停火协议，以庆祝新年，并互换释放了700名战俘",
    "place_zh": "乌克兰"
-  },
-  {
-   "id": "b7c2ad67465ca2fb",
-   "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
-   "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
-   "source": "ABC News",
-   "channel": "International",
-   "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
-   "published_at": "2026-12-31T13:06:14Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Hungary",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 47.2,
-   "lon": 19.5,
-   "title_zh": "一名男子在匈牙利涉嫌因种族主义威胁而枪击一名9岁罗姆族女孩，致其死亡",
-   "summary_zh": "一名56岁男子在匈牙利西南部枪击并杀害了一名9岁罗姆族女孩",
-   "place_zh": "匈牙利"
   },
   {
    "id": "dcf468b84e5052de",
@@ -18210,6 +18227,26 @@
    "place_zh": "美国旧金山"
   },
   {
+   "id": "bde65f5fecb20cbd",
+   "title": "South Korea considers cybersecurity agency amid hacking wave",
+   "summary": "Cybersecurity responsibilities are currently divided among several ministries and agencies.",
+   "source": "The Straits Times",
+   "channel": "Asia",
+   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-considers-cybersecurity-agency-amid-hacking-wave",
+   "published_at": "2026-12-31T10:30:00Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "South Korea",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 36.5,
+   "lon": 127.9,
+   "title_zh": "韩国正考虑设立网络安全机构，以应对黑客攻击频发的形势",
+   "summary_zh": "目前，网络安全职责由多个政府部门和机构共同承担。",
+   "place_zh": "韩国"
+  },
+  {
    "id": "93b288af7839dfb7",
    "title": "Trump hits refined copper imports with 15% tariff",
    "summary": "Global copper prices surged following US President Donald Trump's tariff announcement, raising concerns over tighter supplies and higher costs for manufacturers worldwide.",
@@ -18472,26 +18509,6 @@
    "title_zh": "韩国银行在第三季度通过市场平抑操作购入规模创纪录的180亿美元",
    "summary_zh": "首尔，12月31日（韩联社）——韩国银行周四表示，已净购入……",
    "place_zh": "韩国首尔"
-  },
-  {
-   "id": "8863d0fc6419b502",
-   "title": "Retired Chinese forensic doctor unafraid of bounty, turns decades of lessons into bestsellers",
-   "summary": "A veteran Chinese forensic doctor says he has a bounty on his head for daring to speak the truth, but insists he is unafraid because he has “lived a fulfilling life.” Liu Liang, 65, retired from the Department of Forensic Medicine at Huazhong University of Science and Technology ",
-   "source": "SCMP",
-   "channel": "China",
-   "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3379957/retired-chinese-forensic-doctor-unafraid-bounty-turns-decades-lessons-bestsellers",
-   "published_at": "2026-12-31T10:05:06Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "China",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 35.0,
-   "lon": 104.9,
-   "title_zh": "一位已退休的中国法医医生不惧悬赏追捕，将数十年来的执业经验转化为畅销书",
-   "summary_zh": "一位资深中国法医医生表示，由于他敢于说出真相，有人悬赏要他的命；但他坚称自己并不害怕，因为“他过上了充实的人生”。65岁的刘良已从华中科技大学法医学系退休",
-   "place_zh": "中国"
   },
   {
    "id": "233e3f0312fbf31d",
@@ -20678,26 +20695,6 @@
    "title_zh": "韩国银行工会成员及其他机构员工举行集会，抗议政府搬迁计划",
    "summary_zh": "首尔，12月31日（韩联社）——韩国银行（BOK）的工会成员与另外五家机构的员工……",
    "place_zh": "韩国首尔"
-  },
-  {
-   "id": "81bd32e26257f402",
-   "title": "US embassy says Americans in Cuba should consider departing the island",
-   "summary": "Several airlines suspended flights following Monday's US military strikes in Cuba, although some services have since resumed.",
-   "source": "Channel NewsAsia",
-   "channel": "World",
-   "url": "https://www.channelnewsasia.com/world/us-embassy-says-americans-cuba-should-consider-leaving-6744226",
-   "published_at": "2026-12-31T05:28:28Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Cuba",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 21.5,
-   "lon": -77.8,
-   "title_zh": "美国大使馆表示在古巴的美国人应该考虑离开该岛",
-   "summary_zh": "周一美国对古巴进行军事打击后，几家航空公司暂停了航班，但部分服务已恢复。",
-   "place_zh": "古巴"
   },
   {
    "id": "3c8a3b89506501ca",
