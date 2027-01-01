@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:24:05.965273Z",
+ "generated_at": "2027-01-01T22:44:29.872977Z",
  "sources": [
   {
    "source": "BBC",
@@ -35,7 +35,7 @@
    "source": "BBC",
    "channel": "Asia",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "source": "BBC",
@@ -113,7 +113,7 @@
    "source": "DW",
    "channel": "All",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "source": "DW",
@@ -125,7 +125,7 @@
    "source": "The New York Times",
    "channel": "World",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "source": "The New York Times",
@@ -161,7 +161,7 @@
    "source": "The New York Times",
    "channel": "Americas",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "source": "The New York Times",
@@ -203,7 +203,7 @@
    "source": "NPR",
    "channel": "World",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "source": "NPR",
@@ -233,7 +233,7 @@
    "source": "The Straits Times",
    "channel": "Business",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "SCMP",
@@ -341,7 +341,7 @@
    "source": "Sky News",
    "channel": "World",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "source": "Sky News",
@@ -426,8 +426,9 @@
   {
    "source": "UN News",
    "channel": "All",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "count": 0,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "Channel NewsAsia",
@@ -506,7 +507,7 @@
    "source": "Defense One",
    "channel": "All",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "source": "TechCrunch",
@@ -565,11 +566,274 @@
   },
   {
    "name": "比特币",
-   "price": 47889.18,
-   "change_pct": -2.2
+   "price": 47469.62,
+   "change_pct": -3.05
   }
  ],
  "items": [
+  {
+   "id": "0acb098d0fab43a2",
+   "title": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+   "summary": "NPR's Ailsa Chang speaks with American University Professor William LeoGrande about the Trump administration's pressure on the Cuban economy and government through the years.",
+   "source": "NPR",
+   "channel": "Politics",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
+   "published_at": "2027-01-01T22:42:56Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "在下令对古巴发动打击之前，特朗普已持续加大对该岛国的压力",
+   "summary_zh": "NPR记者艾尔萨·张采访美国大学教授威廉·莱奥格兰德，探讨特朗普政府多年来对古巴经济和政府施加的压力。",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "23e37f011733a516",
+   "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+   "summary": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+   "source": "NPR",
+   "channel": "World",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+   "published_at": "2027-01-01T22:42:49Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Georgia",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 42.3,
+   "lon": 43.7,
+   "title_zh": "数十年来，这位雕塑家一直在巨大的岩石上雕刻格鲁吉亚名人的面容",
+   "summary_zh": "在格鲁吉亚共和国与俄罗斯接壤的边境附近，一位雕塑家已花费40年时间，用石材雕刻其杰出同胞的纪念性雕像。",
+   "place_zh": "美国佐治亚州"
+  },
+  {
+   "id": "dd247e25d8c8fee6",
+   "title": "Why Adelaide 36ers' shock coaching call is paying dividends",
+   "summary": "Adelaide has managed four wins from four under new coach Marko Marinović. With 11 games left, the 36ers are in a race against the clock to prove sacking Trevor Gleeson was the right call.",
+   "source": "ABC Australia",
+   "channel": "Just In",
+   "url": "https://www.abc.net.au/news/2027-01-02/adelaide-36ers-under-new-coach-marko-marinovic/107547916",
+   "published_at": "2027-01-01T22:40:58Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Adelaide, Australia",
+   "place_precision": "city",
+   "region": "大洋洲",
+   "lat": -34.9,
+   "lon": 138.6,
+   "title_zh": "阿德莱德36ers队的意外教练任命为何正带来成效",
+   "summary_zh": "在新任教练马尔科·马里诺维奇的带领下，阿德莱德队在四场比赛中取得了四场胜利。在还剩11场比赛的情况下，36ers队正与时间赛跑，力求证明裁掉特雷弗·格利森是正确的决定。",
+   "place_zh": "澳大利亚阿德莱德"
+  },
+  {
+   "id": "c8dc1f40ee6827dc",
+   "title": "Unlikely friends with a pigeon 'obsession' hope to get club off the ground",
+   "summary": "While the number of pigeon fanciers is dwindling across the nation, two unlikely friends are hoping to establish an official club in the Northern Territory to spread the good word about the birds.",
+   "source": "ABC Australia",
+   "channel": "Just In",
+   "url": "https://www.abc.net.au/news/2027-01-02/nt-pigeon-racing-enthusiasts-hope-to-establish-official-club/107543802",
+   "published_at": "2027-01-01T22:38:03Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Canberra, Australia",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": -35.3,
+   "lon": 149.1,
+   "title_zh": "两位出人意料的朋友因对鸽子“痴迷”而结缘，如今正希望成立一个鸽类俱乐部，让这项爱好得以蓬勃发展",
+   "summary_zh": "尽管全美范围内的鸽友人数正不断减少，但两位出人意料的朋友正希望在北领地成立一个正式的鸽类俱乐部，以推广人们对这种鸟类的兴趣。",
+   "place_zh": "澳大利亚堪培拉"
+  },
+  {
+   "id": "d5cb1ad9f048c1f0",
+   "title": "Severe storm washes out New Year celebrations across California",
+   "summary": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.",
+   "source": "DW",
+   "channel": "All",
+   "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
+   "published_at": "2027-01-01T22:38:00Z",
+   "category": "灾害",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "强风暴重创加利福尼亚州，新年庆祝活动被迫中断",
+   "summary_zh": "一场猛烈风暴袭击加利福尼亚州，引发突发性洪水、泥石流、停电以及强降雪。极端天气还导致玫瑰碗赛事及其年度游行被迫推迟——这是前所未有的情况。",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
+   "id": "5759963d27ad1c9d",
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "summary": "Jan 1 - Sweeping new restrictions on Chinese access to sensitive American computer chip technology are likely to become law if President Donald Trump sticks to a pledge not to veto the measure, risking renewed trade tensions between the world's two biggest economies.",
+   "source": "The Straits Times",
+   "channel": "Asia",
+   "url": "https://www.straitstimes.com/asia/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions",
+   "published_at": "2027-01-01T22:36:05Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "China",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 35.0,
+   "lon": 104.9,
+   "also_sources": [
+    "Channel NewsAsia"
+   ],
+   "title_zh": "美国对中国芯片出口的限制措施即将正式生效，或将引发贸易紧张局势再度升级",
+   "summary_zh": "1月1日——针对中国获取美国敏感级计算机芯片技术的全面新限制措施，很可能会正式生效；前提是总统唐纳德·特朗普遵守其承诺，不否决该法案。此举或将导致全球两大经济体之间的贸易紧张局势再度升温。",
+   "place_zh": "中国"
+  },
+  {
+   "id": "25fb652cacfc7504",
+   "title": "81-year-old widower agreed to sell home for $4 million, then backed out; judges order new hearing",
+   "summary": "David Pellone agreed to sell his California home for $4 million after meeting a buyer. He backed out after higher offers, alleging the buyer and broker pressured him to sign. Pellone argued undue influence and California Elder Abuse Act violations made the agreement unenforceable",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/us/an-81-year-old-california-widower-agreed-to-sell-his-home-of-over-40-years-for-4-million-after-an-agent-knocked-on-his-door-higher-offers-followed-he-refused-to-go-ahead-and-judges-have-now-ordered-a-new-hearing/articleshow/137190797.cms",
+   "published_at": "2027-01-01T22:32:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "81岁丧偶男子同意以400万美元出售住宅，随后又反悔；法官裁定举行新的听证会",
+   "summary_zh": "戴维·佩洛内在与买家会面后，同意以400万美元出售他在加利福尼亚州的住宅。随后他反悔，称收到更高的报价，并指控买家及房地产经纪人向他施压，迫使他签署协议。佩洛内主张，该协议因受到不当影响，且违反《加利福尼亚州老年人虐待防治法》，因而无法强制执行。",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
+   "id": "75dfe64abaaf6160",
+   "title": "Iran renews threats to hit global economy if US strikes again",
+   "summary": "DUBAI, Jan 2 - Iran renewed its warnings against a resumption of US strikes on Friday, with a senior official threatening a global economic crisis even as Tehran prepared to host regional foreign ministers for talks on de-escalation.",
+   "source": "The Straits Times",
+   "channel": "World",
+   "url": "https://www.straitstimes.com/world/europe/iran-renews-threats-to-hit-global-economy-if-us-strikes-again",
+   "published_at": "2027-01-01T22:30:42Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Tehran, Iran",
+   "place_precision": "city",
+   "region": "中东",
+   "lat": 35.7,
+   "lon": 51.4,
+   "title_zh": "伊朗再次发出威胁：若美国再度发动袭击，将冲击全球经济",
+   "summary_zh": "迪拜，1月2日——伊朗于周五再次发出警告，表示美国可能重新发动袭击；一名高级官员威胁称，这将引发全球经济危机。与此同时，德黑兰正准备主办地区外长会议，就缓和紧张局势展开会谈。",
+   "place_zh": "伊朗德黑兰"
+  },
+  {
+   "id": "a7c7d6e75aa122a4",
+   "title": "Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind",
+   "summary": "The outpost at Guantánamo Bay, on the extreme opposite end of the island from Havana, still exists in a bubble, with an undisclosed number of military reinforcements.",
+   "source": "The New York Times",
+   "channel": "US",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html",
+   "published_at": "2027-01-01T22:30:13Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Havana, Cuba",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 23.1,
+   "lon": -82.4,
+   "title_zh": "孤立的关塔那摩：2027年以烟花拉开序幕——这是庆祝性的烟花",
+   "summary_zh": "位于关塔那摩湾的军事前哨站与哈瓦那相距甚远，处于该岛的另一端。该基地至今仍处于封闭环境中，且有未公开数量的军事增援驻守。",
+   "place_zh": "古巴哈瓦那"
+  },
+  {
+   "id": "ae1ed3394ba24f3d",
+   "title": "Watch: Extreme weather events of 2026",
+   "summary": "CBS meteorologist Jessica Burch recaps the more than $20 billion weather disasters the U.S. faced in 2026 and previews what is in the forecast for 2027.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/video/extreme-weather-events-of-2026/",
+   "published_at": "2027-01-01T22:30:11Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "视频：2026年的极端天气事件",
+   "summary_zh": "CBS气象预报员杰西卡·伯奇回顾了2026年美国遭遇的天气灾害，损失总额超过200亿美元，并展望了2027年的天气预报。",
+   "place_zh": "美国"
+  },
+  {
+   "id": "c91d5b967d7603cb",
+   "title": "Texas Man Turns Backyard Fishpond Into Bethlehem Model That Has Drawn 10,000 Visitors in a Decade",
+   "summary": "Since 2014, Jorge Villanueva has transformed his Cedar Park pond into a Bethlehem scene that welcomes visitors each Christmas. He began opening it in 2016, keeping the koi while creating a village of buildings, figures, a mountain and manger from wood, foam and stone. Admission i",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/us/a-texas-man-began-transforming-his-backyard-fishpond-into-a-handmade-model-of-bethlehem-in-2014-and-opened-it-to-visitors-two-years-later-he-estimates-the-display-will-have-drawn-more-than-10000-people-in-a-decade/articleshow/137196541.cms",
+   "published_at": "2027-01-01T22:29:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Texas, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 31.0,
+   "lon": -100.0,
+   "title_zh": "得克萨斯州男子将后院鱼塘改造为伯利恒场景，十年间吸引1万名游客",
+   "summary_zh": "自2014年起，豪尔赫·比利亚努埃瓦已将他在雪松帕克的池塘改造为伯利恒场景，每年圣诞节都向访客呈现这一场景。他于2016年开始开放这座场所：在保留锦鲤的同时，用木材、泡沫和石材建造了一座村落般的建筑群、若干人物雕像、一座山峦以及一个马槽。入场费……",
+   "place_zh": "美国得克萨斯州"
+  },
+  {
+   "id": "124e54a93594350e",
+   "title": "New Year Ceasefire Between Russia And Ukraine Ends",
+   "summary": "A 48-hour New Year ceasefire between Russia and Ukraine came to an end on Friday, with an alert warning of possible missile strikes sounding in Kyiv a few seconds before the official deadline.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-ends-12540067#publisher=newsstand",
+   "published_at": "2027-01-01T22:25:33Z",
+   "category": "冲突",
+   "importance": 5,
+   "expiry_minutes": 1440,
+   "place": "Ukraine",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 48.4,
+   "lon": 31.2,
+   "title_zh": "俄罗斯与乌克兰的新年停火协议已结束",
+   "summary_zh": "俄罗斯与乌克兰之间为期48小时的新年停火协议于周五结束。在基辅，警报响起，警告可能遭遇导弹袭击；这一警报在官方截止时间前几秒响起。",
+   "place_zh": "乌克兰"
+  },
+  {
+   "id": "8ebad8157bae79e5",
+   "title": "Dodo Skull Study: CT scans suggest brain matched body size; small optic lobes hint at low-light activity",
+   "summary": "A study suggests the dodo’s brain matched pigeons in size and cognition-related regions. Researchers digitally scanned three preserved skulls, mapping areas associated with sight, smell and cognition. The findings question claims that dodos were unintelligent, suggesting their ta",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/science/archaeology/the-dodo-has-been-called-stupid-for-300-years-but-ct-scans-of-the-only-three-complete-dodo-skulls-show-its-brain-was-as-big-for-its-body-as-other-pigeons-and-it-may-have-been-active-at-dusk-or-even-at-night/articleshow/137190510.cms",
+   "published_at": "2027-01-01T22:25:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Delhi, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 28.6,
+   "lon": 77.2,
+   "title_zh": "渡渡鸟头骨研究：CT扫描表明其大脑大小与身体尺寸相匹配；较小的视叶则暗示该物种可能在低光照环境中活动",
+   "summary_zh": "一项研究表明，渡渡鸟的大脑在尺寸及与认知功能相关的脑区方面与鸽子相似。研究人员对三具保存完好的头骨进行了数字化扫描，并绘制出与视觉、嗅觉及认知功能相关的脑区图谱。研究结果对“渡渡鸟智力低下”的说法提出了质疑，表明它们的",
+   "place_zh": "印度，新德里"
+  },
   {
    "id": "075c9f89d25b2cdc",
    "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
@@ -606,8 +870,28 @@
    "region": "中东",
    "lat": 31.0,
    "lon": 34.9,
-   "summary_zh": "自以色列总理加迪·埃森科特就任以来，袭击事件几乎已几乎每日发生；他曾誓言终结哈马斯的统治。",
    "title_zh": "医护人员与目击者称，以色列袭击导致加沙地带20名巴勒斯坦人死亡",
+   "summary_zh": "自以色列总理加迪·埃森科特就任以来，袭击事件几乎已几乎每日发生；他曾誓言终结哈马斯的统治。",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "595e6c57e20c1ee9",
+   "title": "18 Killed, Including 2 Children, In Israeli Strikes On Gaza",
+   "summary": "The Israeli army said in a statement that it carried out several strikes in Gaza on Friday and \"eliminated more than five terrorists, including a sniper\" it said had taken part in the October 7, 2023 attacks on Israel.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047#publisher=newsstand",
+   "published_at": "2027-01-01T22:20:27Z",
+   "category": "社会",
+   "importance": 4,
+   "expiry_minutes": 480,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "以色列对加沙发动袭击，造成18人死亡，其中包括2名儿童",
+   "summary_zh": "以色列军队在一份声明中表示，已于周五在加沙发动数次打击，并“消灭了5名以上恐怖分子，其中包括一名狙击手”。据称，该狙击手曾参与2023年10月7日对以色列发动的袭击。",
    "place_zh": "以色列"
   },
   {
@@ -652,6 +936,46 @@
    "title_zh": "针对一名警察杀害一名未持武器的女性事件的调查已移交给地区检察官办公室",
    "summary_zh": "俄勒冈州警局在新闻稿中表示，该调查已提交至哈尼县地区检察官办公室，“以供审查与审议”。",
    "place_zh": "美国俄勒冈州"
+  },
+  {
+   "id": "0c368c3138dca98f",
+   "title": "UK embassy pulls staff from Iran amid fresh strike fears as Trump says Tehran is ‘misbehaving’",
+   "summary": "UK withdraws diplomatic staff from Iran as Trump weighs possible fresh strikes with Israel amid rising tensions with Tehran.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/us-news/uk-embassy-pulls-staff-from-iran-amid-fresh-strike-fears-as-trump-says-tehran-is-misbehaving-101798838203926.html",
+   "published_at": "2027-01-01T22:16:44Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "英国大使馆在新一轮打击行动威胁加剧之际撤回驻伊朗工作人员；特朗普称德黑兰“行为失当”",
+   "summary_zh": "英国正撤回驻伊朗外交人员；特朗普正权衡是否对以色列发动新一轮打击行动，而与德黑兰之间的紧张局势正持续升级。",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "25cbf8d9fde17ecc",
+   "title": "Relive the most intense crime stories of 2026 from Lindsay Clancy to Nancy Guthrie",
+   "summary": "There were many high-profile crime investigations in 2026, from Lindsay Clancy's triple murder trial for the killings of her children to the disappearance of Nancy Guthrie. CBS News' Reed Cowan looks back at some of them.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/video/relive-the-most-intense-crime-stories-of-2026-from-lindsay-clancy-to-nancy-guthrie/",
+   "published_at": "2027-01-01T22:15:22Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "重温2026年最引人注目的犯罪新闻，从林赛·克兰西案到南希·古瑟里案",
+   "summary_zh": "2026年发生了多起备受瞩目的刑事案件调查，包括林赛·克兰西因谋杀其子女而面临的三起谋杀案审判，以及南希·古瑟里的失踪案。CBS新闻的里德·科万回顾了其中一些案例。",
+   "place_zh": "美国纽约"
   },
   {
    "id": "9a4383cc77e2e767",
@@ -855,7 +1179,7 @@
   },
   {
    "id": "cd5b305829ae66bd",
-   "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
    "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”",
    "source": "The Guardian",
    "channel": "World",
@@ -869,8 +1193,8 @@
    "region": "全球",
    "lat": 51.5,
    "lon": -0.1,
-   "title_zh": "西澳大利亚州发生一起涉嫌袭击事件后，一名女子死亡、另一人住院治疗，涉事男子目前已被拘押",
    "summary_zh": "周五上午发生事件后，公众协助寻找到37岁的特里斯坦·莱穆埃尔·阿彻。订阅我们的突发新闻邮件服务、免费应用或每日新闻播客。在公众协助下，警方正在追捕的一名男子已被找到；此前一名女子在一场“严重事件”中死亡。",
+   "title_zh": "西澳大利亚州发生一起涉嫌袭击事件后，一名女子死亡、另一名女子住院治疗，涉事男子已被拘留",
    "place_zh": "英国伦敦"
   },
   {
@@ -949,6 +1273,9 @@
    "region": "北美",
    "lat": 44.6,
    "lon": -89.8,
+   "also_sources": [
+    "CBS News"
+   ],
    "title_zh": "《制造杀人犯》主题布伦丹·达西的无期徒刑被威斯康星州州长减刑",
    "summary_zh": "37 岁的达西 (Dassey) 曾出演 Netflix 真实犯罪剧集，将于 2036 年出狱 威斯康星州州长托尼·埃弗斯 (Tony Evers) 周五为一名青少年时期被判犯有强奸和谋杀罪的男子减刑，该男子的故事记录在 2015 年 Netflix 剧集《Mak》中",
    "place_zh": "美国威斯康星州"
@@ -1176,26 +1503,6 @@
    "title_zh": "回顾2026年的重大新闻：从马杜罗被捕到曼吉奥内被判刑",
    "summary_zh": "从美国于1月逮捕委内瑞拉前领导人尼古拉斯·马杜罗，到路易吉·曼吉奥内于12月接受联邦量刑，CBS新闻记者里德·考万回顾了2026年的重大新闻事件。",
    "place_zh": "美国"
-  },
-  {
-   "id": "e49ad0bce6ea7ada",
-   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "summary": "The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.",
-   "source": "Channel NewsAsia",
-   "channel": "World",
-   "url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901",
-   "published_at": "2027-01-01T21:37:18Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "China",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 35.0,
-   "lon": 104.9,
-   "title_zh": "美国针对中国的芯片限制措施即将正式立法，或将引发贸易紧张局势再度升级",
-   "summary_zh": "该法案将要求企业对芯片进行追踪，以防止走私；同时将加强对美国盟友向中国出口芯片制造设备的限制。",
-   "place_zh": "中国"
   },
   {
    "id": "4892b24f2df2fb03",
@@ -1479,7 +1786,7 @@
   },
   {
    "id": "d73b243bba94c1de",
-   "title": "Canberra orchestra program connecting generations through music",
+   "title": "Orchestra mentoring program helping aspiring soloist 'realise her dream'",
    "summary": "The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.",
    "source": "ABC Australia",
    "channel": "Just In",
@@ -1493,8 +1800,8 @@
    "region": "大洋洲",
    "lat": -35.3,
    "lon": 149.1,
-   "title_zh": "堪培拉管弦乐团项目：以音乐连接不同世代",
    "summary_zh": "堪培拉交响乐团“未来路径计划”为学生提供机会，帮助他们提升技术与表演能力，同时接受专业音乐家的指导。",
+   "title_zh": "管弦乐团导师计划正帮助一位有志成为独奏演奏者的音乐家“实现她的梦想”",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -1515,6 +1822,29 @@
    "lon": -119.4,
    "title_zh": "暴雨导致加利福尼亚州玫瑰碗赛事推迟",
    "summary_zh": "玫瑰碗是美国大学美式足球赛事中最负盛名的赛事之一；由于加利福尼亚州遭遇暴雨，该赛事首次在历史上被推迟。",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
+   "id": "341e8034902275e3",
+   "title": "Rose Bowl game, parade postponed due to severe weather in Southern California",
+   "summary": "The Rose Bowl Game was postponed until Saturday after a dangerous winter storm pummeled parts of California, flooding streets and causing tornadoes. NBC News' Andres Gutierrez has the latest details.",
+   "source": "NBC News",
+   "channel": "News",
+   "url": "https://www.nbcnews.com/now/video/rose-bowl-game-parade-postponed-due-to-severe-weather-in-southern-california-276177989542",
+   "published_at": "2027-01-01T21:22:49Z",
+   "category": "灾害",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "also_sources": [
+    "The Hill"
+   ],
+   "title_zh": "玫瑰碗赛事：因南加州恶劣天气，游行活动被迫推迟",
+   "summary_zh": "由于一场危险的冬季风暴袭击加利福尼亚州部分地区，引发街道积水并造成龙卷风，玫瑰碗赛事已推迟至周六举行。NBC新闻的安德烈斯·古蒂埃雷斯带来了最新详情。",
    "place_zh": "美国加利福尼亚州"
   },
   {
@@ -1639,7 +1969,7 @@
   },
   {
    "id": "9b2b2c94792a57cc",
-   "title": "Brisbane International to carry on during Olympic redevelopment",
+   "title": "Brisbane International 'knocking on the door' to level up",
    "summary": "The Queensland Tennis Centre is set for a significant transformation ahead of Brisbane 2032, including a new 3,000-seat show court arena and another 12 match courts.",
    "source": "ABC Australia",
    "channel": "Just In",
@@ -1653,8 +1983,8 @@
    "region": "大洋洲",
    "lat": -27.5,
    "lon": 153.0,
-   "title_zh": "布里斯班国际赛事场馆将在奥运场馆改造期间继续开放使用",
    "summary_zh": "昆士兰网球中心即将迎来重大改造，为2032年布里斯班奥运会做准备。改造内容包括一座可容纳3,000人的全新表演球场竞技场，以及另外12座比赛球场。",
+   "title_zh": "布里斯班国际赛事正“叩响大门”，力争实现升级",
    "place_zh": "澳大利亚布里斯班"
   },
   {
@@ -2000,9 +2330,6 @@
    "region": "全球",
    "lat": 40.7,
    "lon": -74.0,
-   "also_sources": [
-    "CBS News"
-   ],
    "title_zh": "“制造杀人犯”主题获无期徒刑减刑",
    "summary_zh": "他在青少年时期被判犯有强奸和谋杀罪。",
    "place_zh": "美国纽约"
@@ -2840,7 +3167,7 @@
    "source": "Channel NewsAsia",
    "channel": "World",
    "url": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
-   "published_at": "2027-01-01T19:54:44Z",
+   "published_at": "2027-01-01T19:54:00Z",
    "category": "冲突",
    "importance": 2,
    "expiry_minutes": 240,
@@ -3159,29 +3486,6 @@
    "title_zh": "刘婷婷：正因涉嫌为中国从事间谍活动而接受调查的律师，坚称自己清白",
    "summary_zh": "“我不是间谍，”她说。司法部正在调查这名女子刘婷婷是否利用她在北京一家美国律师事务所的职位，通过性关系对美国外交官构成威胁。",
    "place_zh": "中国北京"
-  },
-  {
-   "id": "e9a99d9f4839f73d",
-   "title": "Rose Bowl game postponed due to Southern California storm",
-   "summary": "The decision comes after significant rainfall and flooding overnight and Friday morning, with another band of storms expected to move through the area in the afternoon.",
-   "source": "The Hill",
-   "channel": "News",
-   "url": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/",
-   "published_at": "2027-01-01T19:27:25Z",
-   "category": "灾害",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "California, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 36.8,
-   "lon": -119.4,
-   "also_sources": [
-    "CBS News"
-   ],
-   "title_zh": "罗丝碗橄榄球赛因南加州暴风雨而推迟",
-   "summary_zh": "这一决定是在夜间及周五早晨出现大量降雨并引发洪涝之后作出的；预计另一股风暴系统将于下午经过该地区。",
-   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "df9fdd23252488fa",
@@ -3601,6 +3905,26 @@
    "lon": -119.4,
    "title_zh": "由于洪水及龙卷风威胁肆虐南加州，玫瑰碗赛事首次宣布延期",
    "summary_zh": "韦克福尔斯大学队与德克萨斯大学队将于周六东部时间下午4时交锋；帕萨迪纳体育场周边道路因洪水而被淹没；玫瑰游行在138年历史上首次宣布延期。由于一场强烈的冬季风暴引发大面积洪水，并带来龙卷风威胁，玫瑰碗赛事已推迟至周六举行",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
+   "id": "8b1b6be66524c125",
+   "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+   "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
+   "published_at": "2027-01-01T19:07:06Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "受南加州风暴影响，玫瑰碗赛已推迟至周六举行",
+   "summary_zh": "本场比赛将由维克森林大学对阵德克萨斯大学，争夺大学美式足球季后赛四分之一决赛的席位。",
    "place_zh": "美国加利福尼亚州"
   },
   {
@@ -4190,8 +4514,8 @@
    "region": "全球",
    "lat": -35.3,
    "lon": 149.1,
-   "summary_zh": "从邮轮幕后探访，到独自操作消防水带，卡尔博士分享了他在全新系列节目《事物如何运作》中所学到的一切，也谈到了他接下来希望探索的内容。",
    "title_zh": "卡尔博士在拍摄最新一季《事物如何运作》时的所见所闻",
+   "summary_zh": "从邮轮幕后探访，到独自操作消防水带，卡尔博士分享了他在全新系列节目《事物如何运作》中所学到的一切，也谈到了他接下来希望探索的内容。",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -4680,7 +5004,7 @@
   {
    "id": "7ec3fa1b1c3e7500",
    "title": "Mental health presentations hit record highs, but complex needs unmet",
-   "summary": "Australians with anxiety and depression are getting record-high supports, but huge gap remains for complex mental illness.",
+   "summary": "Australians with anxiety and depression are getting record-high supports, but a huge gap remains for complex mental illness.",
    "source": "ABC Australia",
    "channel": "Just In",
    "url": "https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846",
@@ -4694,7 +5018,7 @@
    "lat": -35.3,
    "lon": 149.1,
    "title_zh": "心理健康服务使用量创下历史新高，但复杂型心理健康需求仍未得到满足",
-   "summary_zh": "患有焦虑症和抑郁症的澳大利亚人所获得的支持服务量已创下历史新高，然而，对于复杂型精神疾病患者而言，服务缺口依然巨大。",
+   "summary_zh": "患有焦虑症和抑郁症的澳大利亚人正获得创纪录水平的支持服务，然而，对于复杂的精神疾病而言，仍存在巨大的服务缺口。",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -5124,26 +5448,6 @@
    "place_zh": "美国"
   },
   {
-   "id": "518759404c153c1f",
-   "title": "'They treat us like animals': Indian man alleges abuse, medical neglect at Indiana detention center where 2 inmates died",
-   "summary": "",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/they-treat-us-like-animals-indian-among-ice-detainees-alleging-abuse-medical-neglect-at-indiana-detention-center-where-2-inmates-died-dhs-says-all-lies-detainees-get-food-thrice-a-day-and-even-phones-to-speak-to-family-members-lawyers/articleshow/137230815.cms",
-   "published_at": "2027-01-01T17:34:26Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Indiana, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 39.9,
-   "lon": -86.3,
-   "title_zh": "“他们把我们当动物一样对待”：一名印度男子指控印第安纳州拘留中心存在虐待行为及医疗照护疏忽；该拘留中心内已有两名在押人员死亡",
-   "summary_zh": "",
-   "place_zh": "美国印第安纳州"
-  },
-  {
    "id": "71e56a3f3af4cfc2",
    "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
    "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
@@ -5182,26 +5486,6 @@
    "title_zh": "消防官员称纽约市一辆卡车发生爆炸，造成8人受伤",
    "summary_zh": "官员表示，周五上午约11时30分，一辆厢式货车在曼哈顿市中心发生爆炸，造成8人受伤；爆炸冲击波震碎了附近公寓楼的窗户，并使碎片四处散落。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "4c019b3eae0c3a2d",
-   "title": "Guernsey man finds 400-year-old gold ring with a message of friendship",
-   "summary": "During a low-tide search of a Guernsey rockpool, Ollie Dorey spotted beads and then uncovered a gold posy ring in shallow water. Guernsey Museum experts dated it to 1625–1750, identifying its Norman-French inscription as “gift of a friend.” The words may hint at affection between",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/uk/ollie-dorey-had-45-minutes-to-spare-before-meeting-a-friend-so-he-searched-the-guernsey-shore-and-spotted-a-gold-ring-in-a-rock-pool-experts-say-it-may-be-400-years-old-and-its-hidden-message-means-gift-of-a-friend/articleshow/137169835.cms",
-   "published_at": "2027-01-01T17:31:19Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "France",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 46.6,
-   "lon": 2.5,
-   "title_zh": "格恩西居民发现一枚已有400年历史的金戒指，上面刻有友谊寄语",
-   "summary_zh": "在低潮期间对格恩西一处岩池进行搜寻时，奥利·多雷发现了几颗珠子，随后在浅水中发现了一枚金质花环戒指。根西博物馆的专家将该物品的年代定为1625—1750年，并确认其诺曼—法国语铭文为“友人赠予”。这段文字或许暗示了双方之间存在的亲密情感。",
-   "place_zh": "法国"
   },
   {
    "id": "a805d34b76771567",
@@ -5266,26 +5550,6 @@
    "title_zh": "《纳德尤瓦·多尼》首映式将于1月2日在胡巴利举行",
    "summary_zh": "坎纳达语电影《纳德尤瓦·多尼》首映式将于1月2日在胡巴利举行。该片主要在贝拉加维县及马哈拉施特拉邦的一座村庄拍摄。",
    "place_zh": "印度马哈拉施特拉邦"
-  },
-  {
-   "id": "b950d3f15d05b630",
-   "title": "Indian-origin lawmaker secures $6 million for 12 Queens schools before exit; parents came to US with $300",
-   "summary": "",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-womans-parents-arrived-in-the-us-with-300-and-a-suitcase-their-daughter-jenifer-rajkumar-has-now-secured-6-million-for-12-public-schools-in-queens-before-leaving-the-new-york-state-assembly/articleshow/137230502.cms",
-   "published_at": "2027-01-01T17:27:21Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "India",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 21.1,
-   "lon": 78.4,
-   "title_zh": "一位印度裔议员在离任前为皇后区12所学校争取到了600万美元资金；家长们来美国时仅携带了300美元",
-   "summary_zh": "",
-   "place_zh": "印度"
   },
   {
    "id": "39ab32d515dda435",
@@ -6035,8 +6299,8 @@
    "region": "北美",
    "lat": 50.0,
    "lon": -86.0,
-   "summary_zh": "汉密尔顿警方表示，正全力追捕一只斑马；该动物于周四晚间东部时间约8时从公共交通系统中逃脱。",
    "title_zh": "警方表示，曾在安大略省南部出没的斑马已返回收容设施",
+   "summary_zh": "汉密尔顿警方表示，正全力追捕一只斑马；该动物于周四晚间东部时间约8时从公共交通系统中逃脱。",
    "place_zh": "加拿大安大略省"
   },
   {
@@ -6466,26 +6730,6 @@
    "place_zh": "欧盟布鲁塞尔"
   },
   {
-   "id": "99768cc5c4bd3653",
-   "title": "UK staff in Iran temporarily withdrawn",
-   "summary": "UK staff in Iran have been temporarily withdrawn, the Foreign Office has said.",
-   "source": "Sky News",
-   "channel": "World",
-   "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
-   "published_at": "2027-01-01T16:08:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Iran",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 32.4,
-   "lon": 53.7,
-   "title_zh": "英国驻伊朗工作人员已暂时撤离",
-   "summary_zh": "英国外交部表示，驻伊朗的英国工作人员已暂时撤离。",
-   "place_zh": "伊朗"
-  },
-  {
    "id": "9a6d29ff10c71a9d",
    "title": "U.S. tariff hike moves auto sector in ‘wrong direction,’ union says",
    "summary": "U.S. President Donald Trump signed a proclamation on Thursday to hike tariffs on Canadian passenger vehicles from 25 per cent to 35 per cent, according to value.",
@@ -6781,8 +7025,8 @@
    "region": "亚洲",
    "lat": 39.9,
    "lon": 116.4,
-   "summary_zh": "在中国国家主席习近平呼吁和平统一并呼吁台湾人民加入这一事业之后，台湾总统呼吁维持现状。",
    "title_zh": "习近平在新年致辞中推进统一，台湾呼吁和平",
+   "summary_zh": "在中国国家主席习近平呼吁和平统一并呼吁台湾人民加入这一事业之后，台湾总统呼吁维持现状。",
    "place_zh": "中国北京"
   },
   {
@@ -7513,26 +7757,6 @@
    "place_zh": "乌克兰"
   },
   {
-   "id": "0cec601cf305ad55",
-   "title": "Rose Parade Set for Saturday After Storms Force Postponement",
-   "summary": "A massive winter storm on the West Coast unleashed torrential rain, white-out blizzard conditions and life-threatening floods, forcing the organizers of the Tournament of Roses Parade to postpone the iconic event for the first time in its 137-year history. NBC’s Steve Patterson r",
-   "source": "NBC News",
-   "channel": "News",
-   "url": "https://www.today.com/video/rose-parade-set-for-saturday-after-storms-force-postponement-276170821659",
-   "published_at": "2027-01-01T14:18:54Z",
-   "category": "灾害",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "玫瑰花车游行定于周六举行　风暴导致活动被迫延期",
-   "summary_zh": "一场猛烈的冬季风暴袭击美国西海岸，引发倾盆大雨、导致能见度完全消失的暴风雪天气，并造成危及生命的洪涝灾害。这场风暴迫使玫瑰花车游行组委会首次推迟这一标志性活动——在其137年的历史中尚属首次。NBC记者史蒂夫·帕特森报道",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "4c70daa9247b18a1",
    "title": "Martin Rowson on new year 2027 – cartoon",
    "summary": "Continue reading...",
@@ -8015,30 +8239,6 @@
    "title_zh": "想要获得联邦税收抵免？您可以向一个新的奖学金资助团体捐款。",
    "summary_zh": "这些团体将向家庭发放资金，帮助支付学费、辅导费等各项开支。然而，有一起诉讼声称，私立学校将因此获益，而公立学校则将为此付出代价。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "1f61cbf3e4b06e57",
-   "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-   "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-   "published_at": "2027-01-01T13:59:28Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Canada",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 56.1,
-   "lon": -106.3,
-   "also_sources": [
-    "Washington Post",
-    "The Guardian"
-   ],
-   "title_zh": "特朗普将美国对加拿大汽车及汽车零部件的关税上调至35%",
-   "summary_zh": "特朗普总统表示，提高关税旨在应对加拿大对美国汽车产业征收的关税。",
-   "place_zh": "加拿大"
   },
   {
    "id": "44bad51c89124def",
@@ -9261,26 +9461,6 @@
    "title_zh": "英国禁止向2008年之后出生的人销售香烟及烟草制品",
    "summary_zh": "英国禁止向2008年之后出生的人销售香烟及烟草制品",
    "place_zh": "印度，新德里"
-  },
-  {
-   "id": "3623be20ebfc5a3e",
-   "title": "The tour guides who open the UN’s doors to the world",
-   "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all ",
-   "source": "UN News",
-   "channel": "All",
-   "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
-   "published_at": "2027-01-01T12:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "那些为世界开启联合国大门的导游",
-   "summary_zh": "1962年，一位前往联合国总部参观的访客雷从纽约寄出一张明信片给马萨诸塞州的弗雷迪·哈林顿，信中写道：“这里是联合国——来自世界各地的人们齐聚于此，共同维护和平，并为需要帮助的儿童及其他人士带来福祉，无论他们身处何方",
-   "place_zh": "美国纽约"
   },
   {
    "id": "2d24d5505f684734",
@@ -10706,6 +10886,26 @@
    "place_zh": "柬埔寨"
   },
   {
+   "id": "8d171fafa7ac9e46",
+   "title": "What's open and closed on New Year's Day 2027?",
+   "summary": "Most retailers will keep their doors open, but banks and post offices are closed. Here's what to know.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/",
+   "published_at": "2027-01-01T10:00:19Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "summary_zh": "大多数零售商将继续营业，但银行和邮局则暂停服务。以下是您需要了解的相关信息。",
+   "title_zh": "2027年元旦哪些地方营业，哪些地方不营业？",
+   "place_zh": "美国纽约"
+  },
+  {
    "id": "04e3ec1ffb90c1da",
    "title": "Why China’s air force has turned to Russia to ease its tanker shortage",
    "summary": "China’s reported purchase of Russian Il-78MK-90A aerial refuelling tankers could help the People’s Liberation Army address a tanker shortage as it seeks to extend its operational reach, according to military analysts. Defence publication Janes reported last week that the PLA Air ",
@@ -11544,26 +11744,6 @@
    "place_zh": "加拿大"
   },
   {
-   "id": "9a61c19694c68486",
-   "title": "Police investigate hospital 'incident' that left nine staff members unwell",
-   "summary": "SA Health says it has supplied items to police for forensic testing after an incident at Mount Barker Hospital last month left nine staff members unwell.",
-   "source": "ABC Australia",
-   "channel": "Just In",
-   "url": "https://www.abc.net.au/news/2027-01-01/mount-barker-hospital-incident-staff-ill/107550440",
-   "published_at": "2027-01-01T08:30:58Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Canberra, Australia",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": -35.3,
-   "lon": 149.1,
-   "title_zh": "警方正在调查一起医院“事件”：该事件导致9名医护人员出现不适",
-   "summary_zh": "南澳大利亚州卫生部门表示，在上个月芒特巴克医院发生的一起事件导致9名医护人员出现不适后，该部门已向警方提供了用于法医检测的物品。",
-   "place_zh": "澳大利亚堪培拉"
-  },
-  {
    "id": "3fb20addf41dbc20",
    "title": "Indian national drowns at Australian beach, family seeks MEA's help for emergency visas",
    "summary": "Indian national drowns at Australian beach, family seeks MEA's help for emergency visas",
@@ -11622,26 +11802,6 @@
    "title_zh": "野猫在英格兰乡村首次繁殖——这是自19世纪以来的首次",
    "summary_zh": "今年，萨默塞特郡首次出现野猫幼崽；这是100多年来首次出现此类现象，也是自然恢复计划的一部分。",
    "place_zh": "澳大利亚悉尼"
-  },
-  {
-   "id": "378135443f8b7ce6",
-   "title": "Carlton legend Rod Ashman dies aged 72",
-   "summary": "Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.",
-   "source": "ABC Australia",
-   "channel": "Just In",
-   "url": "https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460",
-   "published_at": "2027-01-01T08:29:13Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Canberra, Australia",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": -35.3,
-   "lon": 149.1,
-   "title_zh": "卡尔顿队传奇人物罗德·阿什曼逝世，享年72岁",
-   "summary_zh": "两度赢得联赛冠军的迪恩·罗德尼·阿什曼——人称罗德——已逝世，享年72岁。",
-   "place_zh": "澳大利亚堪培拉"
   },
   {
    "id": "5ae6a916aec72493",
@@ -12131,26 +12291,6 @@
    "place_zh": "新西兰惠灵顿"
   },
   {
-   "id": "7d719690d5c0b688",
-   "title": "Opinion: Opinion | Six AI Models, 20 Stocks Each: Can Chatbots Pick Stocks That Will Make You Rich In 2027?",
-   "summary": "Where will the Nifty 50 and the Nifty 500 close on December 31, 2027? Which 20 stocks would you hold until then: five large, ten mid-sized, five small-caps? AI has some clues.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/opinion/six-ai-models-20-stocks-each-can-chatbots-pick-stocks-that-will-make-you-rich-in-2027-12537687#publisher=newsstand",
-   "published_at": "2027-01-01T07:39:20Z",
-   "category": "市场",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New Delhi, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 28.6,
-   "lon": 77.2,
-   "title_zh": "观点：观点｜六款人工智能模型，每款对应20只股票：聊天机器人能否选出那些将在2027年让你致富的股票？",
-   "summary_zh": "2027年12月31日，Nifty 50指数与Nifty 500指数将收于何处？在此期间，你会持有哪20只股票：五只大盘股、十只中盘股、五只小盘股？人工智能或许能提供一些线索。",
-   "place_zh": "印度，新德里"
-  },
-  {
    "id": "14d596e693b10bf3",
    "title": "Cuban Ambassador thanks India for solidarity after US strikes on Havana",
    "summary": "He thanked India and other countries for showing solidarity and called for an end to US military aggression and the blockade.",
@@ -12449,26 +12589,6 @@
    "title_zh": "流星雨将点亮夜空",
    "summary_zh": "流星雨点亮夜空",
    "place_zh": "英国伦敦"
-  },
-  {
-   "id": "fa80372c582ecc6c",
-   "title": "2028 Bid, Iran Decision: Why JD Vance Hasn't Said A Word On Cuba Attacks",
-   "summary": "Vance supported the Cuba strikes, according to a US official on Thursday, who spoke on condition of anonymity to describe the vice president's thinking.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/2028-bid-iran-decision-why-jd-vance-hasnt-said-a-word-on-cuba-attacks-12537521#publisher=newsstand",
-   "published_at": "2027-01-01T06:35:43Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Cuba",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 21.5,
-   "lon": -77.8,
-   "title_zh": "2028年竞选、伊朗决策：为何JD·万斯尚未就古巴袭击事件发表Word",
-   "summary_zh": "据一位美国官员周四表示，万斯支持对古巴采取打击行动；该官员要求匿名，以便描述副总统的思考。",
-   "place_zh": "古巴"
   },
   {
    "id": "e9881d7389a2700c",
@@ -15710,26 +15830,6 @@
    "place_zh": "古巴哈瓦那"
   },
   {
-   "id": "bc0b937b73b6f3d3",
-   "title": "This week on \"Sunday Morning\" (Jan. 3)",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-jan-3-2027/",
-   "published_at": "2027-01-01T00:35:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "本周《星期日晨间新闻》节目（1月3日）",
-   "summary_zh": "本期艾美奖获奖节目将呈现的特色内容，由简·波利主持。",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "19315055fdf0fd8a",
    "title": "Trump directs officials to use anti-communist law against those ‘involved’ with Cuban regime",
    "summary": "President Trump is directing officials to use the Communist Control Act of 1954, an anti-communist law, against those believed to be “involved” with the current regime in Cuba following his administration’s strike this week on the island nation. The memo, released Thursday, order",
@@ -15948,6 +16048,26 @@
    "title_zh": "美国联邦航空管理局表示已获得人工智能初创公司Air Space Intelligence的股权",
    "summary_zh": "美国联邦航空管理局（FAA）已与Air Space Intelligence（ASI）签署协议。该公司是一家初创企业，负责开发该局的人工智能驱动空中交通管理工具。据称，该协议将为政府获得该公司部分股权铺平道路。联邦航空管理局于周四宣布了这一消息。农业",
    "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "1e8cf9311bcadedd",
+   "title": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent",
+   "summary": "The new duties conclude a tumultuous year of trade policy between the United States and Canada.",
+   "source": "Washington Post",
+   "channel": "World",
+   "url": "https://www.washingtonpost.com/business/2026/12/31/trump-raise-tariffs-canadian-cars-auto-parts-35-percent/",
+   "published_at": "2027-01-01T00:19:31Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "特朗普将加拿大汽车及汽车零部件关税上调至35%",
+   "summary_zh": "这项新关税措施为美加两国之间动荡的一年贸易政策历程画上了句号。",
+   "place_zh": "美国"
   },
   {
    "id": "9c0dc808164957c6",
@@ -16576,6 +16696,26 @@
    "place_zh": "委内瑞拉"
   },
   {
+   "id": "9d9193f8705f7daf",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , b",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "published_at": "2026-12-31T23:20:27Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "特朗普将加拿大汽车及汽车零部件关税上调至35%，贸易战再度升温",
+   "summary_zh": "此举未达到总统此前所威胁的将加拿大汽车进口关税翻倍的水平。白宫于周四表示，唐纳德·特朗普已将加拿大乘用车及汽车零部件的关税从25%上调至35%。此举重新点燃了与加拿大之间持续酝酿的贸易战，b",
+   "place_zh": "美国华盛顿"
+  },
+  {
    "id": "c9fd0eb526ac5968",
    "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
    "summary": "A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year's Eve session. But some of the controversial projects are still blocked by a judge.",
@@ -16834,26 +16974,6 @@
    "title_zh": "沃尔兹将从州长官邸转至哈佛大学课堂",
    "summary_zh": "即将卸任的明尼苏达州州长蒂姆·沃尔兹（民主党）将移居马萨诸塞州波士顿，于2027年春季出任哈佛大学政治研究所驻校研究员。在担任该州州长八年之后，他将开启这一新旅程。“我必须承认，我有点担心——我要搬到波士顿了，而且有些人……",
    "place_zh": "美国明尼苏达州"
-  },
-  {
-   "id": "ac368fce8e02314e",
-   "title": "California Fines State Farm $2.5 Million Over 2025 Wildfires",
-   "summary": "Policyholders also will get a second chance to recover on claims after accusing State Farm of repeated delays and denials. But the penalty has been derided as a slap on the wrist.",
-   "source": "The New York Times",
-   "channel": "US",
-   "url": "https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html",
-   "published_at": "2026-12-31T22:54:09Z",
-   "category": "灾害",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "California, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 36.8,
-   "lon": -119.4,
-   "title_zh": "加利福尼亚州因2025年野火事件对州农保险公司处以250万美元罚款",
-   "summary_zh": "保单持有人还将获得第二次索赔理赔机会——此前他们曾指控State Farm屡次拖延并拒绝赔付。不过，这一处罚措施遭到嘲讽，被认为只是轻描淡写的一次惩戒。",
-   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "0a7779c9cc5d7e23",
@@ -17242,29 +17362,6 @@
    "place_zh": "美国加利福尼亚州"
   },
   {
-   "id": "addfbc1079dc3b90",
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "summary": "The Dow Jones Industrial Average fell 441.73 points, or 0.88%, to 49,520.78.",
-   "source": "The Straits Times",
-   "channel": "Business",
-   "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day",
-   "published_at": "2026-12-31T21:54:30Z",
-   "category": "市场",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Singapore",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 1.35,
-   "lon": 103.8,
-   "also_sources": [
-    "Channel NewsAsia"
-   ],
-   "title_zh": "美国股市2026年收官走低，连续第四日下跌",
-   "summary_zh": "道琼斯工业平均指数下跌441.73点，跌幅0.88%，报49,520.78点。",
-   "place_zh": "新加坡"
-  },
-  {
    "id": "33e8c2ca55084485",
    "title": "Homicide inquiry launched after teen dies in Wellington CBD",
    "summary": "Police believe the incident happened around Taranaki Street and Courtenay Place shortly before midnight.",
@@ -17346,26 +17443,6 @@
    "title_zh": "特朗普计划对加拿大制造的汽车及汽车零部件征收35%的关税",
    "summary_zh": "总统唐纳德·特朗普表示，他计划将对加拿大制造的汽车及汽车零部件进口商品征收的关税提高至35%。这一举措将大幅升级两个盟友之间的贸易争端，并可能扰乱北美最重要产业之一的供应链。",
    "place_zh": "加拿大"
-  },
-  {
-   "id": "c2ca7ecc16aff3f6",
-   "title": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
-   "summary": "The attorney was quietly fired from WilmerHale after federal authorities alerted the law firm of her suspected ties to Chinese intelligence.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/",
-   "published_at": "2026-12-31T21:41:00Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "China",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 35.0,
-   "lon": 104.9,
-   "title_zh": "美国司法部正调查一名律师：据称该律师曾以性为诱饵，针对美国外交官展开行动",
-   "summary_zh": "在联邦当局向威尔默·黑尔律师事务所通报该律师涉嫌与中方情报机构存在关联后，该律师已被该律所悄然解雇。",
-   "place_zh": "中国"
   },
   {
    "id": "ccc113d5626bb733",
@@ -17829,26 +17906,6 @@
    "title_zh": "股票投资者在2026年得以幸存，但他们的许多早期假设却未能成立",
    "summary_zh": "标普500指数本年度收盘上涨6.1%；两周前，该指数几乎以下跌收市，而当时对人工智能贸易的疑虑正不断加剧。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "e0c360f12ff28a9c",
-   "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
-   "summary": "In New York City, revellers danced and cheered as the famed New Year’s Eve ball dropped.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/world-sees-in-2027-with-hopes-and-reflection",
-   "published_at": "2026-12-31T21:06:22Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "South Korea",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.5,
-   "lon": 127.9,
-   "title_zh": "从肯尼亚到韩国，再到纽约市，人群齐聚一堂，通过烟花庆祝2027年的到来，并寄托对和平的期盼",
-   "summary_zh": "在纽约市，庆祝者们随着著名的除夕夜球降落而翩翩起舞、欢呼雀跃。",
-   "place_zh": "韩国"
   },
   {
    "id": "226b1fc7369150f7",
@@ -18569,26 +18626,6 @@
    "title_zh": "半岛电视台记者在苏丹酒店遭袭击中丧生",
    "summary_zh": "摄像师埃尔泰伊布·哈桑是无人机袭击中丧生的三名平民之一；苏丹与埃塞俄比亚之间的冲突正使两国之间面临爆发更广泛冲突的风险。",
    "place_zh": "埃塞俄比亚"
-  },
-  {
-   "id": "5f7570b8328e58ba",
-   "title": "Survivors, bereaved brace for anniversary of Swiss fire tragedy",
-   "summary": "Survivors, bereaved brace for anniversary of Swiss fire tragedy",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/survivors-bereaved-brace-for-anniversary-of-swiss-fire-tragedy-101798744392496.html",
-   "published_at": "2026-12-31T19:13:11Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Switzerland",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 46.8,
-   "lon": 8.2,
-   "title_zh": "幸存者与遇难者家属准备迎接瑞士火灾悲剧周年纪念日",
-   "summary_zh": "幸存者与遇难者家属准备迎接瑞士火灾悲剧周年纪念日",
-   "place_zh": "瑞士"
   },
   {
    "id": "a30e4860de52b200",
@@ -19389,26 +19426,6 @@
    "title_zh": "澳大利亚和新西兰共同迎接新年",
    "summary_zh": "周五，新西兰和澳大利亚的观众成为全球首批庆祝2027年到来的人群之一；奥克兰天空塔与标志性的悉尼海港大桥上均举行了烟花表演。",
    "place_zh": "新西兰"
-  },
-  {
-   "id": "e0e2be1b9cf6fa7d",
-   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on I",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "published_at": "2026-12-31T17:05:15Z",
-   "category": "市场",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "特朗普据称正在考虑对伊朗发动新一轮打击，油价随之大幅上涨",
-   "summary_zh": "布伦特原油价格有望在年底收盘时较2026年初上涨45%。此前有报道称总统会见了国家安全顾问。唐纳德·特朗普的此次会晤据称与美国安全官员进行了会谈，讨论对伊朗发动大规模袭击的可能性，此举导致全球油价飙升",
-   "place_zh": "美国华盛顿"
   },
   {
    "id": "ee55eb0bcdee0115",
@@ -20675,26 +20692,6 @@
    "title_zh": "普京在新年致辞中感谢俄罗斯民众对战争给予“全国范围内的支持”",
    "summary_zh": "总统特别向在前线作战的俄罗斯士兵致以谢意，并称他们为“真正的祖国儿女”。",
    "place_zh": "俄罗斯"
-  },
-  {
-   "id": "70fdc6c285fb6939",
-   "title": "New Year tour bus crash in Türkiye kills 23",
-   "summary": "The tour bus skidded off an icy mountainous highway and plunged about 50m down a steep slope.",
-   "source": "Channel NewsAsia",
-   "channel": "World",
-   "url": "https://www.channelnewsasia.com/world/turkiye-new-year-bus-crash-23-killed-6744861",
-   "published_at": "2026-12-31T13:01:05Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Türkiye",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 38.9,
-   "lon": 35.2,
-   "title_zh": "土耳其新年旅游巴士事故致23人死亡",
-   "summary_zh": "该旅游巴士在结冰的山区公路上失控滑出，随后坠入陡峭山坡，下落高度约50米。",
-   "place_zh": "土耳其"
   },
   {
    "id": "4a42096e803c19aa",
