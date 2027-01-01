@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:54:04.761340Z",
+ "generated_at": "2027-01-01T21:14:13.778315Z",
  "sources": [
   {
    "source": "BBC",
@@ -47,7 +47,7 @@
    "source": "BBC",
    "channel": "US & Canada",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "source": "BBC",
@@ -125,7 +125,7 @@
    "source": "The New York Times",
    "channel": "World",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "source": "The New York Times",
@@ -143,13 +143,13 @@
    "source": "The New York Times",
    "channel": "Europe",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "source": "The New York Times",
    "channel": "Asia Pacific",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "The New York Times",
@@ -179,7 +179,7 @@
    "source": "CNBC",
    "channel": "World",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "source": "CNBC",
@@ -233,7 +233,7 @@
    "source": "The Straits Times",
    "channel": "Business",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "source": "SCMP",
@@ -245,7 +245,7 @@
    "source": "SCMP",
    "channel": "World",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "source": "SCMP",
@@ -335,7 +335,7 @@
    "source": "Bloomberg",
    "channel": "Technology",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "source": "Sky News",
@@ -365,7 +365,7 @@
    "source": "RNZ",
    "channel": "News",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "source": "The Hindu",
@@ -421,13 +421,14 @@
    "source": "Daily Sabah",
    "channel": "Home",
    "ok": true,
-   "count": 47
+   "count": 48
   },
   {
    "source": "UN News",
    "channel": "All",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "count": 0,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "Channel NewsAsia",
@@ -488,7 +489,7 @@
    "source": "Globe and Mail",
    "channel": "World",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "source": "National Post",
@@ -565,11 +566,291 @@
   },
   {
    "name": "比特币",
-   "price": 48675.38,
-   "change_pct": -0.59
+   "price": 48406.74,
+   "change_pct": -1.14
   }
  ],
  "items": [
+  {
+   "id": "9b2b2c94792a57cc",
+   "title": "Brisbane International to carry on during Olympic redevelopment",
+   "summary": "The Queensland Tennis Centre is set for a significant transformation ahead of Brisbane 2032, including a new 3,000-seat show court arena and another 12 match courts.",
+   "source": "ABC Australia",
+   "channel": "Just In",
+   "url": "https://www.abc.net.au/news/2027-01-02/brisbane-international-olympic-redevelopments/107523946",
+   "published_at": "2027-01-01T21:06:30Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Brisbane, Australia",
+   "place_precision": "city",
+   "region": "大洋洲",
+   "lat": -27.5,
+   "lon": 153.0,
+   "title_zh": "布里斯班国际赛事场馆将在奥运场馆改造期间继续开放使用",
+   "summary_zh": "昆士兰网球中心即将迎来重大改造，为2032年布里斯班奥运会做准备。改造内容包括一座可容纳3,000人的全新表演球场竞技场，以及另外12座比赛球场。",
+   "place_zh": "澳大利亚布里斯班"
+  },
+  {
+   "id": "d8db48817d34b185",
+   "title": "Middle East between war and peace: 2027 test of regional ownership",
+   "summary": "After an eventful year, the Middle East is entering 2027 neither at war nor at peace. The war launched by the U.S. and Israel against Iran on Feb. 28, 2026, has turned the region i...",
+   "source": "Daily Sabah",
+   "channel": "Home",
+   "url": "https://www.dailysabah.com/opinion/columns/middle-east-between-war-and-peace-2027-test-of-regional-ownership",
+   "published_at": "2027-01-01T21:05:00Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "中东：处于战争与和平之间——2027年将检验该地区的自主掌控力",
+   "summary_zh": "在经历了一段波澜起伏的一年后，中东地区在进入2027年时既未处于战争状态，也未处于和平状态。2026年2月28日，美国与以色列对伊朗发动的战争，已使该地区……",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "8d7768e7f60ade31",
+   "title": "Where are Türkiye-Israel relations headed in 2027?",
+   "summary": "Türkiye and Israel are two rival countries in the Middle East. Their regional perspectives largely contradict one another. While Israel seeks to establish a regional hegemony with...",
+   "source": "Daily Sabah",
+   "channel": "Home",
+   "url": "https://www.dailysabah.com/opinion/columns/where-are-turkiye-israel-relations-headed-in-2027",
+   "published_at": "2027-01-01T21:05:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Türkiye",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 38.9,
+   "lon": 35.2,
+   "title_zh": "2027年，土耳其与以色列的关系将走向何方？",
+   "summary_zh": "土耳其与以色列是中东地区的两个对立国家。两国在地区事务上的立场在很大程度上彼此对立。以色列正试图通过  ...",
+   "place_zh": "土耳其"
+  },
+  {
+   "id": "c52697dbe7aba867",
+   "title": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
+   "summary": "The Rose Bowl parade has been suspended due to safety concerns amid the severe storm hitting the West Coast, according to officials.",
+   "source": "ABC News",
+   "channel": "Top",
+   "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+   "published_at": "2027-01-01T21:04:39Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "因西海岸遭遇猛烈风暴、安全状况引发担忧，玫瑰碗赛事已推迟举行",
+   "summary_zh": "据官员称，由于西海岸遭遇猛烈风暴、安全状况引发担忧，玫瑰碗游行已暂停。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "71ca8d0de13addac",
+   "title": "Suspect in 2 shootings arrested in Edmonton following province-wide manhunt",
+   "summary": "The accused was arrested “without incident” around 11:30 p.m. on Dec. 31, Insp. Ryan Ayliffe with the Alberta RCMP told reporters Friday.",
+   "source": "Global News",
+   "channel": "News",
+   "url": "https://globalnews.ca/news/12212233/dimitri-prince-arrest-edmonton/",
+   "published_at": "2027-01-01T21:03:03Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Alberta, Canada",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 55.0,
+   "lon": -115.0,
+   "title_zh": "在全省范围内的追捕行动之后，埃德蒙顿一名涉嫌参与两起枪击事件的嫌疑人已被逮捕",
+   "summary_zh": "阿尔伯塔省皇家加拿大骑警局督察瑞安·艾利夫周五向记者表示，该嫌疑人于12月31日晚上11时30分左右在“未发生任何意外”的情况下被逮捕。",
+   "place_zh": "加拿大艾伯塔省"
+  },
+  {
+   "id": "cc005a1b4891dfab",
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "source": "CNBC",
+   "channel": "Top News",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "published_at": "2027-01-01T21:01:48Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "在该地区确立霸权\n英国撤回驻伊朗大使馆工作人员，而特朗普正考虑发动大规模军事打击",
+   "summary_zh": "一位美国政府官员向Axios透露，唐纳德·特朗普总统预计将于周五与国家安全团队会晤，讨论伊朗问题。",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "9207ac0506ae72d9",
+   "title": "Life as a small town's only police officer",
+   "summary": "Joshua Goonan is Birregurra's sole police officer. It's a job where he has to balance being an authority figure with being a community member.",
+   "source": "ABC Australia",
+   "channel": "Just In",
+   "url": "https://www.abc.net.au/news/2027-01-02/single-officer-police-station-victoria-birregurra/107402890",
+   "published_at": "2027-01-01T21:00:27Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Canberra, Australia",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": -35.3,
+   "lon": 149.1,
+   "title_zh": "在小镇中担任唯一的警察：生活实录",
+   "summary_zh": "乔舒亚·古南是比雷古拉镇唯一的警察。这份工作要求他在履行权威角色的同时，也要兼顾作为社区一员的身份。",
+   "place_zh": "澳大利亚堪培拉"
+  },
+  {
+   "id": "621498cc385fb1bb",
+   "title": "They were killed at sea during the Iran war. Now, their families are left waging a lonely battle",
+   "summary": "Uninsured shadow fleet tankers leave bereaved families fighting for compensation.",
+   "source": "The Straits Times",
+   "channel": "Asia",
+   "url": "https://www.straitstimes.com/asia/south-asia/they-were-killed-at-sea-during-the-iran-war-now-their-families-are-left-waging-a-lonely-battle",
+   "published_at": "2027-01-01T21:00:00Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Iran",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 32.4,
+   "lon": 53.7,
+   "title_zh": "他们在伊朗战争期间在海上遇害。如今，他们的家人只能独自展开一场孤寂的抗争",
+   "summary_zh": "未投保的“影子舰队”油轮继续航行，令失去亲人的家庭不得不为争取赔偿而苦苦挣扎。",
+   "place_zh": "伊朗"
+  },
+  {
+   "id": "ba1724b4a75fc2a6",
+   "title": "Start the new year by planning to have enough money for retirement",
+   "summary": "It makes sense to include CPF LIFE in your plan as its payout is guaranteed by the Government",
+   "source": "The Straits Times",
+   "channel": "Business",
+   "url": "https://www.straitstimes.com/business/invest/start-the-new-year-by-planning-to-have-enough-money-for-retirement",
+   "published_at": "2027-01-01T21:00:00Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Singapore",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 1.35,
+   "lon": 103.8,
+   "title_zh": "以规划足够的退休资金来开启新的一年",
+   "summary_zh": "在您的计划中纳入 CPF LIFE是明智之举，因为其给付金额由政府保证。",
+   "place_zh": "新加坡"
+  },
+  {
+   "id": "4effdcb20121e358",
+   "title": "Iran arrests dozens over alleged links to anti-government protests",
+   "summary": "Iranian officials have accused the US and Israel of fomenting unrest in the country.",
+   "source": "The Straits Times",
+   "channel": "World",
+   "url": "https://www.straitstimes.com/world/middle-east/iran-arrests-dozens-over-alleged-links-to-anti-government-protests",
+   "published_at": "2027-01-01T20:57:22Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Iran",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 32.4,
+   "lon": 53.7,
+   "title_zh": "伊朗因涉嫌与反政府抗议活动有联系而逮捕了数十人",
+   "summary_zh": "伊朗官员指责美国和以色列煽动该国骚乱。",
+   "place_zh": "伊朗"
+  },
+  {
+   "id": "1be5f486809ac834",
+   "title": "U.P. government forms panel to probe alleged irregularities in TGT-PGT exam",
+   "summary": "Aspirants of Trained Graduate Teachers (TGT)-Post Graduate Teachers (PGT) examination continued protest in Prayagraj alleging irregularities in the examination held between December 15-24",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-government-forms-panel-to-probe-alleged-irregularities-in-tgt-pgt-exam/article71881172.ece",
+   "published_at": "2027-01-01T20:57:05Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "乌帕兰邦政府成立专门小组，调查TGT- PGT 考试中涉嫌存在的违规行为",
+   "summary_zh": "培训合格教师（TGT）—研究生教师（PGT）考试考生继续在普拉亚格拉杰举行抗议活动，指控12月15日至24日举行的该考试存在违规行为",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "12fbf09a225eb10a",
+   "title": "Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod",
+   "summary": "Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.",
+   "source": "The New York Times",
+   "channel": "US",
+   "url": "https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html",
+   "published_at": "2027-01-01T20:53:53Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "曾出现在《制造杀人犯》中的布伦丹·达西获得减刑许可",
+   "summary_zh": "布伦丹·达西于2007年在青少年时期被判有罪，该案曾被《制造杀人犯》报道。他此前正服无期徒刑，且在2048年之前不得假释。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "a9b3ec17478612d6",
+   "title": "US intelligence chiefs warn lawmakers about Cuba's drone programmes and potential threat to Americans",
+   "summary": "US intelligence chiefs warn of Cuba’s drone capabilities, but Senator Mark Warner says there is no evidence Havana plans to target America.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/us-news/us-intelligence-chiefs-warn-lawmakers-about-cubas-drone-programmes-and-potential-threat-to-americans-101798833707011.html",
+   "published_at": "2027-01-01T20:52:43Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "美国情报部门负责人警告国会议员：古巴的无人机计划可能对美国人构成威胁",
+   "summary_zh": "美国情报部门负责人警告称古巴具备无人机作战能力，但参议员马克·华纳表示，目前尚无证据表明哈瓦那方面计划将美国作为打击目标。",
+   "place_zh": "美国"
+  },
+  {
+   "id": "f519666492a165f3",
+   "title": "Trump wishes Americans ‘Happy New Year’, says US is in its strongest financial position ever",
+   "summary": "Trump welcomed 2027 by praising his administration’s record, promising further progress and addressing the possibility of fresh strikes on Iran.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/us-news/trump-wishes-americans-happy-new-year-says-us-is-in-its-strongest-financial-position-ever-101798822303423.html",
+   "published_at": "2027-01-01T20:52:18Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "特朗普向美国民众致以“新年快乐”，并表示美国目前正处于有史以来最强劲的财政状况之中",
+   "summary_zh": "特朗普以赞扬其政府执政成果的方式迎接2027年，并承诺将继续取得进展，同时谈及可能对伊朗发动新一轮打击行动的可能性。",
+   "place_zh": "美国华盛顿"
+  },
   {
    "id": "081a550bbe3a14e1",
    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
@@ -589,6 +870,26 @@
    "title_zh": "英国外交部表示，英国驻伊朗大使馆工作人员已暂时撤离",
    "summary_zh": "美国总统唐纳德·特朗普表示，在有关他正考虑对伊朗再次发动打击行动的报道出现后，目前“尚未有任何迫在眉睫的行动”计划针对伊朗。",
    "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "bf862fb639d96b08",
+   "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+   "summary": "President Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday and discussed Iran , according to two U.S. officials and another source with knowledge of the call. Why it matters: The call took place amid intensifying discussions between Trump and his advisers over wheth",
+   "source": "Axios",
+   "channel": "News",
+   "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
+   "published_at": "2027-01-01T20:51:49Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "快讯：特朗普与艾森科特在新年当天之前的美国伊朗问题会谈前举行会谈",
+   "summary_zh": "据两名美国官员及另一名了解通话情况的消息人士透露，特朗普总统已于周四与以色列总理加迪·艾森科特举行会谈，并就伊朗问题进行了讨论。为何此事重要：此次通话发生于特朗普与其顾问之间关于是否……的讨论日益激烈之际",
+   "place_zh": "以色列"
   },
   {
    "id": "1a4c4fd54da444ac",
@@ -634,6 +935,30 @@
    "place_zh": "古巴哈瓦那"
   },
   {
+   "id": "a7e81e2a2c67c816",
+   "title": "Deep snow, freezing weather hamper rescue efforts at Indian Kashmir avalanche site",
+   "summary": "Several dozen people were killed in disaster that was reported four days after it happened when survivors managed to call for help",
+   "source": "Globe and Mail",
+   "channel": "World",
+   "url": "https://www.theglobeandmail.com/world/article-kashmir-avalanche-rescue-effort-snow-weather/",
+   "published_at": "2027-01-01T20:50:41Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Kashmir",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 34.1,
+   "lon": 74.8,
+   "also_sources": [
+    "Dawn",
+    "The Straits Times"
+   ],
+   "title_zh": "深雪与严寒天气阻碍了印度克什米尔雪崩灾区的救援行动",
+   "summary_zh": "这场灾难造成数十人丧生；据报，灾难发生四天后才有人传出消息，当时幸存者终于设法发出求救信号。",
+   "place_zh": "克什米尔"
+  },
+  {
    "id": "aa9a5a72edacbfc4",
    "title": "'Making a Murderer' subject gets life prison sentence commuted",
    "summary": "He was convicted of rape and murder as a teenager.",
@@ -655,26 +980,6 @@
    "title_zh": "“制造杀人犯”主题获无期徒刑减刑",
    "summary_zh": "他在青少年时期被判犯有强奸和谋杀罪。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "bf862fb639d96b08",
-   "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
-   "summary": "President Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday and discussed Iran , according to two U.S. officials and another source with knowledge of the call. Why it matters: The call took place amid intensifying discussions between Trump and his advisers over wheth",
-   "source": "Axios",
-   "channel": "News",
-   "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
-   "published_at": "2027-01-01T20:48:37Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "title_zh": "快讯：特朗普与艾森科特在新年当天之前的美国伊朗问题会谈前举行会谈",
-   "summary_zh": "据两名美国官员及另一名了解通话情况的消息人士透露，特朗普总统已于周四与以色列总理加迪·艾森科特举行会谈，并就伊朗问题进行了讨论。为何此事重要：此次通话发生于特朗普与其顾问之间关于是否……的讨论日益激烈之际",
-   "place_zh": "以色列"
   },
   {
    "id": "7e37990f04b6c759",
@@ -1040,14 +1345,14 @@
    "region": "北美",
    "lat": 39.8,
    "lon": -98.6,
-   "summary_zh": "古巴否认拥有任何可能构成威胁的武器，并称美国的打击行动是“国际罪行”",
    "title_zh": "美国情报机构在向国会提交的简报中未提供任何证据，表明古巴正计划在近期发动无人机袭击",
+   "summary_zh": "古巴否认拥有任何可能构成威胁的武器，并称美国的打击行动是“国际罪行”",
    "place_zh": "美国"
   },
   {
    "id": "021c9480bd1680dd",
    "title": "At least 29 members of Colombian armed group killed in bombing, president says",
-   "summary": "BOGOTA, Jan 1 - At least 29 members of the Conquistadores de la Sierra Nevada armed group were killed in a military bombing in Colombia's northern La Guajira department, President Abelardo De La Espriella said on Friday, citing a preliminary assessment.",
+   "summary": "BOGOTA, Jan 1 - At least 29 members of the Conquistadores de la Sierra Nevada armed group were killed in a military airstrike in Colombia's northern La Guajira department on Friday, President Abelardo De La Espriella said, citing a preliminary assessment.",
    "source": "The Straits Times",
    "channel": "World",
    "url": "https://www.straitstimes.com/world/at-least-29-members-of-colombian-armed-group-killed-in-bombing-president-says",
@@ -1061,7 +1366,7 @@
    "lat": 4.6,
    "lon": -74.1,
    "title_zh": "总统表示，哥伦比亚武装组织成员至少29人在爆炸袭击中丧生",
-   "summary_zh": "波哥大，1月1日——哥伦比亚总统阿贝拉尔多·德·拉·埃斯普里埃拉周五表示，根据初步评估，在哥伦比亚北部拉瓜希拉省的一次军方轰炸行动中，康昆斯塔多雷斯·德·拉·西耶拉内瓦达武装组织至少有29名成员遇难。",
+   "summary_zh": "波哥大，1月1日——总统阿贝拉尔多·德·拉·埃斯普里埃拉表示，据初步评估，哥伦比亚北部拉瓜希拉省周五发生的一次军事空袭中，至少有29名“内华达山脉征服者”武装组织成员丧生。",
    "place_zh": "哥伦比亚"
   },
   {
@@ -1180,8 +1485,8 @@
    "region": "欧洲",
    "lat": 46.6,
    "lon": 2.5,
-   "summary_zh": "2026年，从法国经英吉利海峡抵达英国的移民人数创下六年来的最低纪录；这些移民通常乘坐小型船只抵达",
    "title_zh": "2026年，经英吉利海峡抵达英国的移民人数降至六年来的最低水平",
+   "summary_zh": "2026年，从法国经英吉利海峡抵达英国的移民人数创下六年来的最低纪录；这些移民通常乘坐小型船只抵达",
    "place_zh": "法国"
   },
   {
@@ -1400,8 +1705,8 @@
    "region": "大洋洲",
    "lat": -33.9,
    "lon": 151.2,
-   "summary_zh": "一些被列入遗产名录的建筑至今仍作为娱乐中心运营；而这些建筑曾是热闹的市场、马戏表演场所以及办公楼所在地。",
    "title_zh": "悉尼剧院下方隐藏着历史上的潜艇发动机和马戏团坦克",
+   "summary_zh": "一些被列入遗产名录的建筑至今仍作为娱乐中心运营；而这些建筑曾是热闹的市场、马戏表演场所以及办公楼所在地。",
    "place_zh": "澳大利亚悉尼"
   },
   {
@@ -1812,26 +2117,6 @@
    "place_zh": "哥伦比亚"
   },
   {
-   "id": "c52697dbe7aba867",
-   "title": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
-   "summary": "The Rose Bowl parade has been suspended due to safety concerns amid the severe storm hitting the West Coast, according to officials.",
-   "source": "ABC News",
-   "channel": "Top",
-   "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
-   "published_at": "2027-01-01T19:41:12Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "因西海岸遭遇猛烈风暴、安全状况引发担忧，玫瑰碗赛事已推迟举行",
-   "summary_zh": "据官员称，由于西海岸遭遇猛烈风暴、安全状况引发担忧，玫瑰碗游行已暂停。",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "03492a88b8bc66e6",
    "title": "Fragile New Year truce between Ukraine and Russia appears to hold",
    "summary": "AFP reporters heard no alerts or explosions since the ceasefire started on Dec 30.",
@@ -1910,26 +2195,6 @@
    "title_zh": "风暴埃里克将为英国部分地区带来降雪与冰冻天气",
    "summary_zh": "新的冰冻预警已发布；由于降雪、大风和降雨导致交通中断，切尔滕纳姆新年日赛马会已取消。",
    "place_zh": "英国伦敦"
-  },
-  {
-   "id": "12fbf09a225eb10a",
-   "title": "Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod",
-   "summary": "Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.",
-   "source": "The New York Times",
-   "channel": "US",
-   "url": "https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html",
-   "published_at": "2027-01-01T19:29:13Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "曾出现在《制造杀人犯》中的布伦丹·达西获得减刑许可",
-   "summary_zh": "布伦丹·达西于2007年在青少年时期被判有罪，该案曾被《制造杀人犯》报道。他此前正服无期徒刑，且在2048年之前不得假释。",
-   "place_zh": "美国纽约"
   },
   {
    "id": "a217e654d7021d0c",
@@ -2758,8 +3023,8 @@
    "region": "中东",
    "lat": 31.0,
    "lon": 34.9,
-   "summary_zh": "一系列针对在以色列境内的巴勒斯坦人的暴力袭击事件，已令一些人开始担心自身的安全。",
    "title_zh": "以色列境内的巴勒斯坦人表示，他们担心“随时”可能遭到袭击",
+   "summary_zh": "一系列针对在以色列境内的巴勒斯坦人的暴力袭击事件，已令一些人开始担心自身的安全。",
    "place_zh": "以色列"
   },
   {
@@ -3087,8 +3352,8 @@
   },
   {
    "id": "a2a840814008d007",
-   "title": "How did Milo become a household name in South-East Asia?",
-   "summary": "It's a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.",
+   "title": "How Australian Milo became a household name in South-East Asia",
+   "summary": "It is a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.",
    "source": "ABC Australia",
    "channel": "Just In",
    "url": "https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832",
@@ -3101,8 +3366,8 @@
    "region": "大洋洲",
    "lat": -25.3,
    "lon": 133.8,
-   "title_zh": "米洛是如何在东南亚成为家喻户晓的名字的？",
-   "summary_zh": "在澳大利亚，米洛是国家自豪感的象征；而在东南亚部分地区，米洛则无处不在。",
+   "title_zh": "澳大利亚Milo如何在东南亚成为家喻户晓的品牌",
+   "summary_zh": "在澳大利亚，Milo是令国人自豪的品牌；而在东南亚部分地区，Milo则无处不在。",
    "place_zh": "澳大利亚"
   },
   {
@@ -3521,8 +3786,8 @@
    "region": "亚洲",
    "lat": 35.0,
    "lon": 104.9,
-   "summary_zh": "该列车价格低廉、可定制，且制造地距离数千公里之遥。对于澳大利亚人而言，选择中国来为其住宅提供家具，是否存在任何弊端？",
    "title_zh": "澳大利亚人正飞往中国，花费数千美元装饰自己的住宅",
+   "summary_zh": "该列车价格低廉、可定制，且制造地距离数千公里之遥。对于澳大利亚人而言，选择中国来为其住宅提供家具，是否存在任何弊端？",
    "place_zh": "中国"
   },
   {
@@ -5454,26 +5719,6 @@
    "place_zh": "欧盟布鲁塞尔"
   },
   {
-   "id": "c0e9c8c0fe228789",
-   "title": "Rahul Gandhi would offer me any post if I sought one: Jagga Reddy",
-   "summary": "",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/telangana/rahul-gandhi-would-offer-me-any-post-if-i-sought-one-jagga-reddy/article71881114.ece",
-   "published_at": "2027-01-01T16:09:33Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "拉胡尔·甘地会在我寻求职位时为我提供任何职位：贾加·雷迪",
-   "summary_zh": "",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "99768cc5c4bd3653",
    "title": "UK staff in Iran temporarily withdrawn",
    "summary": "UK staff in Iran have been temporarily withdrawn, the Foreign Office has said.",
@@ -5676,7 +5921,7 @@
   {
    "id": "e8352b1792f554bf",
    "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
-   "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisen",
+   "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eise",
    "source": "The Guardian",
    "channel": "World",
    "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
@@ -5690,7 +5935,7 @@
    "lat": 31.9,
    "lon": 35.3,
    "title_zh": "以色列在加沙地带发动的空袭已导致至少20名巴勒斯坦人丧生",
-   "summary_zh": "加沙城的一户家庭共有七名成员在空袭中丧生；与此同时，约旦河西岸的定居者与士兵发生冲突。以色列在加沙地带的空袭已造成至少20名巴勒斯坦人死亡。该地区受灾严重的官员表示，这是自加迪·艾森科特政府上台以来最血腥的一天",
+   "summary_zh": "加沙城的一户家庭中有7名成员在空袭中丧生；与此同时，定居者与士兵发生冲突。在以色列对约旦河西岸的空袭中，加沙地区至少有20名巴勒斯坦人丧生。该饱受重创地区的官员表示，这是自加迪·艾斯政府上台以来最血腥的一天",
    "place_zh": "约旦河西岸"
   },
   {
@@ -7778,29 +8023,6 @@
    "place_zh": "古巴哈瓦那"
   },
   {
-   "id": "8dfa565eb4326365",
-   "title": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
-   "summary": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated. At least 65 people were killed by the m",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir",
-   "published_at": "2027-01-01T12:52:30Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Kashmir",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 34.1,
-   "lon": 74.8,
-   "also_sources": [
-    "The Straits Times"
-   ],
-   "title_zh": "积雪深厚、天气恶劣，阻碍了在克什米尔被占地区雪崩灾区的救援行动",
-   "summary_zh": "一名印度军队官员周五表示，在印度控制下的克什米尔一个偏远的雪崩受灾村庄中，深厚的积雪和严寒天气正阻碍救援行动；与此同时，更多遇难者遗体已被发现，附近地区的居民也已得到撤离。至少有65人因此次雪崩遇难",
-   "place_zh": "克什米尔"
-  },
-  {
    "id": "e2db5ef31294cc67",
    "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
    "summary": "Britain has banned the sale of cigarettes to anyone born after 2008, effectively raising the legal smoking age every year in a bid to phase out smoking.",
@@ -7917,8 +8139,7 @@
    "lat": 46.8,
    "lon": 8.2,
    "also_sources": [
-    "Channel NewsAsia",
-    "The Straits Times"
+    "Channel NewsAsia"
    ],
    "title_zh": "“别忘了：”幸存者与哀悼者在瑞士酒吧火灾一周年之际缅怀逝者",
    "summary_zh": "CRANS 蒙塔纳（瑞士）——一年前导致41名新年庆祝者丧生的瑞士酒吧火灾事件中，悲痛的家属与幸存者于周五共同向遇难者致以感人至深的悼念。",
@@ -8916,26 +9137,6 @@
    "title_zh": "欧盟发言人表示，欧盟反对在台湾海峡两岸任何一方单方面改变现状",
    "summary_zh": "布鲁塞尔，1月1日——欧盟外交事务发言人克里斯蒂安·维甘德周五表示，欧盟反对在台湾海峡两岸任何一方单方面改变现状。",
    "place_zh": "欧盟布鲁塞尔"
-  },
-  {
-   "id": "71af0fb8ed44978a",
-   "title": "6 in 10 Canadians optimistic about their finances in 2027: Ipsos poll",
-   "summary": "In the Ipsos poll, two in 10 Canadians (21 per cent) said they were optimistic about groceries becoming more affordable this year and 79 per cent were pessimistic.",
-   "source": "Global News",
-   "channel": "News",
-   "url": "https://globalnews.ca/news/12202735/finances-outlook-2027-ipsos-poll/",
-   "published_at": "2027-01-01T11:00:35Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Toronto, Canada",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 43.7,
-   "lon": -79.4,
-   "title_zh": "伊普索斯民调显示：六成加拿大人对2027年的财务状况持乐观态度",
-   "summary_zh": "在伊普索斯民调中，10名加拿大人中有2人（21%）表示对今年食品杂货价格变得更加亲民持乐观态度；79%的人则持悲观态度。",
-   "place_zh": "加拿大多伦多"
   },
   {
    "id": "0cd33973856a56e7",
@@ -12369,26 +12570,6 @@
    "place_zh": "美国洛杉矶"
   },
   {
-   "id": "e6ce19555ac13c57",
-   "title": "Man arrested after woman killed in random WA attack",
-   "summary": "Tristan Archer, 37, has been taken into custody in the Darkan area following a major manhunt, after a random attack left one woman dead and another seriously injured.",
-   "source": "ABC Australia",
-   "channel": "Just In",
-   "url": "https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250",
-   "published_at": "2027-01-01T05:49:12Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Canberra, Australia",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": -35.3,
-   "lon": 149.1,
-   "title_zh": "华盛顿州一起随机袭击事件中一名女性遇害，嫌疑人已被逮捕",
-   "summary_zh": "37岁的特里斯坦·阿彻已在达坎地区被拘押。此前，一场突如其来的袭击导致一名女性死亡、另一名女性重伤，警方随后展开了大规模搜捕行动。",
-   "place_zh": "澳大利亚堪培拉"
-  },
-  {
    "id": "06cc9694b6dda7f7",
    "title": "Netanyahu refuses to quit prime minister’s house",
    "summary": "The recently ousted Israeli leader is refusing to leave the premier’s residence, forcing new PM Gadi Eisenkot to remain in a hotel.",
@@ -12967,26 +13148,6 @@
    "title_zh": "One Nation党在新南威尔士州的领导人正反对建设数据中心。这可能使他与吉娜·莱因哈特产生对立",
    "summary_zh": "迈克·纽曼表示，若该政党在3月州选举中赢得执政权，将禁止在住宅附近或优质农田上建设数据中心。订阅我们的突发新闻邮件、免费应用或每日新闻播客。新南威尔士州的一国党领袖已明确表示，不会支持在住宅附近建设数据中心",
    "place_zh": "英国伦敦"
-  },
-  {
-   "id": "8f4752da7c94ae3f",
-   "title": "Man killed by suspected homemade firework on NYE",
-   "summary": "Police are investigating whether homemade fireworks caused the man's death.",
-   "source": "ABC Australia",
-   "channel": "Just In",
-   "url": "https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770",
-   "published_at": "2027-01-01T04:43:53Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Canberra, Australia",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": -35.3,
-   "lon": 149.1,
-   "title_zh": "纽约除夕夜，一名男子死于疑似自制烟花引发的爆炸",
-   "summary_zh": "警方正在调查自制烟花是否导致该男子死亡。",
-   "place_zh": "澳大利亚堪培拉"
   },
   {
    "id": "9ff8d40e0bf21ce4",
@@ -13860,26 +14021,6 @@
    "title_zh": "澳大利亚前部长质疑9·11事件中飞机是否真的撞击了五角大楼",
    "summary_zh": "澳大利亚前财政部长对2001年9月11日美国遭遇袭击期间，一架飞机是否确实撞击了五角大楼提出了质疑；相关评论于周五发布，随后便迅速遭到该国前领导人否认。尼克·明钦曾在普拉·",
    "place_zh": "美国"
-  },
-  {
-   "id": "153e7dfaef57cf2c",
-   "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
-   "summary": "Gov. Gavin Newsom’s blanket proposal to grant clemency to all 548 convicted murderers on California’s death row failed Thursday after a key majority of justices in the state’s highest court did not back him.",
-   "source": "NBC News",
-   "channel": "News",
-   "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
-   "published_at": "2027-01-01T03:06:15Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "California, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 36.8,
-   "lon": -119.4,
-   "title_zh": "加利福尼亚州最高法院驳回纽森的请求，该请求旨在将所有死刑判决改判为其他刑罚",
-   "summary_zh": "州长加文·纽森周四提出的全面赦免方案——旨在赦免加利福尼亚州死囚区中所有548名已被定罪的谋杀犯——最终未能通过。该州最高法院的多数关键法官并未支持他的提案。",
-   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "ef79b93585dee1d0",
@@ -17179,26 +17320,6 @@
    "place_zh": "新西兰"
   },
   {
-   "id": "dc8fdf282779f3a2",
-   "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
-   "summary": "Sandra Rivera, an Equinix board member and former executive vice president of Intel's data center and AI group, says semiconductor demand is expected to keep accelerating in 2027, leaving demand well ahead of supply. (Source: Bloomberg)",
-   "source": "Bloomberg",
-   "channel": "Technology",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
-   "published_at": "2026-12-31T21:13:22Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "人工智能芯片供应限制或将持续至2027年：桑德拉·里维拉",
-   "summary_zh": "桑德拉·里维拉是Equinix董事会成员，曾任英特尔数据中心与人工智能事业部执行副总裁。她表示，半导体需求预计将在2027年继续加速增长，届时需求将大幅超过供应。（来源：彭博社）",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "5546584afd02e3a3",
    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
@@ -17519,26 +17640,6 @@
    "place_zh": "阿富汗"
   },
   {
-   "id": "ea3c934b01e180ab",
-   "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
-   "summary": "Here are five predictions for what to expect in 2027",
-   "source": "Bloomberg",
-   "channel": "Technology",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
-   "published_at": "2026-12-31T21:00:01Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "即将到来的AI之年：更多智能体、更多IPO，以及警钟频传",
-   "summary_zh": "以下是对2027年发展趋势的五项预测",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "819b73d446590667",
    "title": "Will Anwar be forced to call an early election?",
    "summary": "Anwar will want to spend most of 2027 in power to lay the groundwork for a bruising campaign.",
@@ -17597,66 +17698,6 @@
    "title_zh": "人工智能正令年轻人对自身技能过时而感到恐惧",
    "summary_zh": "许多应届青年毕业生担心，由人工智能驱动的系统——包括机器人——将使他们的技能变得过时。",
    "place_zh": "新加坡"
-  },
-  {
-   "id": "f1842278f24ab085",
-   "title": "Will Putin cut his losses in Ukraine?",
-   "summary": "Putin may face a risky decision in 2027: whether to order young Russian men into national service.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/will-putin-cut-his-losses-in-ukraine",
-   "published_at": "2026-12-31T21:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Ukraine",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 48.4,
-   "lon": 31.2,
-   "title_zh": "普京会在乌克兰战场止损吗？",
-   "summary_zh": "普京或将在2027年面临一项风险极高的抉择：是否下令让俄罗斯年轻男性服兵役。",
-   "place_zh": "乌克兰"
-  },
-  {
-   "id": "284f2db2e7a5a272",
-   "title": "Will Trump be impeached again?",
-   "summary": "Trump is already the only US president to be impeached twice. Will a third happen in 2027?",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/will-trump-be-impeached-again",
-   "published_at": "2026-12-31T21:00:00Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "特朗普是否会再次遭到弹劾？",
-   "summary_zh": "特朗普已是迄今唯一一位曾两度遭到弹劾的美国总统。2027年是否会第三次遭到弹劾？",
-   "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "1407bf06f8cafeab",
-   "title": "Could 2027 be Kim Jong Un’s best window to meet Trump?",
-   "summary": "Future US administrations may not have as much interest in North Korea as Donald Trump.",
-   "source": "The Straits Times",
-   "channel": "Asia",
-   "url": "https://www.straitstimes.com/asia/east-asia/could-2027-be-kim-jong-uns-best-window-to-meet-trump",
-   "published_at": "2026-12-31T21:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "North Korea",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 40.3,
-   "lon": 127.5,
-   "title_zh": "2027年会是金正恩会见特朗普的最佳窗口吗？",
-   "summary_zh": "未来的美国政府可能不会像唐纳德·特朗普那样对朝鲜感兴趣。",
-   "place_zh": "朝鲜"
   },
   {
    "id": "ff0a801db34d64a8",
@@ -18076,6 +18117,26 @@
    "lon": -74.0,
    "title_zh": "观看：《这一年》：致敬2026年的冠军",
    "summary_zh": "ABC新闻的威尔·里夫带来对这一年度黄金时段特别节目的介绍；该节目由罗宾·罗伯茨主持，聚焦于那些在重重困难中取得胜利的鼓舞人心的故事。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "5850e3a3ca4e9358",
+   "title": "No, nonalcoholic wine is not just fancy grape juice — these 12 prove it",
+   "summary": "The best nonalcoholic wines, including red, white and rosés, from Boisson, Gruvi, Proxies and more.",
+   "source": "NBC News",
+   "channel": "News",
+   "url": "https://www.nbcnews.com/select/shopping/best-non-alcoholic-wine-rcna617270",
+   "published_at": "2026-12-31T19:50:19Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "不，无酒精葡萄酒并不只是精致的葡萄汁——这12款产品足以证明这一点",
+   "summary_zh": "精选无酒精葡萄酒，涵盖红葡萄酒、白葡萄酒和桃红葡萄酒，品牌包括Boisson、Gruvi、Proxies等。",
    "place_zh": "美国纽约"
   },
   {
@@ -18519,26 +18580,6 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "ac32efd1fc9c65d0",
-   "title": "UN peacekeeping mandate in Lebanon ending, and other Mideast news",
-   "summary": "UN peacekeeping mandate in Lebanon ending, and other Mideast news",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/un-peacekeeping-mandate-in-lebanon-ending-and-other-mideast-news-101798741829470.html",
-   "published_at": "2026-12-31T18:30:29Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Lebanon",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 33.9,
-   "lon": 35.9,
-   "title_zh": "联合国在黎巴嫩的维和任务即将结束，以及中东地区其他新闻",
-   "summary_zh": "联合国在黎巴嫩的维和任务即将结束，以及中东地区其他新闻",
-   "place_zh": "黎巴嫩"
-  },
-  {
    "id": "ca9a7e00d8261d5c",
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
@@ -18557,26 +18598,6 @@
    "title_zh": "人工智能“坟场”：一份持续更新的项目与初创企业列表，记录那些未能成功落地的AI项目",
    "summary_zh": "从屡次延期的苹果Siri人工智能项目，到OpenAI那场混乱的“超级应用”发布，以下盘点那些已终止或未达预期的人工智能项目。",
    "place_zh": "美国旧金山"
-  },
-  {
-   "id": "c650b77ca977eb37",
-   "title": "Trump signs bill banning Chinese vehicles in US for 15 years, expands restrictions to Russia, Iran, North Korea",
-   "summary": "Trump has signed a law banning vehicles and certain automotive technology linked to China, Russia, Iran, North Korea from the US market for at least 15 years.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-bill-banning-chinese-vehicles-in-us-for-15-years-expands-restrictions-to-russia-iran-north-korea-101798737661778.html",
-   "published_at": "2026-12-31T18:24:42Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "North Korea",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 40.3,
-   "lon": 127.5,
-   "title_zh": "特朗普签署法案，禁止中国车辆在美国市场销售15年，并将限制措施扩展至俄罗斯、伊朗和朝鲜",
-   "summary_zh": "特朗普已签署一项法律，禁止与中国、俄罗斯、伊朗和朝鲜相关的车辆及某些汽车技术进入美国市场，禁售期限至少为15年。",
-   "place_zh": "朝鲜"
   },
   {
    "id": "ca2f5144d11dd724",
@@ -20662,26 +20683,6 @@
    "lon": 35.2,
    "title_zh": "土耳其说唱歌手Ceza发布一首献给巴勒斯坦人的歌曲",
    "summary_zh": "作为土耳其说唱音乐的先驱人物之一，Ceza发布了新歌《Mahçup》（“尴尬”），旨在引起人们对加沙地区正在发生的人道主义悲剧的关注。这首歌具有强烈的反  ... \n 色彩",
-   "place_zh": "土耳其"
-  },
-  {
-   "id": "8dd3d4e15ae9e2c8",
-   "title": "Türkiye’s Zero Waste Foundation expands its activities in 2026",
-   "summary": "Türkiye’s Zero Waste Foundation reached millions of people through environmental initiatives at home and abroad in 2026, organizing workshops in 25 provinces, hosting international...",
-   "source": "Daily Sabah",
-   "channel": "Home",
-   "url": "https://www.dailysabah.com/turkiye/turkiyes-zero-waste-foundation-expands-its-activities-in-2026/news",
-   "published_at": "2026-12-31T12:31:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Türkiye",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 38.9,
-   "lon": 35.2,
-   "title_zh": "土耳其零浪费基金会将于2026年扩大其活动范围",
-   "summary_zh": "2026年，土耳其零浪费基金会通过在国内外开展环保倡议，触达了数以百万计的人；该基金会已在25个省份举办工作坊，并承办国际……",
    "place_zh": "土耳其"
   },
   {
