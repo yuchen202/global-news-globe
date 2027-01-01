@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T18:54:00.816055Z",
+ "generated_at": "2027-01-01T19:14:32.871307Z",
  "sources": [
   {
    "source": "BBC",
    "channel": "World",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "source": "BBC",
@@ -125,7 +125,7 @@
    "source": "The New York Times",
    "channel": "World",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "source": "The New York Times",
@@ -137,13 +137,13 @@
    "source": "The New York Times",
    "channel": "Business",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "source": "The New York Times",
    "channel": "Europe",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "source": "The New York Times",
@@ -173,7 +173,7 @@
    "source": "CNBC",
    "channel": "Top News",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "source": "CNBC",
@@ -293,7 +293,7 @@
    "source": "Washington Post",
    "channel": "World",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "source": "The Hill",
@@ -365,7 +365,7 @@
    "source": "RNZ",
    "channel": "News",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "source": "The Hindu",
@@ -426,9 +426,8 @@
   {
    "source": "UN News",
    "channel": "All",
-   "ok": false,
-   "count": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "count": 5
   },
   {
    "source": "Channel NewsAsia",
@@ -489,7 +488,7 @@
    "source": "Globe and Mail",
    "channel": "World",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "source": "National Post",
@@ -525,7 +524,7 @@
    "source": "OilPrice",
    "channel": "News",
    "ok": true,
-   "count": 10
+   "count": 9
   }
  ],
  "markets": [
@@ -566,11 +565,276 @@
   },
   {
    "name": "比特币",
-   "price": 48990.72,
-   "change_pct": 0.05
+   "price": 48939.94,
+   "change_pct": -0.05
   }
  ],
  "items": [
+  {
+   "id": "6928461400ae6847",
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+   "source": "BBC",
+   "channel": "World",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T19:12:43Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "纽约市卡车爆炸事故致8人受伤",
+   "summary_zh": "爆炸发生于正午，在东村社区，爆炸声甚至在数个街区外都能听到。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "01a687ccb10e7ab8",
+   "title": "Mamelodi Sundowns striker Sales, 24, dies after suffering head injury in training",
+   "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+   "source": "BBC",
+   "channel": "Africa",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T19:08:26Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Brazil",
+   "place_precision": "country",
+   "region": "南美",
+   "lat": -14.2,
+   "lon": -51.9,
+   "title_zh": "Mamelodi Sundowns前锋萨莱斯，24岁，在训练中头部受伤后不幸身亡",
+   "summary_zh": "巴西前锋阿瑟·萨莱斯于上个月在一次训练中遭受严重头部创伤，最终于24岁之际去世。",
+   "place_zh": "巴西"
+  },
+  {
+   "id": "7e37990f04b6c759",
+   "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+   "summary": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.",
+   "source": "The New York Times",
+   "channel": "Americas",
+   "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+   "published_at": "2027-01-01T19:07:10Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Mexico",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 23.6,
+   "lon": -102.6,
+   "also_sources": [
+    "Globe and Mail",
+    "BBC",
+    "NBC News"
+   ],
+   "title_zh": "洛伊·佩雷斯，洛斯·洛博斯乐队联合创始人，于73岁逝世",
+   "summary_zh": "该乐队最为人熟知的是其对墨西哥民歌《拉·班巴》的演绎——该版本曾登上排行榜榜首。数十年来，乐队凭借能够反映墨西哥裔美国人生活经历的音乐持续取得成功。",
+   "place_zh": "墨西哥"
+  },
+  {
+   "id": "8b1b6be66524c125",
+   "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+   "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
+   "published_at": "2027-01-01T19:07:06Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "因南加州遭遇风暴，玫瑰碗赛事推迟至周六举行",
+   "summary_zh": "本场比赛将由韦克森林大学队对阵德克萨斯大学队，属于大学美式足球季后赛四分之一决赛。",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
+   "id": "c52697dbe7aba867",
+   "title": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
+   "summary": "The Rose Bowl parade has been suspended due to safety concerns amid the severe storm hitting the West Coast, according to officials.",
+   "source": "ABC News",
+   "channel": "Top",
+   "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+   "published_at": "2027-01-01T19:07:05Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "因西海岸遭遇猛烈风暴、安全状况引发担忧，玫瑰碗赛事已推迟举行",
+   "summary_zh": "据官员称，由于西海岸遭遇猛烈风暴、安全状况引发担忧，玫瑰碗游行已暂停。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "68e95a395ad154e5",
+   "title": "Massive storm ramps up in Southern California",
+   "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+   "published_at": "2027-01-01T19:06:37Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Los Angeles, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 34.1,
+   "lon": -118.2,
+   "title_zh": "南加州正遭遇一场规模巨大的风暴，风暴强度持续增强",
+   "summary_zh": "据美国国家气象局称，洛杉矶、圣巴巴拉及文图拉县均处于龙卷风监测状态，直至周五中午。",
+   "place_zh": "美国洛杉矶"
+  },
+  {
+   "id": "382452932d45288b",
+   "title": "Bengaluru’s Koramangala records unprecedented 3.5 lakh footfall on New Year’s Eve",
+   "summary": "The 4th B Cross Road and connecting roads in Koramangala, which are home to over 25 pubs, began witnessing large crowds as early as 7 p.m., while the police had anticipated the gathering to begin after 9 p.m.",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/cities/bangalore/bengalurus-koramangala-records-unprecedented-35-lakh-footfall-on-new-years-eve/article71881340.ece",
+   "published_at": "2027-01-01T19:05:18Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Bengaluru, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 13.0,
+   "lon": 77.6,
+   "title_zh": "班加罗尔科拉曼加拉区在除夕夜创下前所未有的35万人次人流纪录",
+   "summary_zh": "科拉曼加拉区的第4 B交叉路及连接道路沿线共有25家以上酒吧，自当晚7时起便已出现大量人群；而警方此前预计，人群聚集活动要等到晚上9时之后才会开始。",
+   "place_zh": "印度班加罗尔"
+  },
+  {
+   "id": "95efa07f3afb91b2",
+   "title": "Bangladesh clashes kill one in ex-PM Hasina’s home district",
+   "summary": "Medics reported that patients had arrived for treatment with bullet wounds.",
+   "source": "The Straits Times",
+   "channel": "Asia",
+   "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-clashes-kill-one-in-ex-pm-hasinas-home-district",
+   "published_at": "2027-01-01T19:04:38Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Bangladesh",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 23.7,
+   "lon": 90.4,
+   "title_zh": "孟加拉国冲突致一人死亡，事发地点位于前总理哈西娜的家乡县",
+   "summary_zh": "医护人员报告称，有多名患者因枪伤前来接受治疗。",
+   "place_zh": "孟加拉国"
+  },
+  {
+   "id": "e247a64fac000836",
+   "title": "Murugan criticises TVK-led government over governance issues, accuses it of wasting taxpayers’ money",
+   "summary": "He charges that Chief Minister C. Joseph Vijay is ‘dodging his responsibility’ by divesting the water supply portfolio to another Minister",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/murugan-criticises-tvk-led-government-over-governance-issues-accuses-it-of-wasting-taxpayers-money/article71880278.ece",
+   "published_at": "2027-01-01T18:59:49Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "穆鲁甘批评由 TVK 领导的政府在治理方面表现不力，并指责该政府浪费纳税人资金",
+   "summary_zh": "他指责首席部长C·约瑟夫·维贾伊将供水事务交由另一位部长负责，此举是在“逃避自身职责”",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "e69b9c645a1f2b54",
+   "title": "New bus routes in Cyberabad promise services every 12 to 30 minutes",
+   "summary": "New routes will connect Patancheru to RGIA via Lingampally, Nallagandla, Kokapet and Narsingi, while circular buses link Miyapur, Hitec City and Gachibowli, and electric AC buses connect Bachupally with Waverock",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/new-bus-routes-in-cyberabad-promise-services-every-12-to-30-minutes/article71880397.ece",
+   "published_at": "2027-01-01T18:57:32Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "赛巴拉巴德新公交线路有望实现每12至30分钟一班的服务",
+   "summary_zh": "新线路将连接帕坦切鲁与 RGIA ，途经林甘帕利、纳拉甘德拉、科卡佩特和纳尔辛吉；环线巴士则连接米亚帕尔、Hitec City和加奇博利；电动空调巴士则连接巴丘帕利与韦弗罗克",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "2fe49070ce2d28c9",
+   "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+   "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+   "source": "The New York Times",
+   "channel": "World",
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+   "published_at": "2027-01-01T18:56:39Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "France",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 46.6,
+   "lon": 2.5,
+   "title_zh": "法国极右翼总统若当选，将如何给欧洲带来一种全新的冲击",
+   "summary_zh": "若玛丽娜·勒庞获胜——这位在法国总统选举中处于领先地位的极右翼候选人——她将面临迄今为止对“一体化欧洲”理念最严峻的考验之一。",
+   "place_zh": "法国"
+  },
+  {
+   "id": "2e2adbef0a72ac9d",
+   "title": "Malkajgiri Police step up drive against child labour, trafficking",
+   "summary": "Commissioner B. Sumathi calls for coordinated rescue and rehabilitation, warns establishments of prosecution for employing children illegally",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/malkajgiri-police-step-up-drive-against-child-labour-trafficking/article71876482.ece",
+   "published_at": "2027-01-01T18:54:11Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "马尔卡吉吉里警方加强打击童工及人口贩运的行动",
+   "summary_zh": "专员B·苏玛蒂呼吁开展协调一致的救援与康复工作，并警告相关机构：若非法雇用儿童，将面临起诉",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "7a6103c7b28a13ff",
+   "title": "Land transfer to Exhibition Society soon, say ministers at Numaish inauguration",
+   "summary": "",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/land-transfer-to-exhibition-society-soon-say-ministers-at-numaish-inauguration/article71881157.ece",
+   "published_at": "2027-01-01T18:52:23Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "部长们在努迈什就职典礼上表示，土地转让事宜将很快移交给展览协会",
+   "summary_zh": "",
+   "place_zh": "印度钦奈"
+  },
   {
    "id": "f1b2d540a1aba5a5",
    "title": "2026 Was a Year of Gold-Fueled Chaos",
@@ -607,6 +871,9 @@
    "region": "欧洲",
    "lat": 47.5,
    "lon": 19.0,
+   "also_sources": [
+    "Hindustan Times"
+   ],
    "title_zh": "匈牙利人举行烛光守夜仪式，悼念遭枪杀的罗姆族女孩",
    "summary_zh": "布达佩斯，1月1日——周五，数百名匈牙利人齐聚布达佩斯，参加烛光守夜仪式，悼念一名9岁罗姆族女孩。本周，在匈牙利西部的一个村庄里，该女孩在父母面前遭枪击身亡。",
    "place_zh": "匈牙利布达佩斯"
@@ -687,8 +954,8 @@
    "region": "北美",
    "lat": 39.8,
    "lon": -98.6,
-   "summary_zh": "周五，新年伊始，全美各地数百项新法律相继生效。以下是一些值得了解的法律。",
    "title_zh": "减肥药、宠物与水上摩托：美国新法律将于1月1日起生效",
+   "summary_zh": "周五，新年伊始，全美各地数百项新法律相继生效。以下是一些值得了解的法律。",
    "place_zh": "美国"
   },
   {
@@ -710,51 +977,6 @@
    "title_zh": "独家：司法部计划以南佛罗里达州为中心“追捕”反共古巴",
    "summary_zh": "高级政府官员告诉 Axios，特朗普政府正在南佛罗里达州对涉嫌泄密者和亲古巴共产主义活动人士展开大规模刑事调查。为什么重要：调查加剧了特朗普总统对古巴的施压行动",
    "place_zh": "美国佛罗里达州"
-  },
-  {
-   "id": "7e37990f04b6c759",
-   "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
-   "summary": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.",
-   "source": "The New York Times",
-   "channel": "Americas",
-   "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
-   "published_at": "2027-01-01T18:45:42Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Mexico",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 23.6,
-   "lon": -102.6,
-   "also_sources": [
-    "Globe and Mail",
-    "BBC",
-    "NBC News"
-   ],
-   "title_zh": "洛伊·佩雷斯，洛斯·洛博斯乐队联合创始人，于73岁逝世",
-   "summary_zh": "该乐队最为人熟知的是其对墨西哥民歌《拉·班巴》的演绎——该版本曾登上排行榜榜首。数十年来，乐队凭借能够反映墨西哥裔美国人生活经历的音乐持续取得成功。",
-   "place_zh": "墨西哥"
-  },
-  {
-   "id": "68e95a395ad154e5",
-   "title": "Massive storm ramps up in Southern California",
-   "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
-   "published_at": "2027-01-01T18:45:03Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Los Angeles, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 34.1,
-   "lon": -118.2,
-   "title_zh": "南加州正遭遇一场规模巨大的风暴，风暴强度持续增强",
-   "summary_zh": "据美国国家气象局称，洛杉矶、圣巴巴拉及文图拉县均处于龙卷风监测状态，直至周五中午。",
-   "place_zh": "美国洛杉矶"
   },
   {
    "id": "fcd2e0487cab4882",
@@ -821,7 +1043,7 @@
    "title": "Three people injured as truck explodes on Manhattan street",
    "summary": "Vehicle extensively damaged in East Village but authorities say there does not appear to be any criminality At least three people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police",
    "source": "The Guardian",
-   "channel": "US",
+   "channel": "World",
    "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
    "published_at": "2027-01-01T18:40:05Z",
    "category": "社会",
@@ -875,6 +1097,26 @@
    "title_zh": "以色列对加沙的袭击造成 20 人死亡，创艾森科特领导下单日死亡人数最高纪录",
    "summary_zh": "以色列军方周五表示，在横跨加沙地带的袭击中，已打死超过 5 名哈马斯和伊斯兰圣战组织军事成员，自艾森科特上任以来，以色列已打死至少 24 名武装分子。",
    "place_zh": "以色列"
+  },
+  {
+   "id": "c4167d483d797226",
+   "title": "J&K avalanche LIVE updates: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+   "summary": "Rescue operations had to be halted as darkness set in and bad weather continued",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+   "published_at": "2027-01-01T18:37:40Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "查谟和克什米尔雪崩实时动态更新：死亡人数升至72人；查谟和克什米尔首席部长表示，已下令对减灾工程延误一事展开调查",
+   "summary_zh": "由于天色渐暗且恶劣天气持续，救援行动不得不暂停",
+   "place_zh": "印度钦奈"
   },
   {
    "id": "923ae49b21d54cd0",
@@ -935,6 +1177,26 @@
    "title_zh": "埃尔·赛义德在就职典礼亮相时对新任密歇根州州长表示赞赏",
    "summary_zh": "即将就任的参议员阿卜杜勒·埃尔·赛义德（民主党，密歇根州）对新任密歇根州州长大加赞誉。乔斯林·本森（民主党）在周五的就职典礼上称赞她担任“狼獾州”州务卿的八年任期。她表示：“在民主制度面临危机的时刻，她应召前来履行职责；当时我们的选举……",
    "place_zh": "美国密歇根州"
+  },
+  {
+   "id": "7cef8041a445c7ed",
+   "title": "Hyderabad rings in 2027 with parties at every turn",
+   "summary": "Social media invitations, private gigs and community celebrations add to the festive buzz, while Necklace Road, ITC Kohenur and other popular stretches drew large crowds",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/telangana/hyderabad-rings-in-2027-with-parties-at-every-turn/article71877728.ece",
+   "published_at": "2027-01-01T18:33:44Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Hyderabad, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 17.4,
+   "lon": 78.5,
+   "title_zh": "海得拉巴在2027年伊始，处处皆有派对欢庆",
+   "summary_zh": "社交媒体上的邀请、私人演出活动以及社区庆典共同营造出浓厚的节日氛围；与此同时，项链路、ITC科亨努尔及其他热门街区也吸引了大量人群",
+   "place_zh": "印度海得拉巴"
   },
   {
    "id": "90785144c244c93e",
@@ -1079,7 +1341,7 @@
   {
    "id": "9e198e42b3983fc3",
    "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-   "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, officials said as the number of",
+   "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of ",
    "source": "The Guardian",
    "channel": "World",
    "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
@@ -1093,7 +1355,7 @@
    "lat": 34.1,
    "lon": 74.8,
    "title_zh": "深雪阻碍了雪崩灾区克什米尔地区的救援行动",
-   "summary_zh": "雪崩已造成至少72人遇难，其中包括一场雪崩掩埋了贡德·古尔·谢赫村；另有至少10人失踪。官员表示，在印度管辖的克什米尔一处偏远的雪崩灾区村庄，深雪与严寒天气正阻碍救援行动；目前遇难人数",
+   "summary_zh": "至少有72人遭雪崩夺命，其中包括一处雪崩掩埋了贡德·古尔·谢赫村；另有至少10人失踪。官员表示，深雪与严寒天气正阻碍救援工作——受灾地区位于印度管辖的克什米尔偏远地区，而目前的伤亡人数……",
    "place_zh": "克什米尔"
   },
   {
@@ -1455,26 +1717,6 @@
    "title_zh": "过高的罚款金额高达数百万美元",
    "summary_zh": "司法部每年都会追缴数百万美元的超额支付罚款，并将款项退还给相关方。",
    "place_zh": "新西兰惠灵顿"
-  },
-  {
-   "id": "c4167d483d797226",
-   "title": "J&K avalanche LIVE updates: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
-   "summary": "Rescue operations had to be halted as darkness set in and bad weather continued",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-   "published_at": "2027-01-01T18:01:08Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "查谟和克什米尔雪崩实时动态更新：死亡人数升至72人；查谟和克什米尔首席部长表示，已下令对减灾工程延误一事展开调查",
-   "summary_zh": "由于天色渐暗且恶劣天气持续，救援行动不得不暂停",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "a8f2ac25c4fc6f07",
@@ -1923,26 +2165,6 @@
    "place_zh": "以色列"
   },
   {
-   "id": "c52697dbe7aba867",
-   "title": "NWS places Los Angeles in highest risk category amid severe storm, mayor says",
-   "summary": "Los Angeles Mayor Nithya Raman said on Friday that the NWS has placed the city in its highest risk category as a major storm hits the West Coast.",
-   "source": "ABC News",
-   "channel": "Top",
-   "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
-   "published_at": "2027-01-01T17:41:01Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Los Angeles, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 34.1,
-   "lon": -118.2,
-   "title_zh": "市长表示，美国国家气象局已将洛杉矶列为最高风险等级，当前正遭遇强风暴",
-   "summary_zh": "洛杉矶市长尼蒂娅·拉曼周五表示，在一场强风暴袭击西海岸之际，美国国家气象局已将该市列为最高风险等级。",
-   "place_zh": "美国洛杉矶"
-  },
-  {
    "id": "a435158ff9b7a406",
    "title": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
    "summary": "Democratic Representative Hakeem Jeffries, who’s poised to become speaker of the US House, called on artificial intelligence companies to pause the development of advanced models, the Financial Times reported.",
@@ -2127,8 +2349,8 @@
   },
   {
    "id": "eed5cd007ad94f98",
-   "title": "Three hospitalized after truck explodes in New York City, sources say",
-   "summary": "Three people were rushed to a New York City hospital after a box truck exploded in downtown Manhattan on Friday, fire department sources told NBC New York.",
+   "title": "Eight injured after truck explodes in New York City, fire official says",
+   "summary": "Eight people were injured after a box truck exploded in downtown Manhattan on Friday, officials said, shattering the windows of nearby apartment buildings and scattering debris.",
    "source": "NBC News",
    "channel": "News",
    "url": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
@@ -2141,8 +2363,8 @@
    "region": "北美",
    "lat": 40.7,
    "lon": -74.0,
-   "title_zh": "消息人士称，纽约市一辆卡车发生爆炸后，三人被送往医院接受治疗",
-   "summary_zh": "消防部门消息人士向NBC纽约频道透露，周五在曼哈顿市中心，一辆厢式卡车发生爆炸，三人随后被紧急送往纽约市一家医院。",
+   "title_zh": "消防官员称纽约市一辆卡车发生爆炸，造成8人受伤",
+   "summary_zh": "官员表示，周五在曼哈顿市中心一辆厢式卡车发生爆炸，导致8人受伤；爆炸冲击波震碎了附近公寓楼的窗户，碎片四处散落。",
    "place_zh": "美国纽约"
   },
   {
@@ -2288,26 +2510,6 @@
    "title_zh": "特里纳穆尔国大党成立日引发争议：对立派系在不同地点分别举行庆祝活动",
    "summary_zh": "警方未准许玛玛塔的支持者、贝莱加塔选区议员库纳尔·戈什在该市拉莫汉大厅于成立日举行活动。该议员随后向加尔各打高等法院求助，法院准许该议员于次日举行该活动。",
    "place_zh": "印度钦奈"
-  },
-  {
-   "id": "01a687ccb10e7ab8",
-   "title": "Mamelodi Sundowns striker Sales, 24, dies after suffering head injury in training",
-   "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-   "source": "BBC",
-   "channel": "Africa",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-   "published_at": "2027-01-01T17:25:08Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Brazil",
-   "place_precision": "country",
-   "region": "南美",
-   "lat": -14.2,
-   "lon": -51.9,
-   "title_zh": "Mamelodi Sundowns前锋萨莱斯，24岁，在训练中头部受伤后不幸身亡",
-   "summary_zh": "巴西前锋阿瑟·萨莱斯于上个月在一次训练中遭受严重头部创伤，最终于24岁之际去世。",
-   "place_zh": "巴西"
   },
   {
    "id": "df3d74813a233808",
@@ -2551,9 +2753,6 @@
    "region": "北美",
    "lat": 36.8,
    "lon": -119.4,
-   "also_sources": [
-    "CBS News"
-   ],
    "title_zh": "加利福尼亚州最高法院驳回了纽森要求撤销死刑犯定罪的请求",
    "summary_zh": "该裁决意味着，在加利福尼亚州死刑犯名单上的547名囚犯中，约有70%仍将维持死刑判决。州长的请求引发了这场不同寻常的法律风波。",
    "place_zh": "美国加利福尼亚州"
@@ -2971,7 +3170,7 @@
    "source": "The Guardian",
    "channel": "World",
    "url": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
-   "published_at": "2027-01-01T17:02:26Z",
+   "published_at": "2027-01-01T17:02:25Z",
    "category": "社会",
    "importance": 3,
    "expiry_minutes": 360,
@@ -3650,8 +3849,8 @@
    "region": "北美",
    "lat": 39.8,
    "lon": -98.6,
-   "summary_zh": "古巴否认其拥有任何可能对美国构成威胁的进攻性武器。",
    "title_zh": "美国情报机构在向国会提交的简报中未提供任何证据，表明古巴曾计划在短期内发动无人机袭击",
+   "summary_zh": "古巴否认其拥有任何可能对美国构成威胁的进攻性武器。",
    "place_zh": "美国"
   },
   {
@@ -4115,26 +4314,6 @@
    "place_zh": "印度安得拉邦"
   },
   {
-   "id": "def989e773b4ece5",
-   "title": "Murugan criticises TVK-led government over administrative failures, accuses it of wasting taxpayers’ money",
-   "summary": "He charges that Chief Minister C. Joseph Vijay is ‘dodging his responsibility’ by divesting the water supply portfolio to another Minister",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/murugan-criticises-tvk-led-government-over-administrative-failures-accuses-it-of-wasting-taxpayers-money/article71880278.ece",
-   "published_at": "2027-01-01T15:57:25Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "穆鲁甘批评由 TVK 领导的政府在行政管理方面存在失职，并指责该政府浪费纳税人资金",
-   "summary_zh": "他指责首席部长C·约瑟夫·维贾伊通过将供水管理职责移交给另一位部长，正在“逃避自己的责任”",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "94f1bb8d92bb5748",
    "title": "Drug haul prompts tighter checks on inter-State goods carriers",
    "summary": "Stepped-up checks are part of the police’s New Year vigil aimed at preventing drug consignments from reaching Kozhikode through concealed compartments in commercial vehicles",
@@ -4398,26 +4577,6 @@
    "place_zh": "孟加拉国"
   },
   {
-   "id": "c6d108da73d859b1",
-   "title": "Sri Sathya Sai district pushes green drive amid El Niño conditions",
-   "summary": "",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/sri-sathya-sai-district-pushes-green-drive-amid-el-nino-conditions/article71880732.ece",
-   "published_at": "2027-01-01T15:49:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "在厄尔尼诺现象影响下，萨提亚·赛伊县积极推动绿色发展计划",
-   "summary_zh": "",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "fe6408f28fac05b3",
    "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
    "summary": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
@@ -4456,26 +4615,6 @@
    "title_zh": "习近平在新年致辞中推动统一，台湾呼吁和平",
    "summary_zh": "在中国国家主席习近平呼吁和平统一并呼吁台湾人民加入这一事业之后，台湾总统呼吁维持现状。",
    "place_zh": "中国北京"
-  },
-  {
-   "id": "dda2be54cbc541c3",
-   "title": "Left leaders, KUWJ condemn Union govt.’s broadcast ban on Reporter TV",
-   "summary": "Opposition Leader Pinarayi Vijayan calls it a move to subjugate democracy and press freedom through force of authority and that the Centre’s action should be viewed as continuation of measures previously taken against Reporter TV by Kerala Police and ED",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/kerala/left-leaders-kuwj-condemn-union-govts-broadcast-ban-on-reporter-tv/article71879472.ece",
-   "published_at": "2027-01-01T15:47:59Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Kerala, India",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 10.9,
-   "lon": 76.3,
-   "title_zh": "左翼领导人 KUWJ 谴责联邦政府禁止Reporter TV播出节目的决定",
-   "summary_zh": "反对党领袖 Pinarayi Vijayan 称这是通过权威压制民主和新闻自由的举动，该中心的行动应被视为喀拉拉邦警方和教育局此前针对记者电视台采取的措施的延续。",
-   "place_zh": "喀拉拉邦，印度"
   },
   {
    "id": "1840b74caadbf8fa",
@@ -4538,46 +4677,6 @@
    "place_zh": "美国密歇根州"
   },
   {
-   "id": "a74e3da4f14e6d3d",
-   "title": "KBR Park junction works gather pace, five piers erected",
-   "summary": "",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/kbr-park-junction-works-gather-pace-five-piers-erected/article71880946.ece",
-   "published_at": "2027-01-01T15:44:54Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "KBR 帕克交汇处工程进展加快，五座码头已建成",
-   "summary_zh": "",
-   "place_zh": "印度钦奈"
-  },
-  {
-   "id": "e7a52299722ec765",
-   "title": "Bank of Maharashtra cyber heist accused was arrested in Hyderabad over ₹21.07-lakh cyber fraud",
-   "summary": "Arrested in Hyderabad in January 2024 for online fraud, Shruti Bafna is now under investigation for allegedly facilitating the movement of ₹1.30 crore from the ₹92.54-crore Bank of Maharashtra heist",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/telangana/bank-of-maharashtra-cyber-heist-accused-was-arrested-in-hyderabad-over-2107-lakh-cyber-fraud/article71880675.ece",
-   "published_at": "2027-01-01T15:44:37Z",
-   "category": "科技",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Maharashtra, India",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 19.7,
-   "lon": 75.7,
-   "title_zh": "马哈拉施特拉邦银行网络盗窃案嫌疑人因涉嫌实施210.7万卢比的网络诈骗案，在海得拉巴被捕",
-   "summary_zh": "施鲁蒂·巴夫纳于2024年1月在海得拉巴因涉嫌在线诈骗被捕；目前她正接受调查，涉嫌协助转移1.3亿卢比——该款项来自马哈拉施特拉邦银行盗窃案，涉案总额为9254万卢比",
-   "place_zh": "印度马哈拉施特拉邦"
-  },
-  {
    "id": "b6c9f3c03883b470",
    "title": "Kashmiri man mourns 28 family members killed in avalanche",
    "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
@@ -4616,26 +4715,6 @@
    "title_zh": "埃里克风暴为英国部分地区带来元旦降雪天气，并发布风力预警",
    "summary_zh": "在人们庆祝新年之际，气象预报显示将出现降雪、结冰及强风天气。",
    "place_zh": "英国伦敦"
-  },
-  {
-   "id": "2091e36764d23f55",
-   "title": "Satheesan aiding Sangh Parivar’s attempt to confine Sree Narayana Guru to one religion: Pinarayi",
-   "summary": "Leader of the Opposition says the Keralam government is completely subservient to the Union government in almost all matters and following its diktats as it is",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/kerala/satheesan-aiding-sangh-parivars-attempt-to-confine-sree-narayana-guru-to-one-religion-pinarayi/article71880925.ece",
-   "published_at": "2027-01-01T15:42:06Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "Satheesan 协助 Sangh Parivar 试图将 Sree Narayana Guru 限制为一种宗教：Pinarayi",
-   "summary_zh": "反对党领袖表示，喀拉拉邦政府在几乎所有事务上完全服从联盟政府，并遵循联盟政府的命令。",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "0fcc3fa4b52aae10",
@@ -5048,7 +5127,7 @@
    "source": "The Guardian",
    "channel": "World",
    "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-   "published_at": "2027-01-01T14:59:02Z",
+   "published_at": "2027-01-01T14:59:01Z",
    "category": "冲突",
    "importance": 2,
    "expiry_minutes": 240,
@@ -5506,26 +5585,6 @@
    "title_zh": "2026年对黄金而言是极其艰难的一年。华尔街对2027年的预期",
    "summary_zh": "如果当前面临的部分压力得以缓解，这种贵金属或将在明年下半年出现回升。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "83dd72acdd907d67",
-   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-   "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move expert",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-   "published_at": "2027-01-01T14:11:33Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Beijing, China",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 39.9,
-   "lon": 116.4,
-   "title_zh": "中国提出立法以遏制失控的人工智能模型，此举令人对美中安全协议的达成重燃希望",
-   "summary_zh": "该立法草案将赋予北京方面关闭人工智能系统的权力，但并未规定必须进行独立安全测试。中国已提出新规，旨在规范失控的人工智能系统；该规定将赋予北京方面权力，可在人工智能模型脱离控制或造成人员伤亡时将其摧毁——这一举措令专家……",
-   "place_zh": "中国北京"
   },
   {
    "id": "06e43eea20dba513",
@@ -13552,7 +13611,6 @@
    "lat": 26.6,
    "lon": 56.3,
    "also_sources": [
-    "Hindustan Times",
     "Channel NewsAsia"
    ],
    "title_zh": "特朗普正考虑发动新一轮打击，伊朗已做好战争准备",
@@ -15042,8 +15100,7 @@
    "lat": 40.7,
    "lon": -74.0,
    "also_sources": [
-    "The Guardian",
-    "Bloomberg"
+    "The Guardian"
    ],
    "title_zh": "特朗普任命环保署署长李·泽尔丁暂代美国驻联合国大使",
    "summary_zh": "在迈克·沃尔茨转任白宫职务后，特朗普已任命环保署署长李·泽尔丁暂代美国驻联合国大使。",
@@ -16400,6 +16457,9 @@
    "region": "北美",
    "lat": 40.7,
    "lon": -74.0,
+   "also_sources": [
+    "Bloomberg"
+   ],
    "title_zh": "特朗普任命泽尔丁兼任联合国特使，同时继续担任环保署职务",
    "summary_zh": "特朗普总统周四宣布，除担任环境保护署署长外，李·泽尔丁还将出任美国驻联合国特使。特朗普表示：“我很高兴宣布，李·泽尔丁在继续担任环境保护署署长的同时，",
    "place_zh": "美国纽约"
@@ -17752,26 +17812,6 @@
    "title_zh": "今年表现最佳的前三只股票与表现最差的前三只股票——以及那些落后者如何重新步入正轨",
    "summary_zh": "每个工作日，Investing Club都会发布《收盘冲刺》——一份可直接用于操作的午后资讯更新，恰好在交易最后一小时发布。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "9767bfaa924565bb",
-   "title": "France ID card website offline after data breach, says ministry",
-   "summary": "The France Titres website was pulled offline and services temporarily halted “as a precautionary measure”.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/europe/france-id-card-website-offline-after-data-breach-says-ministry",
-   "published_at": "2026-12-31T19:28:18Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "France",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 46.6,
-   "lon": 2.5,
-   "title_zh": "法国政府称，身份证件网站因数据泄露而暂时下线",
-   "summary_zh": "法国Titres网站已下线，相关服务暂时停止，“此举系作为预防性措施”。",
-   "place_zh": "法国"
   },
   {
    "id": "b473659a803f257d",
@@ -19740,6 +19780,26 @@
    "place_zh": "美国"
   },
   {
+   "id": "f24025f4d34d01b4",
+   "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+   "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the ",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+   "published_at": "2026-12-31T14:49:08Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Maharashtra, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 19.7,
+   "lon": 75.7,
+   "title_zh": "厄尔尼诺现象摧毁农作物后，印度农民请求获准自杀",
+   "summary_zh": "马哈拉施特拉邦有50多名农民向部长求助，因大豆、棉花和黑豆作物歉收而陷入困境。在印度，已有50多名农民威胁要自杀，因为厄尔尼诺现象已对农作物造成毁灭性打击。这一创纪录的厄尔尼诺现象是一种周期性气候事件，其特征是东太平洋海域……",
+   "place_zh": "印度马哈拉施特拉邦"
+  },
+  {
    "id": "15be9c40d37d1815",
    "title": "The world rings in 2027",
    "summary": "Spectacular fireworks light up the skies as people across the globe celebrate the arrival of 2027.",
@@ -20647,66 +20707,6 @@
    "title_zh": "美国航空公司呼吁特朗普勿对巴西制造的飞机征收关税",
    "summary_zh": "多家航空公司及行业团体表示，拟对来自巴西的飞机征收10%关税的方案可能扰乱运营，并导致票价上涨。",
    "place_zh": "巴西"
-  },
-  {
-   "id": "09e2bf2c235da8c1",
-   "title": "6 App Settings I Changed for a Better New Year",
-   "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-   "source": "Wired",
-   "channel": "News",
-   "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-   "published_at": "2026-12-31T12:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "San Francisco, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 37.8,
-   "lon": -122.4,
-   "title_zh": "为迎接更好的新年，我调整了6项手机设置",
-   "summary_zh": "想要改善与手机之间的关系，并不一定非得弃用手机。首先，重置你的信息流，屏蔽那些干扰性的噪音。",
-   "place_zh": "美国旧金山"
-  },
-  {
-   "id": "b9bb2f3b283b3879",
-   "title": "Some flights will take off in 2027 and \"literally travel back in time\"",
-   "summary": "At least 37 flights are scheduled to take off in 2027 and land in 2026, an annual quirk as the world rings in the New Year, according to AirNav Radar.",
-   "source": "CBS News",
-   "channel": "World",
-   "url": "https://www.cbsnews.com/news/flights-taking-off-2027-landing-2026-literally-travel-back-in-time/",
-   "published_at": "2026-12-31T11:57:44Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "一些航班将于2027年起飞，并“真正意义上穿越回过去”",
-   "summary_zh": "据AirNav Radar称，至少有37架航班计划于2027年起飞，并于2026年降落——这种年度奇观正逢世界迎接新年之际。",
-   "place_zh": "美国纽约"
-  },
-  {
-   "id": "a1a3e7ae3d5d2285",
-   "title": "Fireworks and celebrations ring in 2027",
-   "summary": "From Sydney to Nairobi to Seoul and beyond, crowds welcome the new year",
-   "source": "Globe and Mail",
-   "channel": "World",
-   "url": "https://www.theglobeandmail.com/world/article-world-2027-new-year-celebrations/",
-   "published_at": "2026-12-31T11:56:02Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Nairobi, Kenya",
-   "place_precision": "city",
-   "region": "非洲",
-   "lat": -1.3,
-   "lon": 36.8,
-   "title_zh": "烟花与庆典共同迎接2027年的到来",
-   "summary_zh": "从悉尼到内罗毕，再到首尔及更远的地方，民众齐聚一堂，迎接新年",
-   "place_zh": "肯尼亚内罗毕"
   },
   {
    "id": "07594568f12678de",
