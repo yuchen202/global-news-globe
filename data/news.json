@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:33:57.388651Z",
+ "generated_at": "2027-01-01T21:44:02.923452Z",
  "sources": [
   {
    "source": "BBC",
@@ -209,7 +209,7 @@
    "source": "NPR",
    "channel": "Politics",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "source": "The Japan Times",
@@ -245,7 +245,7 @@
    "source": "SCMP",
    "channel": "World",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "source": "SCMP",
@@ -293,7 +293,7 @@
    "source": "Washington Post",
    "channel": "World",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "source": "The Hill",
@@ -323,7 +323,7 @@
    "source": "Bloomberg",
    "channel": "Markets",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "source": "Bloomberg",
@@ -335,7 +335,7 @@
    "source": "Bloomberg",
    "channel": "Technology",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "Sky News",
@@ -566,11 +566,131 @@
   },
   {
    "name": "比特币",
-   "price": 47933.33,
-   "change_pct": -2.11
+   "price": 47638.4,
+   "change_pct": -2.71
   }
  ],
  "items": [
+  {
+   "id": "eed303ea3f6216b7",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the American football game in its more than 100-year history.",
+   "source": "BBC",
+   "channel": "World",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T21:43:35Z",
+   "category": "灾害",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Los Angeles, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 34.1,
+   "lon": -118.2,
+   "title_zh": "罗斯碗赛史无前例地首次中断：龙卷风与强降雨袭击洛杉矶",
+   "summary_zh": "洪水、疏散行动以及龙卷风威胁，迫使这场美式足球赛事在其逾100年的历史中首次被迫延期。",
+   "place_zh": "美国洛杉矶"
+  },
+  {
+   "id": "39cb9d4191a6d2e5",
+   "title": "Cars torched, arrests in New Year violence: French government",
+   "summary": "More than 800 vehicles were torched and over 550 people arrested.",
+   "source": "The Straits Times",
+   "channel": "World",
+   "url": "https://www.straitstimes.com/world/europe/cars-torched-arrests-in-new-year-violence-french-government",
+   "published_at": "2027-01-01T21:39:14Z",
+   "category": "政治",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "France",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 46.6,
+   "lon": 2.5,
+   "title_zh": "新年暴力事件中车辆遭纵火、人员被捕：法国政府",
+   "summary_zh": "超过800辆车辆遭纵火，逾550人被捕。",
+   "place_zh": "法国"
+  },
+  {
+   "id": "e49ad0bce6ea7ada",
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "summary": "The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.",
+   "source": "Channel NewsAsia",
+   "channel": "World",
+   "url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901",
+   "published_at": "2027-01-01T21:37:18Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "China",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 35.0,
+   "lon": 104.9,
+   "title_zh": "美国针对中国的芯片限制措施即将正式立法，或将引发贸易紧张局势再度升级",
+   "summary_zh": "该法案将要求企业对芯片进行追踪，以防止走私；同时将加强对美国盟友向中国出口芯片制造设备的限制。",
+   "place_zh": "中国"
+  },
+  {
+   "id": "4892b24f2df2fb03",
+   "title": "Political violence rose in 2026, data shows. This year could be worse.",
+   "summary": "The conditions that caused global violence to intensify last year have not resolved, amid ongoing wars and the spread of drone attacks.",
+   "source": "Washington Post",
+   "channel": "World",
+   "url": "https://www.washingtonpost.com/world/2027/01/01/political-violence-rose-2026-data-shows-this-year-could-be-worse/",
+   "published_at": "2027-01-01T21:34:05Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "数据显示，2026年政治暴力事件有所上升。今年的情况或将进一步恶化。",
+   "summary_zh": "去年导致全球暴力事件加剧的各种因素尚未得到缓解：战争仍在持续，无人机袭击也正不断扩散。",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "2238e809f15d6681",
+   "title": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
+   "summary": "President Trump returned to office promising to stop foreign adventures and put America first, but his second term has increasingly been defined by the projection of U.S. military power abroad.",
+   "source": "NPR",
+   "channel": "Politics",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage",
+   "published_at": "2027-01-01T21:33:54Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "特朗普对古巴采取的行动，正值他在全球舞台上的这一年经历了一场风云变幻之后。",
+   "summary_zh": "特朗普总统重返总统职位时曾承诺停止对外冒险行动，并将美国利益置于首位；然而，他的第二任期正日益以在美国海外投射军事力量为特征。",
+   "place_zh": "美国"
+  },
+  {
+   "id": "e57ac771cd23c60f",
+   "title": "Dual tropical systems form near Queensland as weekend storms expected",
+   "summary": "Cape York in Far North Queensland is flanked by two tropical systems that could develop into cyclones by Monday.",
+   "source": "ABC Australia",
+   "channel": "Just In",
+   "url": "https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636",
+   "published_at": "2027-01-01T21:33:22Z",
+   "category": "灾害",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Canberra, Australia",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": -35.3,
+   "lon": 149.1,
+   "title_zh": "昆士兰州附近形成两股热带天气系统；周末预计将出现风暴",
+   "summary_zh": "位于昆士兰极北地区的约克角两侧均有一股热带天气系统；这两股系统或将在周一发展为气旋。",
+   "place_zh": "澳大利亚堪培拉"
+  },
   {
    "id": "12fbf09a225eb10a",
    "title": "Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod",
@@ -590,6 +710,26 @@
    "title_zh": "曾出现在《制造杀人犯》中的布伦丹·达西获得减刑许可",
    "summary_zh": "布伦丹·达西于2007年在青少年时期被判有罪，该案曾被《制造杀人犯》报道。他此前正服无期徒刑，且在2048年之前不得假释。",
    "place_zh": "美国纽约"
+  },
+  {
+   "id": "82a1100a85be0382",
+   "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death sentences. In November, in",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+   "published_at": "2027-01-01T21:32:45Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "加利福尼亚州最高法院阻止纽瑟姆对死囚实施大规模减刑",
+   "summary_zh": "州长回应称，将重新提交请求，要求对州死囚名单上的全部548人减刑，将其死刑改判为其他刑罚。加利福尼亚州最高法院已阻止即将离任的州长加文·纽瑟姆对数百名被判死刑的囚犯实施大规模减刑。11月，",
+   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "24ce347cf63baa83",
@@ -632,6 +772,46 @@
    "place_zh": "美国明尼苏达州"
   },
   {
+   "id": "f6ceb2da95ef72f1",
+   "title": "At least 8 injured after box truck explodes in New York City, FDNY says",
+   "summary": "At least eight people were injured, including two in serious condition, after a box truck exploded in New York City's East Village on Friday, the New York City Fire Department said. CBS News' Anna Schecter breaks down what we know.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/video/at-least-8-injured-after-box-truck-explodes-in-new-york-city-fdny-says/",
+   "published_at": "2027-01-01T21:28:51Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "New York, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "纽约市一辆厢式货车爆炸，至少8人受伤， FDNY 表示",
+   "summary_zh": "纽约市消防局表示，周五在纽约市东村地区发生一辆厢式货车爆炸事故，至少8人受伤，其中两人伤势严重。CBS新闻的安娜·谢克特解析了我们目前已知的相关情况。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "4b37caac8072911d",
+   "title": "Newsom opts California schools into federal program dividing Democrats",
+   "summary": "Outgoing Gov. Gavin Newsom (D) opted California into the President Trump-backed federal tax-credit program providing educational scholarships — an initiative that has proved controversial among Democrats. In a letter to Treasury Secretary Scott Bessent on Thursday, Newsom said Ca",
+   "source": "The Hill",
+   "channel": "News",
+   "url": "https://thehill.com/homenews/state-watch/6312037-california-opts-trump-federal-education-credits/",
+   "published_at": "2027-01-01T21:28:31Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "纽瑟姆决定让加利福尼亚州学校加入一项联邦计划，此举引发民主党人分歧",
+   "summary_zh": "即将离任的州长加文·纽瑟姆（民主党）决定让加利福尼亚州加入由特朗普总统支持的联邦税收抵免计划；该计划提供教育奖学金——这一举措已在民主党内部引发争议。纽瑟姆在周四致财政部长斯科特·贝森特的信中表示，加州",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
    "id": "e5bbf9edc0b3a8f8",
    "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
    "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
@@ -650,6 +830,26 @@
    "title_zh": "随着特朗普与加拿大的贸易战升级，卡尼考虑予以回击",
    "summary_zh": "白宫决定提高对加拿大汽车的关税，而此时许多加拿大人表示，他们宁愿坚守立场，也不愿屈从于施压。",
    "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "524d66af506823df",
+   "title": "French police investigate new year explosion that injured dozens",
+   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+   "source": "Al Jazeera",
+   "channel": "All",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+   "published_at": "2027-01-01T21:27:54Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "France",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 46.6,
+   "lon": 2.5,
+   "title_zh": "法国警方正在调查新年夜爆炸事件，该事件已造成数十人受伤",
+   "summary_zh": "法国警方正在调查一场发生在法国北部的新年夜爆炸事件；此次爆炸已导致36人受伤。",
+   "place_zh": "法国"
   },
   {
    "id": "bdb1443b4a22dc47",
@@ -747,8 +947,8 @@
    "region": "全球",
    "lat": 13.1,
    "lon": 80.3,
-   "summary_zh": "由于天色渐暗且恶劣天气持续，救援行动不得不暂停",
    "title_zh": "2027年1月1日关于查谟和克什米尔邦雪崩的最新消息：死亡人数上升至72人；查谟和克什米尔邦首席部长表示，已下令对减灾工程延误一事展开调查",
+   "summary_zh": "由于天色渐暗且恶劣天气持续，救援行动不得不暂停",
    "place_zh": "印度钦奈"
   },
   {
@@ -776,7 +976,7 @@
    "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
    "summary": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhatt",
    "source": "The Guardian",
-   "channel": "US",
+   "channel": "World",
    "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
    "published_at": "2027-01-01T21:20:29Z",
    "category": "社会",
@@ -870,26 +1070,6 @@
    "title_zh": "汉密尔顿警方呼吁公众协助寻找一名女孩",
    "summary_zh": "赫瓦尼最后一次被发现是在迪恩斯代尔，时间约为周五晚上8时45分；据信她目前仍身处汉密尔顿地区。",
    "place_zh": "新西兰惠灵顿"
-  },
-  {
-   "id": "82a1100a85be0382",
-   "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-   "summary": "Governor wanted to commute the death sentences of all 548 people on the state’s death row, prompting backlash California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death sentences. In November, ",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
-   "published_at": "2027-01-01T21:12:55Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "California, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 36.8,
-   "lon": -119.4,
-   "title_zh": "加利福尼亚州最高法院阻止纽瑟姆对死囚实施大规模减刑",
-   "summary_zh": "州长曾试图为该州死囚名单上的全部548人减刑，此举引发强烈反对。加利福尼亚州最高法院已阻止即将卸任的州长加文·纽瑟姆为数百名被判死刑的囚犯实施大规模减刑。11月，",
-   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "9b2b2c94792a57cc",
@@ -1087,8 +1267,8 @@
    "region": "中东",
    "lat": 32.4,
    "lon": 53.7,
-   "summary_zh": "伊朗官员指责美国和以色列煽动该国骚乱。",
    "title_zh": "伊朗因涉嫌与 2026 年反政府抗议活动有关而逮捕了数十人",
+   "summary_zh": "伊朗官员指责美国和以色列煽动该国骚乱。",
    "place_zh": "伊朗"
   },
   {
@@ -1885,8 +2065,8 @@
    "region": "亚洲",
    "lat": 35.0,
    "lon": 104.9,
-   "title_zh": "China threatens countermeasures after Trump signs car import ban",
-   "summary_zh": "China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years. A spokesperson for the Chinese Commerce Ministry slammed the new measure as an example of unilateralism and protectionism, arguing it v",
+   "title_zh": "特朗普签署汽车进口禁令后中国威胁采取反制措施",
+   "summary_zh": "中国周五威胁要对美国一项新法律采取反制措施，该法律禁止进口、制造和销售中国汽车15年。中国商务部发言人批评这项新措施是单边主义和保护主义的一个例子，称其是单边主义和保护主义的体现。",
    "place_zh": "中国"
   },
   {
@@ -5616,26 +5796,6 @@
    "place_zh": "印度安得拉邦"
   },
   {
-   "id": "eed303ea3f6216b7",
-   "title": "Powerful storm threatens second tornado near Los Angeles",
-   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-   "source": "BBC",
-   "channel": "World",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2027-01-01T16:37:30Z",
-   "category": "灾害",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Los Angeles, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 34.1,
-   "lon": -118.2,
-   "title_zh": "强风暴威胁洛杉矶附近第二场龙卷风的形成",
-   "summary_zh": "南加州正面临降雨过量、大风以及潜在洪水威胁。",
-   "place_zh": "美国洛杉矶"
-  },
-  {
    "id": "00edf0119209b5a6",
    "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
    "summary": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got strong pushback from ",
@@ -7477,26 +7637,6 @@
    "place_zh": "美国"
   },
   {
-   "id": "fb920234c8f42500",
-   "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-   "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
-   "source": "Al Jazeera",
-   "channel": "All",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-   "published_at": "2027-01-01T13:54:17Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Istanbul, Türkiye",
-   "place_precision": "city",
-   "region": "中东",
-   "lat": 41.0,
-   "lon": 29.0,
-   "title_zh": "数十万人在伊斯坦布尔举行游行，声援加沙",
-   "summary_zh": "新年当天，数十万人齐聚伊斯坦布尔，要求结束以色列对加沙的战争。",
-   "place_zh": "土耳其伊斯坦布尔"
-  },
-  {
    "id": "9dd0bf4d688b31ac",
    "title": "Hind Rajab’s mother delivers emotional plea for Gaza at Istanbul rally",
    "summary": "The mother of Hind Rajab, a 6-year-old Palestinian girl killed by Israeli forces in the Gaza Strip, urged the international community not to remain silent over the suffering of Pal...",
@@ -9277,26 +9417,6 @@
    "title_zh": "《美国豪猪法案》将如何加速台湾武器销售及盟友间武器转让",
    "summary_zh": "由美国总统唐纳德·特朗普于12月30日签署成为法律的两党联合立法，预计将使本已脆弱的北京与华盛顿关系进一步紧张，而这一紧张态势正围绕向台湾出售武器的问题展开。《为我们的区域伙伴提供升级版保护》",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "b2208e07900e156f",
-   "title": "You're Doing the Gym Wrong (with Dr. Shannon Ritchey) | Straight Up with Vlad and Kelly",
-   "summary": "Dr. Shannon Ritchey joins Vlad and Kelly to settle the questions we're all too polite to ask at the gym. Do you have to shower first? Can you flirt between sets? Is all that grunting really necessary? And who takes the treadmill right next to you when the rest are empty? The Evlo",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/video/youre-doing-the-gym-wrong-with-dr-shannon-ritchey-straight-up-with-vlad-and-kelly/",
-   "published_at": "2027-01-01T11:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "你正在错误地锻炼（与香农·里奇博士对谈）｜《与弗拉德和凯莉畅谈》",
-   "summary_zh": "香农·里奇博士加入弗拉德和凯莉，共同探讨那些在健身房里——我们往往因礼节而不敢直接提出——的问题。必须先洗澡吗？两场演出之间可以调情吗？那些低吼声真的有必要吗？而且当其他人都没在使用跑步机时，谁会占用就坐在你旁边的那台跑步机？Evlo",
-   "place_zh": "美国纽约"
   },
   {
    "id": "ef28984b1025f951",
@@ -11199,26 +11319,6 @@
    "title_zh": "够了，话已说够，现在该行动了——英国首相伯纳姆誓言将2027年打造为“行动之年”",
    "summary_zh": "伦敦，1月1日——英国首相安迪·伯纳姆在一份新声明中表示，2027年将是他政府的“行动之年”——New  ...",
    "place_zh": "英国"
-  },
-  {
-   "id": "02e4bfbf962eaf91",
-   "title": "Alex de Minaur begins 2027 against Argentine in Brisbane",
-   "summary": "Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.",
-   "source": "ABC Australia",
-   "channel": "Just In",
-   "url": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442",
-   "published_at": "2027-01-01T08:20:50Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Australia",
-   "place_precision": "country",
-   "region": "大洋洲",
-   "lat": -25.3,
-   "lon": 133.8,
-   "title_zh": "亚历克斯·德米瑙尔将于2027年在布里斯班对阵阿根廷选手",
-   "summary_zh": "亚历克斯·德米瑙尔将在布里斯班国际赛中迎战阿根廷选手蒂亚戈·阿古斯蒂诺·蒂兰特，由此开启他经过调整后的澳大利亚公开赛征程。",
-   "place_zh": "澳大利亚"
   },
   {
    "id": "d3778f907fdff4a8",
@@ -16931,26 +17031,6 @@
    "place_zh": "美国纽约"
   },
   {
-   "id": "0c69f3213a2d7acc",
-   "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
-   "summary": "Virginia Governor Abigail Spanberger declared an emergency after cyberattacks on the state’s social services and wildlife agencies, joining four other states that made similar moves earlier this month.",
-   "source": "Bloomberg",
-   "channel": "Technology",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
-   "published_at": "2026-12-31T21:43:25Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Virginia, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 37.5,
-   "lon": -78.7,
-   "title_zh": "弗吉尼亚州成为第五个宣布进入紧急状态的州，此前该州遭遇网络攻击",
-   "summary_zh": "弗吉尼亚州州长阿比盖尔·斯潘伯格在该州社会服务机构及野生动物保护机构遭遇网络攻击后宣布进入紧急状态；此前本月已有四个州采取了类似举措。",
-   "place_zh": "美国，弗吉尼亚州"
-  },
-  {
    "id": "b7bf48baa1cd17e2",
    "title": "D.H.S. Extends T.P.S. for Over 100,000 Ukrainians",
    "summary": "The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.",
@@ -16968,26 +17048,6 @@
    "lon": -77.0,
    "title_zh": "D.H.S.为逾10万名乌克兰人延长临时保护身份",
    "summary_zh": "特朗普政府自动为乌克兰人续期了临时保护身份。不过，政府也敦促获得该身份的人做好离开的准备。",
-   "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "31daeaeab4760d54",
-   "title": "Stocks Slide as Oil Surges on Fresh War Worries",
-   "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027. The S&P 500 Index fell 0.9% to notch a four-mont",
-   "source": "Bloomberg",
-   "channel": "Markets",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
-   "published_at": "2026-12-31T21:42:53Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "油价飙升引发新一轮战争担忧，拖累股市下跌",
-   "summary_zh": "在年末最后一天，美国股市与美国国债均大幅下跌；原油价格上涨，而中东局势紧张、科技板块前景存疑，加之美联储可能上调利率，这些因素共同给2027年的市场前景蒙上阴影。标普500指数下跌0.9%，录得四个月来",
    "place_zh": "美国华盛顿"
   },
   {
@@ -17226,9 +17286,6 @@
    "region": "北美",
    "lat": 27.8,
    "lon": -81.7,
-   "also_sources": [
-    "The Straits Times"
-   ],
    "title_zh": "特朗普称“已获知古巴无人机可能将他的佛罗里达庄园列为攻击目标”",
    "summary_zh": "唐纳德·特朗普表示，在美国对古巴发动打击之前，他已收到简报，称美方无人机可能将他的佛罗里达州马阿拉拉戈庄园列为打击目标——该庄园正是12月G20全球领导人峰会的举办地。",
    "place_zh": "美国佛罗里达州"
@@ -17375,26 +17432,6 @@
    "title_zh": "古巴民众在哈瓦那向BBC表示，他们希望生活得到改善，但对美国的打击行动是否能带来帮助表示怀疑",
    "summary_zh": "在美国对古巴发动空袭之后，岛上的民众正担忧未来可能面临怎样的局面。",
    "place_zh": "古巴哈瓦那"
-  },
-  {
-   "id": "812cfb0ad4d0416b",
-   "title": "33+ products in 2026 that shocked our editors with how good they are",
-   "summary": "Our editors rounded up the products that were shockingly good in 2026, including Topicals Dark Spot Patches, Skims PJs and HigherDose’s Red Light Hat.",
-   "source": "NBC News",
-   "channel": "News",
-   "url": "https://www.nbcnews.com/select/shopping/editors-unexpected-favorites-2026-rcna617254",
-   "published_at": "2026-12-31T21:11:47Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "2026年共有33款以上产品惊艳了我们的编辑——其卓越品质令人惊叹",
-   "summary_zh": "我们的编辑精选了2026年那些表现惊艳的产品，包括Topicals暗斑贴片、Skims睡衣以及HigherDose红光头戴设备。",
-   "place_zh": "美国纽约"
   },
   {
    "id": "c2da7e8639614ff2",
@@ -17717,26 +17754,6 @@
    "place_zh": "印度尼西亚"
   },
   {
-   "id": "cc0c2285a6ecaa38",
-   "title": "AI instils the fear of becoming obsolete among the young",
-   "summary": "Many young graduates worry that AI-powered systems, including robots, can make their skills obsolete.",
-   "source": "The Straits Times",
-   "channel": "Business",
-   "url": "https://www.straitstimes.com/business/invest/ai-instils-feel-the-fear-of-becoming-obsolete-among-the-young",
-   "published_at": "2026-12-31T21:00:00Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Singapore",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 1.35,
-   "lon": 103.8,
-   "title_zh": "人工智能正令年轻人对自身技能过时而感到恐惧",
-   "summary_zh": "许多应届青年毕业生担心，由人工智能驱动的系统——包括机器人——将使他们的技能变得过时。",
-   "place_zh": "新加坡"
-  },
-  {
    "id": "ff0a801db34d64a8",
    "title": "BBC Inside Science",
    "summary": "What does 2027 have in store for science?",
@@ -17997,26 +18014,6 @@
    "place_zh": "美国"
   },
   {
-   "id": "c54b36561abc9029",
-   "title": "DHS extends temporary protections for Ukrainians through April",
-   "summary": "The Department of Homeland Security (DHS) has extended Temporary Protected Status (TPS) for Ukrainians until April of next year, amid the ongoing Russia-Ukraine war that has lasted for several years. In a notice on the Federal Register, U.S. Citizenship and Immigration Services, ",
-   "source": "The Hill",
-   "channel": "News",
-   "url": "https://thehill.com/homenews/administration/6310586-dhs-extends-ukraine-tps/",
-   "published_at": "2026-12-31T20:16:10Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Ukraine",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 48.4,
-   "lon": 31.2,
-   "title_zh": "国土安全部将乌克兰人的临时保护身份延长至4月",
-   "summary_zh": "国土安全部已将乌克兰人的临时保护身份延长至明年4月。在持续多年的俄乌战争背景下，这一决定于《联邦登记册》公告中公布。美国公民及移民服务局……",
-   "place_zh": "乌克兰"
-  },
-  {
    "id": "d49ff262d524a2e6",
    "title": "Federal authorities arrest alleged Chapitos operator tied to Mazatlán killings",
    "summary": "Meanwhile, President Sheinbaum has sent over 3,000 additional troops to the embattled port city after homicides surged in late December. The post Federal authorities arrest alleged Chapitos operator tied to Mazatlán killings appeared first on Mexico News Daily",
@@ -18212,8 +18209,8 @@
    "region": "非洲",
    "lat": -2.0,
    "lon": 30.1,
-   "title_zh": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
-   "summary_zh": "CONGO-SECURITY/ (TV):Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+   "title_zh": "刚果和卢旺达支持的叛乱分子宣布东部战斗暂停一个月",
+   "summary_zh": "刚果-安全/（电视）：刚果和卢旺达支持的叛乱分子宣布东部战斗暂停一个月",
    "place_zh": "卢旺达"
   },
   {
@@ -20763,16 +20760,5 @@
    "place_zh": "伊朗"
   }
  ],
- "translation_failures": {
-  "0b12cac1561826ad": [
-   1798835694.8469734,
-   "chinathreatenscountermeasuresaftertrumpsignscarimportban",
-   2
-  ],
-  "575007632c1f6071": [
-   1798835694.8476899,
-   "congoandrwandabackedrebelsannounceonemonthpauseinfightingineast",
-   2
-  ]
- }
+ "translation_failures": {}
 }
