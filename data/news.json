@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:33:56.702627Z",
+ "generated_at": "2027-01-01T16:54:04.891936Z",
  "sources": [
   {
    "source": "BBC",
@@ -119,7 +119,7 @@
    "source": "DW",
    "channel": "World",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "source": "The New York Times",
@@ -179,13 +179,13 @@
    "source": "CNBC",
    "channel": "World",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "source": "CNBC",
    "channel": "Technology",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "CNBC",
@@ -263,7 +263,7 @@
    "source": "CBS News",
    "channel": "Main",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "source": "CBS News",
@@ -287,7 +287,7 @@
    "source": "NBC News",
    "channel": "News",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "Washington Post",
@@ -341,7 +341,7 @@
    "source": "Sky News",
    "channel": "World",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "source": "Sky News",
@@ -512,7 +512,7 @@
    "source": "TechCrunch",
    "channel": "News",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "Wired",
@@ -565,8 +565,8 @@
   },
   {
    "name": "比特币",
-   "price": 49084.42,
-   "change_pct": 0.24
+   "price": 49047.85,
+   "change_pct": 0.17
   }
  ],
  "items": [
@@ -589,6 +589,229 @@
    "title_zh": "历史书中的一页：哈萨克斯坦正试图让我们遗忘",
    "summary_zh": "五年前，在全国范围内的抗议活动中，有230多人丧生。那段时期的暴力事件至今尚未得到全面清算，而政府的镇压行动仍在继续。",
    "place_zh": "哈萨克斯坦"
+  },
+  {
+   "id": "e3e4ba1fecc5c33c",
+   "title": "Aslef members to vote on 18% pay rise for GWR train drivers in ‘buyout’ deal",
+   "summary": "DfT says cost of agreement would be mitigated by service no longer having to pay a premium for Sunday working The government has proposed an 18% pay increase to Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for a change in “outdated” working pract",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+   "published_at": "2027-01-01T16:46:48Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "London, UK",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 51.5,
+   "lon": -0.1,
+   "title_zh": "@采访时\n阿斯莱夫成员将就GWR列车司机薪资上调18%的方案进行投票；该方案属于一项“买断”协议",
+   "summary_zh": "交通部表示，该协议的成本将得以缓解，因为服务提供商将不再需要为周日运营支付额外溢价。政府已提议为大西部铁路公司（GWR）列车司机提高薪资18%，作为一项“买断”协议的一部分；作为交换，公司将改变一些“过时”的工作惯例",
+   "place_zh": "英国伦敦"
+  },
+  {
+   "id": "b8accd030484d8cd",
+   "title": "New Year storm batters California, unleashing floods, mudslides and a mountain blizzard",
+   "summary": "Experts say an especially strong El Nino is contributing to stormy weather across the US.",
+   "source": "The Straits Times",
+   "channel": "World",
+   "url": "https://www.straitstimes.com/world/united-states/new-year-storm-batters-california-unleashing-floods-mudslides-and-a-mountain-blizzard",
+   "published_at": "2027-01-01T16:45:51Z",
+   "category": "灾害",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "新年风暴重创加利福尼亚州，引发洪涝、泥石流，并带来山区暴风雪",
+   "summary_zh": "专家表示，特别强烈的厄尔尼诺现象正导致美国各地天气多变、风暴频发。",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
+   "id": "3f8caf652228d042",
+   "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+   "summary": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+   "published_at": "2027-01-01T16:45:03Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Kashmir",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 34.1,
+   "lon": 74.8,
+   "title_zh": "克什米尔雪崩遇难人数上升至72人；第二场雪崩造成13人遇难",
+   "summary_zh": "冬季风暴已持续一周，猛烈袭击印度喜马拉雅山脉地区的查谟—克什米尔地区，并引发致命雪崩。",
+   "place_zh": "克什米尔"
+  },
+  {
+   "id": "4ab1f1cfa5e2f819",
+   "title": "Officer passing orders using AI is responsible for legality, consequences: HC",
+   "summary": "",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+   "published_at": "2027-01-01T16:40:39Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "使用人工智能下达指令的警员需对合法性及由此产生的后果负责：HC",
+   "summary_zh": "",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "a43c19203d215183",
+   "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+   "summary": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+   "source": "The New York Times",
+   "channel": "World",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+   "published_at": "2027-01-01T16:39:28Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Beirut, Lebanon",
+   "place_precision": "city",
+   "region": "中东",
+   "lat": 33.9,
+   "lon": 35.5,
+   "title_zh": "黎巴嫩方面称，在此次群体性示威活动中，共有24名安保人员受伤",
+   "summary_zh": "黎巴嫩军队表示，军方人员和警察人员遭到袭击；与此同时，政府与该组织——一支得到伊朗支持的民兵组织——之间的对峙已持续一个月，且局势正进一步升级。",
+   "place_zh": "黎巴嫩贝鲁特"
+  },
+  {
+   "id": "86b7f583b5428cc4",
+   "title": "Seven people burnt alive as container lorry crushes two cars in Sri Sathya Sai district of Andhra Pradesh",
+   "summary": "The container lorry reportedly entered the highway from the wrong direction before ramming the cars and a bike; the victims were returning after Sabarimala pilgrimage; five of them belonged to Karimnagar in Telangana",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-people-burnt-alive-as-container-lorry-crushes-two-cars-in-sri-sathya-sai-district-of-andhra-pradesh/article71880250.ece",
+   "published_at": "2027-01-01T16:38:42Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Andhra Pradesh, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 15.9,
+   "lon": 79.7,
+   "title_zh": "安得拉邦斯里萨蒂亚赛伊县发生集装箱卡车碾压两辆汽车事故，七人遭活活烧死",
+   "summary_zh": "据报道，该集装箱卡车从错误方向驶入高速公路，随后撞上数辆汽车及一辆摩托车；遇难者在完成萨巴里马拉朝圣之旅后正返回途中；其中五人来自特伦甘纳邦卡里姆纳加尔地区",
+   "place_zh": "印度安得拉邦"
+  },
+  {
+   "id": "eed303ea3f6216b7",
+   "title": "Powerful storm threatens second tornado near Los Angeles",
+   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+   "source": "BBC",
+   "channel": "World",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T16:37:30Z",
+   "category": "灾害",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Los Angeles, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 34.1,
+   "lon": -118.2,
+   "title_zh": "强风暴威胁洛杉矶附近第二场龙卷风的形成",
+   "summary_zh": "南加州正面临降雨过量、大风以及潜在洪水威胁。",
+   "place_zh": "美国洛杉矶"
+  },
+  {
+   "id": "00edf0119209b5a6",
+   "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+   "summary": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got strong pushback from ",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+   "published_at": "2027-01-01T16:36:22Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "also_sources": [
+    "DW"
+   ],
+   "title_zh": "特朗普寻求使用冷战时期的反共产主义法律，引发强烈抗议",
+   "summary_zh": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got strong pushback from ",
+   "place_zh": "美国"
+  },
+  {
+   "id": "29c00336f216ff5c",
+   "title": "Maldives has important place in India’s Neighbourhood First policy: MEA",
+   "summary": "New Delhi’s response comes a day after Maldivian President Muizzu referred to ‘a neighbour’ that ‘wants to cause us harm of every kind’",
+   "source": "The Hindu",
+   "channel": "International",
+   "url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
+   "published_at": "2027-01-01T16:34:20Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Delhi, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 28.6,
+   "lon": 77.2,
+   "title_zh": "马尔代夫在印度的“邻国优先”政策中占据重要地位：MEA",
+   "summary_zh": "新德里的回应发表于一天之后；此前，马尔代夫总统穆伊祖曾提及“一个邻国”，并称该邻国“企图以各种方式对我们造成伤害”",
+   "place_zh": "印度，新德里"
+  },
+  {
+   "id": "9d2294cfcb196577",
+   "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+   "summary": "Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action , according to newly declassified intelligence outlined in a Dec. 31 letter from the heads of four U.S. intelligenc",
+   "source": "Axios",
+   "channel": "News",
+   "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+   "published_at": "2027-01-01T16:33:54Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "美国情报部门负责人警告：古巴的无人机作战能力正不断增强",
+   "summary_zh": "据最新解密的情报显示，古巴一直在发展军事无人机能力，并加强与美国对手之间的安全合作，以应对美国可能采取的军事行动。该情报载于12月31日四名美国情报部门负责人联名发出的一封信中。",
+   "place_zh": "美国"
+  },
+  {
+   "id": "61b8214b5543d2a9",
+   "title": "How One Democrat Overcame Attacks on Transgender Issues",
+   "summary": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
+   "source": "The New York Times",
+   "channel": "US",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+   "published_at": "2027-01-01T16:33:26Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Ohio, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 40.4,
+   "lon": -82.8,
+   "title_zh": "一位民主党人如何应对针对跨性别议题的攻击",
+   "summary_zh": "2024年，俄亥俄州的谢罗德·布朗在一系列攻击性广告的冲击下失去了参议院席位；这些广告抨击他支持跨性别者权利的立场。2026年，他找到了新的应对方式。",
+   "place_zh": "美国俄亥俄州"
   },
   {
    "id": "a7918843d7d4b713",
@@ -614,27 +837,64 @@
    "place_zh": "尼加拉瓜"
   },
   {
-   "id": "1bfbb07d8e1cf96a",
-   "title": "Cuba says drones built at military site bombed by US were strictly for defence",
-   "summary": "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility. US Presi",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence",
-   "published_at": "2027-01-01T16:29:12Z",
+   "id": "c2f64f0fc1c32b40",
+   "title": "Storm water drainage masterplan commissioned for CURE",
+   "summary": "",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/storm-water-drainage-masterplan-commissioned-for-cure/article71880917.ece",
+   "published_at": "2027-01-01T16:31:41Z",
    "category": "社会",
    "importance": 2,
    "expiry_minutes": 240,
-   "place": "Cuba",
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "CURE项目委托编制雨水排水总体规划",
+   "summary_zh": "",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "2bb483959f92f2dc",
+   "title": "Chinese astronauts ring in 2027 from orbit",
+   "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+   "source": "Al Jazeera",
+   "channel": "All",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+   "published_at": "2027-01-01T16:30:47Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "China",
    "place_precision": "country",
-   "region": "北美",
-   "lat": 21.5,
-   "lon": -77.8,
-   "also_sources": [
-    "The Straits Times"
-   ],
-   "title_zh": "古巴表示，在遭美国轰炸的军事基地内制造的无人机 strictly 仅用于防御",
-   "summary_zh": "古巴于周五表示，在遭美国炸弹袭击的军工复合体内制造的无人机，其用途 strictly 仅限于防御；官员证实，在此次袭击中被摧毁的建筑中，至少有一处曾是无人机制造设施。美国总统",
-   "place_zh": "古巴"
+   "region": "亚洲",
+   "lat": 35.0,
+   "lon": 104.9,
+   "title_zh": "中国航天员在轨道上迎接2027年的到来",
+   "summary_zh": "搭乘天宫空间站的中国三名航天员在距地球400公里的高空迎接了2027年的到来。",
+   "place_zh": "中国"
+  },
+  {
+   "id": "cfc496108e42c98f",
+   "title": "Rahul Gandhi‘s tough line on allies raises Ekla Chalo question but the party’s poll performance calls for caution",
+   "summary": "Former Rajasthan Chief Minister Ashok Gehlot added to the speculation on Thursday, arguing for a two-party system",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/rahul-gandhis-tough-line-on-allies-raises-ekla-chalo-question-but-the-partys-poll-performance-calls-for-caution/article71880175.ece",
+   "published_at": "2027-01-01T16:28:54Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Rajasthan, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 27.0,
+   "lon": 74.2,
+   "title_zh": "拉胡尔·甘地对盟友采取强硬立场，引发了“Ekla Chalo”议题的讨论；然而，该党在选举中的表现则表明，当前仍需保持谨慎",
+   "summary_zh": "拉贾斯坦邦前首席部长阿肖克·格赫洛特于周四进一步加剧了相关猜测，主张实行两党制",
+   "place_zh": "印度拉贾斯坦邦"
   },
   {
    "id": "11c1212a63b64dc9",
@@ -677,6 +937,30 @@
    "place_zh": "印度钦奈"
   },
   {
+   "id": "583332f9800f7434",
+   "title": "Cuba says drones built at bombed military site were strictly for defense",
+   "summary": "Trump said the strikes were meant to eliminate Cuba's \"offensive drone and missile program\" and that the site was building and testing attack drones.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense-101798820385929.html",
+   "published_at": "2027-01-01T16:22:47Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "also_sources": [
+    "Dawn",
+    "The Straits Times"
+   ],
+   "title_zh": "古巴表示，在遭轰炸的军事基地建造的无人机专用于防御目的",
+   "summary_zh": "特朗普表示，此次打击行动旨在摧毁古巴的“进攻性无人机与导弹计划”，且该基地正在建造并测试攻击型无人机。",
+   "place_zh": "美国华盛顿"
+  },
+  {
    "id": "d65a0d3bf9681f2c",
    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -692,8 +976,8 @@
    "region": "中东",
    "lat": 31.0,
    "lon": 34.9,
-   "summary_zh": "自以色列总理加迪·埃森科特就任以来，袭击事件几乎已几乎每日发生；他曾誓言终结哈马斯的统治。",
    "title_zh": "以色列袭击在加沙造成18名巴勒斯坦人死亡，医护人员与目击者称",
+   "summary_zh": "自以色列总理加迪·埃森科特就任以来，袭击事件几乎已几乎每日发生；他曾誓言终结哈马斯的统治。",
    "place_zh": "以色列"
   },
   {
@@ -855,26 +1139,6 @@
    "title_zh": "拉胡尔·甘地会在我寻求职位时为我提供任何职位：贾加·雷迪",
    "summary_zh": "",
    "place_zh": "印度钦奈"
-  },
-  {
-   "id": "a43c19203d215183",
-   "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
-   "summary": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-   "published_at": "2027-01-01T16:09:08Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Beirut, Lebanon",
-   "place_precision": "city",
-   "region": "中东",
-   "lat": 33.9,
-   "lon": 35.5,
-   "title_zh": "黎巴嫩方面称，在此次群体性示威活动中，共有24名安保人员受伤",
-   "summary_zh": "黎巴嫩军队表示，军方人员和警察人员遭到袭击；与此同时，政府与该组织——一支得到伊朗支持的民兵组织——之间的对峙已持续一个月，且局势正进一步升级。",
-   "place_zh": "黎巴嫩贝鲁特"
   },
   {
    "id": "923ae49b21d54cd0",
@@ -1237,26 +1501,6 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "c2f64f0fc1c32b40",
-   "title": "Storm water drainage masterplan commissioned for CURE",
-   "summary": "",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/storm-water-drainage-masterplan-commissioned-for-cure/article71880917.ece",
-   "published_at": "2027-01-01T15:58:34Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "CURE项目委托编制雨水排水总体规划",
-   "summary_zh": "",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "9e9a81fa52c02902",
    "title": "New Year celebrations push up liquor sales in Andhra Pradesh by 58% on Zero Night",
    "summary": "State records single-day sales of ₹272.20 crore on December 31, 2026, taking the total annual sales to ₹33,983 crore; Visakhapatnam tops the district chart, while ASR and Polavaram districts report the lowest sales",
@@ -1352,6 +1596,9 @@
    "region": "中东",
    "lat": 31.9,
    "lon": 35.3,
+   "also_sources": [
+    "Globe and Mail"
+   ],
    "title_zh": "以色列在加沙地带发动的空袭已造成至少18名巴勒斯坦人死亡",
    "summary_zh": "加沙城罢工事件中，一个家庭的七名成员丧生；与此同时，定居者与士兵在约旦河西岸发生冲突。以色列在加沙的打击行动已造成至少18名巴勒斯坦人死亡。该地区遭受重创的官员表示，这是自加迪·艾森政府上台以来单日伤亡最惨重的一天",
    "place_zh": "约旦河西岸"
@@ -1712,8 +1959,8 @@
    "region": "北美",
    "lat": 44.3,
    "lon": -85.4,
-   "summary_zh": "一场针对密歇根州第三司法巡回法院的网络攻击已扰乱韦恩县法院的运作，迫使官员将原定举行的陪审团审判推迟至1月中旬。",
    "title_zh": "密歇根州最大的巡回法院因网络攻击而陷入停摆，陪审团审判已推迟",
+   "summary_zh": "一场针对密歇根州第三司法巡回法院的网络攻击已扰乱韦恩县法院的运作，迫使官员将原定举行的陪审团审判推迟至1月中旬。",
    "place_zh": "美国密歇根州"
   },
   {
@@ -2075,26 +2322,6 @@
    "title_zh": "古巴领导人卡斯特罗在美方发动袭击后首次发表讲话",
    "summary_zh": "卡斯特罗于2021年卸任共产党领导人职务，但在古巴政治领域仍具影响力。",
    "place_zh": "古巴"
-  },
-  {
-   "id": "9d2294cfcb196577",
-   "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
-   "summary": "Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action, according to newly declassified intelligence outlined in a Dec. 31 letter from the heads of four U.S. intelligence",
-   "source": "Axios",
-   "channel": "News",
-   "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
-   "published_at": "2027-01-01T15:30:03Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United States",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 39.8,
-   "lon": -98.6,
-   "title_zh": "美国情报部门负责人警告：古巴的无人机作战能力正不断增强",
-   "summary_zh": "据最新解密的情报显示，古巴一直在发展其军用无人机作战能力，并加强与美国对手之间的安全合作，以应对美国可能采取的军事行动。该情报内容载于12月31日四家美国情报机构负责人联名发出的一封信函中。",
-   "place_zh": "美国"
   },
   {
    "id": "358746dd2024b411",
@@ -2581,26 +2808,6 @@
    "place_zh": "印度班加罗尔"
   },
   {
-   "id": "b0812ae7a2d42d79",
-   "title": "27-year-old woman murdered in Mysuru",
-   "summary": "",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/karnataka/27-year-old-woman-murdered-in-mysuru/article71879800.ece",
-   "published_at": "2027-01-01T15:10:29Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "迈苏鲁市一名27岁女性遭谋杀",
-   "summary_zh": "",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "f960a88e6aaee89a",
    "title": "Italian utility company A2A says customer data stolen in AI-assisted cyberattack",
    "summary": "A2A was forced to suspend online services.",
@@ -2621,46 +2828,6 @@
    "place_zh": "意大利"
   },
   {
-   "id": "561ad309b09bcfda",
-   "title": "PM Viksit Bharat Rozgar Yojana incentives worth ₹3,900 crore to be disbursed in Ballari region on January 2",
-   "summary": "Two simultaneous virtual programmes will be organised within the jurisdiction of the Ballari Regional PF Office, which covers Ballari, Vijayanagara, Koppal and Chitradurga districts",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/karnataka/pm-viksit-bharat-rozgar-yojana-incentives-worth-3900-crore-to-be-disbursed-in-ballari-region-on-january-2/article71880353.ece",
-   "published_at": "2027-01-01T15:08:06Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "“完善印度就业计划”激励金共计39亿卢比，将于1月2日在巴拉里地区发放",
-   "summary_zh": "在巴拉里地区养老金办公室管辖范围内将同时举办两项虚拟活动；该管辖范围涵盖巴拉里、维贾亚纳加拉、科帕尔和奇特拉杜尔加四个县",
-   "place_zh": "印度钦奈"
-  },
-  {
-   "id": "f7d4673fe247f3f3",
-   "title": "Zonal regulations relaxed across Bengaluru Metropolitan Region, heights of buildings raised",
-   "summary": "The changes include relaxing building height restrictions, reducing setback requirements, allowing more construction in agricultural zones, and introducing Premium Floor Area Ratio and Transferable Development Rights in the Bengaluru Metropolitan Region.",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/cities/bangalore/zonal-regulations-relaxed-across-bengaluru-metropolitan-region-heights-of-buildings-raised/article71880652.ece",
-   "published_at": "2027-01-01T15:07:11Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Bengaluru, India",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 13.0,
-   "lon": 77.6,
-   "title_zh": "班加罗尔大都市区各区域的规划法规已得到放宽，建筑高度限制有所提高",
-   "summary_zh": "相关调整包括：放宽建筑高度限制、降低退界距离要求、允许在农业区开展更多建设，以及在班加罗尔大都市区引入“高端容积率”与“可转让开发权”。",
-   "place_zh": "印度班加罗尔"
-  },
-  {
    "id": "d355c3c67122b4a4",
    "title": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
    "summary": "Oxford picked \"slopaganda\" and Dictionary.com picked \"maxxing\" as 2026's words of the year. Lake Superior State University's 51st Banished Words List takes both out, along with \"low-key,\" \"hits different\" and \"of course.\"",
@@ -2679,26 +2846,6 @@
    "title_zh": "2026年“年度禁用词”榜单：「slopaganda」、「maxxing」和「low-key」入选禁用词",
    "summary_zh": "牛津词典选出了「slopaganda」，Dictionary.com则选出了「maxxing」，二者均被列为2026年年度词汇。苏必利尔州立大学第51届“被禁词汇清单”将这两项均列入其中，同时还将“low-key”、“hits different”和“of course”也纳入了该清单。",
    "place_zh": "英国牛津"
-  },
-  {
-   "id": "139d0184335d7bdb",
-   "title": "Four students injured as car rams bus shelter in Keralam’s Kannur",
-   "summary": "",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/kerala/four-students-injured-as-car-rams-bus-shelter-in-keralams-kannur/article71880007.ece",
-   "published_at": "2027-01-01T15:07:01Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "在喀拉拉邦卡努尔，一辆汽车冲撞公交车站，导致四名学生受伤",
-   "summary_zh": "",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "cea13978f9c6d2cb",
@@ -3162,26 +3309,6 @@
    "title_zh": "在秘鲁，洪水冲走殡葬车辆，家属紧急赶往现场抢救棺椁",
    "summary_zh": "在秘鲁北部的坦博格兰德，亲属与邻居们不得不涉过齐腰深的洪水，前往取回棺椁",
    "place_zh": "秘鲁"
-  },
-  {
-   "id": "b49825d3598c2b9f",
-   "title": "Hundreds of people in Birmingham attend fake NYE fireworks – for third year",
-   "summary": "Despite explicit warnings from the council that no display was planned, crowds gathered in Centenary Square As predictable as the clock striking midnight, hundreds of people have been tricked into attending a non-existent New Year’s Eve fireworks display in Birmingham – for the t",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/hundreds-of-people-in-birmingham-attend-fake-nye-fireworks-for-third-year",
-   "published_at": "2027-01-01T14:33:03Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Birmingham, UK",
-   "place_precision": "city",
-   "region": "欧洲",
-   "lat": 52.5,
-   "lon": -1.9,
-   "title_zh": "伯明翰有数百人参加一场虚假的新年除夕烟花表演——这已是第三年",
-   "summary_zh": "尽管市政府已明确警告称并未计划举办任何烟花表演，人群仍聚集在百年纪念广场。正如午夜钟声敲响般可预见，数百人竟被误导，前往参加一场并不存在的新年除夕烟花表演——在伯明翰，这已",
-   "place_zh": "英国伯明翰"
   },
   {
    "id": "79e06e3ceca0d4a3",
@@ -4124,8 +4251,8 @@
    "region": "全球",
    "lat": 25.3,
    "lon": 51.5,
-   "summary_zh": "英国工党政府继续推进全面的就业法改革，但在其旗舰性改革——“零小时”合同改革方面则进展停滞。",
    "title_zh": "英国劳动法改革正在推进，但“零小时”合同仍将继续存在——至少目前如此",
+   "summary_zh": "英国工党政府继续推进全面的就业法改革，但在其旗舰性改革——“零小时”合同改革方面则进展停滞。",
    "place_zh": "卡塔尔多哈"
   },
   {
@@ -4227,26 +4354,6 @@
    "title_zh": "孟加拉国总理塔里克·拉赫曼呼吁重新调整与印度的关系；在谢赫·哈西娜返回引发紧张局势之际，双方关系再度出现紧张",
    "summary_zh": "这一消息发布之际，两国关系再度出现紧张：遭罢免的孟加拉国总理谢赫·哈西娜曾试图于12月28日经贝纳波尔边境口岸返回祖国",
    "place_zh": "孟加拉国"
-  },
-  {
-   "id": "da4ea42728aa982d",
-   "title": "Israeli strikes kill at least 14 in Gaza, marking bleak start to new year for Palestinians",
-   "summary": "It was one of the deadliest days in Gaza since new Israeli government of Prime Minister Gadi Eisenkot took office in December",
-   "source": "Globe and Mail",
-   "channel": "World",
-   "url": "https://www.theglobeandmail.com/world/article-israel-gaza-war-strikes-new-year/",
-   "published_at": "2027-01-01T13:36:08Z",
-   "category": "政治",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "title_zh": "以色列空袭在加沙地带造成至少14人死亡，为巴勒斯坦人的新年拉开了一个黯淡的序幕",
-   "summary_zh": "这是加沙地带自加迪·艾森科特总理领导的新一届以色列政府于12月上台以来，伤亡最惨重的一天之一。",
-   "place_zh": "以色列"
   },
   {
    "id": "f61901803df56604",
@@ -4679,26 +4786,6 @@
    "place_zh": "英国"
   },
   {
-   "id": "61b8214b5543d2a9",
-   "title": "How One Democrat Overcame Attacks on Transgender Issues",
-   "summary": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
-   "source": "The New York Times",
-   "channel": "US",
-   "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
-   "published_at": "2027-01-01T13:06:55Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Ohio, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 40.4,
-   "lon": -82.8,
-   "title_zh": "一位民主党人如何应对针对跨性别议题的攻击",
-   "summary_zh": "2024年，俄亥俄州的谢罗德·布朗在一系列攻击性广告的冲击下失去了参议院席位；这些广告抨击他支持跨性别者权利的立场。2026年，他找到了新的应对方式。",
-   "place_zh": "美国俄亥俄州"
-  },
-  {
    "id": "1b57df8d0e62d0a4",
    "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
    "summary": "The strikes ⁠come a day after Pakistan’s military said it had evidence of Afghanistan’s involvement in the December 4 ‌attack on the Reko Diq copper-gold mine that killed eight",
@@ -5087,7 +5174,7 @@
   {
    "id": "18a2d880beb06af1",
    "title": "Trump in New Year’s Eve message: ‘We are just getting started’",
-   "summary": "President Trump late Thursday ushered in 2027 with a video shared on social media pledging to the country that his administration’s work was “just getting started” as he enters the latter half of his second term. “As we enter [the] New Year, we are ready to build on the incredibl",
+   "summary": "President Trump late Thursday ushered in 2027 with a video shared on social media pledging to the country that his administration’s work was “just getting started” as he enters the latter half of his second term. “As we enter [the] new year, we are ready to build on the incredibl",
    "source": "The Hill",
    "channel": "News",
    "url": "https://thehill.com/homenews/administration/6311426-donald-trump-new-years-eve-message/",
@@ -5101,7 +5188,7 @@
    "lat": 38.9,
    "lon": -77.0,
    "title_zh": "特朗普在除夕致辞中表示：“我们才刚刚开始”",
-   "summary_zh": "特朗普总统于周四晚间通过一段在社交媒体上发布的视频迎接2027年的到来。他在视频中向美国民众承诺，随着其第二任期进入后半段，其政府的工作“才刚刚开始”。他表示：“当我们步入新的一年之际，我们已准备好在此基础上继续推进，取得令人难以置信的",
+   "summary_zh": "特朗普总统于周四晚间通过社交媒体发布的一段视频，为2027年拉开了序幕。他在视频中向美国民众承诺，随着其政府进入第二任期的后半段，政府的工作“才刚刚开始”。他表示：“随着我们进入新的一年，我们已准备好在此前取得的非凡成就基础上继续推进……”",
    "place_zh": "美国华盛顿"
   },
   {
@@ -7002,26 +7089,6 @@
    "place_zh": "巴勒斯坦领土"
   },
   {
-   "id": "514e2e9d029819d6",
-   "title": "Ukraine reports six civilians killed during new year truce with Russia",
-   "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-   "source": "Al Jazeera",
-   "channel": "All",
-   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-   "published_at": "2027-01-01T10:43:59Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Ukraine",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 48.4,
-   "lon": 31.2,
-   "title_zh": "乌克兰报告称，在与俄罗斯达成的新年停火期间，共有6名平民死亡",
-   "summary_zh": "前线部分区域的战斗仍在继续，但停火在很大程度上为乌克兰和俄罗斯城市中的平民提供了安全保障。",
-   "place_zh": "乌克兰"
-  },
-  {
    "id": "bcb7060c9d869c47",
    "title": "Energy bills rise for millions as price cap jumps by 26%",
    "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
@@ -7551,7 +7618,7 @@
    "source": "The New York Times",
    "channel": "Europe",
    "url": "https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html",
-   "published_at": "2027-01-01T10:01:33Z",
+   "published_at": "2027-01-01T10:01:34Z",
    "category": "社会",
    "importance": 2,
    "expiry_minutes": 240,
@@ -9159,6 +9226,9 @@
    "region": "欧洲",
    "lat": 48.4,
    "lon": 31.2,
+   "also_sources": [
+    "Sky News"
+   ],
    "title_zh": "俄罗斯与乌克兰相互指责对方在新年停火期间违反停火协议数千次",
    "summary_zh": "双方均表示正严格遵守为期两天的停火协议；该停火协议将于1月1日之后终止。",
    "place_zh": "乌克兰"
@@ -9682,9 +9752,6 @@
    "region": "全球",
    "lat": 35.7,
    "lon": 139.7,
-   "also_sources": [
-    "The Straits Times"
-   ],
    "title_zh": "研究人员表示，黑客正争相将近期发现的iOS漏洞转化为攻击武器",
    "summary_zh": "其中一种漏洞利用手段可能窃取网络流量数据，从而使黑客能够在无需密码或额外身份验证的情况下登录目标账户。",
    "place_zh": "日本东京"
@@ -9828,29 +9895,6 @@
    "title_zh": "救援人员正在搜寻幸存者：雪崩掩埋克什米尔一处村庄，已造成至少65人死亡",
    "summary_zh": "此次雪崩很可能在事发数天后才被报道；雪崩掩埋了房屋，并切断了所有通信联络。",
    "place_zh": "克什米尔"
-  },
-  {
-   "id": "8740115e53d8d552",
-   "title": "Trump revives anti-communist Cold War law",
-   "summary": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.",
-   "source": "DW",
-   "channel": "All",
-   "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
-   "published_at": "2027-01-01T06:10:00Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "also_sources": [
-    "SCMP"
-   ],
-   "title_zh": "特朗普重启反共产主义的冷战法律",
-   "summary_zh": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.",
-   "place_zh": "美国华盛顿"
   },
   {
    "id": "77ff6e881b327254",
@@ -10840,7 +10884,7 @@
    "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
    "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy rema",
    "source": "The Guardian",
-   "channel": "World",
+   "channel": "US",
    "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
    "published_at": "2027-01-01T05:00:10Z",
    "category": "市场",
@@ -12378,6 +12422,26 @@
    "place_zh": "马来西亚"
   },
   {
+   "id": "c60ea2a447d5f2bd",
+   "title": "Trump urges US probes under Cold War-era anti-communist law",
+   "summary": "US President Donald Trump issued a memorandum on Thursday urging federal probes and enforcement actions under a rarely used Cold War-era law that had outlawed the Communist Party in the United States, sparking free speech concerns. Trump’s memo released by the White House was add",
+   "source": "SCMP",
+   "channel": "China",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
+   "published_at": "2027-01-01T02:52:47Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "summary_zh": "美国总统唐纳德·特朗普于周四发布了一份备忘录，呼吁联邦政府依据一项鲜少被启用的冷战时期法律开展调查并采取执法行动；该法律曾将美国共产党定为非法组织。此举引发了对言论自由的担忧。白宫发布的特朗普备忘录……",
+   "title_zh": "特朗普敦促美国根据冷战时期的反共产主义法律进行调查",
+   "place_zh": "美国"
+  },
+  {
    "id": "1d80e8cc5f9328af",
    "title": "‘No American strikes in Iran tonight’: US military after blasts reported in Bandar Abbas, Qeshm",
    "summary": "Several explosions were reported in Bandar Abbas and on Qeshm Island in southern Iran, although authorities said the Bandar Abbas airport had not been hit.",
@@ -12396,26 +12460,6 @@
    "title_zh": "“今晚美国不会对伊朗发动袭击”：据报道，格什姆岛阿巴斯港发生爆炸后，美军",
    "summary_zh": "据报道，伊朗南部的阿巴斯港和格什姆岛发生了几起爆炸，但当局表示阿巴斯港机场并未受到袭击。",
    "place_zh": "伊朗"
-  },
-  {
-   "id": "eed303ea3f6216b7",
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "source": "BBC",
-   "channel": "World",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2027-01-01T02:52:11Z",
-   "category": "灾害",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "California, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 36.8,
-   "lon": -119.4,
-   "title_zh": "龙卷风袭击洛杉矶：强风暴扰乱加利福尼亚州新年庆祝活动",
-   "summary_zh": "南加州正严阵以待，预计将持续遭遇强降雨、强风，并面临潜在的洪水威胁。",
-   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "57ca50db7f4220d7",
@@ -13040,26 +13084,6 @@
    "title_zh": "香港如何应对海平面上升及可能发生淹没的威胁",
    "summary_zh": "过去一年有望成为有记录以来最温暖的四年之一，其余三年也将位列其中。世界气象组织（WMO）秘书长塞莱斯特·索洛警告称，全球气候现状“让‘已超出图表记录范围’这一说法有了全新的含义”。在香港……",
    "place_zh": "香港"
-  },
-  {
-   "id": "a5ade366374f2ee7",
-   "title": "Postponed Rose Parade will take place Saturday, officials say",
-   "summary": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/",
-   "published_at": "2027-01-01T01:24:57Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "官员表示，延期举行的玫瑰花车游行将于周六举行",
-   "summary_zh": "“1月2日星期六上午8点，我们将欢迎世界来到帕萨迪纳，也将欢迎帕萨迪纳走向世界，”玫瑰花车巡游赛主席特里·马迪根表示。",
-   "place_zh": "美国纽约"
   },
   {
    "id": "b00c36b59d0ed78e",
@@ -13960,26 +13984,6 @@
    "title_zh": "利比亚石油产业复苏面临信心危机",
    "summary_zh": "作为非洲最大的已探明原油储量国，且仍有大片区域尚未勘探，利比亚仍是非洲大陆最具潜力的油气勘探前沿地区之一。2月举行的许可招标轮次（于2025年初启动，是17年来首次举行）取得了有成效的成功。数十家",
    "place_zh": "利比亚"
-  },
-  {
-   "id": "805cfc4d8775a701",
-   "title": "California storms bring record rain and heavy snow on New Year's Eve",
-   "summary": "In parts of the West, including nearly all of California, New Year's Eve will either be a washout or a whiteout. Carter Evans reports from Los Angeles.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/video/california-storms-bring-record-rain-heavy-snow-new-years-eve/",
-   "published_at": "2027-01-01T00:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Los Angeles, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 34.1,
-   "lon": -118.2,
-   "title_zh": "加利福尼亚州风暴来袭：新年除夕夜降雨量创纪录，降雪量亦极为惊人",
-   "summary_zh": "在西部部分地区——包括加利福尼亚州几乎所有地区——新年除夕夜或将遭遇倾盆大雨，或陷入一片雪盲的混沌之中。卡特·埃文斯从洛杉矶发回报道。",
-   "place_zh": "美国洛杉矶"
   },
   {
    "id": "03df0607f8f6f5a5",
@@ -15810,6 +15814,26 @@
    "place_zh": "古巴哈瓦那"
   },
   {
+   "id": "812cfb0ad4d0416b",
+   "title": "33+ products in 2026 that shocked our editors with how good they are",
+   "summary": "Our editors rounded up the products that were shockingly good in 2026, including Topicals Dark Spot Patches, Skims PJs and HigherDose’s Red Light Hat.",
+   "source": "NBC News",
+   "channel": "News",
+   "url": "https://www.nbcnews.com/select/shopping/editors-unexpected-favorites-2026-rcna617254",
+   "published_at": "2026-12-31T21:11:47Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "2026年共有33款以上产品惊艳了我们的编辑——其卓越品质令人惊叹",
+   "summary_zh": "我们的编辑精选了2026年那些表现惊艳的产品，包括Topicals暗斑贴片、Skims睡衣以及HigherDose红光头戴设备。",
+   "place_zh": "美国纽约"
+  },
+  {
    "id": "c2da7e8639614ff2",
    "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
    "summary": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
@@ -16308,26 +16332,6 @@
    "title_zh": "社会保障体系的未来、多莉·帕顿的遗产，以及大学生纷纷入住退休社区：以下是2026年最受关注的退休相关新闻",
    "summary_zh": "读者希望了解纳税申报事宜，以及医疗保险优势计划与社会保障体系中正在浮现的诸多争议",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "353fb48d204bca98",
-   "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
-   "summary": "The National Capital Planning Commission held vote days before it loses Republican members in the new year A key federal panel in Washington DC has approved a controversial plan pushed by Donald Trump to convert a historic public park and golf course into a championship-level gol",
-   "source": "The Guardian",
-   "channel": "US",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
-   "published_at": "2026-12-31T20:53:04Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "该委员会批准特朗普提出的华盛顿特区公园改造计划，尽管当地普遍反对",
-   "summary_zh": "国家首都规划委员会在新年前夕举行了投票；该委员会的共和党成员将在新年期间陆续离任。华盛顿特区的一个重要联邦规划机构已批准一项颇具争议的计划：由唐纳德·特朗普推动，将一处历史悠久的公共公园兼高尔夫球场改建成符合锦标赛标准的高尔夫",
-   "place_zh": "美国华盛顿"
   },
   {
    "id": "4735d9f81021c1ae",
@@ -17894,26 +17898,6 @@
    "title_zh": "回顾特朗普2026年的这一年——视频解析",
    "summary_zh": "藻类暴发、舞厅翻修，以及秘密餐饮推车——这些都是构成特朗普2026年这一年的若干引人注目的时刻。《卫报》运动建设报道记者法比奥拉·西内亚斯梳理了今年行政部门的一些重要时刻。继续阅读",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "c34db2c5a6770dc3",
-   "title": "OSCE confirms four-year plan for future chairs, Switzerland says",
-   "summary": "ZURICH, Dec 31 - The Organization for Security and Co-operation in Europe has agreed on who will chair it for the next four years, averting a potential leadership crisis at a time when the security body is seriously divided over Russia's war in Ukraine.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/europe/osce-confirms-four-year-plan-for-future-chairs-switzerland-says",
-   "published_at": "2026-12-31T17:59:27Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Switzerland",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 46.8,
-   "lon": 8.2,
-   "title_zh": "欧安组织确认未来四年轮值主席人选，瑞士方面表示",
-   "summary_zh": "苏黎世，12月31日——欧洲安全与合作组织已就未来四年轮值主席人选达成一致，从而避免了可能发生的领导层危机。此时，该安全机构正因俄罗斯在乌克兰的战争而陷入严重分歧。",
-   "place_zh": "瑞士"
   },
   {
    "id": "8c345c4bd9cbbf6e",
@@ -20551,26 +20535,6 @@
    "place_zh": "美国旧金山"
   },
   {
-   "id": "3f8caf652228d042",
-   "title": "Avalanche kills at least 65 people in India's Kashmir region",
-   "summary": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing an avalanche that has buried a village, killing dozens of people.",
-   "source": "CBS News",
-   "channel": "World",
-   "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-   "published_at": "2026-12-31T11:28:51Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Kashmir",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 34.1,
-   "lon": 74.8,
-   "title_zh": "印度克什米尔地区雪崩至少造成65人死亡",
-   "summary_zh": "冬季风暴已持续肆虐印度喜马拉雅山脉贾姆穆—克什米尔地区一周，引发雪崩，掩埋了一个村庄，并导致数十人丧生。",
-   "place_zh": "克什米尔"
-  },
-  {
    "id": "50d949db202d5023",
    "title": "Mob lynching, political clashes and violence against women killed more than 228 in Bangladesh in 2026: Rights group",
    "summary": "Mob lynching, political clashes and violence against women killed more than 228 in Bangladesh in 2026: Rights group",
@@ -20711,6 +20675,46 @@
    "place_zh": "新西兰"
   },
   {
+   "id": "09c910174c57edd2",
+   "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
+   "summary": "The wild weather will disrupt New Year's plans across California with several more days of soaking rains and powerful winds.",
+   "source": "CNBC",
+   "channel": "Top News",
+   "url": "https://www.cnbc.com/2026/12/31/winter-storm-slams-southern-california.html",
+   "published_at": "2026-12-31T11:17:52Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "一场猛烈的冬季风暴袭击南加州；此前，该风暴已在山区引发暴风雪天气",
+   "summary_zh": "极端天气将扰乱加州各地的新年计划：未来数日还将持续出现倾盆大雨，并伴有强风。",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
+   "id": "0198c2c27ade8039",
+   "title": "US intel reportedly doesn't back Trump's Cuba missiles claims",
+   "summary": "U.S. intelligence does not back President Donald Trump's claim that Cuba is developing missiles capable of striking the United States, three sources told Reuters. Speaking to repor...",
+   "source": "Daily Sabah",
+   "channel": "Home",
+   "url": "https://www.dailysabah.com/world/americas/us-intel-reportedly-doesnt-back-trumps-cuba-missiles-claims",
+   "published_at": "2026-12-31T11:16:00Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "据报道，美国情报部门并未支持特朗普关于古巴导弹的指控",
+   "summary_zh": "三位消息人士向路透社表示，美国情报部门并不支持唐纳德·特朗普总统的断言——即古巴正在研发能够打击美国的导弹。在接受report  ...",
+   "place_zh": "美国"
+  },
+  {
    "id": "3c8a3b89506501ca",
    "title": "Iran media broadcasts video that depicts Trump's assassination",
    "summary": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
@@ -20752,6 +20756,11 @@
   }
  ],
  "translation_failures": {
+  "00edf0119209b5a6": [
+   1798822489.6272411,
+   "outcryaftertrumpseeksuseofcoldwareraanticommunistlaw",
+   2
+  ],
   "5319a98ded1933b1": [
    1798821262.7524464,
    "ugcequityrulesreservationdebatesgainmomentuminupasassemblyelectionapproaches",
@@ -20765,11 +20774,6 @@
   "a217e654d7021d0c": [
    1798820127.0500805,
    "californiastartsnewyeardrenchedbypowerfulwinterstorm",
-   2
-  ],
-  "8740115e53d8d552": [
-   1798820127.0502574,
-   "trumprevivesanticommunistcoldwarlaw",
    2
   ]
  }
