@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:03:51.983871Z",
+ "generated_at": "2027-01-01T07:24:05.962439Z",
  "sources": [
   {
    "source": "BBC",
@@ -35,7 +35,7 @@
    "source": "BBC",
    "channel": "Asia",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "BBC",
@@ -125,7 +125,7 @@
    "source": "The New York Times",
    "channel": "World",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "source": "The New York Times",
@@ -161,7 +161,7 @@
    "source": "The New York Times",
    "channel": "Americas",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "source": "The New York Times",
@@ -233,7 +233,7 @@
    "source": "The Straits Times",
    "channel": "Business",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "source": "SCMP",
@@ -281,7 +281,7 @@
    "source": "ABC News",
    "channel": "International",
    "ok": true,
-   "count": 16
+   "count": 25
   },
   {
    "source": "NBC News",
@@ -341,7 +341,7 @@
    "source": "Sky News",
    "channel": "World",
    "ok": true,
-   "count": 8
+   "count": 6
   },
   {
    "source": "Sky News",
@@ -451,7 +451,7 @@
    "source": "The Diplomat",
    "channel": "News",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   {
    "source": "VNExpress",
@@ -463,7 +463,7 @@
    "source": "Malay Mail",
    "channel": "World",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "source": "Premium Times",
@@ -565,11 +565,234 @@
   },
   {
    "name": "比特币",
-   "price": 49315.68,
-   "change_pct": 0.72
+   "price": 49277.74,
+   "change_pct": 0.64
   }
  ],
  "items": [
+  {
+   "id": "b44456821af741bb",
+   "title": "CDL launches luxury apartments in Shanghai’s Xintiandi at average $4,076 psf",
+   "summary": "The high-rise component houses three and four-bedroom apartments, and two penthouses.",
+   "source": "The Straits Times",
+   "channel": "Business",
+   "url": "https://www.straitstimes.com/business/cdl-launches-luxury-apartments-in-shanghais-xintiandi-at-average-4076-psf",
+   "published_at": "2027-01-01T07:20:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Shanghai, China",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 31.2,
+   "lon": 121.5,
+   "title_zh": "CDL 在上海新天地推出豪华公寓，平均售价为每平方英尺4,076美元",
+   "summary_zh": "该高层建筑部分包含三居室和四居室公寓，以及两套顶层复式公寓。",
+   "place_zh": "中国上海"
+  },
+  {
+   "id": "60c9a2ef8ce3a1b4",
+   "title": "New Year’s 2027: Celebrations Around the World",
+   "summary": "See how people across the globe ushered in the new year.",
+   "source": "The New York Times",
+   "channel": "World",
+   "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+   "published_at": "2027-01-01T07:14:54Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "also_sources": [
+    "CBS News"
+   ],
+   "title_zh": "2027年新年：世界各地的庆祝活动",
+   "summary_zh": "了解世界各地的人们如何迎接新年。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "fb20212441a1b3e0",
+   "title": "Trust hopes to return wild beavers to county in 2027",
+   "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
+   "source": "BBC",
+   "channel": "Science",
+   "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T07:14:50Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "London, UK",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 51.5,
+   "lon": -0.1,
+   "title_zh": "信托组织希望于2027年将野生河狸重新引入该县",
+   "summary_zh": "诺丁汉郡野生动物信托组织表示，该项目正稳步推进，这要归功于关键性的资金支持。",
+   "place_zh": "英国伦敦"
+  },
+  {
+   "id": "fa5f3004915171a0",
+   "title": "Suicide by woman in Belagavi triggers demand for action against private finance companies that ‘harass farmers for loan repayment’",
+   "summary": "Shobha Hiremath (52), a resident of Kokatanur village in Belagavi district, was found dead in her home on December 31",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/karnataka/suicide-by-woman-in-belagavi-triggers-demand-for-action-against-private-finance-companies-that-harass-farmers-for-loan-repayment/article71876672.ece",
+   "published_at": "2027-01-01T07:12:27Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "贝拉加维一名女性自杀事件引发公众呼吁：应采取行动打击私人金融公司——这些公司“骚扰农民，迫使他们偿还贷款”",
+   "summary_zh": "肖巴·希雷马特（52岁）是贝拉加维县科卡塔努尔村的居民，于12月31日在家中被发现身亡",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "25e0a78aa8247320",
+   "title": "Cold weather prevails in Punjab and Haryana; Faridkot reels at 1.2°C",
+   "summary": "According to the MeT Office in Chandigarh, among other places in Punjab, Amritsar recorded a low of 3.9°C",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/punjab/cold-weather-prevails-in-punjab-and-haryana-faridkot-reels-at-12c/article71879343.ece",
+   "published_at": "2027-01-01T07:10:57Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Punjab, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 31.1,
+   "lon": 75.3,
+   "title_zh": "旁遮普邦和哈里亚纳邦正持续遭遇严寒天气；法里德科特的气温低至1.2°C",
+   "summary_zh": "据昌迪加尔气象局称，在旁遮普邦其他地区中，阿姆利则尔的最低气温为3.9°C",
+   "place_zh": "印度旁遮普邦"
+  },
+  {
+   "id": "5d21c778d60b4a15",
+   "title": "Minister for Scheduled Tribes Welfare T. Raghumurthy directs officials to complete electrification for 120 borewells by March 2027",
+   "summary": "Ensure transparency and quality in SCSP-TSP works, Minister tells officials",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/karnataka/minister-for-scheduled-tribes-welfare-t-raghumurthy-directs-officials-to-complete-electrification-for-120-borewells-by-march-2027/article71877074.ece",
+   "published_at": "2027-01-01T07:10:55Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "预定部落福利部长T·拉格胡穆尔蒂指示官员，须在2027年3月前完成120口钻井的通电工作",
+   "summary_zh": "部长指示官员：确保 SCSP -TSP项目的透明度与工程质量",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "d293a0cdb701c951",
+   "title": "More than half a million people gather in Istanbul for Palestine",
+   "summary": "Istanbul's Galata Bridge once again hosted thousands for a march on New Year's Day in support of Palestinians. Around 670,000 people gathered for the march on Friday to demand an e...",
+   "source": "Daily Sabah",
+   "channel": "Home",
+   "url": "https://www.dailysabah.com/turkiye/more-than-half-a-million-people-gather-in-istanbul-for-palestine/news",
+   "published_at": "2027-01-01T07:09:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Istanbul, Türkiye",
+   "place_precision": "city",
+   "region": "中东",
+   "lat": 41.0,
+   "lon": 29.0,
+   "title_zh": "逾50万人在伊斯坦布尔聚集，声援巴勒斯坦",
+   "summary_zh": "伊斯坦布尔加拉塔大桥再次成为新年日游行的舞台，数千人齐聚于此，声援巴勒斯坦人民。周五，约67万人参加此次游行，要求……",
+   "place_zh": "土耳其伊斯坦布尔"
+  },
+  {
+   "id": "7b96d5cdd280cbd1",
+   "title": "Why is the government seeking citizens’ inputs on online safety? | Explained",
+   "summary": "The paper seeks wider deliberation on whether to have a dedicated statutory framework given the rapid evolution of online harms arising from both the conduct of individual offenders and the design of digital services",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece",
+   "published_at": "2027-01-01T07:07:50Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "政府为何寻求民众就网络安全问题提出意见？| 解析",
+   "summary_zh": "该论文旨在推动更广泛的讨论：鉴于网络危害正迅速演变——这些危害既源于个别施害者的行为，也源于数字服务的设计——是否应建立一个专门的法定框架来应对此类问题",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "d8b89d6eef756bbc",
+   "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+   "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+   "published_at": "2027-01-01T07:06:04Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Kashmir",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 34.1,
+   "lon": 74.8,
+   "title_zh": "新年庆典实时报道：印度迎来2027年，莫迪总理祝愿所有人生活幸福、事业成功",
+   "summary_zh": "据官员称，鉴于古雷兹发生雪崩，查谟和克什米尔政府已取消在克什米尔各地原定举行的所有新年庆祝活动。",
+   "place_zh": "克什米尔"
+  },
+  {
+   "id": "f22f7149ab59274c",
+   "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+   "summary": "The tiger deaths for the entire country in 2026 are lower than the 174 deaths recorded in 2025, according to the NTCA.",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national//article71875600.ece",
+   "published_at": "2027-01-01T07:02:12Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Madhya Pradesh, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 23.5,
+   "lon": 78.7,
+   "title_zh": "2026年，中央邦记录的老虎死亡案例数最高，共65例；马哈拉施特拉邦和泰米尔纳德邦紧随其后",
+   "summary_zh": "据印度野生动物保护局（NTCA）数据，2026年全印度范围内的老虎死亡案例数低于2025年的174例。",
+   "place_zh": "印度中央邦"
+  },
+  {
+   "id": "1c1f84dfd547e7ac",
+   "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
+   "summary": "A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
+   "published_at": "2027-01-01T07:00:24Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "令人担忧的生活方式：尽管公共卫生部门已采取行动，凯拉拉邦的 NCD 挑战仍持续存在",
+   "summary_zh": "大量凯拉拉邦居民正受到生活方式相关疾病的影响。C. Maya探讨了政府为应对非传染性疾病负担所采取的举措、随访与护理连续性方面的不足，以及对支持性环境的需求",
+   "place_zh": "印度钦奈"
+  },
   {
    "id": "d9247455e2c450c6",
    "title": "Death of doctor arrested over ‘poison’ liquor post revives rule-of-law debate in China",
@@ -589,6 +812,86 @@
    "title_zh": "因发布“毒酒”相关内容而遭逮捕的医生去世，此事再度引发中国法治辩论",
    "summary_zh": "新年前夕，一名医生死亡的消息在全中国互联网上迅速传播，引发强烈的支持声浪，并使一场全国性辩论再度升温。谭庆东曾是中国一名麻醉医师；他因在社交媒体上发布相关内容而跨省被捕，此事引发了全国性的",
    "place_zh": "中国"
+  },
+  {
+   "id": "e96339fcec043a78",
+   "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+   "summary": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise Energy bills jump: how to switch providers and is it worth it? A record number of people turned to Citizens Advice for help with energy debt in 2026, and the charity said it w",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+   "published_at": "2027-01-01T07:00:14Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "London, UK",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 51.5,
+   "lon": -0.1,
+   "title_zh": "公民咨询中心称，2026年寻求能源费用债务援助的人数创下历史新高",
+   "summary_zh": "慈善机构正“严阵以待”：周五电价上调后，使用预付费计量表的用户咨询量预计将增加。能源账单激增：如何更换供应商？这样做值得吗？2026年，寻求公民咨询中心帮助以应对能源费用债务的人数创下历史新高；该慈善机构表示，它",
+   "place_zh": "英国伦敦"
+  },
+  {
+   "id": "bf5058a3887ce6a9",
+   "title": "Could we fix the climate crisis by 2050? This is what it would take",
+   "summary": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find out Imagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The planet ",
+   "source": "The Guardian",
+   "channel": "Environment",
+   "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+   "published_at": "2027-01-01T07:00:13Z",
+   "category": "气候",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "London, UK",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 51.5,
+   "lon": -0.1,
+   "title_zh": "我们能否在2050年前解决气候危机？以下是所需采取的措施",
+   "summary_zh": "人类有望扭转局面，气温或将在2050年前开始下降。但这一目标究竟需要哪些条件？我们又该如何实现它？阿吉特·尼拉詹采访了多位专家以探寻答案。试想，到了2050年，人类已摆脱对化石燃料长达数个世纪的依赖。地球",
+   "place_zh": "英国伦敦"
+  },
+  {
+   "id": "f3cdc41a0ae1ce54",
+   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+   "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia a",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+   "published_at": "2027-01-01T06:58:16Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Zealand",
+   "place_precision": "country",
+   "region": "大洋洲",
+   "lat": -41.8,
+   "lon": 172.8,
+   "title_zh": "Chemist Warehouse表示，在其网站关闭期间，客户数据遭网络攻击窃取",
+   "summary_zh": "黑客获取了4,300名澳大利亚及新西兰客户的个人信息；睡衣品牌彼得·亚历山大也已向客户通报其网站遭到入侵。订阅我们的突发新闻邮件服务、免费应用或每日新闻播客。Chemist Warehouse已披露，在澳大利亚，约有4,300名客户",
+   "place_zh": "新西兰"
+  },
+  {
+   "id": "39246f9caabe2505",
+   "title": "A summer of cricket: The grounds that make New Zealand special",
+   "summary": "From picturesque Pukekura Park to a packed Hagley Oval, New Zealand's these cricket grounds each have their own appeal - and their own challenges.",
+   "source": "RNZ",
+   "channel": "News",
+   "url": "https://www.rnz.co.nz/news/sport/3398284/a-summer-of-cricket-the-grounds-that-make-new-zealand-special",
+   "published_at": "2027-01-01T06:57:20Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Zealand",
+   "place_precision": "country",
+   "region": "大洋洲",
+   "lat": -41.8,
+   "lon": 172.8,
+   "title_zh": "板球之夏：赋予新西兰独特魅力的球场",
+   "summary_zh": "从风景如画的普克库拉公园，到座无虚席的哈格利椭圆球场，新西兰的这些板球场各具魅力，也各自面临挑战。",
+   "place_zh": "新西兰"
   },
   {
    "id": "b9c856600e8373d6",
@@ -651,6 +954,29 @@
    "place_zh": "澳大利亚"
   },
   {
+   "id": "4963833ca4c1d5d7",
+   "title": "‘Not in Maldives’s interest to pick fights with India’: Ex-Maldives president slams Muizzu",
+   "summary": "Nasheed said it was \"silly' to \"pick fights\" with India after president Mohamed Muizzu said a \"neighbouring country' was trying to control the country.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/not-in-maldives-interest-to-pick-fights-with-india-ex-maldives-president-slams-muizzu-101798780908201.html",
+   "published_at": "2027-01-01T06:53:13Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "India",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 21.1,
+   "lon": 78.4,
+   "also_sources": [
+    "NDTV"
+   ],
+   "title_zh": "“与印度挑起争端不符合马尔代夫的利益”：前马尔代夫总统抨击穆伊祖",
+   "summary_zh": "纳希德表示，在穆罕默德·穆伊祖总统声称“邻国”正试图控制该国之后，与印度“挑起争端”是“荒谬之举”。",
+   "place_zh": "印度"
+  },
+  {
    "id": "c4167d483d797226",
    "title": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
    "summary": "At least 26 others are reported missing; avalanche warnings have been issued for 12 J&K districts",
@@ -711,6 +1037,26 @@
    "place_zh": "印度钦奈"
   },
   {
+   "id": "4bed8b24d1bb3464",
+   "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+   "summary": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+   "source": "Al Jazeera",
+   "channel": "All",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+   "published_at": "2027-01-01T06:48:22Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Beirut, Lebanon",
+   "place_precision": "city",
+   "region": "中东",
+   "lat": 33.9,
+   "lon": 35.5,
+   "title_zh": "真主党支持者在贝鲁特除夕抗议解除武装",
+   "summary_zh": "真主党支持者封锁了贝鲁特及其南部郊区的主要道路。",
+   "place_zh": "黎巴嫩贝鲁特"
+  },
+  {
    "id": "16d0f0ab4c011e1f",
    "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
    "summary": "Notice issued to appear on January 4. In October, Home Minister ordered a probe into Divya’s decision as former Kannur district panchayat president to contract a private firm to construct modular toilets for ₹12 crore, allegedly without inviting open tenders",
@@ -769,26 +1115,6 @@
    "title_zh": "今天是银行假日：1月1日银行会营业还是停业？",
    "summary_zh": "2027年1月1日，八个州的银行网点将继续关闭。请继续阅读以查看该清单。",
    "place_zh": "印度钦奈"
-  },
-  {
-   "id": "d8b89d6eef756bbc",
-   "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
-   "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-   "published_at": "2027-01-01T06:43:11Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Kashmir",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 34.1,
-   "lon": 74.8,
-   "title_zh": "新年庆典实时报道：印度迎来2027年，莫迪总理祝愿所有人生活幸福、事业成功",
-   "summary_zh": "据官员称，鉴于古雷兹发生雪崩，查谟和克什米尔政府已取消在克什米尔各地原定举行的所有新年庆祝活动。",
-   "place_zh": "克什米尔"
   },
   {
    "id": "22b7e829ae7916d7",
@@ -914,6 +1240,46 @@
    "place_zh": "印度比哈尔邦"
   },
   {
+   "id": "fa80372c582ecc6c",
+   "title": "2028 Bid, Iran Decision: Why JD Vance Hasn't Said A Word On Cuba Attacks",
+   "summary": "Vance supported the Cuba strikes, according to a US official on Thursday, who spoke on condition of anonymity to describe the vice president's thinking.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/2028-bid-iran-decision-why-jd-vance-hasnt-said-a-word-on-cuba-attacks-12537521#publisher=newsstand",
+   "published_at": "2027-01-01T06:35:43Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Cuba",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 21.5,
+   "lon": -77.8,
+   "title_zh": "2028年竞选、伊朗决策：为何JD·万斯尚未就古巴袭击事件发表Word",
+   "summary_zh": "据一位美国官员周四表示，万斯支持对古巴采取打击行动；该官员要求匿名，以便描述副总统的思考。",
+   "place_zh": "古巴"
+  },
+  {
+   "id": "fd8771c1d27339ff",
+   "title": "Beijing Vows \"Countermeasures\" After Trump Bans Chinese Cars For 15 Years",
+   "summary": "China said it firmly opposes the US Congress's insistence on pushing legislation forward to ban sale of Chinese cars for 15 years.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/beijing-vows-countermeasures-after-trump-bans-chinese-cars-for-15-years-12537256#publisher=newsstand",
+   "published_at": "2027-01-01T06:32:59Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Beijing, China",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 39.9,
+   "lon": 116.4,
+   "title_zh": "特朗普禁止中国汽车15年后北京誓言“反制措施”",
+   "summary_zh": "中方表示坚决反对美国国会执意推动立法禁止销售中国汽车15年。",
+   "place_zh": "中国北京"
+  },
+  {
    "id": "8b746fc5e6df1911",
    "title": "UK metal detectorist found a medieval silver seal in a Lancashire field naming a woman called Ada",
    "summary": "In February 2020, metal detectorist Gordon Wigham discovered a silver seal matrix at Over Kellet, Lancashire, inscribed with the name Ada, daughter of Drell. Researchers have not confirmed her identity; Ada Delincty, linked to nearby Carnforth, is only a possible lead. A Roman ri",
@@ -972,26 +1338,6 @@
    "title_zh": "河狸重新引入计划：三只河狸在丹顿保护区获释；湿地或可减缓洪水流量",
    "summary_zh": "历经数个世纪的缺席后，三只河狸重返沃弗代尔，加入位于伊尔克利附近的丹顿保护区保护项目。该家庭从苏格兰迁至此地，目前正在一处围栏区域内安顿下来，而研究人员正对其对水道造成的影响进行研究。该家庭建造的水坝或可减缓径流，并储存",
    "place_zh": "英国苏格兰"
-  },
-  {
-   "id": "fa5f3004915171a0",
-   "title": "Suicide by woman in Belagavi triggers demand for action against private finance companies that ‘harass farmers for loan repayment’",
-   "summary": "Shobha Hiremath (52), a resident of Kokatanur village in Belagavi district, was found dead in her home on December 31",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/karnataka/suicide-by-woman-in-belagavi-triggers-demand-for-action-against-private-finance-companies-that-harass-farmers-for-loan-repayment/article71876672.ece",
-   "published_at": "2027-01-01T06:30:59Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "贝拉加维一名女性自杀事件引发公众呼吁：应采取行动打击私人金融公司——这些公司“骚扰农民，迫使他们偿还贷款”",
-   "summary_zh": "肖巴·希雷马特（52岁）是贝拉加维县科卡塔努尔村的居民，于12月31日在家中被发现身亡",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "e9881d7389a2700c",
@@ -1059,7 +1405,7 @@
   {
    "id": "8e585b6ca01637b0",
    "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
-   "summary": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village. Officials said Indian Army teams were workin",
+   "summary": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village. Indian Army teams were working alongside res",
    "source": "SCMP",
    "channel": "China",
    "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
@@ -1073,7 +1419,7 @@
    "lat": 34.1,
    "lon": 74.8,
    "title_zh": "救援人员正在克什米尔地区搜寻雪崩幸存者；据估计，已有数十人遇难",
-   "summary_zh": "周五，救援人员正在厚厚的积雪中搜寻幸存者并搜寻遇难者遗体。此前一天，印度控制区克什米尔当局表示，一场雪崩掩埋了喜马拉雅山脉一处偏远村庄，预计至少有65人遇难。官员表示，印度陆军各队正开展工作",
+   "summary_zh": "周五，救援人员正在厚厚的积雪中搜寻幸存者并搜寻遇难者遗体。就在前一天，印度控制的克什米尔当局表示，一场雪崩掩埋了喜马拉雅山脉一处偏远村庄，预计至少有65人遇难。印度陆军救援队正与救援人员协同开展搜救工作。",
    "place_zh": "克什米尔"
   },
   {
@@ -2330,29 +2676,6 @@
    "place_zh": "印度钦奈"
   },
   {
-   "id": "5ae6a916aec72493",
-   "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
-   "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-   "published_at": "2027-01-01T05:32:58Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Auckland, New Zealand",
-   "place_precision": "city",
-   "region": "大洋洲",
-   "lat": -36.8,
-   "lon": 174.8,
-   "also_sources": [
-    "The New York Times"
-   ],
-   "title_zh": "世界各地正以新年庆祝活动迎接2027年的到来。请参见照片。",
-   "summary_zh": "奥克兰的烟花表演展现了标志性的天空塔；而悉尼则以有史以来规模最大的港湾烟花表演来庆祝这一时刻。",
-   "place_zh": "新西兰奥克兰"
-  },
-  {
    "id": "fae752701a801a36",
    "title": "Hong Kong’s security remains priority on 30th year of return to Chinese rule: Paul Chan",
    "summary": "Hong Kong will safeguard security across economic, financial and technological fronts with a prepare-for-the-worst mentality amid a complex and volatile external environment, while strengthening its role as the gateway between mainland China and the world, the city’s finance chie",
@@ -3103,26 +3426,6 @@
    "place_zh": "英国伦敦"
   },
   {
-   "id": "f3cdc41a0ae1ce54",
-   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-   "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia a",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
-   "published_at": "2027-01-01T04:54:27Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New Zealand",
-   "place_precision": "country",
-   "region": "大洋洲",
-   "lat": -41.8,
-   "lon": 172.8,
-   "title_zh": "Chemist Warehouse表示，在其网站关闭期间，客户数据遭网络攻击窃取",
-   "summary_zh": "黑客获取了4,300名澳大利亚及新西兰客户的个人信息；睡衣品牌彼得·亚历山大也已向客户通报其网站遭到入侵。订阅我们的突发新闻邮件服务、免费应用或每日新闻播客。Chemist Warehouse已披露，在澳大利亚，约有4,300名客户",
-   "place_zh": "新西兰"
-  },
-  {
    "id": "df67770df33bcdf0",
    "title": "Personal info of SNU students, faculties, staff leaked in cyberattack",
    "summary": "SEOUL, Jan. 1 (Yonhap) -- Personal information of students, faculties and staff ...",
@@ -3161,26 +3464,6 @@
    "title_zh": "CJP 启动专项计划，援助受干旱影响的马哈拉施特拉邦农民；有指控称农民死亡数据遭到篡改",
    "summary_zh": "通过“安纳达塔行动”， CJP 旨在为面临粮食短缺的农民提供配给，为面临缺水问题的村庄提供运水车，并筹集资金，以支持那些农民已离世家庭中的儿童接受教育",
    "place_zh": "印度马哈拉施特拉邦"
-  },
-  {
-   "id": "39246f9caabe2505",
-   "title": "A summer of cricket: The grounds that make New Zealand special",
-   "summary": "From picturesque Pukekura Park to a packed Hagley Oval, New Zealand's these cricket grounds each have their own appeal - and their own challenges.",
-   "source": "RNZ",
-   "channel": "News",
-   "url": "https://www.rnz.co.nz/news/sport/3398284/a-summer-of-cricket-the-grounds-that-make-new-zealand-special",
-   "published_at": "2027-01-01T04:50:45Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New Zealand",
-   "place_precision": "country",
-   "region": "大洋洲",
-   "lat": -41.8,
-   "lon": 172.8,
-   "title_zh": "板球之夏：赋予新西兰独特魅力的球场",
-   "summary_zh": "从风景如画的普克库拉公园，到座无虚席的哈格利椭圆球场，新西兰的这些板球场各具魅力，也各自面临挑战。",
-   "place_zh": "新西兰"
   },
   {
    "id": "531a2ff410882f4a",
@@ -3833,26 +4116,6 @@
    "title_zh": "新南威尔士州接连遭遇风暴，数千人断电，灾情严重",
    "summary_zh": "当另一股猛烈的天气锋面袭击该地区时，新南威尔士州中北部海岸地区的居民仍在清理风暴造成的破坏。",
    "place_zh": "澳大利亚堪培拉"
-  },
-  {
-   "id": "91dffbadcb93722f",
-   "title": "\"Not In People's Interest\": Ex-Maldives President Slams Muizzu's India Remarks",
-   "summary": "Former president Mohamed Nasheed said that it is \"not in the interest of the people of the Maldives for the President of the Maldives to continually pick fights with India.\"",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/silly-to-assume-india-is-a-problem-ex-maldives-president-mohamed-nasheed-slams-maldivian-president-mohamed-muizzu-12534678#publisher=newsstand",
-   "published_at": "2027-01-01T04:17:22Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "India",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 21.1,
-   "lon": 78.4,
-   "title_zh": "“不符合人民利益”：马尔代夫前总统抨击穆伊祖对印度的言论",
-   "summary_zh": "前总统穆罕默德·纳希德表示：“马尔代夫总统若继续与印度不断发生冲突，这不符合马尔代夫人民的利益。”",
-   "place_zh": "印度"
   },
   {
    "id": "d95f61c69ece93b5",
@@ -4848,26 +5111,6 @@
    "place_zh": "中国"
   },
   {
-   "id": "c21544dd08f13ba3",
-   "title": "The changing role of the state in an era of growing demands for security and welfare",
-   "summary": "The state, once expected to retreat in favour of free markets under neoliberal globalisation, is regaining prominence, with both the Left and the Right calling for a larger role for it; while their priorities differ, the state remains central to protecting individual liberty",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/international/the-changing-role-of-the-state-in-an-era-of-growing-demands-for-security-and-welfare/article71876655.ece",
-   "published_at": "2027-01-01T03:32:32Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "在安全与福利需求日益增长的时代，国家角色正发生转变",
-   "summary_zh": "在新自由主义全球化背景下，人们曾预期国家将退居其次，让位于自由市场；然而如今国家正重新发挥重要作用——无论是左翼还是右翼，都呼吁国家承担更积极的角色。尽管双方的优先事项有所不同，但国家在保障个人自由方面仍居核心地位",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "90d5bf1020b4bcea",
    "title": "Secrets of seasonal shifts revealed using AI – Aboriginal intelligence",
    "summary": "For thousands of years, the traditional owners of south-east South Australia have used seaweed and other coastal treasurers to signal the change in seasons.",
@@ -4946,26 +5189,6 @@
    "title_zh": "驶向2027年",
    "summary_zh": "对于一个深陷多重危机的国家而言，新年决心的匮乏绝非问题。从政治分裂与财政困境，到日益抬头的恐怖主义威胁，种种挑战层出不穷。诚然，过去一年中也出现了一些积极的亮点——最引人注目的当属巴基斯坦的崛起",
    "place_zh": "卡拉奇，巴基斯坦"
-  },
-  {
-   "id": "5263865bb12fcd82",
-   "title": "New Year 2027 in pictures: Celebrations around the world",
-   "summary": "Kiribati’s Kiritimati Island became the first place to ring in 2027 when the clock strikes midnight at 10:00 UTC (3.30 p.m. IST)",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/photos/new-year-2027-in-pictures-celebrations-around-the-world/article71878879.ece",
-   "published_at": "2027-01-01T03:29:56Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "2027新年图集：全球各地的庆祝盛况",
-   "summary_zh": "基里巴斯的基里蒂马蒂岛成为首个迎接2027年到来的地方：UTC时间10:00（即印度标准时间下午3:30），午夜钟声响起。",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "cc3fd43e12cfab8b",
@@ -5111,26 +5334,6 @@
    "place_zh": "英国伦敦"
   },
   {
-   "id": "b8f65a8003ece74b",
-   "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
-   "summary": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
-   "published_at": "2027-01-01T03:16:11Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Bangladesh",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 23.7,
-   "lon": 90.4,
-   "title_zh": "谢赫·哈西娜将于12月28日返回孟加拉国：阿瓦迈联盟宣布",
-   "summary_zh": "阿瓦迈联盟的正式声明呼吁该党支持者前往贝纳波莱陆路口岸迎接她，并呼吁孟加拉国各地民众发声，共同期盼她返回祖国",
-   "place_zh": "孟加拉国"
-  },
-  {
    "id": "191628bad0198ce6",
    "title": "Canada beats Czechia 5-1 on New Year’s Eve at World Juniors",
    "summary": "Team Canada now turns its attention to Saturday's World Junior Hockey Championship quarterfinal matchup against Slovakia back inside a rocking Rogers Place in Edmonton.",
@@ -5191,26 +5394,6 @@
    "place_zh": "香港"
   },
   {
-   "id": "71223e7cccc8eb36",
-   "title": "Thousands gather in Manipur's Ukhrul to bid farewell to seven Nagas killed in attack",
-   "summary": "UNC president Adani Mao appealed to the Naga people to remain calm, united and prayerful and not fall prey to provocations by adversaries",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/manipur/thousands-gather-in-manipurs-ukhrul-to-bid-farewell-to-seven-nagas-killed-in-attack/article71875115.ece",
-   "published_at": "2027-01-01T03:13:31Z",
-   "category": "政治",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "数千人聚集在曼尼普尔邦乌克鲁尔，为在袭击中丧生的七名纳加族人送行",
-   "summary_zh": "UNC校长阿达尼·毛呼吁纳加族人民保持冷静、团结一致并虔诚祈祷，切勿落入对手的挑衅陷阱",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "af0fd5fb4328a986",
    "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
    "summary": "Then-US President Dwight Eisenhower signed into law the Communist Control Act, outlawing the Communist Party, in 1954.",
@@ -5233,29 +5416,6 @@
    "title_zh": "特朗普呼吁联邦政府启动调查，并运用冷战时期的法律——该法律曾明令禁止共产党",
    "summary_zh": "时任美国总统德怀特·艾森豪威尔于1954年签署《共产党控制法》，将该法正式颁布为法律，明令禁止共产党。",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "fd3f081bc98ba2a8",
-   "title": "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission",
-   "summary": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
-   "published_at": "2027-01-01T03:07:38Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Bangladesh",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 23.7,
-   "lon": 90.4,
-   "also_sources": [
-    "Hindustan Times"
-   ],
-   "title_zh": "孟加拉国反印抗议活动：达卡警方阻止伊斯兰主义游行队伍向印度使团方向前进",
-   "summary_zh": "“伊斯兰运动”支持者在孟加拉国举行游行，抗议印度涉嫌“干涉”孟加拉国内政；抗议者指责印度庇护哈西娜",
-   "place_zh": "孟加拉国"
   },
   {
    "id": "ef79b93585dee1d0",
@@ -7871,26 +8031,6 @@
    "place_zh": "澳大利亚堪培拉"
   },
   {
-   "id": "49f1c3abfd236be2",
-   "title": "New Traitors contestants include professional poker player and wrestler",
-   "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series of the BBC’s hit show The Traitors , which ",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
-   "published_at": "2027-01-01T00:01:04Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "London, UK",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 51.5,
-   "lon": -0.1,
-   "title_zh": "《叛徒》新一季参赛者包括职业扑克选手和摔跤手",
-   "summary_zh": "BBC节目第五季的阵容也包括一名农民和一名失聪的金属加工技师。该节目将于元旦首播。职业扑克选手、农民和摔跤手均位列BBC热门节目《叛徒》第五季的23位参赛者之中，该节目",
-   "place_zh": "英国伦敦"
-  },
-  {
    "id": "418d1de7ea8b13ab",
    "title": "Burnham Pledges ‘Year of Doing’ for UK Amid Spending Crunch",
    "summary": "Prime Minister Andy Burnham said 2027 would be a “year of doing” as he seeks to bear down on the cost of living and deliver on a long list of promises.",
@@ -8355,7 +8495,6 @@
    "also_sources": [
     "Hindustan Times",
     "The Guardian",
-    "Al Jazeera",
     "NBC News"
    ],
    "title_zh": "美国环保署署长李·泽尔丁被任命为美国驻联合国大使代理。",
@@ -9303,6 +9442,7 @@
    "lat": 40.7,
    "lon": -74.0,
    "also_sources": [
+    "Al Jazeera",
     "Axios"
    ],
    "title_zh": "特朗普任命李·泽尔丁暂任联合国大使",
@@ -10381,9 +10521,6 @@
    "region": "非洲",
    "lat": 12.9,
    "lon": 30.0,
-   "also_sources": [
-    "BBC"
-   ],
    "title_zh": "联合国谴责苏丹无人机袭击事件：该袭击导致半岛电视台摄像师身亡",
    "summary_zh": "联合国发言人斯特凡·杜贾里克谴责了在苏丹一家酒店发生的无人机袭击事件；此次袭击导致一名半岛电视台摄像师丧生。",
    "place_zh": "苏丹"
@@ -11170,26 +11307,6 @@
    "title_zh": "世界迈入2027年：庆祝活动为全球危机带来短暂的喘息之机",
    "summary_zh": "周五清晨，烟花点亮了澳大利亚港口城市悉尼的夜空。悉尼自诩为“世界新年之都”，也是最早迎接2027年的主要城市之一。午夜整点（太平洋标准时间下午6点），粉红、紫色与红色的烟花在悉尼港上空绽放",
    "place_zh": "澳大利亚"
-  },
-  {
-   "id": "dbd63643a607db4e",
-   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-   "source": "Al Jazeera",
-   "channel": "All",
-   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-   "published_at": "2026-12-31T20:46:16Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Pakistan",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 30.4,
-   "lon": 69.3,
-   "title_zh": "巴基斯坦称，在两个省份发生的袭击中，23名士兵和45名武装分子丧生",
-   "summary_zh": "军方表示，在俾路支省靠近阿富汗边境的一处安全据点遭遇无人机袭击，18名士兵在袭击中丧生。",
-   "place_zh": "巴基斯坦"
   },
   {
    "id": "510945dff7c0c017",
@@ -13860,7 +13977,6 @@
    "lat": 35.0,
    "lon": 104.9,
    "also_sources": [
-    "CNBC",
     "The Japan Times",
     "Channel NewsAsia"
    ],
@@ -14004,9 +14120,6 @@
    "region": "欧洲",
    "lat": 52.4,
    "lon": -1.5,
-   "also_sources": [
-    "The Guardian"
-   ],
    "title_zh": "野猫在英格兰首次实现繁殖，距上次繁殖已时隔一个世纪",
    "summary_zh": "这一极度濒危物种在2025年于萨默塞特郡获释后，首次被发现。",
    "place_zh": "英国英格兰"
@@ -14647,6 +14760,9 @@
    "region": "非洲",
    "lat": 12.9,
    "lon": 30.0,
+   "also_sources": [
+    "BBC"
+   ],
    "title_zh": "半岛电视台摄影师在苏丹一家酒店遭无人机袭击中丧生",
    "summary_zh": "联合国人权事务高级专员谴责此次袭击，并表示必须追究肇事者的责任",
    "place_zh": "苏丹"
@@ -15137,30 +15253,6 @@
    "place_zh": "厄瓜多尔"
   },
   {
-   "id": "d09feb765908bc54",
-   "title": "Xi Says 'Historic' Meeting With Trump, Putin Positive For Global Stability",
-   "summary": "The three-way summit in Shenzhen, China on November 19 between Xi, Donald Trump and Vladimir Putin on the sidelines of an APEC gathering was the first of its kind.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/xi-says-historic-meeting-with-trump-putin-positive-for-global-stability-12535786#publisher=newsstand",
-   "published_at": "2026-12-31T14:55:02Z",
-   "category": "政治",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Shenzhen, China",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 22.5,
-   "lon": 114.1,
-   "also_sources": [
-    "Malay Mail",
-    "The Straits Times"
-   ],
-   "title_zh": "习近平称与特朗普、普京的“历史性”会面对全球稳定持积极态度",
-   "summary_zh": "11 月 19 日，习近平、唐纳德·特朗普和弗拉基米尔·普京在亚太经合组织会议期间在中国深圳举行了首次三方峰会。",
-   "place_zh": "中国深圳"
-  },
-  {
    "id": "4f96fb40b166a241",
    "title": "Dan Ives Sees Markets Mispricing Tech Opportunities in 2027",
    "summary": "Dan Ives, senior managing director at Yorkville Ives & Co., offers his tech market outlook for 2027, including capex and earnings expectations, the state of Jensen Huang and Nvidia, and the one area where investors need to be “very, very careful.” (Source: Bloomberg)",
@@ -15362,26 +15454,6 @@
    "title_zh": "为何合成器成为2027年度乐器",
    "summary_zh": "合成器是流行音乐中的核心乐器；在整个2027年，德国各地正纷纷庆祝合成器，因其能够将人们与不同文化联系在一起。任何人都可以参与。",
    "place_zh": "德国"
-  },
-  {
-   "id": "5d2ac26449ca26c6",
-   "title": "On New Year's Eve, Bangladesh Signals Shift In Focus Beyond Sheikh Hasina For Ties",
-   "summary": "Bangladesh's State Minister for Foreign Affairs Humaiun Kobir has said ousted prime minister Sheikh Hasina is politically dead and has become irrelevant, stressing that Bangladesh-India relations did not depend on her.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/shes-irrelevant-bangladesh-signals-shift-in-focus-beyond-sheikh-hasina-for-bilateral-ties-on-new-years-eve-12535742#publisher=newsstand",
-   "published_at": "2026-12-31T14:44:09Z",
-   "category": "政治",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Bangladesh",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 23.7,
-   "lon": 90.4,
-   "title_zh": "新年前夕，孟加拉国信号显示：在两国关系中，关注焦点已转向谢赫·哈西娜之外的人物",
-   "summary_zh": "孟加拉国外交事务国务部长胡迈乌恩·科比尔表示，遭罢黜的总理谢赫·哈西娜在政治上已不复存在，其影响力已变得无关紧要；他强调，孟加拉国与印度的关系并不取决于她。",
-   "place_zh": "孟加拉国"
   },
   {
    "id": "060299dd7f18ee0c",
@@ -15925,6 +15997,9 @@
    "region": "欧洲",
    "lat": 47.2,
    "lon": 19.5,
+   "also_sources": [
+    "ABC News"
+   ],
    "title_zh": "匈牙利：男子枪杀9岁罗姆族女孩",
    "summary_zh": "一名男子涉嫌在社交媒体上发布种族主义威胁言论，随后在匈牙利西部枪杀了一名9岁罗姆族女孩。匈牙利总理彼得·马加尔称这起袭击“令人无法理解”。",
    "place_zh": "匈牙利"
@@ -16841,6 +16916,29 @@
    "title_zh": "从古驰到露露柠檬：老板的一次失误如何重创企业",
    "summary_zh": "企业领导者若发表判断失误的言论，可能引发强烈反弹，而这种反弹往往需要一段时间才能平息。",
    "place_zh": "英国伦敦"
+  },
+  {
+   "id": "eb44a76600e40e20",
+   "title": "Xi hails ‘historic’ trilateral summit with Trump and Putin as positive for global stability",
+   "summary": "BEIJING, Dec 31 — The “historic” trilateral summit in November between the leaders of China, the United States and Russi...",
+   "source": "Malay Mail",
+   "channel": "World",
+   "url": "https://www.malaymail.com/news/world/2026/12/31/xi-hails-historic-trilateral-summit-with-trump-and-putin-as-positive-for-global-stability/249134",
+   "published_at": "2026-12-31T12:06:00Z",
+   "category": "政治",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "also_sources": [
+    "The Straits Times"
+   ],
+   "title_zh": "习近平称赞与特朗普和普京的“历史性”三边峰会对全球稳定具有积极意义",
+   "summary_zh": "北京12月31日——中国、美国和俄罗斯领导人于11月举行“历史性”三边峰会...",
+   "place_zh": "美国"
   },
   {
    "id": "cdff4a837041a2b5",
@@ -18283,26 +18381,6 @@
    "place_zh": "美国旧金山"
   },
   {
-   "id": "bde65f5fecb20cbd",
-   "title": "South Korea considers cybersecurity agency amid hacking wave",
-   "summary": "Cybersecurity responsibilities are currently divided among several ministries and agencies.",
-   "source": "The Straits Times",
-   "channel": "Asia",
-   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-considers-cybersecurity-agency-amid-hacking-wave",
-   "published_at": "2026-12-31T10:30:00Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "South Korea",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.5,
-   "lon": 127.9,
-   "title_zh": "韩国正考虑设立网络安全机构，以应对黑客攻击频发的形势",
-   "summary_zh": "目前，网络安全职责由多个政府部门和机构共同承担。",
-   "place_zh": "韩国"
-  },
-  {
    "id": "93b288af7839dfb7",
    "title": "Trump hits refined copper imports with 15% tariff",
    "summary": "Global copper prices surged following US President Donald Trump's tariff announcement, raising concerns over tighter supplies and higher costs for manufacturers worldwide.",
@@ -19507,26 +19585,6 @@
    "place_zh": "格鲁吉亚"
   },
   {
-   "id": "96cc3d7504549b9f",
-   "title": "Anthropic says hack thwarted, pledges to improve security",
-   "summary": "Anthropic disclosed on Wednesday that the company had blocked an attempted hack of its systems, just one day after Google said that code from two of its AI models was stolen in a r...",
-   "source": "Daily Sabah",
-   "channel": "Home",
-   "url": "https://www.dailysabah.com/business/tech/anthropic-says-hack-thwarted-pledges-to-improve-security",
-   "published_at": "2026-12-31T08:31:00Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Istanbul, Türkiye",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 41.0,
-   "lon": 29.0,
-   "title_zh": "Anthropic表示黑客攻击已被挫败，并承诺将加强安全防护",
-   "summary_zh": "Anthropic于周三披露，该公司已成功阻止一起针对其系统发起的黑客攻击企图。就在一天前，谷歌表示其两个人工智能模型的代码在一次……中遭到窃取。",
-   "place_zh": "土耳其伊斯坦布尔"
-  },
-  {
    "id": "33e15f26e3eeb560",
    "title": "2027 risk watchlist: Investors eye wars, hacks, AI race",
    "summary": "Investors are looking ahead to 2027 with fears and several factors that could influence sentiment: war, cyberattacks, an AI-related shock, or some other unexpected event that could...",
@@ -19628,26 +19686,6 @@
    "title_zh": "美国新一届国会的组成使特朗普与民主党人陷入对立局面",
    "summary_zh": "民主党人在中期选举中获胜，使众议院获得260比175的多数席位，参议院则以56比44领先。这意味着在特朗普总统任期剩余的时间里，他将在两院均面临立场对立的多数派。",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "18a692b5864dbc0d",
-   "title": "Texas man, 90, guns down daughter-in-law on front lawn before shooting himself dead in apparent murder-suicide",
-   "summary": "A child inside called 911 after discovering the bodies of the 43-year-old woman and the 90-year-old man.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/texas-man-90-guns-down-daughter-in-law-on-front-lawn-before-shooting-himself-dead-in-apparent-murdersuicide-101798703964397.html",
-   "published_at": "2026-12-31T08:25:12Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Texas, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 31.0,
-   "lon": -100.0,
-   "title_zh": "得克萨斯州一名90岁男子在自家前草坪上枪击儿媳，随后开枪自杀身亡；事件疑似属于谋杀兼自杀案",
-   "summary_zh": "屋内一名儿童在发现一名43岁女性和一名90岁男子的遗体后，拨打了911求助。",
-   "place_zh": "美国得克萨斯州"
   },
   {
    "id": "7421199ac30e17b4",
@@ -20651,46 +20689,6 @@
    "title_zh": "2027年会是经济好转的一年吗？",
    "summary_zh": "我们一直坚持到了2025年。我们一直保持在竞争行列中，直到2026年。那么接下来的12个月又会如何呢？",
    "place_zh": "新西兰惠灵顿"
-  },
-  {
-   "id": "b59ef4f44ad77ea5",
-   "title": "The Lives They Lived",
-   "summary": "Remembering six people we lost in 2026 who changed how we see, hear and live.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html",
-   "published_at": "2026-12-31T05:42:27Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "他们所经历的人生",
-   "summary_zh": "缅怀2026年我们失去的六位人士——他们改变了我们看待世界、聆听世界以及生活的视角。",
-   "place_zh": "美国纽约"
-  },
-  {
-   "id": "c711e957d21f96ea",
-   "title": "Nearly 90 migrants dead or missing at sea every week in 2026, says UN",
-   "summary": "GENEVA, Dec 31 — At least 4,400 people have been reported dead or missing since January on six major sea migration route...",
-   "source": "Malay Mail",
-   "channel": "World",
-   "url": "https://www.malaymail.com/news/world/2026/12/31/nearly-90-migrants-dead-or-missing-at-sea-every-week-in-2026-says-un/249071",
-   "published_at": "2026-12-31T05:36:00Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Geneva, Switzerland",
-   "place_precision": "city",
-   "region": "欧洲",
-   "lat": 46.2,
-   "lon": 6.1,
-   "title_zh": "联合国表示，2026年每周在海上有近90名移民遇难或失踪",
-   "summary_zh": "日内瓦，12月31日——自1月以来，已有至少4,400人在六条主要海上迁徙路线  ...",
-   "place_zh": "瑞士日内瓦"
   },
   {
    "id": "3c8a3b89506501ca",
