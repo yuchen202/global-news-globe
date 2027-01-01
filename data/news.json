@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:24:18.837973Z",
+ "generated_at": "2027-01-01T06:29:43.962845Z",
  "sources": [
   {
    "source": "BBC",
@@ -125,7 +125,7 @@
    "source": "The New York Times",
    "channel": "World",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "source": "The New York Times",
@@ -365,7 +365,7 @@
    "source": "RNZ",
    "channel": "News",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "source": "The Hindu",
@@ -426,9 +426,8 @@
   {
    "source": "UN News",
    "channel": "All",
-   "ok": false,
-   "count": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "count": 9
   },
   {
    "source": "Channel NewsAsia",
@@ -566,11 +565,31 @@
   },
   {
    "name": "比特币",
-   "price": 49205.83,
-   "change_pct": 0.49
+   "price": 49272.23,
+   "change_pct": 0.63
   }
  ],
  "items": [
+  {
+   "id": "7e37990f04b6c759",
+   "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+   "summary": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.",
+   "source": "The New York Times",
+   "channel": "Americas",
+   "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+   "published_at": "2027-01-01T06:29:32Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Mexico",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 23.6,
+   "lon": -102.6,
+   "title_zh": "洛斯·洛博斯乐队联合创始人路易·佩雷斯逝世，享年73岁",
+   "summary_zh": "这支乐队最为人熟知的是其对墨西哥民歌《拉·班巴》的演绎——该版本曾登顶音乐排行榜。数十年来，该乐队凭借能够诠释墨西哥裔美国人生存体验的音乐取得了巨大成功。",
+   "place_zh": "墨西哥"
+  },
   {
    "id": "8e585b6ca01637b0",
    "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
@@ -1637,8 +1656,8 @@
    "region": "大洋洲",
    "lat": -25.3,
    "lon": 133.8,
-   "summary_zh": "大量警力正被调派至西澳大利亚州瓦金镇和丹布林永镇，以应对一起“严重事件”。两地位于珀斯东南方向230公里处。",
    "title_zh": "突发：一人死亡；警方对西澳大利亚州某城镇发生的“严重事件”作出重大响应",
+   "summary_zh": "大量警力正被调派至西澳大利亚州瓦金镇和丹布林永镇，以应对一起“严重事件”。两地位于珀斯东南方向230公里处。",
    "place_zh": "澳大利亚"
   },
   {
@@ -3388,26 +3407,6 @@
    "title_zh": "毛利网络安全专家表示，新西兰企业并未将数据视作真正的“taonga”——即具有珍贵价值的文化遗产",
    "summary_zh": "杜阿特安全公司创始人丹妮丝·卡特—贝内特表示，非营利组织尤其难以应对网络攻击。",
    "place_zh": "新西兰惠灵顿"
-  },
-  {
-   "id": "7e37990f04b6c759",
-   "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
-   "summary": "The band’s version of the Mexican folk song “La Bamba” topped charts and led to decades of international success, including four Grammy Awards.",
-   "source": "The New York Times",
-   "channel": "Americas",
-   "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
-   "published_at": "2027-01-01T04:21:00Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Mexico",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 23.6,
-   "lon": -102.6,
-   "title_zh": "洛斯·洛博斯乐队联合创始人路易·佩雷斯逝世，享年73岁",
-   "summary_zh": "该乐队对墨西哥民歌《拉·班巴》的演绎登顶排行榜，并在国际舞台上取得了长达数十年的成功，其中包括四座格莱美奖。",
-   "place_zh": "墨西哥"
   },
   {
    "id": "4f1562727fd1b44e",
@@ -8181,7 +8180,6 @@
    "also_sources": [
     "Hindustan Times",
     "The Guardian",
-    "Al Jazeera",
     "NBC News"
    ],
    "title_zh": "美国环保署署长李·泽尔丁被任命为美国驻联合国大使代理。",
@@ -9149,6 +9147,7 @@
    "lat": 40.7,
    "lon": -74.0,
    "also_sources": [
+    "Al Jazeera",
     "Axios"
    ],
    "title_zh": "特朗普任命李·泽尔丁暂任联合国大使",
@@ -9501,7 +9500,7 @@
   {
    "id": "4424d0da0f7613f9",
    "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-   "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+   "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
    "source": "BBC",
    "channel": "World",
    "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
@@ -9515,7 +9514,7 @@
    "lat": 50.8,
    "lon": 4.4,
    "title_zh": "世界各地的新年庆典上，烟花、无人机表演与钟声齐鸣",
-   "summary_zh": "亚洲、中东、非洲以及欧洲大部分地区都对2027年的到来表示欢迎。",
+   "summary_zh": "亚洲、中东、非洲和欧洲地区的庆祝者们已热烈迎接2027年的到来。",
    "place_zh": "欧盟布鲁塞尔"
   },
   {
@@ -10247,9 +10246,6 @@
    "region": "非洲",
    "lat": 12.9,
    "lon": 30.0,
-   "also_sources": [
-    "BBC"
-   ],
    "title_zh": "联合国谴责苏丹无人机袭击事件：该袭击导致半岛电视台摄像师身亡",
    "summary_zh": "联合国发言人斯特凡·杜贾里克谴责了在苏丹一家酒店发生的无人机袭击事件；此次袭击导致一名半岛电视台摄像师丧生。",
    "place_zh": "苏丹"
@@ -14558,6 +14554,9 @@
    "region": "非洲",
    "lat": 12.9,
    "lon": 30.0,
+   "also_sources": [
+    "BBC"
+   ],
    "title_zh": "半岛电视台摄影师在苏丹一家酒店遭无人机袭击中丧生",
    "summary_zh": "联合国人权事务高级专员谴责此次袭击，并表示必须追究肇事者的责任",
    "place_zh": "苏丹"
@@ -16869,6 +16868,106 @@
    "title_zh": "美国航空公司呼吁特朗普勿对巴西制造的飞机征收关税",
    "summary_zh": "多家航空公司及行业团体表示，拟对来自巴西的飞机征收10%的关税，可能扰乱运营，并导致票价上涨。",
    "place_zh": "巴西"
+  },
+  {
+   "id": "c74e86f4c757b846",
+   "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+   "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
+   "source": "UN News",
+   "channel": "All",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+   "published_at": "2026-12-31T12:00:00Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "尽管过海人数有所减少，海上难民与移民死亡人数却持续上升",
+   "summary_zh": "联合国难民署表示，今年在六条主要海上通道上，至少有4,400名难民和移民被报告死亡或失踪，相当于每周近90人。该机构在最新发布的行动呼吁中强调，必须采取行动拯救海上遇险者的生命。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "b15f6452d3502613",
+   "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+   "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget committee reached consensus following many late nights and “gruelling negotiations”.",
+   "source": "UN News",
+   "channel": "All",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+   "published_at": "2026-12-31T12:00:00Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "联合国大会通过经削减后的2027年预算，总额为33.9亿美元",
+   "summary_zh": "在改革持续推进且财政资源受限的背景下，联合国大会于周三深夜通过了2027年预算案，预算总额经削减后为33.9亿美元。此前，预算委员会在经历了漫长的深夜讨论与“极其艰苦的谈判”后达成了共识。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "f71f1c42eca6ad53",
+   "title": "Gaza farmers slowly return to damaged fields",
+   "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
+   "source": "UN News",
+   "channel": "All",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+   "published_at": "2026-12-31T12:00:00Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "加沙地带农民正逐步重返受损农田",
+   "summary_zh": "尽管在以色列—哈马斯战争期间农业基础设施遭到严重破坏，且进入农田的通道仍受持续限制，加沙地带的农民正逐步恢复部分受损农田的生产。",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "f102763a73474b99",
+   "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+   "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+   "source": "UN News",
+   "channel": "All",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+   "published_at": "2026-12-31T12:00:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Mozambique",
+   "place_precision": "country",
+   "region": "非洲",
+   "lat": -17.3,
+   "lon": 35.5,
+   "title_zh": "世界新闻简讯：苏丹杰达雷夫州暴力冲突不断升级；莫桑比克发生“骇人听闻的屠杀”；联合国驻黎巴嫩维和部队开始撤离",
+   "summary_zh": "联合国人道主义协调办公室（OCHA）周四表示，苏丹东部杰达雷夫州的暴力冲突正不断升级，正对平民造成毁灭性打击，并进一步导致民众流离失所。",
+   "place_zh": "莫桑比克"
+  },
+  {
+   "id": "d0792fb49e217ea2",
+   "title": "Gaza and West Bank: Palestinians still facing death and violence",
+   "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+   "source": "UN News",
+   "channel": "All",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+   "published_at": "2026-12-31T12:00:00Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Palestinian territories",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.9,
+   "lon": 35.2,
+   "title_zh": "加沙和约旦河西岸：巴勒斯坦人仍面临死亡与暴力威胁",
+   "summary_zh": "联合国人权办公室周四谴责在被占领的巴勒斯坦领土上持续发生的杀戮事件、强迫流离失所行为及侵犯人权行为；该地区包括饱受战争蹂躏的加沙地带和局势动荡的约旦河西岸。",
+   "place_zh": "巴勒斯坦领土"
   },
   {
    "id": "09e2bf2c235da8c1",
@@ -20599,106 +20698,6 @@
    "title_zh": "美国大使馆表示在古巴的美国人应该考虑离开该岛",
    "summary_zh": "周一美国对古巴进行军事打击后，几家航空公司暂停了航班，但部分服务已恢复。",
    "place_zh": "古巴"
-  },
-  {
-   "id": "307779d5d30b5ff8",
-   "title": "Imprisoned for a Book in Vietnam",
-   "summary": "The fate of a recent volume about communist leader Ho Chi Minh reflects Hanoi's determination to punish any deviation from the official narrative – even at the cost of alienating Vietnamese from their country’s past.",
-   "source": "The Diplomat",
-   "channel": "News",
-   "url": "https://thediplomat.com/2027/01/imprisoned-for-a-book-in-vietnam/",
-   "published_at": "2026-12-31T05:28:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Ho Chi Minh City, Vietnam",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 10.8,
-   "lon": 106.6,
-   "title_zh": "在越南，有人因撰写一本书而入狱",
-   "summary_zh": "近期出版的一本关于共产主义领袖胡志明的著作所遭遇的命运，折射出河内方面坚决惩罚任何偏离官方叙事行为的决心——即便这意味着会让越南人与本国历史产生疏离。",
-   "place_zh": "越南胡志明市"
-  },
-  {
-   "id": "85bd930685a068dc",
-   "title": "Bank of Japan might be forced to tighten in 2027 more than forecast",
-   "summary": "Inflation and a weak yen mean that two increases might not be enough and that rates might not pause at 2%.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/business/2026/12/31/markets/yearedner-boj-monetary/",
-   "published_at": "2026-12-31T05:23:00Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Tokyo, Japan",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 35.7,
-   "lon": 139.7,
-   "title_zh": "日本银行或将在2027年被迫采取比预期更为严厉的紧缩措施",
-   "summary_zh": "通胀高企且日元走弱，意味着两次加息可能不足以应对，且利率也可能不会在2%处停滞。",
-   "place_zh": "日本东京"
-  },
-  {
-   "id": "fa27a8c5135319c1",
-   "title": "Can Indonesia Learn From Its Nickel Experience as It Enters the AI Era?",
-   "summary": "Jakarta's policy of industrial downstreaming boosted nickel production, but has mostly failed to develop the country's technological capabilities.",
-   "source": "The Diplomat",
-   "channel": "News",
-   "url": "https://thediplomat.com/2026/12/can-indonesia-learn-from-its-nickel-experience-as-it-enters-the-ai-era/",
-   "published_at": "2026-12-31T05:17:00Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Indonesia",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": -2.2,
-   "lon": 118.0,
-   "title_zh": "印度尼西亚在进入人工智能时代之际，能否从其镍产业经验中汲取教训？",
-   "summary_zh": "雅加达推行的产业下游化政策提升了镍产量，但总体而言，该政策未能有效提升该国的技术能力。",
-   "place_zh": "印度尼西亚"
-  },
-  {
-   "id": "059b3d77b21acc64",
-   "title": "Japanese trains face hurdle in India’s bullet train project",
-   "summary": "India has yet to decide whether to adopt a Japanese signal system necessary for their operation.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/business/2026/12/31/japanese-trains-india-bullet-train/",
-   "published_at": "2026-12-31T05:05:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Japan",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.2,
-   "lon": 138.3,
-   "title_zh": "日本列车在印度高速列车项目中面临障碍",
-   "summary_zh": "印度尚未决定是否采用日本信号系统；该系统是列车运行所必需的。",
-   "place_zh": "日本"
-  },
-  {
-   "id": "5abed1e2fe97f159",
-   "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-   "summary": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-   "published_at": "2026-12-31T05:01:20Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Havana, Cuba",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 23.1,
-   "lon": -82.4,
-   "title_zh": "上遇难或失踪\n古巴领导人表示，美国对哈瓦那发动打击后，他们已准备好迎战",
-   "summary_zh": "特朗普政府希望古巴领导人交出权力。而这些领导人则表示，他们会以他们的尸体来回应。",
-   "place_zh": "古巴哈瓦那"
   },
   {
    "id": "3c8a3b89506501ca",
