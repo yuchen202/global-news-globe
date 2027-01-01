@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:34:25.474201Z",
+ "generated_at": "2027-01-01T03:55:12.521790Z",
  "sources": [
   {
    "source": "BBC",
@@ -245,7 +245,7 @@
    "source": "SCMP",
    "channel": "World",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "source": "SCMP",
@@ -281,7 +281,7 @@
    "source": "ABC News",
    "channel": "International",
    "ok": true,
-   "count": 25
+   "count": 19
   },
   {
    "source": "NBC News",
@@ -335,13 +335,13 @@
    "source": "Bloomberg",
    "channel": "Technology",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "source": "Sky News",
    "channel": "World",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "Sky News",
@@ -402,7 +402,7 @@
    "source": "Dawn",
    "channel": "Home",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "source": "Arab News",
@@ -457,7 +457,7 @@
    "source": "VNExpress",
    "channel": "News",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "source": "Malay Mail",
@@ -565,11 +565,341 @@
   },
   {
    "name": "比特币",
-   "price": 49214.69,
-   "change_pct": 0.51
+   "price": 49152.01,
+   "change_pct": 0.38
   }
  ],
  "items": [
+  {
+   "id": "94ce050978de6ede",
+   "title": "Taxpayers set to lose millions through ore stockpile sale",
+   "summary": "The Tasmanian government loaned the now-failed Liberty Bell Bay smelter $20 million, most of which was used to buy a shipment of manganese ore that was never used.",
+   "source": "ABC Australia",
+   "channel": "Just In",
+   "url": "https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834",
+   "published_at": "2027-01-01T03:53:50Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Canberra, Australia",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": -35.3,
+   "lon": 149.1,
+   "title_zh": "纳税人或将因矿石储备库存出售而损失数百万美元",
+   "summary_zh": "塔斯曼尼亚州政府曾向现已倒闭的利伯蒂贝尔湾冶炼厂提供2000万美元贷款；其中大部分资金用于购买一批锰矿石，而这批矿石最终从未被使用。",
+   "place_zh": "澳大利亚堪培拉"
+  },
+  {
+   "id": "7192f8719b6256b3",
+   "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+   "summary": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
+   "source": "The New York Times",
+   "channel": "US",
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+   "published_at": "2027-01-01T03:51:20Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "also_sources": [
+    "The Hindu",
+    "NDTV"
+   ],
+   "title_zh": "特朗普任命美国环保署署长李·泽尔丁为美国驻联合国特使代理",
+   "summary_zh": "特朗普总统在社交媒体上发文表示，泽尔丁先生将立即开始履行新职务。他将继续领导美国环保署。",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "2a632c6b70d693e4",
+   "title": "Cover Story: Moments In The Sun",
+   "summary": "PAKISTAN rarely ranks at the top of indices for development, internal cohesion or economic strength. In fact, the country’s performance in these areas leaves much to be desired. But when it comes to diplomacy, and bringing together implacable foes, Pakistan has, through the decad",
+   "source": "Dawn",
+   "channel": "Home",
+   "url": "https://www.dawn.com/news/2055180/cover-story-moments-in-the-sun",
+   "published_at": "2027-01-01T03:51:09Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Pakistan",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 30.4,
+   "lon": 69.3,
+   "title_zh": "封面故事：阳光下的瞬间",
+   "summary_zh": "巴基斯坦在发展水平、内部凝聚力或经济实力等各项指数中，很少能位居榜首。事实上，该国在这些领域的表现仍有很大提升空间。然而，谈到外交，以及如何促成势不两立的对手坐下来对话时，巴基斯坦已通过……",
+   "place_zh": "巴基斯坦"
+  },
+  {
+   "id": "ca80e4ea8d021a69",
+   "title": "California high court rejects Newsom's request on death row commutations",
+   "summary": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+   "published_at": "2027-01-01T03:50:41Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "also_sources": [
+    "The New York Times"
+   ],
+   "title_zh": "加利福尼亚州高等法院驳回纽森关于减刑死刑犯的请求",
+   "summary_zh": "该裁决对州长构成了打击。加文·纽森希望在1月卸任前，为加利福尼亚州死刑犯名单上的全部548人授予特赦。",
+   "place_zh": "美国加利福尼亚州"
+  },
+  {
+   "id": "8265eb15a5d9a3d6",
+   "title": "Malaysia plans to leverage specialised tourism to weather global uncertainties",
+   "summary": "Its focus would include education tourism, healthcare tourism and special-interest tourism.",
+   "source": "The Straits Times",
+   "channel": "Asia",
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-plans-to-leverage-specialised-tourism-to-weather-global-uncertainties",
+   "published_at": "2027-01-01T03:48:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Malaysia",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 4.2,
+   "lon": 101.9,
+   "title_zh": "马来西亚计划借助专业化旅游产业来应对全球不确定性",
+   "summary_zh": "其重点领域将包括教育旅游、医疗旅游及特色兴趣旅游。",
+   "place_zh": "马来西亚"
+  },
+  {
+   "id": "5ae6a916aec72493",
+   "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+   "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+   "published_at": "2027-01-01T03:47:04Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Auckland, New Zealand",
+   "place_precision": "city",
+   "region": "大洋洲",
+   "lat": -36.8,
+   "lon": 174.8,
+   "also_sources": [
+    "The New York Times"
+   ],
+   "title_zh": "世界各地正在以新年庆典迎接2027年的到来。请查看照片。",
+   "summary_zh": "奥克兰的烟花表演以标志性的天际塔为背景，而悉尼则以有史以来规模最大的港湾烟花表演来庆祝新年。",
+   "place_zh": "新西兰奥克兰"
+  },
+  {
+   "id": "073981b8d5800e14",
+   "title": "President gives assent to National Anti-Doping (Amendment) Bill; supply of PEDs criminalised",
+   "summary": "The Presidential assent came on Thursday (December 31, 2026), stated a Gazette notification by the central government",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/article71878956.ece",
+   "published_at": "2027-01-01T03:46:34Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "总统批准《国家反兴奋剂法（修正）法案》；兴奋剂的供应行为将被定为刑事犯罪",
+   "summary_zh": "中央政府在《政府公报》中发布的通知指出，总统于周四（2026年12月31日）批准了该法案",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "de902e0f12fe2407",
+   "title": "Backlund leads Flames past Jets 5-2",
+   "summary": "Mikael Backlund scored twice and had an assist for the Calgary Flames in a 5-2 win over the visiting Winnipeg Jets on Thursday.",
+   "source": "Global News",
+   "channel": "News",
+   "url": "https://globalnews.ca/news/12211723/backlund-leads-flames-past-jets-5-2/",
+   "published_at": "2027-01-01T03:45:23Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Calgary, Canada",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 51.0,
+   "lon": -114.1,
+   "title_zh": "巴克隆德领衔火焰队以5比2击败喷气机队",
+   "summary_zh": "在周四的比赛中，迈凯尔·巴克隆德为卡尔加里火焰队攻入两球，并贡献一次助攻，助球队以5比2击败来访的温尼伯喷气机队。",
+   "place_zh": "加拿大卡尔加里"
+  },
+  {
+   "id": "c4167d483d797226",
+   "title": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 J&K districts",
+   "summary": "At least 31 people were killed and 25 others were reported missing after avalanches buried the snowbound, high-altitude Gund Gul Sheikh village in north Kashmir’s Bandipora",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+   "published_at": "2027-01-01T03:45:00Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Kashmir",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 34.1,
+   "lon": 74.8,
+   "title_zh": "查谟和克什米尔地区雪崩实时更新：12个查谟和克什米尔地区已发布雪崩预警",
+   "summary_zh": "在克什米尔北部班迪波拉地区，雪崩掩埋了积雪覆盖的高海拔贡德古尔谢赫村，至少31人遇难，另有25人被报告失踪",
+   "place_zh": "克什米尔"
+  },
+  {
+   "id": "ce075472e1b360a2",
+   "title": "Wars, Disasters, AI Fears: What All May Remain Old This New Year",
+   "summary": "Artificial intelligence permeated our lives in 2026, along with apocalyptic warnings that the technology might bring about the end of the world.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/what-all-may-remain-old-this-new-year-2027-wars-disasters-ai-fears-12537038#publisher=newsstand",
+   "published_at": "2027-01-01T03:43:45Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Delhi, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 28.6,
+   "lon": 77.2,
+   "title_zh": "战争、灾难、对人工智能的担忧：新的一年里，这些现象或许仍将延续",
+   "summary_zh": "2026年，人工智能已深入渗透我们的生活；与此同时，也出现了诸如“该技术可能导致世界终结”之类的末日警告。",
+   "place_zh": "印度，新德里"
+  },
+  {
+   "id": "30ce1662c0a77bc8",
+   "title": "Planning Board Approves Trump Golf Course and Advances His Prized Projects",
+   "summary": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday.",
+   "source": "The New York Times",
+   "channel": "US",
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+   "published_at": "2027-01-01T03:43:31Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "规划委员会批准特朗普高尔夫球场项目，并推进其备受瞩目的多项项目",
+   "summary_zh": "一个由总统盟友掌控的委员会于除夕夜召开会议，力求在民主党于周日掌控国会之前，加快推进多个位于华盛顿特区的项目。",
+   "place_zh": "美国华盛顿"
+  },
+  {
+   "id": "17dda29d3f0d2020",
+   "title": "Why Cuba matters",
+   "summary": "“The ever more sophisticated weapons piling up in the arsenals of the wealthiest and the mightiest can kill the illiterate, the ill, the poor and the hungry, but they cannot kill ignorance, illness, poverty, or hunger” Fidel Castro IT was Jan 1, 1959. Two years had passed since a",
+   "source": "Dawn",
+   "channel": "Home",
+   "url": "https://www.dawn.com/news/2055126/why-cuba-matters",
+   "published_at": "2027-01-01T03:43:17Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Cuba",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 21.5,
+   "lon": -77.8,
+   "title_zh": "古巴为何重要",
+   "summary_zh": "“那些日益精良的武器正不断积聚在最富有、最强大的国家的军火库中；这些武器能够杀死文盲、病患、穷人和饥饿者，却无法杀死无知、疾病、贫困或饥饿。”——菲德尔·卡斯特罗。那是1959年1月1日。距此之前已过去两年，",
+   "place_zh": "古巴"
+  },
+  {
+   "id": "f8233df704dbf81b",
+   "title": "NHL Winter Classic helping grow Utah’s burgeoning interest in hockey",
+   "summary": "'What has happened here in terms of this community's acceptance of NHL hockey has been nothing short of phenomenal,' NHL Commissioner Gary Bettman said.",
+   "source": "Global News",
+   "channel": "News",
+   "url": "https://globalnews.ca/news/12211713/2026-nhl-winter-classic/",
+   "published_at": "2027-01-01T03:39:32Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Utah, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 39.3,
+   "lon": -111.7,
+   "title_zh": "NHL冬季经典赛助力提升犹他州对冰球运动日益高涨的兴趣",
+   "summary_zh": "“就当地社区对NHL冰球运动的接纳程度而言，这里所发生的一切堪称非凡。”NHL总裁加里·贝特曼表示。",
+   "place_zh": "犹他州，美国"
+  },
+  {
+   "id": "cdd775d0d99fb730",
+   "title": "Out With Family, Indian Man Drowns At Melbourne Beach. Relatives Seek Help",
+   "summary": "According to the reports, Mohammed Zakeer Hussain was at the beach with his family when the incident occurred.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/out-with-family-indian-man-drowns-at-melbourne-beach-relatives-seek-help-12537004#publisher=newsstand",
+   "published_at": "2027-01-01T03:38:52Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Melbourne, Australia",
+   "place_precision": "city",
+   "region": "大洋洲",
+   "lat": -37.8,
+   "lon": 145.0,
+   "title_zh": "与家人同行，一名印度男子在墨尔本海滩溺水身亡。亲属寻求帮助",
+   "summary_zh": "据报道，穆罕默德·扎基尔·侯赛因在事发时正与家人一同在海滩上。",
+   "place_zh": "澳大利亚墨尔本"
+  },
+  {
+   "id": "0f0909fa4c40f202",
+   "title": "Intervene we must",
+   "summary": "“I TRAIN teachers myself where I can, I get my senior teachers to act as mentors and trainers where possible, but the fact remains that I just do not have the resources to be too selective when hiring teachers, or spend a lot on teacher training and support post-hiring.” An owner",
+   "source": "Dawn",
+   "channel": "Home",
+   "url": "https://www.dawn.com/news/2055128/intervene-we-must",
+   "published_at": "2027-01-01T03:36:24Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Karachi, Pakistan",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 24.9,
+   "lon": 67.0,
+   "title_zh": "我们必须介入",
+   "summary_zh": "“我会在力所能及的范围内亲自培训教师；在条件允许的情况下，我会让资深教师担任导师并提供培训。但事实是，我在招聘教师时确实缺乏足够的资源来进行严格筛选，也无法在教师培训及招聘后的支持服务上投入大量资金。”一位业主表示",
+   "place_zh": "卡拉奇，巴基斯坦"
+  },
+  {
+   "id": "a136ca09b1456731",
+   "title": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
+   "summary": "Five years in, the country’s property slump has left deep scars on the economy.",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/the-toll-of-china-s-real-estate-crisis-told-by-homeowners-on-the-ground-101798774499168.html",
+   "published_at": "2027-01-01T03:35:22Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "China",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 35.0,
+   "lon": 104.9,
+   "title_zh": "中国房地产危机的代价：来自一线房主的讲述",
+   "summary_zh": "五年过去，中国的房地产市场低迷已给经济留下深刻的创伤。",
+   "place_zh": "中国"
+  },
   {
    "id": "90d5bf1020b4bcea",
    "title": "Secrets of seasonal shifts revealed using AI – Aboriginal intelligence",
@@ -589,6 +919,26 @@
    "title_zh": "借助人工智能揭示季节更替之谜——原住民智慧",
    "summary_zh": "数千年来，南澳大利亚州东南部的传统土地所有者一直利用海藻及其他沿海自然资源来预示季节的更替。",
    "place_zh": "澳大利亚"
+  },
+  {
+   "id": "178d1745a58f99de",
+   "title": "A joke on Vladimir Putin’s Russia is the funniest New Year meme",
+   "summary": "Please line up to be killed",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/a-joke-on-vladimir-putin-s-russia-is-the-funniest-new-year-meme-101798773983069.html",
+   "published_at": "2027-01-01T03:30:37Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Russia",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 61.5,
+   "lon": 105.3,
+   "title_zh": "关于弗拉基米尔·普京领导下的俄罗斯的笑话，是今年新年最有趣的网络梗",
+   "summary_zh": "请排队等着被杀",
+   "place_zh": "俄罗斯"
   },
   {
    "id": "9e7289c0ed0d1bb8",
@@ -611,36 +961,13 @@
    "place_zh": "卡拉奇，巴基斯坦"
   },
   {
-   "id": "ca80e4ea8d021a69",
-   "title": "California high court rejects Newsom's request on death row commutations",
-   "summary": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
-   "published_at": "2027-01-01T03:29:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "California, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 36.8,
-   "lon": -119.4,
-   "also_sources": [
-    "The New York Times"
-   ],
-   "title_zh": "加利福尼亚州高等法院驳回纽森关于减刑死刑犯的请求",
-   "summary_zh": "该裁决对州长构成了打击。加文·纽森希望在1月卸任前，为加利福尼亚州死刑犯名单上的全部548人授予特赦。",
-   "place_zh": "美国加利福尼亚州"
-  },
-  {
    "id": "5263865bb12fcd82",
    "title": "New Year 2027 in pictures: Celebrations around the world",
    "summary": "Kiribati’s Kiritimati Island became the first place to ring in 2027 when the clock strikes midnight at 10:00 UTC (3.30 p.m. IST)",
    "source": "The Hindu",
    "channel": "National",
    "url": "https://www.thehindu.com/photos/new-year-2027-in-pictures-celebrations-around-the-world/article71878879.ece",
-   "published_at": "2027-01-01T03:27:24Z",
+   "published_at": "2027-01-01T03:29:56Z",
    "category": "社会",
    "importance": 2,
    "expiry_minutes": 240,
@@ -649,9 +976,6 @@
    "region": "全球",
    "lat": 13.1,
    "lon": 80.3,
-   "also_sources": [
-    "The New York Times"
-   ],
    "title_zh": "2027年新年图集：全球各地的庆祝盛况",
    "summary_zh": "基里巴斯的基里蒂马蒂岛成为首个迎接2027年的地点：当地时钟将于UTC时间10:00（IST时间下午3:30）敲响午夜",
    "place_zh": "印度钦奈"
@@ -677,6 +1001,26 @@
    "place_zh": "中国"
   },
   {
+   "id": "9c86ab57dd415d32",
+   "title": "Red alert for Hutt River after toxic algae found",
+   "summary": "The warning has been upgraded from amber following the discovery of moderate levels of toxic algae and detached algal mats.",
+   "source": "RNZ",
+   "channel": "News",
+   "url": "https://www.rnz.co.nz/news/environment/3397747/red-alert-for-hutt-river-after-toxic-algae-found",
+   "published_at": "2027-01-01T03:25:07Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Wellington, New Zealand",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": -41.3,
+   "lon": 174.8,
+   "title_zh": "哈特河因发现有毒藻类而发布红色警报",
+   "summary_zh": "在发现中等程度的有毒藻类以及脱离水面的藻类垫后，该警报已从琥珀色升级为红色。",
+   "place_zh": "新西兰惠灵顿"
+  },
+  {
    "id": "498e8703c8242b2f",
    "title": "Britain enacts groundbreaking law to create a smoke-free generation",
    "summary": "Britain has enacted a groundbreaking law to eliminate smoking for future generations",
@@ -695,6 +1039,26 @@
    "title_zh": "英国出台开创性法律，旨在打造无烟世代",
    "summary_zh": "英国已颁布一项开创性法律，旨在为后代消除吸烟行为。",
    "place_zh": "英国"
+  },
+  {
+   "id": "63c37cc69cac724b",
+   "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+   "summary": "Trump has repeatedly said he could resume strikes on Iran. At his Mar-a-Lago club on Wednesday, national security officials discussed options.",
+   "source": "The Japan Times",
+   "channel": "All",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+   "published_at": "2027-01-01T03:22:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Tehran, Iran",
+   "place_precision": "city",
+   "region": "中东",
+   "lat": 35.7,
+   "lon": 51.4,
+   "title_zh": "特朗普表示，针对伊朗的打击行动“目前尚无迫在眉睫的行动”；与此同时，德黑兰正寻求举行地区会谈",
+   "summary_zh": "特朗普已多次表示，他可能重新启动对伊朗的打击行动。周三，在马阿拉拉戈俱乐部，国家安全官员就相关选项进行了讨论。",
+   "place_zh": "伊朗德黑兰"
   },
   {
    "id": "bd8caf0936be5e2b",
@@ -720,6 +1084,26 @@
    "place_zh": "美国华盛顿"
   },
   {
+   "id": "d1f36a5561e536af",
+   "title": "Microsoft AI CEO Mustafa Suleyman Shares 15 Predictions For AI In 2027",
+   "summary": "Suleyman shared the following predictions about the developments he expects to see in the next 12 months.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/microsoft-ai-ceo-mustafa-suleyman-shares-15-predictions-for-ai-in-2027-12536896#publisher=newsstand",
+   "published_at": "2027-01-01T03:20:54Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New Delhi, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 28.6,
+   "lon": 77.2,
+   "title_zh": "微软人工智能首席执行官穆斯塔法·苏莱曼分享了对2027年人工智能发展的15项预测",
+   "summary_zh": "苏莱曼分享了以下预测，展望未来12个月内他预计将看到的人工智能领域发展态势。",
+   "place_zh": "印度，新德里"
+  },
+  {
    "id": "32907289491b8223",
    "title": "Four, including two children, killed in Yong Peng crash in Johor",
    "summary": "The Yong Peng Fire and Rescue department was alerted to the accident at 11.32pm on Dec 31.",
@@ -737,7 +1121,7 @@
    "lon": 103.4,
    "title_zh": "在柔佛州永彭发生的一起事故中，共有四人遇难，其中包括两名儿童",
    "summary_zh": "12月31日晚11时32分，永彭消防救援部门接到事故警报。",
-   "place_zh": "Johor, Malaysia"
+   "place_zh": "马来西亚柔佛州"
   },
   {
    "id": "2f7557d00dd87d39",
@@ -840,7 +1224,7 @@
    "lon": 19.7,
    "title_zh": "加拿大队在新年夜的世界青年冰球锦标赛中以5比1击败捷克队",
    "summary_zh": "加拿大队现将目光转向周六的世界青年冰球锦标赛四分之一决赛，将在埃德蒙顿的罗杰斯广场体育馆内迎战斯洛伐克队，现场气氛热烈。",
-   "place_zh": "Slovakia"
+   "place_zh": "斯洛伐克"
   },
   {
    "id": "2748758a9afe8aa2",
@@ -861,26 +1245,6 @@
    "title_zh": "2007年，香港禁止在餐厅及工作场所内吸烟—— SCMP 档案",
    "summary_zh": "本文于2007年1月1日首次发表。不再有“屁股区”……作者：Celine Sun与Ng Kang-chung。餐馆和酒吧普遍对于午夜（2007年1月1日）正式生效的禁烟令表示欢迎；店主们则对有关其生意将因此受损的担忧表示不予理会。有些人甚至……",
    "place_zh": "香港"
-  },
-  {
-   "id": "5ae6a916aec72493",
-   "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
-   "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-   "published_at": "2027-01-01T03:15:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Auckland, New Zealand",
-   "place_precision": "city",
-   "region": "大洋洲",
-   "lat": -36.8,
-   "lon": 174.8,
-   "title_zh": "世界各地正在以新年庆典迎接2027年的到来。请查看照片。",
-   "summary_zh": "奥克兰的烟花表演以标志性的天际塔为背景，而悉尼则以有史以来规模最大的港湾烟花表演来庆祝新年。",
-   "place_zh": "新西兰奥克兰"
   },
   {
    "id": "b8dd0eaffe91c9f6",
@@ -1031,7 +1395,7 @@
   },
   {
    "id": "153e7dfaef57cf2c",
-   "title": "Newsom’s bid to commute all death sentences fails at California Supreme Court",
+   "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
    "summary": "Gov. Gavin Newsom’s blanket proposal to grant clemency to all 548 convicted murderers on California’s death row failed Thursday after a key majority of justices in the state’s highest court did not back him.",
    "source": "NBC News",
    "channel": "News",
@@ -1045,29 +1409,9 @@
    "region": "北美",
    "lat": 36.8,
    "lon": -119.4,
-   "title_zh": "纽森州长试图撤销所有死刑判决的请求在加利福尼亚州最高法院遭驳回",
    "summary_zh": "州长加文·纽森提出的全面赦免方案——旨在为加利福尼亚州死囚区中所有548名已被定罪的谋杀犯授予特赦——于周四宣告失败，因为该州最高法院中的关键多数法官并未支持他的提案。",
+   "title_zh": "加利福尼亚州最高法院驳回纽森的请求，该请求旨在将所有死刑判决改为减刑",
    "place_zh": "美国加利福尼亚州"
-  },
-  {
-   "id": "c4167d483d797226",
-   "title": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 J&K districts",
-   "summary": "At least 31 people were killed and 25 others were reported missing after avalanches buried the snowbound, high-altitude Gund Gul Sheikh village in north Kashmir’s Bandipora",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-   "published_at": "2027-01-01T03:05:41Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Kashmir",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 34.1,
-   "lon": 74.8,
-   "title_zh": "查谟和克什米尔地区雪崩实时更新：12个查谟和克什米尔地区已发布雪崩预警",
-   "summary_zh": "在克什米尔北部班迪波拉地区，雪崩掩埋了积雪覆盖的高海拔贡德古尔谢赫村，至少31人遇难，另有25人被报告失踪",
-   "place_zh": "克什米尔"
   },
   {
    "id": "ef79b93585dee1d0",
@@ -1231,8 +1575,8 @@
    "also_sources": [
     "The Hindu"
    ],
-   "summary_zh": "在中国国家主席发表上述言论之际，美国总统唐纳德·特朗普最近似乎暗示台湾是中国的一部分，引起台湾政府的强烈反对。",
    "title_zh": "习近平在新年贺词中呼吁台湾同胞投身“统一”事业",
+   "summary_zh": "在中国国家主席发表上述言论之际，美国总统唐纳德·特朗普最近似乎暗示台湾是中国的一部分，引起台湾政府的强烈反对。",
    "place_zh": "中国"
   },
   {
@@ -1398,7 +1742,7 @@
    "lon": 125.8,
    "title_zh": "金正恩敦促古巴在美国袭击后“维护主权”",
    "summary_zh": "朝鲜领导人在美国袭击后支持哈瓦那，并赞扬平壤导弹防御能力的进步。",
-   "place_zh": "Pyongyang, North Korea"
+   "place_zh": "朝鲜平壤"
   },
   {
    "id": "14e1a4b01501d743",
@@ -1583,7 +1927,7 @@
   {
    "id": "a3decb2b71894f37",
    "title": "Nazareth is Canberra's first baby of 2027",
-   "summary": "Canberra's first baby of 2027 was born just after midnight and was named after the Biblical city of Nazareth.",
+   "summary": "Canberra's first baby of 2027 was born just after midnight and was named after the biblical city of Nazareth.",
    "source": "ABC Australia",
    "channel": "Just In",
    "url": "https://www.abc.net.au/news/2027-01-01/first-baby-of-new-year-canberra-born-just-after-midnight-2027/107549344",
@@ -1597,7 +1941,7 @@
    "lat": -35.3,
    "lon": 149.1,
    "title_zh": "纳扎雷特是堪培拉2027年的第一个新生儿",
-   "summary_zh": "堪培拉2027年的首名婴儿于午夜刚过时出生，其名字取自《圣经》中的拿撒勒城。",
+   "summary_zh": "堪培拉2027年的首名婴儿于午夜过后不久出生，其名字取自《圣经》中的拿撒勒城。",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -1745,26 +2089,6 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "30ce1662c0a77bc8",
-   "title": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
-   "summary": "The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.",
-   "source": "The New York Times",
-   "channel": "US",
-   "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-   "published_at": "2027-01-01T02:27:32Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "特朗普位于华盛顿特区的高尔夫球场获得由其盟友掌控的董事会批准",
-   "summary_zh": "董事会于除夕夜召开会议，急于推进特朗普总统的四个重点项目；民主党人将于周日掌控国会。",
-   "place_zh": "美国华盛顿"
-  },
-  {
    "id": "1af48888311a4db4",
    "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
    "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a ",
@@ -1862,7 +2186,7 @@
    "lon": 30.5,
    "title_zh": "停电中断恰逢基辅新年派对举行之际",
    "summary_zh": "KYIV ，12月31日——弗拉先科一家决心在饱受战争蹂躏的基辅举办新年派对，尤其是因为有两位宾客在海外旅居一段时间后，已返回基辅定居。",
-   "place_zh": "Kyiv, Ukraine"
+   "place_zh": "乌克兰基辅"
   },
   {
    "id": "36668a277c203ae3",
@@ -2589,7 +2913,7 @@
    "lon": -82.8,
    "title_zh": "俄亥俄州一对夫妇针对车道使用权提起的诉讼败诉：1964年的地图现表明邻居可使用该车道并享有停车权",
    "summary_zh": "俄亥俄州上诉法院维持了邻居使用共用车道入口的权利，其依据是1964年分区规划图中所示的地役权。韦尔韦夫妇购得76英亩土地后，曾提起诉讼试图阻断通行权。涉及里奇伍德阿克尔斯地块的产权文件已对道路使用权构成推定通知",
-   "place_zh": "Ohio, USA"
+   "place_zh": "美国俄亥俄州"
   },
   {
    "id": "7c14a60b1917c77d",
@@ -2674,7 +2998,7 @@
   {
    "id": "e76015485c65bc57",
    "title": "Police renew plea for information over suspected 1990 gay hate murder",
-   "summary": "It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.",
+   "summary": "It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later, but his death has never been solved.",
    "source": "ABC Australia",
    "channel": "Just In",
    "url": "https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360",
@@ -2688,7 +3012,7 @@
    "lat": -35.3,
    "lon": 149.1,
    "title_zh": "警方再次呼吁公众提供线索，以侦破一起涉嫌发生于1990年的同性恋仇恨谋杀案",
-   "summary_zh": "37年前的这一天，16岁的迈克尔·斯瓦扎克失踪。两周后，他的遗体在灌木丛中被发现，但其死亡之谜至今仍未解开。",
+   "summary_zh": "正是在这一天——37年前——16岁的迈克尔·斯瓦查克失踪了。两周后，他的遗体在灌木丛中被发现，但他的死因至今仍未查明。",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -3192,7 +3516,7 @@
    "lon": 45.1,
    "title_zh": "油价因战争担忧再度升温而飙升7%",
    "summary_zh": "休斯敦：周四，油价上涨近7%。此前，美国总统唐纳德·特朗普的高级安全官员召开会议，讨论伊朗战争的下一步行动。在胡塞武装对沙特阿拉伯发动袭击之后，这一消息进一步推高了油价。布伦特原油期货上涨5.63美元，涨幅为6.69%，至",
-   "place_zh": "Saudi Arabia"
+   "place_zh": "沙特阿拉伯"
   },
   {
    "id": "06b3bf05b8f0236e",
@@ -4052,7 +4376,7 @@
    "lon": 9.5,
    "title_zh": "今日，人们勇敢面对冰冷的北海，参加除夕夜游泳活动",
    "summary_zh": "数千人齐聚丹麦西海岸的松德韦格，参加一年一度的除夕夜北海游泳活动。",
-   "place_zh": "Denmark"
+   "place_zh": "丹麦"
   },
   {
    "id": "bcb7060c9d869c47",
@@ -4232,7 +4556,7 @@
    "lon": 17.2,
    "title_zh": "利比亚石油产业复苏面临信心危机",
    "summary_zh": "作为非洲最大的已探明原油储量国，且仍有大片区域尚未勘探，利比亚仍是非洲大陆最具潜力的油气勘探前沿地区之一。2月举行的许可招标轮次（于2025年初启动，是17年来首次举行）取得了有成效的成功。数十家",
-   "place_zh": "Libya"
+   "place_zh": "利比亚"
   },
   {
    "id": "805cfc4d8775a701",
@@ -4478,7 +4802,7 @@
    "lon": 23.7,
    "title_zh": "刚果（金）叛军联盟宣布“人道主义停战”",
    "summary_zh": "停火或将使亟需的人道主义救援力量得以进入那些因埃博拉病毒而遭受重创的地区。",
-   "place_zh": "DR Congo"
+   "place_zh": "刚果民主共和国"
   },
   {
    "id": "670df2d9636c152b",
@@ -4622,8 +4946,8 @@
   },
   {
    "id": "4ec16ef204d028dd",
-   "title": "North Korean leader Kim Jong Un visits munitions factory: State media",
-   "summary": "Kim said North Korea has reached a “very high level of high-tech military technologies”.",
+   "title": "North Korean leader Kim Jong Un dismisses speculation of foreign military tech aid",
+   "summary": "Speculation had been rife that North Korea has received defence technology support from Russia.",
    "source": "The Straits Times",
    "channel": "Asia",
    "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-visits-munitions-factory-kcna-reports",
@@ -4636,8 +4960,8 @@
    "region": "亚洲",
    "lat": 40.3,
    "lon": 127.5,
-   "title_zh": "朝鲜领导人访问弹药工厂：官方媒体报道",
-   "summary_zh": "金表示，朝鲜已达到“极高水平的高科技军事技术”阶段。",
+   "title_zh": "朝鲜领导人金正恩否认外国军事技术援助的猜测",
+   "summary_zh": "人们普遍猜测朝鲜已获得俄罗斯的国防技术支持。",
    "place_zh": "朝鲜"
   },
   {
@@ -4658,7 +4982,7 @@
    "lon": -71.1,
    "title_zh": "波士顿联邦调查局探员在怀蒂·布尔杰事件中被判有罪，现已于86岁高龄去世",
    "summary_zh": "小约翰·J·康诺利是布尔杰先生的朋友。布尔杰是波士顿臭名昭著的黑帮头目，而两人之间的密切关系在其任职联邦调查局期间一直持续。",
-   "place_zh": "Boston, USA"
+   "place_zh": "美国波士顿"
   },
   {
    "id": "8698f3256fbaf133",
@@ -4827,7 +5151,7 @@
    "lon": 23.7,
    "title_zh": "刚果和反叛组织同意暂停战斗一个月以提供人道主义援助",
    "summary_zh": "该地区的冲突严重限制了抗击致命病毒传播的努力以及其他人道主义努力",
-   "place_zh": "DR Congo"
+   "place_zh": "刚果民主共和国"
   },
   {
    "id": "330eb936bea9d98f",
@@ -4967,7 +5291,7 @@
    "lon": -89.2,
    "title_zh": "伊利诺伊州一名女性在债务追偿方未能证明其拥有22,799美元信用卡债务后，成功赢得上诉",
    "summary_zh": "伊利诺伊州一家上诉法院撤销了一项陪审团裁决：该裁决原判某位女性需承担20,018.95美元的赔偿责任，而该女性因一笔未偿信用卡债务遭到起诉。法官认定，债务追偿方 LVNV Funding未能妥善证明其从原债权人处获得的账户记录具有可靠性。由于这些",
-   "place_zh": "Illinois, USA"
+   "place_zh": "美国伊利诺伊州"
   },
   {
    "id": "749263f5b080f1fd",
@@ -5010,30 +5334,6 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "61fedd7c4c8aae6b",
-   "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
-   "summary": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
-   "published_at": "2026-12-31T23:28:26Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "also_sources": [
-    "The New York Times",
-    "NDTV"
-   ],
-   "title_zh": "特朗普宣布李·泽尔丁出任美国驻联合国特命全权代办大使",
-   "summary_zh": "泽尔丁先生接替迈克尔·沃尔茨。特朗普于本月初曾任命沃尔茨为第二任期第三任白宫新闻秘书。",
-   "place_zh": "美国华盛顿"
-  },
-  {
    "id": "5a7a9db8001355f0",
    "title": "Psychology says children who turn ordinary moments into elaborate stories may have an active imagination",
    "summary": "Children often turn everyday experiences into stories, using characters and events to organise ideas and practise language. Research suggests children with imaginary companions create richer narratives, though their vocabulary may not differ from peers. Social and emotional dilem",
@@ -5071,7 +5371,7 @@
    "lon": -92.5,
    "title_zh": "密苏里州一对夫妇在宝宝尚未出生前，于卧室地板下方发现了一口深23英尺、内含积水的井",
    "summary_zh": "杰西·马西和贾里德·马西在为女儿准备空间时，发现卧室地板下方有一口充满水的井。贾里德在地板坍塌时坠落，所幸他落在一块腐朽的底层地板上，未受伤。这口井深达23英尺，附近的一些旧报纸则暗示……",
-   "place_zh": "Missouri, USA"
+   "place_zh": "美国密苏里州"
   },
   {
    "id": "4edc22f43ad8c023",
@@ -5094,7 +5394,7 @@
    ],
    "title_zh": "马克龙在告别式新年除夕致辞中表示，“历史将评判”他执政十年的表现",
    "summary_zh": "马克龙回顾了自己执政十年的经历，并承认其间曾遭遇一些失败",
-   "place_zh": "Paris, France"
+   "place_zh": "法国巴黎"
   },
   {
    "id": "07846d2f1005ff46",
@@ -5494,7 +5794,7 @@
    "lon": 121.6,
    "title_zh": "《日本时报》1952年：据吉田信义的信件称，日本已准备好与台北方面签署条约",
    "summary_zh": "档案资料还显示：日本从美国收到“蓝眼睛”友谊玩偶，并在东京举行的阿富汗援助会议上承诺提供最高45亿美元的援助。",
-   "place_zh": "Taipei, Taiwan"
+   "place_zh": "台北，台湾"
   },
   {
    "id": "1b06e7282e954ceb",
@@ -5554,7 +5854,7 @@
    "lon": -93.1,
    "title_zh": "沃尔兹将从州长官邸转至哈佛大学课堂",
    "summary_zh": "即将卸任的明尼苏达州州长蒂姆·沃尔兹（民主党）将移居马萨诸塞州波士顿，于2027年春季出任哈佛大学政治研究所驻校研究员。在担任该州州长八年之后，他将开启这一新旅程。“我必须承认，我有点担心——我要搬到波士顿了，而且有些人……",
-   "place_zh": "Minnesota, USA"
+   "place_zh": "美国明尼苏达州"
   },
   {
    "id": "ac368fce8e02314e",
@@ -7589,7 +7889,7 @@
   },
   {
    "id": "4c403ceea772f0b4",
-   "title": "A new year, a new concert destination: Jakarta",
+   "title": "Why Jakarta’s stadium shows are drawing regional fans",
    "summary": "The Indonesian capital is turning into a music lover's paradise, with top acts choosing to perform there.",
    "source": "The Straits Times",
    "channel": "Asia",
@@ -7603,8 +7903,8 @@
    "region": "亚洲",
    "lat": -2.2,
    "lon": 118.0,
-   "title_zh": "新年，新的音乐会目的地：雅加达",
    "summary_zh": "这座印度尼西亚首都正逐渐成为音乐爱好者们的天堂，众多顶尖艺人纷纷选择在此演出。",
+   "title_zh": "为什么雅加达体育场的演出能吸引整个地区的观众",
    "place_zh": "印度尼西亚"
   },
   {
@@ -8094,26 +8394,6 @@
    "place_zh": "美国，弗吉尼亚州"
   },
   {
-   "id": "f81f486549912376",
-   "title": "Taipans coach stood down as NBL probes expletive-laden tirade at referee",
-   "summary": "Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.",
-   "source": "ABC Australia",
-   "channel": "Just In",
-   "url": "https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118",
-   "published_at": "2026-12-31T20:41:23Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Canberra, Australia",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": -35.3,
-   "lon": 149.1,
-   "title_zh": "泰潘斯队主教练因NBL对比赛中针对裁判的激烈辱骂言论展开调查而被暂停职务",
-   "summary_zh": "凯恩斯泰潘斯队主教练亚当·福德因对裁判进行言语辱骂，已被球队暂停职务，并被移交至NBL比赛复审小组进行处理。",
-   "place_zh": "澳大利亚堪培拉"
-  },
-  {
    "id": "880e1890aa1aa9c2",
    "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
    "summary": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries. Marking one of the biggest shake-ups to American automotive policy i",
@@ -8172,26 +8452,6 @@
    "title_zh": "人工智能驱动的网络攻击正令负责应对这些攻击的专家应接不暇",
    "summary_zh": "随着人工智能使黑客能够以机器般的速度开展攻击，网络安全专家正因网络攻击数量的持续攀升而不堪重负。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "10aff459f5987ba6",
-   "title": "Democrats set to take control of Congress: ‘Everything will be a fight’",
-   "summary": "From trying to pass legislation on affordability to conducting investigations into the Trump administration, Democrats have big plans as they're set to control Congress.",
-   "source": "Global News",
-   "channel": "News",
-   "url": "https://globalnews.ca/news/12211154/democrats-take-control-congress-trump-vetoes/",
-   "published_at": "2026-12-31T20:36:59Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "民主党人即将掌控国会：「一切都将是一场斗争」",
-   "summary_zh": "从努力推动有关住房可负担性的立法，到对特朗普政府展开调查，民主党人已制定了宏大的计划——他们即将掌控国会。",
-   "place_zh": "美国华盛顿"
   },
   {
    "id": "6db08a4931d3634f",
@@ -8310,7 +8570,6 @@
    "lat": -15.0,
    "lon": 170.0,
    "also_sources": [
-    "Globe and Mail",
     "Channel NewsAsia",
     "The Straits Times"
    ],
@@ -8437,26 +8696,6 @@
    "title_zh": "伊朗警告：已为战争再度爆发做好准备",
    "summary_zh": "在《力量平衡》早间版节目中，彭博社华盛顿记者凯莉·莱因茨将探讨来自华盛顿特区的最新消息。本期嘉宾包括：前美国驻伊拉克及土耳其大使詹姆斯·杰弗里、Morningstar美洲区首席投资官菲利普·斯特拉埃尔，以及Bully Pulpit International董事总经理阿达",
    "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "03ed2c80a249ea2b",
-   "title": "Health Canada recalls 2 medical products for cybersecurity risk",
-   "summary": "The Health Canada recalls include a software product used to maintain programmed doses of medication and fluids, and another is some mobile X-ray machines.",
-   "source": "Global News",
-   "channel": "News",
-   "url": "https://globalnews.ca/news/12211245/health-canada-recalls-cybersecurity/",
-   "published_at": "2026-12-31T20:20:39Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Canada",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 56.1,
-   "lon": -106.3,
-   "title_zh": "加拿大卫生部因网络安全风险召回两款医疗产品",
-   "summary_zh": "加拿大卫生部的召回范围包括一款用于按预设剂量输送药物和液体的软件产品，以及另一款移动式X光机。",
-   "place_zh": "加拿大"
   },
   {
    "id": "7e4ff160bf5172eb",
@@ -8601,7 +8840,7 @@
   {
    "id": "a249d5c91ba31281",
    "title": "Panic in France after two men shout ‘Allahu akbar’ in church",
-   "summary": "The Arabic-language expression has been linked to Islamist attacks in the past.",
+   "summary": "The Arabic expression has been linked to Islamic attacks in the past.",
    "source": "The Straits Times",
    "channel": "World",
    "url": "https://www.straitstimes.com/world/europe/panic-in-france-after-two-men-shout-allahu-akbar-in-church",
@@ -8615,7 +8854,7 @@
    "lat": 46.6,
    "lon": 2.5,
    "title_zh": "两名男子在教堂高喊“真主至大”，法国陷入恐慌",
-   "summary_zh": "这种阿拉伯语表达过去曾与伊斯兰袭击有关。",
+   "summary_zh": "这一阿拉伯语表达在过去曾与伊斯兰极端主义袭击事件联系在一起。",
    "place_zh": "法国"
   },
   {
@@ -8740,7 +8979,7 @@
   },
   {
    "id": "183c223c2b802b61",
-   "title": "Survivors, bereaved brace for 1st anniversary of Switzerland fire tragedy",
+   "title": "‘Don’t forget’: Survivors, bereaved mark Swiss bar fire a year on",
    "summary": "A New Year fire killed 41 revellers in Switzerland’s Crans-Montana ski resort on Jan 1, 2026.",
    "source": "The Straits Times",
    "channel": "World",
@@ -8754,8 +8993,8 @@
    "region": "欧洲",
    "lat": 46.8,
    "lon": 8.2,
-   "title_zh": "幸存者与哀悼者共同迎接瑞士火灾悲剧发生一周年纪念日",
    "summary_zh": "2026年1月1日，瑞士克兰斯—蒙塔纳滑雪胜地发生一起新年庆典火灾，41名参与者不幸遇难。",
+   "title_zh": "“别忘了”：幸存者与哀悼者共同纪念瑞士酒吧火灾一周年",
    "place_zh": "瑞士"
   },
   {
@@ -11187,7 +11426,7 @@
   {
    "id": "41132c3dc8026ef7",
    "title": "World welcomes 2027 with fireworks and fanfare",
-   "summary": "From Australia to South Korea and beyond, crowds rang in 2027 with spectacular fireworks, the pealing of bells, plenty of merriment and hopes for a more peaceful year. New Zealand and Australia kicked off global New Year’s celebrations with fireworks that included Sydney’s bigges",
+   "summary": "From Australia to South Korea and beyond, crowds rang in 2027 with spectacular fireworks, the pealing of bells, plenty of merriment and hopes for a more peaceful year. New Zealand and Australia were among the first to kick off global New Year’s celebrations with fireworks that in",
    "source": "SCMP",
    "channel": "China",
    "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
@@ -11201,7 +11440,7 @@
    "lat": 36.5,
    "lon": 127.9,
    "title_zh": "世界以烟花与盛大的庆典迎接2027年",
-   "summary_zh": "从澳大利亚到韩国，乃至更远的地方，各地民众通过绚丽壮观的烟花、钟声悠扬、欢庆氛围以及对更加和平之年的期盼，共同迎接2027年。新西兰和澳大利亚率先启动全球新年庆典，烟花表演中包括悉尼规模最大的……",
+   "summary_zh": "从澳大利亚到韩国乃至更远的地方，各地人群通过绚丽的烟花、钟声鸣响、热烈的欢庆氛围，以及对更加和平的一年的期盼，共同迎接2027年的到来。新西兰和澳大利亚是最早开启全球新年庆典的国家之一，它们以烟花表演拉开庆祝序幕，而这些烟花……",
    "place_zh": "韩国"
   },
   {
@@ -14247,26 +14486,6 @@
    "place_zh": "乌克兰"
   },
   {
-   "id": "b7c2ad67465ca2fb",
-   "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
-   "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
-   "source": "ABC News",
-   "channel": "International",
-   "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
-   "published_at": "2026-12-31T13:06:14Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Hungary",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 47.2,
-   "lon": 19.5,
-   "title_zh": "匈牙利一名男子在涉嫌发表种族主义威胁后，枪击一名9岁罗姆族女孩，致其身亡",
-   "summary_zh": "一名56岁的男子在匈牙利西南部开枪击毙了一名9岁的罗姆族女孩。",
-   "place_zh": "匈牙利"
-  },
-  {
    "id": "030e7237ad787945",
    "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
    "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Australia pushed to lead 2006 T",
@@ -15231,6 +15450,26 @@
    "title_zh": "古巴总统誓言绝不“向帝国屈膝”｜《第一件事》",
    "summary_zh": "古巴美国大使馆建议美国人考虑撤离：在哈瓦那遭袭后，紧张局势持续升级。此外：2026年那些令人啼笑皆非的人工智能时刻。还没在收件箱中收到《First Thing》吗？在此注册　早上好，祝您在2026年的最后一个工作日愉快。古巴总统米格尔·迪亚斯-卡内尔已",
    "place_zh": "古巴哈瓦那"
+  },
+  {
+   "id": "a1a3e7ae3d5d2285",
+   "title": "Fireworks and celebrations ring in 2027",
+   "summary": "From Sydney to Nairobi to Seoul and beyond, crowds welcome the new year",
+   "source": "Globe and Mail",
+   "channel": "World",
+   "url": "https://www.theglobeandmail.com/world/article-world-2027-new-year-celebrations/",
+   "published_at": "2026-12-31T11:56:02Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Nairobi, Kenya",
+   "place_precision": "city",
+   "region": "非洲",
+   "lat": -1.3,
+   "lon": 36.8,
+   "title_zh": "烟花与庆典共同迎接2027年的到来",
+   "summary_zh": "从悉尼到内罗毕，从首尔到更远的地方，各地民众纷纷欢庆新年",
+   "place_zh": "肯尼亚内罗毕"
   },
   {
    "id": "e6ca744e90c35583",
@@ -17157,46 +17396,6 @@
    "place_zh": "捷克"
   },
   {
-   "id": "fb7cd94a95f60b0a",
-   "title": "Rangers claim 'high-value' terrorist arrested in IBO in Karachi's Lyari",
-   "summary": "The Pakistan Rangers in Sindh and the Sindh Counter-Terrorism Department (CTD) claimed on Thursday to have arrested a “high-value” suspected terrorist in a joint intelligence-based operation (IBO) in Karachi’s Lyari area. According to a handout, the suspected terrorist and his ac",
-   "source": "Dawn",
-   "channel": "Home",
-   "url": "https://www.dawn.com/news/2054974/rangers-claim-high-value-terrorist-arrested-in-ibo-in-karachis-lyari",
-   "published_at": "2026-12-31T09:46:32Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Pakistan",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 30.4,
-   "lon": 69.3,
-   "title_zh": "游骑兵部队称，在卡拉奇莱亚里地区的一次情报联合行动中，一名“高价值”恐怖主义嫌疑人已被逮捕",
-   "summary_zh": "信德省巴基斯坦游骑兵部队与信德省反恐怖主义部门（CTD）于周四宣称，在卡拉奇莱亚里地区的一次情报联合行动中，已逮捕一名“高价值”恐怖主义嫌疑人。据一份新闻稿称，该恐怖主义嫌疑人及其……",
-   "place_zh": "巴基斯坦"
-  },
-  {
-   "id": "4c7c67cb48d081b5",
-   "title": "Hindu Forum Canada Demands Action Against 'Anti-India Hate', Seeks Prosecution",
-   "summary": "The submission follows growing concerns over anti-Indian rhetoric and the December 12 demonstration in downtown Toronto, where banners reportedly targeted Indians collectively and advocated remigration.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/hindu-forum-canada-demands-action-against-anti-india-hate-seeks-prosecution-12534445#publisher=newsstand",
-   "published_at": "2026-12-31T09:45:06Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Toronto, Canada",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 43.7,
-   "lon": -79.4,
-   "title_zh": "加拿大印度教论坛呼吁采取行动应对“反印度仇恨言论”，并要求对相关行为提起诉讼",
-   "summary_zh": "该提案的提出，源于人们对反印度言论的担忧日益加剧，同时也针对12月12日在多伦多市中心举行的示威活动；据报道，现场的标语以笼统的方式针对印度人，并主张让印度人返回原籍国。",
-   "place_zh": "加拿大多伦多"
-  },
-  {
    "id": "50329d943e64e4e5",
    "title": "Ronaldo enters 2027 just 8 goals away from historic 1,000 mark",
    "summary": "Cristiano Ronaldo enters 2027 just eight goals away from reaching the 1,000-goal milestone he considers the greatest achievement of his illustrious career, as the 41-year-old Portu...",
@@ -17215,26 +17414,6 @@
    "title_zh": "罗纳尔多在2027年开启之际，距离创下历史纪录的1,000粒进球仅差8粒",
    "summary_zh": "克里斯蒂亚诺·罗纳尔多在2027年开启之际，距离达成1,000粒进球这一里程碑仅差8粒进球。他将这一成就视为自己辉煌职业生涯中最伟大的里程碑；这位41岁的球员来自Portu  ...",
    "place_zh": "土耳其伊斯坦布尔"
-  },
-  {
-   "id": "a5a67d4e3ebc2609",
-   "title": "Opinion: Why Is Trump After Cuba? Follow The Money Trail",
-   "summary": "",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/opinion/why-is-trump-after-cuba-its-all-about-the-money-trail-12534427#publisher=newsstand",
-   "published_at": "2026-12-31T09:39:27Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "评论：特朗普为何盯上古巴？追踪资金流向",
-   "summary_zh": "",
-   "place_zh": "美国华盛顿"
   },
   {
    "id": "5ea355aad5ab7adb",
@@ -17437,26 +17616,6 @@
    "place_zh": "美国得克萨斯州"
   },
   {
-   "id": "e6f14258d0c0d371",
-   "title": "US Intelligence Contradicts Trump's 'Cuba Developing Missiles' Claim: Report",
-   "summary": "US intelligence agencies have not determined that Cuba has a missile development program, said the three people, on the condition of anonymity.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/us-intelligence-contradicts-trumps-cuba-developing-missiles-claim-report-12533480#publisher=newsstand",
-   "published_at": "2026-12-31T09:24:50Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "美国情报机构的结论与特朗普“古巴正在研发导弹”的说法相矛盾：报告称",
-   "summary_zh": "三位人士表示，美国情报机构尚未确定古巴拥有导弹研发计划；这些人士要求匿名。",
-   "place_zh": "美国华盛顿"
-  },
-  {
    "id": "6c866e6df8ff7922",
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
    "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
@@ -17635,26 +17794,6 @@
    "title_zh": "印度克什米尔地区发生雪崩，数十人遇难",
    "summary_zh": "数十年来最强烈的降雪袭击了喜马拉雅地区；当局确认，一场雪崩已导致至少60人遇难。",
    "place_zh": "克什米尔"
-  },
-  {
-   "id": "2e9cf3c4dcac4798",
-   "title": "Sudan denies Ethiopian charge of killing civilians by shelling border town",
-   "summary": "NAIROBI, Dec 31 - Sudan on Thursday rejected Ethiopian accusations that it had killed scores of civilians by shelling the border town of Metema on Sunday, the latest increase in tension in a region strained by Sudan's civil war and instability in Ethiopia's north.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town",
-   "published_at": "2026-12-31T09:09:02Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Ethiopia",
-   "place_precision": "country",
-   "region": "非洲",
-   "lat": 9.1,
-   "lon": 40.5,
-   "title_zh": "苏丹否认埃塞俄比亚的指控——称苏丹通过炮击边境城镇杀害平民",
-   "summary_zh": "内罗毕，12月31日 - 苏丹周四否认了埃塞俄比亚关于周日炮击边境城镇梅特马造成数十名平民死亡的指控，这是该地区因苏丹内战和埃塞俄比亚北部不稳定局势而紧张局势的最新升级。",
-   "place_zh": "埃塞俄比亚"
   },
   {
    "id": "eaebb30d80ea2a41",
@@ -19623,26 +19762,6 @@
    "place_zh": "埃及"
   },
   {
-   "id": "dc57c8bfb7e28007",
-   "title": "Alaska’s Tok School turns to wood-chip heating, reports $350,000 in annual savings",
-   "summary": "Tok School’s wood-chip system cuts energy costs, funds staff and programs, and heats a greenhouse and rink, though Arctic adaptations limit wider use.",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/alaskas-tok-school-turns-to-wood-chip-heating-reports-350-000-in-annual-savings-101798635157707.html",
-   "published_at": "2026-12-31T05:30:16Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Arctic",
-   "place_precision": "country",
-   "region": "极地",
-   "lat": 82.0,
-   "lon": 0.0,
-   "title_zh": "阿拉斯加托克学校采用木屑供暖系统，报道称每年可节省35万美元",
-   "summary_zh": "托克学校的木屑供暖系统降低了能源成本，为教职工及各项项目提供资金，并为温室和冰场提供供暖；不过，针对北极环境的适应性设计限制了该系统的更广泛应用。",
-   "place_zh": "北极地区"
-  },
-  {
    "id": "a78865ef8420fac0",
    "title": "Union workers at BOK, other institutions hold rally to protest gov't relocation plan",
    "summary": "SEOUL, Dec. 31 (Yonhap) -- Unionized workers of the Bank of Korea (BOK) and five...",
@@ -19724,26 +19843,6 @@
    "title_zh": "日本银行或将在2027年被迫采取比预期更为严厉的紧缩措施",
    "summary_zh": "通胀高企且日元走弱，意味着两次加息可能不足以应对，且利率可能不会在2%处停滞。",
    "place_zh": "日本东京"
-  },
-  {
-   "id": "35cd6afb2e6d6ea2",
-   "title": "‘Corruption in Ukraine’: Canada’s ruling party lawmaker tables petition to stop all funding to Kyiv",
-   "summary": "The Indo-Canadian MP Bardish Chagger from the ruling Liberal Party and a former Cabinet minister has described Ukraine as “one of the most corrupt countries in the world”",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/corruption-in-ukraine-canada-s-ruling-party-lawmaker-tables-petition-to-stop-all-funding-to-kyiv-101798694354731.html",
-   "published_at": "2026-12-31T05:19:14Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Canada",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 56.1,
-   "lon": -106.3,
-   "title_zh": "“乌克兰腐败问题”：加拿大执政党议员提交请愿书，呼吁停止向基辅提供一切资金支持",
-   "summary_zh": "印度裔加拿大国会议员巴迪什·查格——来自执政党自由党、曾任内阁部长——称乌克兰是“全球腐败最严重的国家之一”",
-   "place_zh": "加拿大"
   },
   {
    "id": "fa27a8c5135319c1",
@@ -20024,26 +20123,6 @@
    "title_zh": "BTS世界巡演今年共吸引483万名粉丝，77场演出均售罄",
    "summary_zh": "首尔，12月31日（韩联社）——K-pop超级组合BTS共吸引483万名粉丝，共举办30场……",
    "place_zh": "韩国首尔"
-  },
-  {
-   "id": "adda29ba96c52046",
-   "title": "Japan’s defense buildup faces a test of economic reality",
-   "summary": "Japan's defense strategy seeks to balance greater military capabilities with economic resilience, but its long-term sustainability remains uncertain.",
-   "source": "The Japan Times",
-   "channel": "All",
-   "url": "https://www.japantimes.co.jp/commentary/2026/12/31/japan/japans-defense-economic-reality/",
-   "published_at": "2026-12-31T04:47:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Japan",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 36.2,
-   "lon": 138.3,
-   "title_zh": "日本国防力量扩张面临经济现实的考验",
-   "summary_zh": "日本国防战略旨在平衡增强军事能力与维持经济韧性，但该战略的长期可持续性仍存不确定性。",
-   "place_zh": "日本"
   },
   {
    "id": "306c27945209a1d7",
@@ -20607,89 +20686,6 @@
    "title_zh": "巴拿马前总统因贿赂争议被判监禁10年，但最终未入狱服刑",
    "summary_zh": "巴拿马法院判定前总统里卡多·马丁内利犯有洗钱罪，并因巴西建筑巨头 Odebrecht 为获得巴拿马公共工程合同而行贿数百万美元而判处他 10 年监禁。十个",
    "place_zh": "巴西"
-  },
-  {
-   "id": "89b2e506e2a244ef",
-   "title": "Microsoft boss reveals his 15 AI predictions for next year",
-   "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
-   "source": "Sky News",
-   "channel": "World",
-   "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
-   "published_at": "2026-12-31T03:14:00Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "London, UK",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 51.5,
-   "lon": -0.1,
-   "title_zh": "微软掌门人披露其对未来一年的15项人工智能预测",
-   "summary_zh": "微软人工智能负责人警告称，人工智能将在明年引发一场“重大失控事件”——并称该技术的快速发展是“人类物种迄今面临的最大挑战”。",
-   "place_zh": "英国伦敦"
-  },
-  {
-   "id": "33db5e62b3a21f4c",
-   "title": "Trump Weighs New Round of Major Strikes Against Iran",
-   "summary": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
-   "source": "The New York Times",
-   "channel": "US",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-   "published_at": "2026-12-31T03:13:00Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "also_sources": [
-    "SMH"
-   ],
-   "title_zh": "特朗普正考虑对伊朗发动新一轮大规模打击",
-   "summary_zh": "政府官员召开会议，讨论各种应对方案；以色列军方则处于高度戒备状态。特朗普总统尚未作出最终决定，任何攻击行动的时机与规模仍不明朗。",
-   "place_zh": "以色列"
-  },
-  {
-   "id": "95313ccf9c74415b",
-   "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-   "summary": "President Trump met with his national security team Wednesday evening to discuss his next move in Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.",
-   "source": "Axios",
-   "channel": "News",
-   "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
-   "published_at": "2026-12-31T03:11:43Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "特朗普与国家安全团队会晤，商讨是否对伊朗采取新的打击行动",
-   "summary_zh": "两位美国官员表示，特朗普总统于周三晚间与国家安全团队会晤，讨论其在伊朗问题上的下一步行动。事件的重要性在于：据消息人士称，特朗普正在权衡是否在未来几天内重新展开对伊朗的大规模作战行动。新闻焦点：周二，一名美国",
-   "place_zh": "美国华盛顿"
-  },
-  {
-   "id": "23ab6ba9c6c9dd98",
-   "title": "Vietnam's $3.9B metro to the sea takes shape inside a mangrove forest",
-   "summary": "The first piers have taken shape and the route of the 54-km Ben Thanh-Can Gio metro line is emerging through the mangrove forest in Ho Chi Minh City a year after construction began.",
-   "source": "VNExpress",
-   "channel": "News",
-   "url": "https://e.vnexpress.net/photo/traffic/vietnams-3-9b-metro-to-the-sea-takes-shape-inside-a-mangrove-forest-5161895.html",
-   "published_at": "2026-12-31T03:08:15Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Ho Chi Minh City, Vietnam",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 10.8,
-   "lon": 106.6,
-   "title_zh": "越南耗资39亿美元的“海港地铁”项目正在红树林中逐步成形",
-   "summary_zh": "首座码头已初具形态，全长54公里的本添—坎吉奥地铁线路也正在胡志明市的红树林中逐渐显现。自工程启动以来，已过去一年。",
-   "place_zh": "越南胡志明市"
   },
   {
    "id": "9420cbd9f3cdacad",
