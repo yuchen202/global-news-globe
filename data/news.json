@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:03:56.304322Z",
+ "generated_at": "2027-01-01T22:24:05.965273Z",
  "sources": [
   {
    "source": "BBC",
@@ -29,7 +29,7 @@
    "source": "BBC",
    "channel": "Science",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "source": "BBC",
@@ -185,7 +185,7 @@
    "source": "CNBC",
    "channel": "Technology",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "CNBC",
@@ -209,7 +209,7 @@
    "source": "NPR",
    "channel": "Politics",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "source": "The Japan Times",
@@ -245,7 +245,7 @@
    "source": "SCMP",
    "channel": "World",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "source": "SCMP",
@@ -263,13 +263,13 @@
    "source": "CBS News",
    "channel": "Main",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "source": "CBS News",
    "channel": "World",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "source": "ABC News",
@@ -329,7 +329,7 @@
    "source": "Bloomberg",
    "channel": "Politics",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "source": "Bloomberg",
@@ -365,7 +365,7 @@
    "source": "RNZ",
    "channel": "News",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "source": "The Hindu",
@@ -426,9 +426,8 @@
   {
    "source": "UN News",
    "channel": "All",
-   "ok": false,
-   "count": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "count": 6
   },
   {
    "source": "Channel NewsAsia",
@@ -566,11 +565,174 @@
   },
   {
    "name": "比特币",
-   "price": 47765.97,
-   "change_pct": -2.45
+   "price": 47889.18,
+   "change_pct": -2.2
   }
  ],
  "items": [
+  {
+   "id": "075c9f89d25b2cdc",
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+   "source": "BBC",
+   "channel": "Science",
+   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T22:23:24Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Kashmir",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 34.1,
+   "lon": 74.8,
+   "title_zh": "克什米尔当地居民成为被困于降雪中的游客的生命线",
+   "summary_zh": "在印度管辖的克什米尔地区因强降雪而滞留的游客表示，他们得到了当地居民的善意与帮助。",
+   "place_zh": "克什米尔"
+  },
+  {
+   "id": "d65a0d3bf9681f2c",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "source": "BBC",
+   "channel": "World",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T22:20:53Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "summary_zh": "自以色列总理加迪·埃森科特就任以来，袭击事件几乎已几乎每日发生；他曾誓言终结哈马斯的统治。",
+   "title_zh": "医护人员与目击者称，以色列袭击导致加沙地带20名巴勒斯坦人死亡",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "598af8b67dc3c191",
+   "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
+   "summary": "Jan 1 - British Prime Minister Andy Burnham held an unscheduled meeting with senior ministers and officials to discuss developments in Iran after the UK temporarily withdrew its staff from the country over security concerns, Bloomberg News reported on Friday, citing people famili",
+   "source": "The Straits Times",
+   "channel": "World",
+   "url": "https://www.straitstimes.com/world/europe/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats-bloomberg-news-reports",
+   "published_at": "2027-01-01T22:20:05Z",
+   "category": "政治",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "United Kingdom",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 54.0,
+   "lon": -2.5,
+   "also_sources": [
+    "Bloomberg"
+   ],
+   "title_zh": "据彭博新闻社报道，伯纳姆在英国政府撤离外交人员之际召开伊朗问题会谈",
+   "summary_zh": "1月1日——英国首相安迪·伯纳姆与多位高级部长及政府官员举行了非例行会谈，讨论伊朗局势的发展。此前，英国因安全顾虑已暂时从伊朗撤回其工作人员。彭博新闻社周五援引熟悉内情的人士报道称",
+   "place_zh": "英国"
+  },
+  {
+   "id": "3bf227c655b31194",
+   "title": "Investigation into killing of unarmed woman by police officer turned over to DA",
+   "summary": "The investigation has been submitted to the Harney County District Attorney's Office \"for review and consideration,\" Oregon State Police said in a news release.",
+   "source": "ABC News",
+   "channel": "Top",
+   "url": "https://abcnews.com/US/investigation-killing-unarmed-woman-police-officer-turned-das/story?id=139301069",
+   "published_at": "2027-01-01T22:17:48Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Oregon, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 43.9,
+   "lon": -120.6,
+   "title_zh": "针对一名警察杀害一名未持武器的女性事件的调查已移交给地区检察官办公室",
+   "summary_zh": "俄勒冈州警局在新闻稿中表示，该调查已提交至哈尼县地区检察官办公室，“以供审查与审议”。",
+   "place_zh": "美国俄勒冈州"
+  },
+  {
+   "id": "9a4383cc77e2e767",
+   "title": "Sheikh Hasina blames Muhammad Yunus, Bangladesh PM Tarique Rahman for 'turmoil'",
+   "summary": "",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-blames-muhammad-yunus-bangladesh-pm-tarique-rahman-for-turmoil/articleshow/137235501.cms",
+   "published_at": "2027-01-01T22:12:20Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Bangladesh",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 23.7,
+   "lon": 90.4,
+   "title_zh": "谢赫·哈西娜指责穆罕默德·尤努斯及孟加拉国总理塔里克·拉赫曼导致“局势动荡”",
+   "summary_zh": "",
+   "place_zh": "孟加拉国"
+  },
+  {
+   "id": "42f0606fd2b89942",
+   "title": "A look back at how AI shaped 2026",
+   "summary": "Artificial intelligence was everywhere in 2026. CBS News' Mugo Odigwe looks back at some of the biggest AI stories of the past year, from Anthropic's IPO to Jensen Huang's Senate testimony.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/video/a-look-back-at-how-ai-shaped-2026/",
+   "published_at": "2027-01-01T22:08:13Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "回顾人工智能如何塑造2026年",
+   "summary_zh": "2026年，人工智能无处不在。CBS新闻的穆戈·奥迪格韦回顾了过去一年中一些最重要的人工智能相关事件，从Anthropic的首次公开募股，到黄仁勋在参议院的证词。",
+   "place_zh": "美国纽约"
+  },
+  {
+   "id": "34c7e0b5807e3192",
+   "title": "While You Were Sleeping: 5 stories you might have missed, Jan 2, 2027",
+   "summary": "While You Were Sleeping: 5 stories you might have missed, Jan 2, 2027.",
+   "source": "The Straits Times",
+   "channel": "World",
+   "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-jan-2-2027",
+   "published_at": "2027-01-01T22:02:30Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Singapore",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 1.35,
+   "lon": 103.8,
+   "title_zh": "你在睡梦中：你可能错过的5则新闻，2027年1月2日",
+   "summary_zh": "你在睡梦中：你可能错过的5则新闻，2027年1月2日。",
+   "place_zh": "新加坡"
+  },
+  {
+   "id": "16cbf0fb1f6cceee",
+   "title": "Karnataka gets new Chief Justice",
+   "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+   "published_at": "2027-01-01T22:02:19Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Karnataka, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 15.3,
+   "lon": 75.7,
+   "title_zh": "卡纳塔克邦迎来新任首席大法官",
+   "summary_zh": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+   "place_zh": "印度卡纳塔克邦"
+  },
   {
    "id": "34d52368998bd04f",
    "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
@@ -592,6 +754,26 @@
    "place_zh": "中国"
   },
   {
+   "id": "3122fd29e7897a5d",
+   "title": "\"The Points Guy\" editor on how to travel more in 2027",
+   "summary": "Clint Henderson, managing editor at \"The Points Guy,\" joins CBS News to share the smartest travel destinations of 2027 for those looking for a good deal on their vacation.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/video/the-points-guy-editor-on-how-to-travel-more-in-2027/",
+   "published_at": "2027-01-01T22:00:25Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "《The Points Guy》编辑谈2027年的出行之道",
+   "summary_zh": "《The Points Guy》执行主编克林特·亨德森受邀做客CBS新闻，为那些希望以实惠价格享受假期的旅客推荐2027年最值得前往的旅行目的地。",
+   "place_zh": "美国纽约"
+  },
+  {
    "id": "0cfb756b8050d8ce",
    "title": "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
    "summary": "Climate scientist Benjamin Horton expected frostbite warnings when he stepped onto an Antarctic ice sheet, not temperatures of 16.6 degrees Celsius (61.89 Fahrenheit) that had him taking off his hat, gloves and jacket. In what is supposed to be the coldest place on Earth, the dea",
@@ -610,6 +792,26 @@
    "title_zh": "南极洲气温达16.6摄氏度：本·霍顿令人震惊地重返这片最寒冷的大陆",
    "summary_zh": "气候科学家本杰明·霍顿在踏上南极冰盖时，原本预期会收到霜冻警告，而非遭遇16.6摄氏度（61.89华氏度）的气温——如此温暖的气温让他忍不住摘下了帽子、手套和夹克。在本应是地球上最寒冷的地方，这",
    "place_zh": "南极洲"
+  },
+  {
+   "id": "4cdaa642bbd92563",
+   "title": "Should adults get measles vaccine? Experts say yes for some amid outbreaks",
+   "summary": "Public health experts are advising some adults to get vaccinated against measles as cases climb across the country. While filling vaccination gaps in younger populations remains the central focus of immunization efforts, the Centers for Disease Control and Prevention (CDC) recomm",
+   "source": "The Hill",
+   "channel": "News",
+   "url": "https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/",
+   "published_at": "2027-01-01T22:00:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Washington, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 38.9,
+   "lon": -77.0,
+   "title_zh": "成年人是否应接种麻疹疫苗？专家表示，在疫情暴发期间，部分成年人应接种麻疹疫苗",
+   "summary_zh": "随着全美各地病例数持续上升，公共卫生专家正建议部分成年人接种麻疹疫苗。尽管为年轻人群填补疫苗接种缺口仍是免疫接种工作的核心重点，美国疾病控制与预防中心（CDC）建议",
+   "place_zh": "美国华盛顿"
   },
   {
    "id": "97bc366cccc24e43",
@@ -652,6 +854,86 @@
    "place_zh": "新加坡"
   },
   {
+   "id": "cd5b305829ae66bd",
+   "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+   "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+   "published_at": "2027-01-01T21:59:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "London, UK",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 51.5,
+   "lon": -0.1,
+   "title_zh": "西澳大利亚州发生一起涉嫌袭击事件后，一名女子死亡、另一人住院治疗，涉事男子目前已被拘押",
+   "summary_zh": "周五上午发生事件后，公众协助寻找到37岁的特里斯坦·莱穆埃尔·阿彻。订阅我们的突发新闻邮件服务、免费应用或每日新闻播客。在公众协助下，警方正在追捕的一名男子已被找到；此前一名女子在一场“严重事件”中死亡。",
+   "place_zh": "英国伦敦"
+  },
+  {
+   "id": "cf876229a0b38861",
+   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and t",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "published_at": "2027-01-01T21:56:51Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United Kingdom",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 54.0,
+   "lon": -2.5,
+   "title_zh": "伊朗外交活动骤然升温：据报道，美国正考虑重启对伊军事打击",
+   "summary_zh": "英国撤回外交人员；以色列军方则处于高度戒备状态；与此同时，德黑兰正与邻国展开会谈。周五，一系列外交行动接连展开，而与此同时，外界担忧情绪日益高涨——有报道称唐纳德·特朗普与……",
+   "place_zh": "英国"
+  },
+  {
+   "id": "0c9f369d671e0530",
+   "title": "Storm Eric lashes France with rain and high winds",
+   "summary": "Storm Eric lashes France with rain and high winds",
+   "source": "Hindustan Times",
+   "channel": "World",
+   "url": "https://www.hindustantimes.com/world-news/storm-eric-lashes-france-with-rain-and-high-winds-101798840518703.html",
+   "published_at": "2027-01-01T21:55:18Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "France",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 46.6,
+   "lon": 2.5,
+   "title_zh": "埃里克风暴在法国肆虐，带来强降雨与强风",
+   "summary_zh": "埃里克风暴在法国肆虐，带来强降雨与强风",
+   "place_zh": "法国"
+  },
+  {
+   "id": "2975aff0a10630bb",
+   "title": "Here are CBS News' top 10 most viewed social videos of 2026",
+   "summary": "Jared O'Chacher looks back at CBS News' most viral social videos of 2026, from Heidi Klum's Halloween costume to the Dallas police officer who called out an oblivious dog walker.",
+   "source": "CBS News",
+   "channel": "Main",
+   "url": "https://www.cbsnews.com/video/cbs-news-top-10-social-videos-of-2026/",
+   "published_at": "2027-01-01T21:54:57Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Dallas, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 32.8,
+   "lon": -96.8,
+   "title_zh": "以下是CBS新闻2026年最受关注的十大社交媒体视频",
+   "summary_zh": "贾里德·奥查彻回顾CBS新闻2026年传播最广的社交媒体视频，从海蒂·克鲁姆的万圣节装扮，到那位对无视规则的遛狗者提出质疑的达拉斯警察。",
+   "place_zh": "美国达拉斯"
+  },
+  {
    "id": "4b55f0e8741ee18a",
    "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
    "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Mak",
@@ -667,9 +949,6 @@
    "region": "北美",
    "lat": 44.6,
    "lon": -89.8,
-   "also_sources": [
-    "CBS News"
-   ],
    "title_zh": "《制造杀人犯》主题布伦丹·达西的无期徒刑被威斯康星州州长减刑",
    "summary_zh": "37 岁的达西 (Dassey) 曾出演 Netflix 真实犯罪剧集，将于 2036 年出狱 威斯康星州州长托尼·埃弗斯 (Tony Evers) 周五为一名青少年时期被判犯有强奸和谋杀罪的男子减刑，该男子的故事记录在 2015 年 Netflix 剧集《Mak》中",
    "place_zh": "美国威斯康星州"
@@ -715,6 +994,26 @@
    "place_zh": "美国华盛顿"
   },
   {
+   "id": "41c64ea9640e4d29",
+   "title": "Several injured after truck explodes in New York",
+   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+   "source": "Al Jazeera",
+   "channel": "All",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+   "published_at": "2027-01-01T21:49:52Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "纽约一辆卡车爆炸，数人受伤",
+   "summary_zh": "新年当天，曼哈顿一辆厢式卡车发生爆炸，至少有8人受伤，其中2人伤势严重。",
+   "place_zh": "美国纽约"
+  },
+  {
    "id": "eed303ea3f6216b7",
    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
    "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
@@ -733,6 +1032,26 @@
    "title_zh": "罗斯碗赛史无前例地首次中断：龙卷风与强降雨袭击洛杉矶",
    "summary_zh": "洪水、疏散行动以及龙卷风威胁，迫使新年日赛事首次推迟——这是该赛事100多年历史上首次出现推迟。",
    "place_zh": "美国洛杉矶"
+  },
+  {
+   "id": "f927becc8480eda1",
+   "title": "Weather: Holidaymakers brace for worst, with heavy rain, thunderstorms forecast",
+   "summary": "The holiday season is about to turn nasty, with heavy rain warnings over central regions and the North Island bracing for thunderstorms.",
+   "source": "RNZ",
+   "channel": "News",
+   "url": "https://www.rnz.co.nz/news/weather/3402302/weather-holidaymakers-brace-for-worst-with-heavy-rain-thunderstorms-forecast",
+   "published_at": "2027-01-01T21:46:33Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Wellington, New Zealand",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": -41.3,
+   "lon": 174.8,
+   "title_zh": "天气：度假游客需严阵以待，预计将迎来最恶劣天气，伴有强降雨及雷暴",
+   "summary_zh": "假期时节即将变得恶劣：中部地区已发布强降雨预警，北岛则正严阵以待，准备应对雷暴。",
+   "place_zh": "新西兰惠灵顿"
   },
   {
    "id": "2f24cf3d8187a2f1",
@@ -792,8 +1111,7 @@
    "lon": -102.6,
    "also_sources": [
     "Globe and Mail",
-    "BBC",
-    "NBC News"
+    "BBC"
    ],
    "title_zh": "洛伊·佩雷斯，洛斯·洛博斯乐队联合创始人，于73岁逝世",
    "summary_zh": "该乐队最为人熟知的是其对墨西哥民歌《拉·班巴》的演绎——该版本曾登上排行榜榜首。数十年来，乐队凭借能够反映墨西哥裔美国人生活经历的音乐持续取得成功。",
@@ -818,26 +1136,6 @@
    "title_zh": "朝鲜领导人金正日元旦参拜陵墓，悼念已故领导人",
    "summary_zh": "韩联社首尔1月2日电 朝鲜领导人金正恩参观了陵墓...",
    "place_zh": "韩国"
-  },
-  {
-   "id": "f927becc8480eda1",
-   "title": "Weather: Holidaymakers brace for worst, with heavy rain, thunderstorms forecast",
-   "summary": "The holiday season is about to turn nasty, with heavy rain warnings over central regions and the North Island bracing for thunderstorms.",
-   "source": "RNZ",
-   "channel": "News",
-   "url": "https://www.rnz.co.nz/news/weather/3402302/weather-holidaymakers-brace-for-worst-with-heavy-rain-thunderstorms-forecast",
-   "published_at": "2027-01-01T21:40:57Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Wellington, New Zealand",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": -41.3,
-   "lon": 174.8,
-   "title_zh": "天气：度假游客需严阵以待，预计将迎来最恶劣天气，伴有强降雨及雷暴",
-   "summary_zh": "假期时节即将变得恶劣：中部地区已发布强降雨预警，北岛则正严阵以待，准备应对雷暴。",
-   "place_zh": "新西兰惠灵顿"
   },
   {
    "id": "39cb9d4191a6d2e5",
@@ -1300,26 +1598,6 @@
    "place_zh": "印度中央邦"
   },
   {
-   "id": "56c8e794082ccf52",
-   "title": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
-   "summary": "UK Prime Minister Andy Burnham held an unscheduled meeting with senior ministers and officials to discuss the security situation in Iran as Britain evacuated its diplomatic staff from the country as concerns about US resuming airstrikes grow.",
-   "source": "Bloomberg",
-   "channel": "Politics",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats",
-   "published_at": "2027-01-01T21:17:38Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "United Kingdom",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 54.0,
-   "lon": -2.5,
-   "title_zh": "伯纳姆在英国政府撤离外交人员之际，于伊朗举行会谈",
-   "summary_zh": "英国首相安迪·伯纳姆与多位高级部长及政府官员举行了非例行会谈，讨论伊朗的安全局势。与此同时，英国正从伊朗撤离其外交人员；随着人们对美国可能重新发动空袭的担忧日益加剧，这一撤离行动正在推进。",
-   "place_zh": "英国"
-  },
-  {
    "id": "e6c2e2453fc5071f",
    "title": "Army beats navy in lesser-known Sydney Hobart competition",
    "summary": "The Oggin Cup is a race within a race — it's the army versus the navy. And this year, the army came out on top.",
@@ -1418,26 +1696,6 @@
    "title_zh": "2027年，土耳其与以色列的关系将走向何方？",
    "summary_zh": "土耳其与以色列是中东地区的两个对立国家。两国在地区事务上的立场在很大程度上彼此对立。以色列正试图通过  ...",
    "place_zh": "土耳其"
-  },
-  {
-   "id": "c52697dbe7aba867",
-   "title": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
-   "summary": "The Rose Bowl parade has been suspended due to safety concerns amid the severe storm hitting the West Coast, according to officials.",
-   "source": "ABC News",
-   "channel": "Top",
-   "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
-   "published_at": "2027-01-01T21:04:39Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "因西海岸遭遇猛烈风暴、安全状况引发担忧，玫瑰碗赛事已推迟举行",
-   "summary_zh": "据官员称，由于西海岸遭遇猛烈风暴、安全状况引发担忧，玫瑰碗游行已暂停。",
-   "place_zh": "美国纽约"
   },
   {
    "id": "71ca8d0de13addac",
@@ -1742,6 +2000,9 @@
    "region": "全球",
    "lat": 40.7,
    "lon": -74.0,
+   "also_sources": [
+    "CBS News"
+   ],
    "title_zh": "“制造杀人犯”主题获无期徒刑减刑",
    "summary_zh": "他在青少年时期被判犯有强奸和谋杀罪。",
    "place_zh": "美国纽约"
@@ -1885,26 +2146,6 @@
    "title_zh": "当全球各地冲突持续激化之际，教宗利奥十四世呼吁实现和平",
    "summary_zh": "教宗在新年之际呼吁世界实现和谐；他形容当今世界往往过于专注于“对权力的崇拜”。",
    "place_zh": "美国纽约"
-  },
-  {
-   "id": "cf876229a0b38861",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and t",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "published_at": "2027-01-01T20:35:00Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United Kingdom",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 54.0,
-   "lon": -2.5,
-   "title_zh": "伊朗外交活动骤然升温：据报道，美国正考虑重启对伊军事打击",
-   "summary_zh": "英国撤回外交人员；以色列军方则处于高度戒备状态；与此同时，德黑兰正与邻国展开会谈。周五，一系列外交行动接连展开，而与此同时，外界担忧情绪日益高涨——有报道称唐纳德·特朗普与……",
-   "place_zh": "英国"
   },
   {
    "id": "f6308b9432c136c2",
@@ -2290,26 +2531,6 @@
    "place_zh": "沙特阿拉伯"
   },
   {
-   "id": "d65a0d3bf9681f2c",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "source": "BBC",
-   "channel": "World",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2027-01-01T20:09:27Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "title_zh": "以色列袭击在加沙造成18名巴勒斯坦人死亡，医护人员与目击者称",
-   "summary_zh": "自以色列总理加迪·埃森科特就任以来，袭击事件几乎已几乎每日发生；他曾誓言终结哈马斯的统治。",
-   "place_zh": "以色列"
-  },
-  {
    "id": "0b12cac1561826ad",
    "title": "China threatens countermeasures after Trump signs car import ban",
    "summary": "China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years. A spokesperson for the Chinese Commerce Ministry slammed the new measure as an example of unilateralism and protectionism, arguing it v",
@@ -2568,8 +2789,8 @@
    "region": "北美",
    "lat": 40.7,
    "lon": -74.0,
-   "summary_zh": "爆炸导致碎片散落于街道上，邻近建筑的窗户也遭到震碎。",
    "title_zh": "卡车内临时搭建的炉具引发爆炸，纽约发生事故，8人受伤",
+   "summary_zh": "爆炸导致碎片散落于街道上，邻近建筑的窗户也遭到震碎。",
    "place_zh": "美国纽约"
   },
   {
@@ -3686,8 +3907,8 @@
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "summary_zh": "马可·卢比奥梦想推动古巴政权更迭，但这一目标可能会破坏他的总统竞选前景。",
    "title_zh": "鲁比奥早在特朗普就任总统之前就曾有意访问古巴",
+   "summary_zh": "马可·卢比奥梦想推动古巴政权更迭，但这一目标可能会破坏他的总统竞选前景。",
    "place_zh": "美国华盛顿"
   },
   {
@@ -3955,7 +4176,7 @@
   },
   {
    "id": "65277406bd36bbc1",
-   "title": "The TV episode that had Dr Karl down on his knee",
+   "title": "What Dr Karl learnt filming the latest series of How Things Work",
    "summary": "From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.",
    "source": "ABC Australia",
    "channel": "Just In",
@@ -3969,8 +4190,8 @@
    "region": "全球",
    "lat": -35.3,
    "lon": 149.1,
-   "title_zh": "那集电视节目让卡尔博士跪了下来",
    "summary_zh": "从邮轮幕后探访，到独自操作消防水带，卡尔博士分享了他在全新系列节目《事物如何运作》中所学到的一切，也谈到了他接下来希望探索的内容。",
+   "title_zh": "卡尔博士在拍摄最新一季《事物如何运作》时的所见所闻",
    "place_zh": "澳大利亚堪培拉"
   },
   {
@@ -5800,7 +6021,7 @@
   },
   {
    "id": "b705f33cad9b3d92",
-   "title": "Zebra on the loose in southern Ontario, police say",
+   "title": "Zebra on the loose in southern Ontario returned to facility, police say",
    "summary": "Hamilton Police say they are making efforts to capture a zebra that escaped from transit around 8 p.m. Eastern Thursday evening.",
    "source": "Global News",
    "channel": "News",
@@ -5814,8 +6035,8 @@
    "region": "北美",
    "lat": 50.0,
    "lon": -86.0,
-   "title_zh": "警方表示，一只斑马在安大略省南部地区流窜",
    "summary_zh": "汉密尔顿警方表示，正全力追捕一只斑马；该动物于周四晚间东部时间约8时从公共交通系统中逃脱。",
+   "title_zh": "警方表示，曾在安大略省南部出没的斑马已返回收容设施",
    "place_zh": "加拿大安大略省"
   },
   {
@@ -5920,26 +6141,6 @@
    "title_zh": "喀拉拉邦政府将阿约迪亚寺庙落成典礼日列入州政府日历，此举引发争议",
    "summary_zh": "批评人士指出，这一举措表明在首席部长V. D. 萨特希桑的领导下，该邦正趋向于与印度教民族主义立场靠拢；此举促使人们呼吁国大党全国领导层作出解释，并可能重新发布该日历。",
    "place_zh": "印度钦奈"
-  },
-  {
-   "id": "be1971390394771e",
-   "title": "Americans are now living longer than ever, as US life expectancy reached a record 79.3 years in 2025, with women at 81.8 years and men at 76.8 years, after death rates fell for most age groups, new CDC data shows",
-   "summary": "US life expectancy climbed to 79.3 years in 2025, CDC mortality data show, as the overall death rate fell 4.5%. Deaths from injuries, stroke, diabetes and respiratory disease declined, though influenza and pneumonia deaths rose. Women reached 81.8 years, compared with 76.8 for me",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/americans-are-now-living-longer-than-ever-as-us-life-expectancy-reached-a-record-79-3-years-in-2025-with-women-at-81-8-years-and-men-at-76-8-years-after-death-rates-fell-for-most-age-groups-new-cdc-data-shows/articleshow/137163545.cms",
-   "published_at": "2027-01-01T16:49:12Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New Delhi, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 28.6,
-   "lon": 77.2,
-   "title_zh": "美国人如今的寿命已达到前所未有的水平：美国预期寿命在2025年创下79.3岁的纪录，其中女性为81.8岁，男性为76.8岁。美国疾病控制与预防中心的新数据显示，各年龄组的死亡率均已下降",
-   "summary_zh": "美国疾病控制与预防中心的死亡率数据显示，2025年美国预期寿命升至79.3岁；总体死亡率下降了4.5%。因创伤、中风、糖尿病及呼吸系统疾病导致的死亡人数有所下降，但流感和肺炎相关的死亡人数则上升。女性预期寿命达到81.8岁，而男性则为76.8岁",
-   "place_zh": "印度，新德里"
   },
   {
    "id": "a6722502197db4b4",
@@ -6223,26 +6424,6 @@
    "title_zh": "教宗利奥呼吁在新年致辞中实现和平与救赎",
    "summary_zh": "首位美国籍教宗表示，无论是“对权力的崇拜”，还是加速推进的技术发展，都无法保证世界所亟需的救赎。他补充说：“人们对和平与自由的渴求正日益增强。”",
    "place_zh": "德国柏林"
-  },
-  {
-   "id": "5319a98ded1933b1",
-   "title": "UGC equity rules, reservation debates gain momentum in U.P. as Assembly election approaches",
-   "summary": "BJP leader and former MLA Udaybhan Karwariya calls for a deadline to end reservation, triggering criticism from the Opposition amid protests against UGC equity regulations",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/ugc-equity-rules-reservation-debates-gain-momentum-in-up-as-assembly-election-approaches/article71880526.ece",
-   "published_at": "2027-01-01T16:23:13Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "随着州议会选举临近，乌塔拉邦的UGC股权规则及保留配额议题的讨论正日益升温",
-   "summary_zh": "印度人民党领导人、前议员乌代班·卡瓦里亚 (Udaybhan Karwariya) 呼吁设定终止保留的最后期限，引发反对党在抗议教资会股权法规之际的批评",
-   "place_zh": "印度钦奈"
   },
   {
    "id": "70ddebd8b3a3828f",
@@ -6586,7 +6767,7 @@
   },
   {
    "id": "55237d38982a90c8",
-   "title": "Taiwan urges peace as Xi pushes reunification in New Year address",
+   "title": "Taiwan urges peace as Xi pushes reunification in new year address",
    "summary": "Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.",
    "source": "ABC Australia",
    "channel": "Just In",
@@ -6600,8 +6781,8 @@
    "region": "亚洲",
    "lat": 39.9,
    "lon": 116.4,
-   "title_zh": "习近平在新年致辞中推动统一，台湾呼吁和平",
    "summary_zh": "在中国国家主席习近平呼吁和平统一并呼吁台湾人民加入这一事业之后，台湾总统呼吁维持现状。",
+   "title_zh": "习近平在新年致辞中推进统一，台湾呼吁和平",
    "place_zh": "中国北京"
   },
   {
@@ -7290,26 +7471,6 @@
    "title_zh": "散户投资者在2026年向新加坡股市投入77亿美元",
    "summary_zh": "这是自2020年93亿美元以来的最高水平，且几乎是2025年所录26亿美元的三倍。",
    "place_zh": "新加坡"
-  },
-  {
-   "id": "55cd72f9a8e6c2da",
-   "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-   "summary": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
-   "source": "Al Jazeera",
-   "channel": "All",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
-   "published_at": "2027-01-01T14:35:31Z",
-   "category": "灾害",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Peru",
-   "place_precision": "country",
-   "region": "南美",
-   "lat": -9.2,
-   "lon": -75.0,
-   "title_zh": "在秘鲁，洪水冲走殡葬车辆，家属紧急赶往现场抢救棺椁",
-   "summary_zh": "在秘鲁北部的坦博格兰德，亲属与邻居们不得不涉过齐腰深的洪水，前往取回棺椁",
-   "place_zh": "秘鲁"
   },
   {
    "id": "cd9897ef1d4f94dc",
@@ -8859,7 +9020,7 @@
    "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
    "summary": "Ukraine says Russian strikes kill at least 6 people during a New Year ceasefire, as both sides accuse each other of breaching the truce thousands of times.",
    "source": "CBS News",
-   "channel": "Main",
+   "channel": "World",
    "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
    "published_at": "2027-01-01T12:26:21Z",
    "category": "冲突",
@@ -9100,6 +9261,26 @@
    "title_zh": "英国禁止向2008年之后出生的人销售香烟及烟草制品",
    "summary_zh": "英国禁止向2008年之后出生的人销售香烟及烟草制品",
    "place_zh": "印度，新德里"
+  },
+  {
+   "id": "3623be20ebfc5a3e",
+   "title": "The tour guides who open the UN’s doors to the world",
+   "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all ",
+   "source": "UN News",
+   "channel": "All",
+   "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+   "published_at": "2027-01-01T12:00:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "那些为世界开启联合国大门的导游",
+   "summary_zh": "1962年，一位前往联合国总部参观的访客雷从纽约寄出一张明信片给马萨诸塞州的弗雷迪·哈林顿，信中写道：“这里是联合国——来自世界各地的人们齐聚于此，共同维护和平，并为需要帮助的儿童及其他人士带来福祉，无论他们身处何方",
+   "place_zh": "美国纽约"
   },
   {
    "id": "2d24d5505f684734",
@@ -10525,26 +10706,6 @@
    "place_zh": "柬埔寨"
   },
   {
-   "id": "8d171fafa7ac9e46",
-   "title": "What's open and closed on New Year's Day 2027?",
-   "summary": "Most retailers will keep their doors open, but banks and post offices are closed. Here's what to know.",
-   "source": "CBS News",
-   "channel": "Main",
-   "url": "https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/",
-   "published_at": "2027-01-01T10:00:19Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "2027 年元旦哪些营业和休息？",
-   "summary_zh": "大多数零售商将继续营业，但银行和邮局将关闭。以下是需要了解的内容。",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "04e3ec1ffb90c1da",
    "title": "Why China’s air force has turned to Russia to ease its tanker shortage",
    "summary": "China’s reported purchase of Russian Il-78MK-90A aerial refuelling tankers could help the People’s Liberation Army address a tanker shortage as it seeks to extend its operational reach, according to military analysts. Defence publication Janes reported last week that the PLA Air ",
@@ -11221,26 +11382,6 @@
    "title_zh": "印度尼西亚中苏拉威西省突发洪灾，4人死亡，14人失踪",
    "summary_zh": "雅加达——突发洪灾侵袭印度尼西亚中苏拉威西省的多个村庄，已造成4人死亡，14人失踪。  ...",
    "place_zh": "印度尼西亚"
-  },
-  {
-   "id": "2946ec8f04cb04c9",
-   "title": "Fireworks are banned across most of Australia most of the time. So why are people still dying?",
-   "summary": "Man dies in Queensland on New Year’s Eve after what is believed to be homemade firework exploded Get our breaking news email , free app or daily news podcast As Australia prepared to count down to 2027, illegal fireworks were being assembled in back yards around the country. A Qu",
-   "source": "The Guardian",
-   "channel": "Australia",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/queensland-police-investigating-if-homemade-firework-killed-man-in-new-years-eve-explosion",
-   "published_at": "2027-01-01T08:51:44Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Australia",
-   "place_precision": "country",
-   "region": "大洋洲",
-   "lat": -25.3,
-   "lon": 133.8,
-   "title_zh": "在澳大利亚大部分地区，烟花在大多数时段均被禁止使用。那么，为何仍有人因此丧生？",
-   "summary_zh": "昆士兰州一名男子于除夕夜身亡；据信，一处自制烟花装置发生爆炸。订阅我们的突发新闻电子邮件服务、免费应用或每日新闻播客。当澳大利亚准备倒计时迎接2027年之际，全国各地的后院里正有人非法组装烟花。A Qu",
-   "place_zh": "澳大利亚"
   },
   {
    "id": "99d5c2e38b6b48b9",
@@ -13494,7 +13635,7 @@
    "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
    "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near ",
    "source": "The Guardian",
-   "channel": "World",
+   "channel": "Australia",
    "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
    "published_at": "2027-01-01T04:49:47Z",
    "category": "政治",
@@ -14727,22 +14868,22 @@
   },
   {
    "id": "5c2a08e289407159",
-   "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
-   "summary": "President Donald Trump said there was “nothing imminent” planned when asked about the possibility of fresh US strikes on Iran, amid heightened fears of a new round of fighting in the Middle East.",
+   "title": "Trump Is Considering More Strikes on Iran and Cuba, Reports Say",
+   "summary": "President Donald Trump is weighing airstrikes on Iran and a second round of military action against Cuba, according to news reports, with escalating US rhetoric stoking fears of renewed hostilities.",
    "source": "Bloomberg",
    "channel": "Politics",
    "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
    "published_at": "2027-01-01T02:21:49Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
    "place": "Washington, USA",
    "place_precision": "city",
    "region": "北美",
    "lat": 38.9,
    "lon": -77.0,
-   "title_zh": "特朗普表示，针对伊朗的行动尚未有迫在眉睫的计划；与此同时，外界对可能再次发动打击行动表示担忧",
-   "summary_zh": "唐纳德·特朗普总统在被问及美国是否可能对伊朗发动新一轮打击时表示，目前“尚未有任何迫在眉睫的计划”。与此同时，人们对中东地区可能再度爆发战斗的担忧正日益加剧。",
+   "title_zh": "据媒体报道，特朗普正考虑对伊朗和古巴发动更多次打击行动",
+   "summary_zh": "据新闻报道，总统唐纳德·特朗普正在考虑对伊朗发动空袭，并对古巴采取第二轮军事行动。美国方面的言论日益强硬，正加剧人们对冲突可能再度升级的担忧。",
    "place_zh": "美国华盛顿"
   },
   {
@@ -16228,8 +16369,7 @@
    "lat": 40.7,
    "lon": -74.0,
    "also_sources": [
-    "The Guardian",
-    "Bloomberg"
+    "The Guardian"
    ],
    "title_zh": "特朗普任命环保署署长李·泽尔丁暂代美国驻联合国大使",
    "summary_zh": "在迈克·沃尔茨转任白宫职务后，特朗普已任命环保署署长李·泽尔丁暂代美国驻联合国大使。",
@@ -16939,26 +17079,6 @@
    "place_zh": "马来西亚"
   },
   {
-   "id": "ba7e470fdb9181e0",
-   "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
-   "summary": "President Donald Trump announced a plan to offer lower tariff rates for global auto manufacturers that build new plants in the US.",
-   "source": "Bloomberg",
-   "channel": "Politics",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production",
-   "published_at": "2026-12-31T22:13:08Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "特朗普为扩大美国本土生产规模的汽车企业下调汽车关税税率",
-   "summary_zh": "唐纳德·特朗普总统宣布了一项计划：为在美新建工厂的全球汽车制造商提供较低的关税税率。",
-   "place_zh": "美国华盛顿"
-  },
-  {
    "id": "3b0d62f4fd2ed0e9",
    "title": "Rep.-elect Mark Teixeira ‘not picking sides’ in MLB lockout",
    "summary": "Rep.-elect Mark Teixeira (R-Texas) said he’s “not picking sides” in the MLB lockout, with the former MLB player adding that Congress should not get involved with negotiations over a new contract almost a month after the league’s collective bargaining agreement expired. Teixeira t",
@@ -17463,6 +17583,9 @@
    "region": "北美",
    "lat": 40.7,
    "lon": -74.0,
+   "also_sources": [
+    "Bloomberg"
+   ],
    "title_zh": "特朗普任命泽尔丁兼任联合国特使，同时继续担任环保署职务",
    "summary_zh": "特朗普总统周四宣布，除担任环境保护署署长外，李·泽尔丁还将出任美国驻联合国特使。特朗普表示：“我很高兴宣布，李·泽尔丁在继续担任环境保护署署长的同时，",
    "place_zh": "美国纽约"
@@ -17523,9 +17646,6 @@
    "region": "欧洲",
    "lat": 46.6,
    "lon": 2.5,
-   "also_sources": [
-    "The Straits Times"
-   ],
    "title_zh": "法国总统马克龙在最新一次新年致辞中为自己的执政表现辩护：“历史将作出评判”",
    "summary_zh": "法国总统埃马纽埃尔·马克龙周四表示，历史将评判他的总统任期。他在最后一次新年致辞中回顾了过去十年：这一时期既有若干胜利，也遭遇了更多挫折。马克龙在向法国民众发表的第十次、也是最后一次新年致辞中表示：“时光会流逝，历史将作出评判。”",
    "place_zh": "法国"
@@ -17589,6 +17709,26 @@
    "title_zh": "古巴民众在哈瓦那向BBC表示，他们希望生活得到改善，但对美国的打击行动是否能带来帮助表示怀疑",
    "summary_zh": "在美国对古巴发动空袭之后，岛上的民众正担忧未来可能面临怎样的局面。",
    "place_zh": "古巴哈瓦那"
+  },
+  {
+   "id": "812cfb0ad4d0416b",
+   "title": "33+ products in 2026 that shocked our editors with how good they are",
+   "summary": "Our editors rounded up the products that were shockingly good in 2026, including Topicals Dark Spot Patches, Skims PJs and HigherDose’s Red Light Hat.",
+   "source": "NBC News",
+   "channel": "News",
+   "url": "https://www.nbcnews.com/select/shopping/editors-unexpected-favorites-2026-rcna617254",
+   "published_at": "2026-12-31T21:11:47Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "New York, USA",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 40.7,
+   "lon": -74.0,
+   "title_zh": "2026年的33款以上产品，其卓越品质令我们的编辑们惊叹不已",
+   "summary_zh": "我们的编辑精选了2026年那些令人惊叹地出色的产品，包括Topicals暗斑贴片、Skims睡衣以及HigherDose红光头戴设备。",
+   "place_zh": "美国纽约"
   },
   {
    "id": "c2da7e8639614ff2",
@@ -17871,46 +18011,6 @@
    "place_zh": "阿富汗"
   },
   {
-   "id": "819b73d446590667",
-   "title": "Will Anwar be forced to call an early election?",
-   "summary": "Anwar will want to spend most of 2027 in power to lay the groundwork for a bruising campaign.",
-   "source": "The Straits Times",
-   "channel": "Asia",
-   "url": "https://www.straitstimes.com/asia/se-asia/will-anwar-be-forced-to-call-an-early-election",
-   "published_at": "2026-12-31T21:00:00Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Singapore",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 1.35,
-   "lon": 103.8,
-   "title_zh": "安瓦尔是否将被迫提前举行选举？",
-   "summary_zh": "安瓦尔将希望在2027年的大部分时间内继续执政，为一场激烈激烈的竞选活动奠定基础。",
-   "place_zh": "新加坡"
-  },
-  {
-   "id": "4c403ceea772f0b4",
-   "title": "Why Jakarta’s stadium shows are drawing regional fans",
-   "summary": "The Indonesian capital is turning into a music lover's paradise, with top acts choosing to perform there.",
-   "source": "The Straits Times",
-   "channel": "Asia",
-   "url": "https://www.straitstimes.com/asia/se-asia/a-new-year-a-new-concert-destination-jakarta",
-   "published_at": "2026-12-31T21:00:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Indonesia",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": -2.2,
-   "lon": 118.0,
-   "title_zh": "为什么雅加达体育场的演出能吸引整个地区的观众",
-   "summary_zh": "这座印度尼西亚首都正逐渐成为音乐爱好者们的天堂，众多顶尖艺人纷纷选择在此演出。",
-   "place_zh": "印度尼西亚"
-  },
-  {
    "id": "ff0a801db34d64a8",
    "title": "BBC Inside Science",
    "summary": "What does 2027 have in store for science?",
@@ -18029,26 +18129,6 @@
    "title_zh": "弗吉尼亚州是本月第五个宣布进入网络紧急状态的州",
    "summary_zh": "弗吉尼亚州州长阿比盖尔·斯潘伯格在州政府机构接连遭遇网络攻击后宣布进入网络紧急状态。随着人工智能技术大幅增强全球范围内的黑客攻击能力，该州也成为本月第五个动用紧急权力的州。此事的重要性在于：州级及联邦机构已发现自己",
    "place_zh": "美国，弗吉尼亚州"
-  },
-  {
-   "id": "bf53c21187b1d9c5",
-   "title": "Drive for work? IRS mileage deduction increases Jan. 1",
-   "summary": "The IRS is increasing its business mileage rate in 2027 while lowering rates for medical and qualifying moving expenses.",
-   "source": "The Hill",
-   "channel": "News",
-   "url": "https://thehill.com/business/6310307-irs-mileage-deduction-2027-irs-increases/",
-   "published_at": "2026-12-31T20:39:11Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Washington, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 38.9,
-   "lon": -77.0,
-   "title_zh": "因公驾车？美国国税局里程费抵扣标准将于1月1日起上调",
-   "summary_zh": "美国国税局将2027年的商务里程费抵扣标准上调，同时下调医疗费用及符合资格的搬迁费用抵扣标准。",
-   "place_zh": "美国华盛顿"
   },
   {
    "id": "6db08a4931d3634f",
@@ -18569,26 +18649,6 @@
    "title_zh": "在墨西哥城闯红灯，你可能会最终去遛救援犬",
    "summary_zh": "交通违规者也可以通过植树或为学校粉刷墙面来承担相应的处罚，但有些人更喜欢在假期里与狗狗为伴。在墨西哥城闯红灯，你可能会最终成为救援犬的领养者——该报道最初发表于《墨西哥新闻日报》",
    "place_zh": "墨西哥城，墨西哥"
-  },
-  {
-   "id": "1fb20d3a0ca792d4",
-   "title": "Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl",
-   "summary": "Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl",
-   "source": "Hindustan Times",
-   "channel": "World",
-   "url": "https://www.hindustantimes.com/world-news/us-news/hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl-101798743836717.html",
-   "published_at": "2026-12-31T19:03:56Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New Delhi, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 28.6,
-   "lon": 77.2,
-   "title_zh": "匈牙利警方将调查一起致命枪击案中可能存在的种族主义动机；涉事者为一名9岁罗姆族女孩",
-   "summary_zh": "匈牙利警方将调查一起致命枪击案中可能存在的种族主义动机；涉事者为一名9岁罗姆族女孩",
-   "place_zh": "印度，新德里"
   },
   {
    "id": "69cc2286ea695794",
@@ -20457,6 +20517,26 @@
    "place_zh": "澳大利亚"
   },
   {
+   "id": "cf3c46706ecb9e75",
+   "title": "‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows",
+   "summary": "A tiny but essential component known as the “rice of the electronics industry” is set for a tale of two markets in 2027, as growing demand from AI servers offsets a decline in everyday gadgets, according to research firm TrendForce. Global shipment volumes of multilayer ceramic c",
+   "source": "SCMP",
+   "channel": "World",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379974/rice-electronics-faces-mixed-fortunes-2027-ai-server-demand-grows",
+   "published_at": "2026-12-31T13:30:09Z",
+   "category": "科技",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Hong Kong",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 22.3,
+   "lon": 114.2,
+   "title_zh": "随着AI服务器需求增长，“电子行业的米”在2027年将面临迥异的市场前景",
+   "summary_zh": "一种体积微小却至关重要的元件——被称为“电子行业的米”——在2027年或将迎来两极分化的市场格局。据研究机构TrendForce称，AI服务器需求的增长将抵消日常电子设备需求的下滑。多层陶瓷电容器的全球出货量",
+   "place_zh": "香港"
+  },
+  {
    "id": "f8d62c3187ffd1e5",
    "title": "Nike: Just buy it — for less, says Mike Khouw",
    "summary": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
@@ -20617,66 +20697,6 @@
    "place_zh": "土耳其"
   },
   {
-   "id": "d1e1f3ecdb7cf427",
-   "title": "Tour Bus Crash in Turkey Kills at Least 23",
-   "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-   "published_at": "2026-12-31T13:00:22Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Georgia",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 42.3,
-   "lon": 43.7,
-   "title_zh": "土耳其旅游巴士发生车祸，至少23人遇难",
-   "summary_zh": "在冰冻天气条件下，一辆客运巴士冲破护栏，沿积雪覆盖的山坡滚落约50码。该车当时正前往格鲁吉亚，准备迎接新年。",
-   "place_zh": "格鲁吉亚"
-  },
-  {
-   "id": "31492e854a2edf04",
-   "title": "Indonesia in 2026: Historic vice-presidential succession amid sweeping reforms and nature’s fury",
-   "summary": "JAKARTA, Dec 31 — A historic vice-presidential transition capped an eventful 2026 for Indonesia, as South-east Asia’s la...",
-   "source": "Malay Mail",
-   "channel": "World",
-   "url": "https://www.malaymail.com/news/world/2026/12/31/indonesia-in-2026-historic-vice-presidential-succession-amid-sweeping-reforms-and-natures-fury/249107",
-   "published_at": "2026-12-31T13:00:00Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Indonesia",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": -2.2,
-   "lon": 118.0,
-   "title_zh": "2026年的印度尼西亚：在全面改革与自然之力的猛烈冲击之中，副总统职位迎来历史性继任",
-   "summary_zh": "雅加达，12月31日——一场具有历史意义的副总统交接仪式为印度尼西亚2026年这一充满波折的一年画上了句号。作为东南亚……",
-   "place_zh": "印度尼西亚"
-  },
-  {
-   "id": "db0325f10e0d7e7c",
-   "title": "Myanmar in 2026: New president, stalled peace process and economic strain as displacement tops 3.8 million",
-   "summary": "PHNOM PENH, Dec 31 — Myanmar experienced significant political, economic and security developments throughout 2026, alon...",
-   "source": "Malay Mail",
-   "channel": "World",
-   "url": "https://www.malaymail.com/news/world/2026/12/31/myanmar-in-2026-new-president-stalled-peace-process-and-economic-strain-as-displacement-tops-38-million/249111",
-   "published_at": "2026-12-31T13:00:00Z",
-   "category": "政治",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Phnom Penh, Cambodia",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 11.5,
-   "lon": 104.9,
-   "title_zh": "2026年的缅甸：新任总统就职，和平进程陷入停滞，经济压力加剧，流离失所者人数突破380万",
-   "summary_zh": "PHNOM PENH ，12月31日——2026年全年，缅甸经历了显著的政治、经济及安全领域发展，仅此而已  ...",
-   "place_zh": "柬埔寨金边"
-  },
-  {
    "id": "4a42096e803c19aa",
    "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
    "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the",
@@ -20735,27 +20755,13 @@
    "title_zh": "伊朗媒体播放一段视频，画面显示唐纳德·特朗普遭暗杀",
    "summary_zh": "伊朗官方媒体已播放一段视频，画面显示唐纳德·特朗普遭到暗杀。",
    "place_zh": "伊朗"
-  },
-  {
-   "id": "9420cbd9f3cdacad",
-   "title": "Iranian state media publishes AI video of Trump being assassinated",
-   "summary": "Iranian state media published a video on ⁠Wednesday showing US ⁠President Donald Trump being assassinated ⁠by a figure resembling an Iranian military man, the latest Iranian video threatening Trump or his family. The video shows a masked figure resembling a member of the Iranian ",
-   "source": "SCMP",
-   "channel": "World",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3379869/iranian-state-media-publishes-video-threatening-trump-shooting",
-   "published_at": "2026-12-30T22:09:22Z",
-   "category": "科技",
-   "importance": 5,
-   "expiry_minutes": 1440,
-   "place": "Iran",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 32.4,
-   "lon": 53.7,
-   "title_zh": "伊朗官方媒体发布一段人工智能生成的视频，显示特朗普遭暗杀",
-   "summary_zh": "伊朗官方媒体于周三发布了一段视频，显示美国总统唐纳德·特朗普遭一名外形类似伊朗军人的人物暗杀。这是伊朗方面最新发布的、威胁特朗普或其家人的视频。视频中，一名戴着面具的人物现身，其外貌与伊朗军人相似",
-   "place_zh": "伊朗"
   }
  ],
- "translation_failures": {}
+ "translation_failures": {
+  "16cbf0fb1f6cceee": [
+   1798842278.737719,
+   "karnatakagetsnewchiefjustice",
+   2
+  ]
+ }
 }
