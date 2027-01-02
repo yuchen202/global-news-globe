@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:43:47.774002Z",
+ "generated_at": "2027-01-02T12:03:48.490067Z",
  "sources": [
   {
    "source": "BBC",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "channel": "US",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "source": "The Guardian",
@@ -89,7 +89,7 @@
    "source": "The Guardian",
    "channel": "Business",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "source": "The Guardian",
@@ -137,7 +137,7 @@
    "source": "The New York Times",
    "channel": "Business",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "source": "The New York Times",
@@ -161,7 +161,7 @@
    "source": "The New York Times",
    "channel": "Americas",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "source": "The New York Times",
@@ -227,7 +227,7 @@
    "source": "The Straits Times",
    "channel": "Asia",
    "ok": true,
-   "count": 45
+   "count": 44
   },
   {
    "source": "The Straits Times",
@@ -269,7 +269,7 @@
    "source": "CBS News",
    "channel": "World",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "source": "ABC News",
@@ -281,7 +281,7 @@
    "source": "ABC News",
    "channel": "International",
    "ok": true,
-   "count": 23
+   "count": 16
   },
   {
    "source": "NBC News",
@@ -335,7 +335,7 @@
    "source": "Bloomberg",
    "channel": "Technology",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "source": "Sky News",
@@ -427,7 +427,7 @@
    "source": "UN News",
    "channel": "All",
    "ok": true,
-   "count": 6
+   "count": 1
   },
   {
    "source": "Channel NewsAsia",
@@ -445,7 +445,7 @@
    "source": "Yonhap",
    "channel": "News",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "source": "The Diplomat",
@@ -488,7 +488,7 @@
    "source": "Globe and Mail",
    "channel": "World",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "source": "National Post",
@@ -518,7 +518,7 @@
    "source": "Wired",
    "channel": "News",
    "ok": true,
-   "count": 44
+   "count": 43
   },
   {
    "source": "OilPrice",
@@ -565,8 +565,8 @@
   },
   {
    "name": "比特币",
-   "price": 47127.56,
-   "change_pct": -1.89
+   "price": 47091.68,
+   "change_pct": -1.96
   }
  ],
  "items": [
@@ -577,7 +577,7 @@
    "source": "ABC News",
    "channel": "Top",
    "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-   "published_at": "2027-01-02T11:41:59Z",
+   "published_at": "2027-01-02T12:00:53Z",
    "category": "社会",
    "importance": 2,
    "expiry_minutes": 240,
@@ -591,13 +591,93 @@
    "place_zh": "以色列"
   },
   {
+   "id": "b482e2dd22c05531",
+   "title": "US pressure in South China Sea will not ease despite Cuba strikes, leading scholar says",
+   "summary": "Beijing is likely to face continued US pressure in the South China Sea even in the wake of the American attack on Cuba, according to a prominent Chinese maritime scholar. Wu Shicun, chairman of the Huayang Centre for Maritime Cooperation and Ocean Governance, said Beijing also fa",
+   "source": "SCMP",
+   "channel": "China",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3380119/us-pressure-south-china-sea-will-not-ease-despite-cuba-strikes-leading-scholar-says",
+   "published_at": "2027-01-02T12:00:10Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "South China Sea",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 14.0,
+   "lon": 114.0,
+   "title_zh": "一位权威学者表示，尽管美国对古巴发动打击，但其在南海的施压态势不会减弱",
+   "summary_zh": "一位知名中国海事学者指出，即便在美国对古巴发动攻击之后，北京仍可能继续面临美国在南海的施压。华阳海事合作与海洋治理中心主席吴世存表示，北京也已采取",
+   "place_zh": "南海"
+  },
+  {
+   "id": "a554b30ca7bc938a",
+   "title": "The 200-Jet Assault That Put Iran's Missile Infrastructure In The Crosshairs",
+   "summary": "The United States and Israel launched fresh strikes on Iran on January 2. The Israel Defence Forces (IDF) said more than 200 of its aircraft hit missile launch sites, ballistic missile arrays, air defence systems and command centres in western and central Iran.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/us-israel-iran-war-eisenkot-donald-trump-200-jets-hundreds-of-bombs-and-a-relentless-israeli-assault-on-iran-12541944#publisher=newsstand",
+   "published_at": "2027-01-02T11:59:07Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "summary_zh": "美国与以色列于1月2日对伊朗发动了新一轮打击。以色列国防军表示，其200多架战机袭击了伊朗中西部地区的导弹发射场、弹道导弹阵列、防空系统及指挥中心。",
+   "title_zh": "200架战机发起的空袭：伊朗导弹基础设施成为打击目标",
+   "place_zh": "美国"
+  },
+  {
+   "id": "081a550bbe3a14e1",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "source": "BBC",
+   "channel": "Politics",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-02T11:58:49Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United Kingdom",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 54.0,
+   "lon": -2.5,
+   "title_zh": "10号府表示，伯纳姆在与特朗普的通话中呼吁寻求对伊朗采取打击行动的替代方案",
+   "summary_zh": "BBC新闻获悉，美国于周五晚间发动的打击行动并未使用英国基地。",
+   "place_zh": "英国"
+  },
+  {
+   "id": "174387a1479d32a3",
+   "title": "Over 150 Sites: Donald Trump Shares List Of Places Struck In Fresh US-Israeli Attack",
+   "summary": "Major Iranian cities, such as Isfahan, Bandar Abbas, Mashhad and Tehran, were targeted by US strikes on Saturday.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/isfahan-to-tehran-donald-trump-shares-list-of-iranian-locations-us-has-struck-12542075#publisher=newsstand",
+   "published_at": "2027-01-02T11:58:32Z",
+   "category": "市场",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "150余处地点：唐纳德·特朗普公布遭美国与以色列联合袭击的地点清单",
+   "summary_zh": "伊朗主要城市，如伊斯法罕、巴丹阿巴斯、马什哈德和德黑兰，均成为周六美国空袭的目标。",
+   "place_zh": "以色列"
+  },
+  {
    "id": "97cd2753d9ee0996",
    "title": "U.S., Israel resume major attacks on Iran after 10 months of war",
    "summary": "President Trump says declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
    "source": "CBS News",
    "channel": "Main",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-   "published_at": "2027-01-02T11:40:54Z",
+   "published_at": "2027-01-02T11:58:23Z",
    "category": "冲突",
    "importance": 2,
    "expiry_minutes": 240,
@@ -611,33 +691,13 @@
    "place_zh": "以色列"
   },
   {
-   "id": "5c53ad617ab1bd1a",
-   "title": "U.S.-Israel strikes on Iran LIVE updates: Three members of Iran's Guards killed in strikes; PM Modi says ready to contribute to peace efforts",
-   "summary": "Israel says it targeted Iran's Supreme Leader Mojtaba Khamenei in Mashhad strike; his fate remains unclear",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
-   "published_at": "2027-01-02T11:39:52Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "title_zh": "美以对伊朗发动的打击行动——实时更新：空袭中伊朗卫队三名成员丧生；莫迪总理表示已准备好为和平努力作出贡献",
-   "summary_zh": "以色列称在马什哈德空袭中锁定伊朗最高领袖莫贾塔巴·哈梅内伊；其下落仍不明",
-   "place_zh": "以色列"
-  },
-  {
    "id": "aae4ecd1986c7b92",
    "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
    "summary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
    "source": "The New York Times",
    "channel": "World",
    "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-   "published_at": "2027-01-02T11:39:07Z",
+   "published_at": "2027-01-02T11:56:18Z",
    "category": "冲突",
    "importance": 3,
    "expiry_minutes": 360,
@@ -649,6 +709,229 @@
    "title_zh": "最新动态：伊朗在中东地区发射导弹，以报复美国与以色列的打击行动",
    "summary_zh": "美以联合作战规模空前，使该地区再度陷入不确定性之中，且目前尚无明确的行动终点。特朗普总统尚未明确阐述其战争目标；他仅向《纽约时报》表示，自己希望取得“胜利”。",
    "place_zh": "美国纽约"
+  },
+  {
+   "id": "601c219cbc576e8e",
+   "title": "What sites have been targeted by the U.S., Israel and Iran?",
+   "summary": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
+   "source": "The New York Times",
+   "channel": "World",
+   "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "published_at": "2027-01-02T11:56:17Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "哪些网站已成为美国、以色列和伊朗的攻击目标？",
+   "summary_zh": "在美国和以色列对伊朗发动猛烈袭击后，德黑兰表示对该地区的美国军事目标发动了报复性打击。至少有六个国家报告称有导弹袭击。",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "d44d271285c69c69",
+   "title": "NH-65 in Telangana | Daily traffic of 50,000 passenger car units surges 2 lakh-3 lakh during festive period",
+   "summary": "Telangana Roads and Buildings Minister Komatireddy seeks toll waiver on NH-65 during Sankranti",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/telangana/komatireddy-seeks-toll-waiver-on-nh-65-during-sankranti/article71881047.ece",
+   "published_at": "2027-01-02T11:55:56Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Telangana, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 18.1,
+   "lon": 79.0,
+   "title_zh": "泰兰加纳邦NH-65公路 | 节日期间日均客用车流量激增20万至30万辆",
+   "summary_zh": "泰兰加纳邦道路与建筑部长科马蒂雷迪呼吁，在桑克兰蒂节期间免除NH-65公路的通行费",
+   "place_zh": "印度特伦甘纳邦"
+  },
+  {
+   "id": "2d81e45791dfa708",
+   "title": "Aparna pushes boundaries of Telugu avadhanam",
+   "summary": "Sahasravadhanam showcases her command of classical metres and spontaneous poetry",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/aparna-pushes-boundaries-of-telugu-avadhanam/article71882758.ece",
+   "published_at": "2027-01-02T11:55:29Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Chennai, India",
+   "place_precision": "source",
+   "region": "全球",
+   "lat": 13.1,
+   "lon": 80.3,
+   "title_zh": "阿帕尔娜拓展泰卢固语诗歌创作的边界",
+   "summary_zh": "《萨哈斯拉瓦达汉姆》展现了她对古典诗律的娴熟驾驭，以及即兴创作诗歌的能力",
+   "place_zh": "印度钦奈"
+  },
+  {
+   "id": "1f05b742866b512b",
+   "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+   "summary": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+   "source": "Al Jazeera",
+   "channel": "All",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+   "published_at": "2027-01-02T11:54:55Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Qatar",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 25.3,
+   "lon": 51.2,
+   "title_zh": "国家紧急警报中断了半岛电视台在卡塔尔的广播",
+   "summary_zh": "在多哈的半岛电视台新闻编辑室内，手机突然响起国家紧急警报。",
+   "place_zh": "卡塔尔"
+  },
+  {
+   "id": "09cdfdd34792b7e7",
+   "title": "Kolkata Metro's Orange Line services to remain suspended for five days from January 4",
+   "summary": "“The suspension of services is necessary to conduct safety trials and other related activities ahead of the commissioning of the new stretch,” the Metro Railway Kolkata statement said",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/cities/kolkata/kolkata-metros-orange-line-services-to-remain-suspended-for-five-days-from-january-4/article71883311.ece",
+   "published_at": "2027-01-02T11:52:27Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Kolkata, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 22.6,
+   "lon": 88.4,
+   "title_zh": "加尔各答地铁橙线服务将自1月4日起暂停运行，持续五天",
+   "summary_zh": "加尔各答地铁铁路公司发布的声明称：“暂停服务是必要的，以便在新路段投入运营前开展安全测试及其他相关活动。”",
+   "place_zh": "加尔各答，印度"
+  },
+  {
+   "id": "5c53ad617ab1bd1a",
+   "title": "U.S.-Israel strikes on Iran LIVE updates: Iran state television says Natanz nuclear site under attack; nearly 100 people killed in Iran",
+   "summary": "Israel says it targeted Iran's Supreme Leader Mojtaba Khamenei in Mashhad strike; his fate remains unclear",
+   "source": "The Hindu",
+   "channel": "International",
+   "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+   "published_at": "2027-01-02T11:51:21Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "summary_zh": "以色列称在马什哈德空袭中锁定伊朗最高领袖莫贾塔巴·哈梅内伊；其下落仍不明",
+   "title_zh": "美以对伊朗发动空袭　实时更新：伊朗国家电视台称纳坦兹核设施遭袭击；伊朗境内近100人丧生",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "8118cd9acd26e410",
+   "title": "US attacks Iran live updates: Trump orders military strikes on Tehran; mother of all bombs used; Israel targets Ayatollah Khamenei; Dozens killed across Iraq, Iran, UAE; Iran threatens gulf oil ports",
+   "summary": "Renewed attacks on Iran come days after US President Donald Trump authorised strikes on Cuba. Follow our rolling coverage.",
+   "source": "SMH",
+   "channel": "World",
+   "url": "https://www.smh.com.au/world/middle-east/us-attacks-iran-live-updates-trump-orders-new-strikes-on-tehran-20270102-p61pie.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+   "published_at": "2027-01-02T11:50:21Z",
+   "category": "政治",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "美国对伊朗发动攻击最新动态：特朗普下令对德黑兰实施军事打击；使用了“最强大的炸弹”；以色列锁定哈梅内伊大阿亚图拉为打击目标；伊拉克、伊朗和阿联酋多地数十人丧生；伊朗威胁要攻击海湾地区石油港口",
+   "summary_zh": "美国对伊朗的袭击再度展开，此前仅数日，美国总统唐纳德·特朗普已授权对古巴实施打击。请持续关注我们的动态报道。",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "a8c6f95bc28c2387",
+   "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+   "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection in European markets? What happened duri",
+   "source": "The Hindu",
+   "channel": "International",
+   "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+   "published_at": "2027-01-02T11:46:30Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "India",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 21.1,
+   "lon": 78.4,
+   "title_zh": "在欧盟贸易谈判期间，为何GI修正案法案成为焦点？｜解析",
+   "summary_zh": "地理标志保护什么？1999年《地理标志法》拟议作出的主要修订有哪些？该法案为何对印度—欧盟地理标志谈判具有重要意义？印度将如何承认并保护欧洲地理标志？印度的地理标志如何在欧洲市场获得保护？期间发生了什么……",
+   "place_zh": "印度"
+  },
+  {
+   "id": "a05f8a1426004d2f",
+   "title": "Iranian Embassy in Delhi rejects U.S. claims of attack plots targeting India, other countries as ‘propaganda’",
+   "summary": "The statement came following a declassified U.S. intelligence document with a map showing India among countries where alleged Iranian operations were “disrupted since 2020”",
+   "source": "The Hindu",
+   "channel": "International",
+   "url": "https://www.thehindu.com/news/national/iranian-embassy-in-delhi-rejects-us-claims-of-attack-plots-targeting-india-other-countries/article71883270.ece",
+   "published_at": "2027-01-02T11:45:31Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Iran",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 32.4,
+   "lon": 53.7,
+   "title_zh": "伊朗驻德里大使馆驳斥美国关于存在针对印度及其他国家的袭击阴谋的指控，称此类说法属于“宣传伎俩”",
+   "summary_zh": "该声明发布之际，一份已解密的美国情报文件公布；该文件附有一幅地图，显示印度属于那些据称曾遭受伊朗行动、且“自2020年以来其行动已被中断”的国家之列",
+   "place_zh": "伊朗"
+  },
+  {
+   "id": "3bc1d98ee9423b99",
+   "title": "Enrolment in Tamil Nadu govt. schools dropped over four years as private institutions saw a rise",
+   "summary": "State government attributed the drop in enrolment in its schools to declining birth rate",
+   "source": "The Hindu",
+   "channel": "National",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/enrolment-in-tamil-nadu-govt-schools-dropped-over-four-years-as-private-institutions-saw-a-rise/article71883095.ece",
+   "published_at": "2027-01-02T11:43:29Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Tamil Nadu, India",
+   "place_precision": "city",
+   "region": "亚洲",
+   "lat": 11.1,
+   "lon": 78.7,
+   "title_zh": "在过去四年中，泰米尔纳德邦政府学校的学生入学人数下降，而私立学校的入学人数则有所上升。",
+   "summary_zh": "州政府将本州学校入学人数下降归因于出生率的下降。",
+   "place_zh": "印度泰米尔纳德邦"
+  },
+  {
+   "id": "a42cb1ad2396d225",
+   "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+   "summary": "The fresh conflict is another blow for the global aviation industry struggling with its worst crisis since the pandemic following the start of the US-Iran war in February 2026.",
+   "source": "Channel NewsAsia",
+   "channel": "World",
+   "url": "https://www.channelnewsasia.com/world/us-iran-strikes-air-travel-chaos-middle-east-6746746",
+   "published_at": "2027-01-02T11:41:00Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Iran",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 32.4,
+   "lon": 53.7,
+   "also_sources": [
+    "The Straits Times"
+   ],
+   "title_zh": "美伊关系再度紧张后，中东地区的航空旅行混乱局势持续蔓延",
+   "summary_zh": "这场新的冲突再次给全球航空业带来沉重打击；该行业正艰难应对自疫情以来最严重的危机——而这场危机始于2026年2月美伊战争爆发之后。",
+   "place_zh": "伊朗"
   },
   {
    "id": "2f14af4ece244b4d",
@@ -671,9 +954,29 @@
    "place_zh": "美国"
   },
   {
+   "id": "2d379391d967278b",
+   "title": "Iran’s top security official vows retaliation",
+   "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+   "source": "Al Jazeera",
+   "channel": "All",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+   "published_at": "2027-01-02T11:38:43Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "伊朗最高安全官员誓言将采取报复行动",
+   "summary_zh": "“我们将给予他们沉重打击，”伊朗最高安全官员誓言将对美国与以色列的打击行动作出前所未有的回应。",
+   "place_zh": "以色列"
+  },
+  {
    "id": "5e873826575feceb",
    "title": "Iran Strikes Plunge Middle East Into Fresh Turmoil",
-   "summary": "Fresh US and Israeli airstrikes on Iran have plunged the Middle East into fresh turmoil after months of stalled diplomacy. Joumanna Bercetche has the latest. (Source: Bloomberg)",
+   "summary": "Fresh US and Israeli airstrikes on Iran have plunged the Middle East into turmoil after months of stalled diplomacy. Joumanna Bercetche has the latest. (Source: Bloomberg)",
    "source": "Bloomberg",
    "channel": "Markets",
    "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-strikes-plunge-middle-east-into-fresh-turmoil-video",
@@ -687,7 +990,7 @@
    "lat": 31.0,
    "lon": 34.9,
    "title_zh": "伊朗遭袭，中东地区再度陷入动荡",
-   "summary_zh": "在外交斡旋数月停滞不前之后，美国与以色列对伊朗发动的新一轮空袭，使中东地区再度陷入动荡。朱曼娜·贝尔切切带来最新报道。（来源：彭博社）",
+   "summary_zh": "美以对伊朗再次发动空袭，使中东地区陷入动荡；此前数月来外交谈判一直停滞不前。朱曼纳·贝尔切切带来最新报道。（来源：彭博社）",
    "place_zh": "以色列"
   },
   {
@@ -708,6 +1011,26 @@
    "lon": 34.9,
    "title_zh": "重返战争",
    "summary_zh": "美国和以色列对伊朗发动了新一轮打击。以下是需要了解的相关信息。",
+   "place_zh": "以色列"
+  },
+  {
+   "id": "6d369be01af60726",
+   "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+   "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck ",
+   "source": "The Guardian",
+   "channel": "World",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "published_at": "2027-01-02T11:38:04Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "summary_zh": "伊朗声称穆贾塔巴·哈梅内伊尚未死亡，不过目前尚未获得任何独立第三方的确认。完整报道：美国与以色列对伊朗发动空袭。分析：特朗普以疯狂而猛烈的言辞猛烈抨击。截至目前，我们已知的关于此次最新空袭的信息。即将登场的美国参议院多数党领袖查克……",
+   "title_zh": "卫生部称，美以联合空袭伊朗导致至少97人丧生、数百人受伤——实时报道",
    "place_zh": "以色列"
   },
   {
@@ -791,6 +1114,26 @@
    "place_zh": "印度钦奈"
   },
   {
+   "id": "efbd591adfcd4c88",
+   "title": "Ali Khamenei To Saeed Jalili: Key Iranian Figures Killed In Israel-US Blitz",
+   "summary": "From former Supreme Leader Ali Khamenei to Mojtaba's close aide, several prominent Iranian figures have been killed in US-Israeli strikes",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/ali-khamenei-to-ali-larijani-irans-key-figures-killed-since-war-against-us-israel-began-12541899#publisher=newsstand",
+   "published_at": "2027-01-02T11:32:02Z",
+   "category": "社会",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Israel",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 31.0,
+   "lon": 34.9,
+   "title_zh": "阿里·哈梅内伊致赛义德·贾利利：以色列与美国联合空袭中，伊朗多名要人丧生",
+   "summary_zh": "从前最高领袖阿里·哈梅内伊到莫杰塔巴的亲信助手，数位伊朗重要人物已在美以联合空袭中丧生",
+   "place_zh": "以色列"
+  },
+  {
    "id": "a43053d147e3a2c4",
    "title": "Iran retaliates after US, Israel launch new strikes",
    "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.",
@@ -812,6 +1155,26 @@
    "title_zh": "美国与以色列发动新一轮打击后，伊朗展开报复",
    "summary_zh": "伊朗官方媒体报道称，全国各地发生爆炸，德黑兰亦在爆炸之列；与此同时，伊朗与美国之间的紧张局势正不断升级。作为报复，伊朗已向以色列及波斯湾沿岸各国发射导弹。DW还有更多报道。",
    "place_zh": "伊朗"
+  },
+  {
+   "id": "a6add9b7f20d9397",
+   "title": "California woman whose agent forged her signature to cancel home sale must pay first buyers $168,000 after selling house for more",
+   "summary": "",
+   "source": "Times of India",
+   "channel": "World",
+   "url": "https://timesofindia.indiatimes.com/world/us/a-california-womans-agent-forged-her-signature-to-cancel-the-sale-of-her-house-and-she-sold-it-to-other-buyers-for-168000-more-judges-have-now-ruled-that-she-must-pay-that-sum-to-the-first-couple-plus-interest/articleshow/137192762.cms",
+   "published_at": "2027-01-02T11:31:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "California, USA",
+   "place_precision": "city",
+   "region": "北美",
+   "lat": 36.8,
+   "lon": -119.4,
+   "title_zh": "在加利福尼亚州，一名女性的经纪人伪造其签名，以取消房屋销售交易；该女性在房屋售出后，须向首批买家支付16.8万美元。",
+   "summary_zh": "",
+   "place_zh": "美国加利福尼亚州"
   },
   {
    "id": "77736145420b4654",
@@ -909,8 +1272,8 @@
    "region": "中东",
    "lat": 31.0,
    "lon": 34.9,
-   "summary_zh": "伊朗方面报道称，此次袭击导致其前核谈判首席代表身亡；而海湾地区的美国盟友及以色列则表示，正应对伊朗的无人机与导弹袭击。印度一名国民在迪拜遇害：导弹碎片在成功被空中拦截后坠落至一栋建筑上",
    "title_zh": "美以联合空袭再度点燃伊朗战争：截至目前我们已知的情况",
+   "summary_zh": "伊朗方面报道称，此次袭击导致其前核谈判首席代表身亡；而海湾地区的美国盟友及以色列则表示，正应对伊朗的无人机与导弹袭击。印度一名国民在迪拜遇害：导弹碎片在成功被空中拦截后坠落至一栋建筑上",
    "place_zh": "以色列"
   },
   {
@@ -932,26 +1295,6 @@
    "title_zh": "仅凭马克斯一项指标无法衡量学生的才能：部长们",
    "summary_zh": "在贡图尔警察阅兵场举行的“纳拉·洛克什·尤瓦塔兰加姆2027”启动仪式上发表讲话时，他们将这一计划描述为一项机会，让政府学校的学生能够在学术之外展现自身能力。",
    "place_zh": "印度钦奈"
-  },
-  {
-   "id": "6d369be01af60726",
-   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
-   "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck ",
-   "source": "The Guardian",
-   "channel": "World",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "published_at": "2027-01-02T11:25:37Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "title_zh": "特朗普表示，随着美国和以色列发起一波攻势，伊朗最高领袖死亡的概率为“五五开”——实时报道",
-   "summary_zh": "伊朗声称穆贾塔巴·哈梅内伊尚未死亡，不过目前尚未获得任何独立第三方的确认。完整报道：美国与以色列对伊朗发动空袭。分析：特朗普以疯狂而猛烈的言辞猛烈抨击。截至目前，我们已知的关于此次最新空袭的信息。即将登场的美国参议院多数党领袖查克……",
-   "place_zh": "以色列"
   },
   {
    "id": "5dcd2a58903e4b6d",
@@ -994,26 +1337,6 @@
    "place_zh": "以色列"
   },
   {
-   "id": "a05f8a1426004d2f",
-   "title": "Iranian Embassy in Delhi rejects U.S. claims of attack plots targeting India, other countries as ‘propaganda’",
-   "summary": "The statement came following a declassified U.S. intelligence document with a map showing India among countries where alleged Iranian operations were “disrupted since 2020”",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/national/iranian-embassy-in-delhi-rejects-us-claims-of-attack-plots-targeting-india-other-countries/article71883270.ece",
-   "published_at": "2027-01-02T11:22:12Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Iran",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 32.4,
-   "lon": 53.7,
-   "title_zh": "伊朗驻德里大使馆驳斥美国关于存在针对印度及其他国家的袭击阴谋的指控，称此类说法属于“宣传伎俩”",
-   "summary_zh": "该声明发布之际，一份已解密的美国情报文件公布；该文件附有一幅地图，显示印度属于那些据称曾遭受伊朗行动、且“自2020年以来其行动已被中断”的国家之列",
-   "place_zh": "伊朗"
-  },
-  {
    "id": "eee14c2499aa8a4a",
    "title": "Storm Eric brings snow and ice for parts of the UK",
    "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
@@ -1054,6 +1377,46 @@
    "place_zh": "以色列"
   },
   {
+   "id": "790c2b9c074f1a9f",
+   "title": "US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks",
+   "summary": "Air raid sirens rang throughout the night in Israel and across the Gulf region as Iran retaliated, with one person killed in Dubai by the debris of an intercepted projectile, as the US-Israeli conflict with Iran continued to be felt well beyond their borders.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand",
+   "published_at": "2027-01-02T11:19:46Z",
+   "category": "冲突",
+   "importance": 3,
+   "expiry_minutes": 360,
+   "place": "Saudi Arabia",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 24.6,
+   "lon": 45.1,
+   "title_zh": "伊朗无人机袭击后，美国驻伊拉克和沙特阿拉伯大使馆发生火灾",
+   "summary_zh": "以色列全境及整个海湾地区在整个夜间持续响起空袭警报；伊朗随即展开报复行动。在迪拜，一名人员因被拦截的弹道飞行器碎片击中而丧生。与此同时，美以与伊朗之间的冲突影响已远远超出两国边境，持续显现。",
+   "place_zh": "沙特阿拉伯"
+  },
+  {
+   "id": "265a6f7bd09b58fe",
+   "title": "US, Israel-Iran War Live Updates: Israel Defence Forces Say They Have Struck Iran's Nuclear Site At Natanz",
+   "summary": "US, Israel Strikes On Iran LIVE Updates: Iranian state media also reported explosions across the country, including in the capital, Tehran, amid heightened tensions between Iran and the US.",
+   "source": "NDTV",
+   "channel": "World",
+   "url": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168#publisher=newsstand",
+   "published_at": "2027-01-02T11:18:09Z",
+   "category": "冲突",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Iran",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 32.4,
+   "lon": 53.7,
+   "summary_zh": "美以对伊朗发动打击行动实时动态：伊朗官方媒体也报道称，全国各地发生爆炸，首都德黑兰亦在内；此时伊朗与美国之间的紧张局势正进一步升级。",
+   "title_zh": "美国、以色列与伊朗战争实时动态：以色列国防军表示，已对纳坦兹的伊朗核设施发动打击",
+   "place_zh": "伊朗"
+  },
+  {
    "id": "08d8feb3cb5ebe44",
    "title": "UAE announces distance learning in schools, colleges from January 4 amid missile threats",
    "summary": "Distance learning will begin across UAE nurseries, public and private schools, and higher education institutions on January 4, 2027.",
@@ -1072,26 +1435,6 @@
    "title_zh": "阿联酋宣布：在导弹威胁背景下，学校及高等院校将于1月4日起实施远程教学",
    "summary_zh": "远程教学将于2027年1月4日在阿联酋所有托儿所、公立及私立学校以及高等教育机构全面启动。",
    "place_zh": "印度，新德里"
-  },
-  {
-   "id": "601c219cbc576e8e",
-   "title": "What sites have been targeted by the U.S., Israel and Iran?",
-   "summary": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
-   "source": "The New York Times",
-   "channel": "World",
-   "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-   "published_at": "2027-01-02T11:16:41Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "title_zh": "哪些网站已成为美国、以色列和伊朗的攻击目标？",
-   "summary_zh": "在美国和以色列对伊朗发动猛烈袭击后，德黑兰表示对该地区的美国军事目标发动了报复性打击。至少有六个国家报告称有导弹袭击。",
-   "place_zh": "以色列"
   },
   {
    "id": "4d8add0b816fa725",
@@ -1158,7 +1501,7 @@
   },
   {
    "id": "52f540c9de307ab2",
-   "title": "US and Israel launch fresh attacks on Iran",
+   "title": "How fresh attacks on Iran by US and Israel have unfolded",
    "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
    "source": "BBC",
    "channel": "World",
@@ -1172,11 +1515,8 @@
    "region": "中东",
    "lat": 24.6,
    "lon": 45.1,
-   "also_sources": [
-    "NBC News"
-   ],
-   "title_zh": "美国与以色列对伊朗发动新一轮袭击",
    "summary_zh": "这些袭击引发了海湾地区新一轮敌对行动：迪拜、卡塔尔、巴林和沙特阿拉伯均传出爆炸声；而以色列、约旦和科威特则表示，正对导弹威胁作出回应。",
+   "title_zh": "美国与以色列对伊朗的最新一轮攻势是如何展开的",
    "place_zh": "沙特阿拉伯"
   },
   {
@@ -1262,12 +1602,12 @@
   {
    "id": "2da9d06965982414",
    "title": "‘Setback to diplomacy’: Pakistan condemns US-Israel strikes on Iran, retaliatory attacks on Gulf nations",
-   "summary": "‘Setback to diplomacy’: Pakistan condemns US-Israel strikes on Iran, retaliatory attacks on Gulf nations",
+   "summary": "Condemning attacks against the Islamic Republic of Iran, Pakistan said they “undermine the ongoing diplomatic efforts for peace and stability in the region”.",
    "source": "Hindustan Times",
    "channel": "World",
    "url": "https://www.hindustantimes.com/world-news/setback-to-diplomacy-pakistan-condemns-us-israel-strikes-on-iran-retaliatory-attacks-on-gulf-nations-101798887902911.html",
    "published_at": "2027-01-02T11:06:25Z",
-   "category": "社会",
+   "category": "政治",
    "importance": 2,
    "expiry_minutes": 240,
    "place": "Pakistan",
@@ -1276,7 +1616,7 @@
    "lat": 30.4,
    "lon": 69.3,
    "title_zh": "“外交进程遭遇挫折”：巴基斯坦谴责美国与以色列对伊朗发动的打击行动，以及对海湾国家的报复性袭击",
-   "summary_zh": "“外交进程遭遇挫折”：巴基斯坦谴责美国与以色列对伊朗发动的打击行动，以及对海湾国家的报复性袭击",
+   "summary_zh": "巴基斯坦谴责针对伊朗伊斯兰共和国的袭击，并表示此类袭击“会破坏当前为实现地区和平与稳定而开展的外交努力”。",
    "place_zh": "巴基斯坦"
   },
   {
@@ -1435,8 +1775,8 @@
    "region": "中东",
    "lat": 24.6,
    "lon": 45.1,
-   "summary_zh": "FlightRadar24的时间延时影像显示，在飞机向以色列领空移动之前，卡塔尔和沙特阿拉伯上空曾出现密集的美国空军飞行活动。",
    "title_zh": "延时视频记录了导弹交火恢复后美国空军在西亚空域的飞行情况",
+   "summary_zh": "FlightRadar24的时间延时影像显示，在飞机向以色列领空移动之前，卡塔尔和沙特阿拉伯上空曾出现密集的美国空军飞行活动。",
    "place_zh": "沙特阿拉伯"
   },
   {
@@ -1726,29 +2066,9 @@
    "place_zh": "美国"
   },
   {
-   "id": "a554b30ca7bc938a",
-   "title": "200 Jets, Hundreds Of Bombs And A Relentless Israeli Assault On Iran",
-   "summary": "The United States and Israel launched fresh strikes on Iran on January 2. The Israel Defence Forces (IDF) said more than 200 of its aircraft hit missile launch sites, ballistic missile arrays, air defence systems and command centres in western and central Iran.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/us-israel-iran-war-eisenkot-donald-trump-200-jets-hundreds-of-bombs-and-a-relentless-israeli-assault-on-iran-12541944#publisher=newsstand",
-   "published_at": "2027-01-02T10:54:17Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "United States",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 39.8,
-   "lon": -98.6,
-   "title_zh": "200架战机、数百枚炸弹，以及以色列对伊朗持续不断的猛烈打击",
-   "summary_zh": "美国与以色列于1月2日对伊朗发动了新一轮打击。以色列国防军表示，其200多架战机袭击了伊朗中西部地区的导弹发射场、弹道导弹阵列、防空系统及指挥中心。",
-   "place_zh": "美国"
-  },
-  {
    "id": "928ae0963be4f417",
    "title": "Middle East conflict could tip world closer to recession, economist warns",
-   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
+   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
    "source": "BBC",
    "channel": "Business",
    "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
@@ -1762,7 +2082,7 @@
    "lat": 31.0,
    "lon": 34.9,
    "title_zh": "经济学家警告：中东冲突可能使世界更接近经济衰退",
-   "summary_zh": "穆罕默德·埃尔埃里安教授表示，若美、以、伊朗之间的最新一轮紧张局势升级持续下去，能源成本上升与抵押贷款利率上升将“几乎不可避免”",
+   "summary_zh": "莫哈梅德·埃尔埃里安教授表示，如果美、以、伊之间的最新一轮紧张局势升级持续下去，能源成本上升和抵押贷款利率上升将“几乎不可避免”。",
    "place_zh": "以色列"
   },
   {
@@ -2712,26 +3032,6 @@
    "place_zh": "中国"
   },
   {
-   "id": "8118cd9acd26e410",
-   "title": "US attacks Iran live updates: Trump orders military strikes on Tehran; mother of all bombs used; Israel targets Ayatollah Khamenei; Dozens killed across Iraq, Iran, UAE; Iran threatens gulf oil ports",
-   "summary": "Renewed attacks on Iran come days after US President Donald Trump authorised strikes on Cuba. Follow our rolling coverage.",
-   "source": "SMH",
-   "channel": "World",
-   "url": "https://www.smh.com.au/world/middle-east/us-attacks-iran-live-updates-trump-orders-new-strikes-on-tehran-20270102-p61pie.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-   "published_at": "2027-01-02T10:03:57Z",
-   "category": "政治",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "title_zh": "美国对伊朗发动攻击最新动态：特朗普下令对德黑兰实施军事打击；使用了“最强大的炸弹”；以色列锁定哈梅内伊大阿亚图拉为打击目标；伊拉克、伊朗和阿联酋多地数十人丧生；伊朗威胁要攻击海湾地区石油港口",
-   "summary_zh": "美国对伊朗的袭击再度展开，此前仅数日，美国总统唐纳德·特朗普已授权对古巴实施打击。请持续关注我们的动态报道。",
-   "place_zh": "以色列"
-  },
-  {
    "id": "8fe851ecbe86f54f",
    "title": "Vizianagaram Corporation secures first place in State in Swachh Survekshan",
    "summary": "NOTE: PHOTOS WILL FOLLOW THE REPORT",
@@ -2750,26 +3050,6 @@
    "title_zh": "维齐亚纳加拉姆公司在全国“清洁印度调查”评选中荣获本邦第一名",
    "summary_zh": "注：照片将随报告一同发布",
    "place_zh": "印度钦奈"
-  },
-  {
-   "id": "265a6f7bd09b58fe",
-   "title": "US, Israel-Iran War Live Updates: Middle East Tensed, Iran Retaliates And Mojtaba Khamenei's Fate Unknown",
-   "summary": "US, Israel Strikes On Iran LIVE Updates: Iranian state media also reported explosions across the country, including in the capital, Tehran, amid heightened tensions between Iran and the US.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168#publisher=newsstand",
-   "published_at": "2027-01-02T10:03:09Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Iran",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 32.4,
-   "lon": 53.7,
-   "title_zh": "美、以、伊朗战争实时动态：中东局势紧张，伊朗展开报复，穆贾塔巴·哈梅内伊的命运仍不明朗",
-   "summary_zh": "美以对伊朗发动打击行动实时动态：伊朗官方媒体也报道称，全国各地发生爆炸，首都德黑兰亦在内；此时伊朗与美国之间的紧张局势正进一步升级。",
-   "place_zh": "伊朗"
   },
   {
    "id": "c041887b05686f02",
@@ -3172,46 +3452,6 @@
    "place_zh": "韩国"
   },
   {
-   "id": "081a550bbe3a14e1",
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-   "source": "BBC",
-   "channel": "Politics",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2027-01-02T09:57:02Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United Kingdom",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 54.0,
-   "lon": -2.5,
-   "title_zh": "10号府表示，伯纳姆在与特朗普的通话中呼吁寻求对伊朗采取打击行动的替代方案",
-   "summary_zh": "BBC新闻获悉，美国于周五晚间发动的打击行动并未使用英国基地。",
-   "place_zh": "英国"
-  },
-  {
-   "id": "2d81e45791dfa708",
-   "title": "Aparna pushes boundaries of Telugu avadhanam",
-   "summary": "Sahasravadhanam showcases her command of classical metres and spontaneous poetry",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/cities/Vijayawada/aparna-pushes-boundaries-of-telugu-avadhanam/article71882758.ece",
-   "published_at": "2027-01-02T09:56:55Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "阿帕尔娜拓展泰卢固语诗歌创作的边界",
-   "summary_zh": "《萨哈斯拉瓦达汉姆》展现了她对古典诗律的娴熟驾驭，以及即兴创作诗歌的能力",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "b480f3b98b22922e",
    "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
    "summary": "British leader reiterated need for ‘meaningful diplomacy’ in call with US president, Downing Street spokesperson says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telep",
@@ -3234,7 +3474,7 @@
   {
    "id": "e33e6041a393943e",
    "title": "Incoming Baptist University president pledges open dialogue and transparency",
-   "summary": "Hong Kong’s Baptist University’s incoming president has pledged to keep his door open and maintain dialogue with stakeholders to avoid any perception that decisions are made behind closed doors. Francis Chan Ka-leung, the university’s next president and vice-chancellor, made the ",
+   "summary": "The incoming head of Hong Kong’s Baptist University has pledged to keep his door open and maintain dialogue with stakeholders to avoid any perception that decisions are made behind closed doors. Francis Chan Ka-leung, the institution’s next president and vice-chancellor, made the",
    "source": "SCMP",
    "channel": "China",
    "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380124/incoming-baptist-university-president-pledges-open-dialogue-and-transparency",
@@ -3248,7 +3488,7 @@
    "lat": 22.3,
    "lon": 114.2,
    "title_zh": "即将上任的浸会大学校长承诺公开对话和透明度",
-   "summary_zh": "香港浸会大学即将上任的校长承诺将敞开大门，并与利益相关者保持对话，以避免给人留下决策是闭门做出的印象。该大学的下一任校长陈家良",
+   "summary_zh": "香港浸会大学新任校长已承诺保持开放姿态，并与各利益相关方持续对话，以避免产生“决策是在闭门之后作出”的印象。该校下一任校长兼副校长陈嘉亮作出了上述承诺。",
    "place_zh": "香港"
   },
   {
@@ -3727,8 +3967,8 @@
    "region": "亚洲",
    "lat": 28.6,
    "lon": 77.2,
-   "summary_zh": "“前往阿联酋庆祝新年的印度公民撤离工作将优先处理”：莫迪总理主持关于西亚地区危机的重要会议",
    "title_zh": "莫迪总理主持中国化学会会议，讨论西亚地区冲突问题；撤离在阿联酋过年的印度公民被列为优先事项",
+   "summary_zh": "“前往阿联酋庆祝新年的印度公民撤离工作将优先处理”：莫迪总理主持关于西亚地区危机的重要会议",
    "place_zh": "印度，新德里"
   },
   {
@@ -3830,26 +4070,6 @@
    "title_zh": "据彭博新闻社报道，印度尼西亚总统普拉博沃计划访问印度雷兰斯炼油厂",
    "summary_zh": "预计印度尼西亚总统将于1月下半旬访问印度。",
    "place_zh": "印度尼西亚"
-  },
-  {
-   "id": "790c2b9c074f1a9f",
-   "title": "US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks",
-   "summary": "Air raid sirens rang throughout the night in Israel and across the Gulf region as Iran retaliated, with one person killed in Dubai by the debris of an intercepted projectile, as the US-Israeli conflict with Iran continued to be felt well beyond their borders.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand",
-   "published_at": "2027-01-02T09:20:32Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Saudi Arabia",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 24.6,
-   "lon": 45.1,
-   "title_zh": "伊朗无人机袭击后，美国驻伊拉克和沙特阿拉伯大使馆发生火灾",
-   "summary_zh": "以色列全境及整个海湾地区在整个夜间持续响起空袭警报；伊朗随即展开报复行动。在迪拜，一名人员因被拦截的弹道飞行器碎片击中而丧生。与此同时，美以与伊朗之间的冲突影响已远远超出两国边境，持续显现。",
-   "place_zh": "沙特阿拉伯"
   },
   {
    "id": "986e19f849af1735",
@@ -4276,7 +4496,7 @@
   },
   {
    "id": "8fce04e01bec6006",
-   "title": "US embassy in Riyadh, Qatar hit as Iran ups retaliation following fresh strikes by Trump, Israel",
+   "title": "Riyadh, Doha among US embassies across West Asia targeted by Iran retaliation",
    "summary": "The US embassy in Riyadh was reportedly hit in an attack as Iran vowed retaliation after President Donald Trump, with Israel, resumed strikes against Tehran.",
    "source": "Hindustan Times",
    "channel": "World",
@@ -4291,7 +4511,7 @@
    "lat": 31.0,
    "lon": 34.9,
    "summary_zh": "据报道，利雅得美国大使馆遭袭；伊朗则誓言将采取报复行动，此前美国总统唐纳德·特朗普与以色列重新启动了对德黑兰的打击行动。",
-   "title_zh": "在特朗普与以色列发动新一轮袭击后，伊朗加大报复力度，卡塔尔利雅得美国大使馆遭袭",
+   "title_zh": "利雅得、多哈等美国驻外大使馆位于伊朗报复行动的目标区域——该区域涵盖整个 West Asia",
    "place_zh": "以色列"
   },
   {
@@ -4472,26 +4692,6 @@
    "lon": 53.7,
    "title_zh": "伊朗或会尝试对美国目标发动化学武器攻击，但情报显示目前尚未发现迫在眉睫的威胁：报道",
    "summary_zh": "据称，美国情报部门表示伊朗已研究过化学制剂，包括卡芬太尼，同时也在探索利用无人机或导弹进行投送的可能性。",
-   "place_zh": "伊朗"
-  },
-  {
-   "id": "c3287d6466e8056b",
-   "title": "Air travel disrupted across the Middle East after renewed US-Iran hostilities",
-   "summary": "Airspace was closed, flights cancelled as Iran launched retaliatory strikes in the Middle East.",
-   "source": "The Straits Times",
-   "channel": "World",
-   "url": "https://www.straitstimes.com/world/middle-east/air-travel-disrupted-across-the-middle-east-after-renewed-us-iran-hostilities",
-   "published_at": "2027-01-02T08:40:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Iran",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 32.4,
-   "lon": 53.7,
-   "title_zh": "美伊敌对关系再度升级后，中东地区航空运输全面陷入中断",
-   "summary_zh": "随着伊朗在中东地区发动报复性打击，领空关闭，航班取消。",
    "place_zh": "伊朗"
   },
   {
@@ -6245,26 +6445,6 @@
    "place_zh": "美国华盛顿"
   },
   {
-   "id": "30e664a69108dc5e",
-   "title": "Trump wants all of Latin America to do as he says",
-   "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
-   "source": "Al Jazeera",
-   "channel": "All",
-   "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
-   "published_at": "2027-01-02T06:55:13Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "United States",
-   "place_precision": "country",
-   "region": "北美",
-   "lat": 39.8,
-   "lon": -98.6,
-   "title_zh": "特朗普希望整个拉丁美洲都听从他的指令",
-   "summary_zh": "对古巴实施轰炸，是美国试图强化其两百年前以来所秉持的美洲霸权愿景的最新举措。",
-   "place_zh": "美国"
-  },
-  {
    "id": "f536e1eda3740eea",
    "title": "US-Israeli fresh strikes on Iran fuel fears of $100 oil",
    "summary": "U.S. and Israeli airstrikes on Iran have heightened fears of a wider regional conflict, threatening to disrupt global oil supplies and push crude prices toward $100 a barrel as mar...",
@@ -6325,26 +6505,6 @@
    "place_zh": "以色列"
   },
   {
-   "id": "a6d28ebff5929884",
-   "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
-   "summary": "The Prime Minister disbursed employment incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece",
-   "published_at": "2027-01-02T06:52:57Z",
-   "category": "经济",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "India",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 21.1,
-   "lon": 78.4,
-   "title_zh": "印度的贸易协议意味着海外市场机遇、国内就业机会：莫迪总理",
-   "summary_zh": "总理根据“总理促进就业计划”（PM- VBRY）发放了总额约3,900亿卢比的就业激励资金",
-   "place_zh": "印度"
-  },
-  {
    "id": "2c8ab7f2b27e1c8c",
    "title": "Turbulent times for farming and environment - but what's ahead?",
    "summary": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
@@ -6363,26 +6523,6 @@
    "title_zh": "农业与环境领域正经历动荡时期——但未来将如何发展？",
    "summary_zh": "在经历了一段充满考验的一年后，部分相关行业人士对2027年表达了各自的期望与展望。",
    "place_zh": "英国伦敦"
-  },
-  {
-   "id": "b5cc1479a5c71cc7",
-   "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
-   "summary": "A review by Reuters of corporate records showed Chinese chipmakers were relying heavily on foreign machinery and technical expertise, exposing a vulnerability in Beijing’s semiconductor self-sufficiency drive",
-   "source": "The Hindu",
-   "channel": "International",
-   "url": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
-   "published_at": "2027-01-02T06:50:11Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Beijing, China",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 39.9,
-   "lon": 116.4,
-   "title_zh": "美国在英伟达丑闻之后限制中国获取人工智能芯片",
-   "summary_zh": "路透社对企业记录进行的审查显示，中国芯片制造商在很大程度上依赖外国设备及专业技术，这一事实揭示了北京在推动半导体自给自足进程中存在的薄弱环节",
-   "place_zh": "中国北京"
   },
   {
    "id": "7caee7dcacfdcd1c",
@@ -6505,26 +6645,6 @@
    "place_zh": "马来西亚"
   },
   {
-   "id": "b8084f828e3a8ae8",
-   "title": "DVAC books six prison officials for alleged ₹8.8-lakh embezzlement at Puzhal prison",
-   "summary": "The prison officials have been accused of misappropriating funds by manipulating records relating to the procurement of essential commodities for inmates",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/dvac-books-six-prison-officials-for-alleged-88-lakh-embezzlement-at-puzhal-prison/article71882786.ece",
-   "published_at": "2027-01-02T06:43:00Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Chennai, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 13.1,
-   "lon": 80.3,
-   "title_zh": "DVAC 法院对六名监狱官员提起诉讼，指控其涉嫌在普扎尔监狱挪用88万卢比",
-   "summary_zh": "这些监狱官员被指控通过篡改与囚犯必需品采购相关的记录，非法侵吞资金",
-   "place_zh": "印度钦奈"
-  },
-  {
    "id": "521d24b2721a2bbb",
    "title": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable",
    "summary": "In increasingly polarised world, Scott Green argues ‘policing without fear’ involves deeper understanding of communities One of Britain’s most senior chief constables has said officers must talk to people labelled “extremists” as they try to police an increasingly polarised socie",
@@ -6543,26 +6663,6 @@
    "title_zh": "西米德兰兹地区警察局局长表示，警方必须与那些被贴上“极端主义者”标签的人进行对话",
    "summary_zh": "在日益两极分化的世界中，斯科特·格林指出，“无惧的警务行动”需要对社区有更深入的理解。英国最高级别的警察局局长之一表示，警员必须与那些被贴上“极端主义者”标签的人进行对话，因为警方正致力于应对一个日益两极分化的社会",
    "place_zh": "英国"
-  },
-  {
-   "id": "108039d8c4b821c6",
-   "title": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
-   "summary": "Rohit Pawar criticised the BJP-led governments at the Centre and in Maharashtra over their handling of farmers' distress, drought, women's microfinance debt and problems faced by shepherds, fishermen, students and youth",
-   "source": "The Hindu",
-   "channel": "National",
-   "url": "https://www.thehindu.com/news/national/maharashtra/no-third-front-or-new-party-will-remain-aligned-with-congress-ideology-rohit-pawar/article71882797.ece",
-   "published_at": "2027-01-02T06:39:05Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Maharashtra, India",
-   "place_precision": "city",
-   "region": "亚洲",
-   "lat": 19.7,
-   "lon": 75.7,
-   "title_zh": "不会另立第三阵营，也不会组建新政党；将继续坚持与国大党意识形态保持一致：罗希特·帕瓦尔",
-   "summary_zh": "罗希特·帕瓦尔批评由印度人民党领导的中央政府及马哈拉施特拉邦政府，指责其在应对农民困境、干旱问题、女性微型金融债务问题，以及牧民、渔民、学生和青年所面临的问题方面处理不力",
-   "place_zh": "印度马哈拉施特拉邦"
   },
   {
    "id": "722128d597ed73a6",
@@ -6850,7 +6950,7 @@
   {
    "id": "684e6632542ac986",
    "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
-   "summary": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. West Texas Intermediate crude futures surged near",
+   "summary": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. While regular oil markets were closed for the New",
    "source": "SCMP",
    "channel": "China",
    "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
@@ -6864,7 +6964,7 @@
    "lat": 31.0,
    "lon": 34.9,
    "title_zh": "局势升级“颠覆市场预期”：美国对伊朗再次发动打击后，油价飙升，比特币暴跌",
-   "summary_zh": "2027年初，美国与以色列对伊朗再次发动打击后，全球油价大幅上涨，比特币则急剧下跌；这一事件对能源类资产及风险资产造成了冲击。尽管观察人士表示，此次事件对中国经济的总体影响可能仍将有限，但市场反应依然剧烈。西德克萨斯中间原油期货价格大幅攀升，接近",
+   "summary_zh": "2027年初，美国与以色列对伊朗发动新一轮打击后，全球油价飙升，比特币价格暴跌；能源类资产与风险类资产均受冲击，尽管观察人士表示，此次行动对中国经济的总体影响很可能仍将有限。常规石油市场因新年期间休市而关闭",
    "place_zh": "以色列"
   },
   {
@@ -7154,26 +7254,6 @@
    "title_zh": "戴维·米利班德警告称，2027年的世界将面临“危险”的局面，因为“实际上没有人真正掌权”",
    "summary_zh": "这位前外交大臣表示：“一个没有警察的世界将是一个极其危险的世界”，并以美国对古巴的打击行动以及俄罗斯入侵乌克兰为例。",
    "place_zh": "乌克兰"
-  },
-  {
-   "id": "29202894240956c5",
-   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-   "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
-   "source": "Al Jazeera",
-   "channel": "All",
-   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-   "published_at": "2027-01-02T06:01:19Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "title_zh": "民主党人承诺将在国会推动行动，反对美以两国对伊朗发动的新一轮攻击",
-   "summary_zh": "众议员卡纳和冈萨雷斯—托雷斯将提出弹劾条款；国会正考虑阻挠战争资金的拨付。",
-   "place_zh": "以色列"
   },
   {
    "id": "40dc80f21781a70b",
@@ -7736,29 +7816,6 @@
    "place_zh": "古巴"
   },
   {
-   "id": "728649f19755edf7",
-   "title": "US Drops 'Mother Of All Bombs' On Iran, Trump Says Mojtaba May Be Dead",
-   "summary": "The US and Israel said they targeted Iran's nuclear and other military sites in fresh strikes.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/us-israel-iran-war-iran-vows-to-bring-us-israel-to-their-knees-after-new-strikes-12540294#publisher=newsstand",
-   "published_at": "2027-01-02T05:47:04Z",
-   "category": "社会",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Israel",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 31.0,
-   "lon": 34.9,
-   "also_sources": [
-    "SMH"
-   ],
-   "title_zh": "特朗普称美国对伊朗投下“史上最强炸弹”；莫赫塔巴可能已身亡",
-   "summary_zh": "美国和以色列表示，在此次新的空袭中，他们对伊朗的核设施及其他军事目标实施了打击。",
-   "place_zh": "以色列"
-  },
-  {
    "id": "64e139e3a78dd58f",
    "title": "Uruguay floods leave nearly 2,900 displaced and two dead",
    "summary": "Heavy rain and storms in recent days have left 2,879 people displaced from their homes in six of Uruguay's departments, according to the latest report from the National Emergency System (Sinae), with data as of 1 January. Wednesday's rains also left two people dead in Salto.",
@@ -7777,26 +7834,6 @@
    "title_zh": "乌拉圭洪灾导致近2,900人流离失所，两人死亡",
    "summary_zh": "据国家应急系统（Sinae）最新报告，近日强降雨和风暴导致乌拉圭六个省共有2,879人被迫离开家园。该数据截至1月1日。周三的降雨还导致萨尔托有两人死亡。",
    "place_zh": "乌拉圭"
-  },
-  {
-   "id": "fb5ee305f22d8994",
-   "title": "Sam Altman Welcomes Third Child, Shares Christmas Family Photo",
-   "summary": "Altman shared a family photo on Instagram showing them in matching Christmas pajamas watching the film Home Alone.",
-   "source": "NDTV",
-   "channel": "World",
-   "url": "https://www.ndtv.com/world-news/sam-altman-announces-birth-of-third-child-with-christmas-family-photo-12540780#publisher=newsstand",
-   "published_at": "2027-01-02T05:42:45Z",
-   "category": "市场",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New Delhi, India",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 28.6,
-   "lon": 77.2,
-   "title_zh": "萨姆·阿尔特曼迎来第三个孩子，并分享圣诞家庭照片",
-   "summary_zh": "阿尔特曼在Instagram上分享了一张家庭照片：全家穿着配套的圣诞睡衣，正在观看电影《小鬼当家》。",
-   "place_zh": "印度，新德里"
   },
   {
    "id": "72c1911ea285f811",
@@ -8888,6 +8925,30 @@
    "place_zh": "美国华盛顿"
   },
   {
+   "id": "cbb5d7a967824a33",
+   "title": "US drops 'mother of all bombs' on Iran",
+   "summary": "The USA says it has dropped the 'mother of all bombs' on Iran.",
+   "source": "SMH",
+   "channel": "World",
+   "url": "https://www.smh.com.au/world/us-drops-mother-of-all-bombs-on-iran-20270102-p61prd.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+   "published_at": "2027-01-02T03:46:40Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Iran",
+   "place_precision": "country",
+   "region": "中东",
+   "lat": 32.4,
+   "lon": 53.7,
+   "also_sources": [
+    "The Hill",
+    "ABC Australia"
+   ],
+   "title_zh": "美国向伊朗投下“最强大的炸弹”",
+   "summary_zh": "美国表示已向伊朗投下“最强大的炸弹”。",
+   "place_zh": "伊朗"
+  },
+  {
    "id": "8cb67688e264b823",
    "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
    "summary": "India’s two largest carriers, IndiGo and Air India Ltd., reported disruptions to international flights Saturday as renewed hostilities in the Middle East raised concerns over the safety of millions of Indians living in the region and the country’s energy security.",
@@ -9068,26 +9129,6 @@
    "place_zh": "美国佐治亚州"
   },
   {
-   "id": "c39a5c29588744ef",
-   "title": "Brad Paisley and his wife once took their children to volunteer at a free grocery store",
-   "summary": "At The Store, Brad Paisley and Kimberly Williams-Paisley turned a response to hunger into year-round community care. The Nashville referral-based grocery, opened in March 2020 after the couple volunteered with their children, gives families choice over fresh food and access to co",
-   "source": "Times of India",
-   "channel": "World",
-   "url": "https://timesofindia.indiatimes.com/world/us/brad-paisley-and-his-wife-once-took-their-children-to-volunteer-at-a-free-grocery-store-in-california-the-idea-grew-into-a-nashville-charity-that-has-brought-christmas-gifts-to-1147-children-this-year/articleshow/137197362.cms",
-   "published_at": "2027-01-02T03:31:21Z",
-   "category": "政治",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Nashville, USA",
-   "place_precision": "city",
-   "region": "北美",
-   "lat": 36.2,
-   "lon": -86.8,
-   "title_zh": "布拉德·佩斯利与妻子曾带孩子前往一家免费食品超市，参与志愿服务",
-   "summary_zh": "在这家超市里，布拉德·佩斯利与金伯利·威廉姆斯·佩斯利将对饥饿问题的回应转化为全年持续开展的社区关怀服务。这家位于纳什维尔、以转诊服务为基础的杂货店于2020年3月开业。此前，这对夫妇曾与子女一同参与志愿服务。该店为家庭提供了选择新鲜食品的渠道，并使其能够获得……",
-   "place_zh": "美国纳什维尔"
-  },
-  {
    "id": "f3e1979d26a238ea",
    "title": "Eyewitness footage captures smoke and explosion in northeastern Iran",
    "summary": "An eyewitness captured smoke rising into the night sky followed by an explosion in the Iranian city of Mashhad on Saturday as the U.S. and Israel struck targets in the country.",
@@ -9225,26 +9266,6 @@
    "lon": 53.7,
    "title_zh": "据报道，伊朗各地均发生爆炸。",
    "summary_zh": "",
-   "place_zh": "伊朗"
-  },
-  {
-   "id": "2c42d1f615b40870",
-   "title": "US military drops ‘Mother of All Bombs’ for first time against Iran",
-   "summary": "The U.S. military dropped the so-called “Mother of All Bombs” — the U.S.’s largest non-nuclear bomb — on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC), the U.S. Central Command (Centcom) said late Friday. This is the first time the U.S. has used the GBU-4",
-   "source": "The Hill",
-   "channel": "News",
-   "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/",
-   "published_at": "2027-01-02T03:20:02Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Iran",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 32.4,
-   "lon": 53.7,
-   "title_zh": "美军首次对伊朗使用“最强大的炸弹”",
-   "summary_zh": "美国中央司令部（Centcom）于周五晚间表示，美军已向伊朗一座岛屿投放了所谓的“最强大的炸弹”——这是美国威力最大的非核炸弹。该岛屿由伊斯兰革命卫队（IRGC）使用。这是美国首次使用 GBU -4炸弹。",
    "place_zh": "伊朗"
   },
   {
@@ -11343,7 +11364,7 @@
   },
   {
    "id": "3322906c0a0ac767",
-   "title": "Iran war news LIVE: Israel targets Natanz in fresh strikes; mystery over Mojtaba Khamenei’s fate",
+   "title": "Iran war news LIVE: Israel targets Natanz nuclear facility in fresh strikes; mystery over Mojtaba Khamenei’s fate",
    "summary": "Iran war news LIVE: After renewed strikes, Iran rejected US claims of Tehran developing chemical weapons and plotting to assasinate American figures. A top Iranian official also told CNN that the strikes were carried out to ‘divert attention’ from Trump administration's 'failures",
    "source": "Hindustan Times",
    "channel": "World",
@@ -11358,7 +11379,7 @@
    "lat": 32.4,
    "lon": 53.7,
    "summary_zh": "伊朗战争新闻实时报道：在新一轮打击行动之后，伊朗驳斥了美国关于德黑兰正在研发化学武器，并策划暗杀美国要人的指控。一位伊朗高级官员还向CNN表示，此次打击行动旨在“转移注意力”，以掩盖特朗普政府的“失败”",
-   "title_zh": "伊朗战争新闻实时报道：以色列在新一轮打击行动中 targeting 纳坦兹；莫贾塔巴·哈梅内伊的命运仍成谜",
+   "title_zh": "伊朗战争新闻实时报道：以色列在新一轮打击中锁定纳坦兹核设施；莫赫塔巴·哈梅内伊的命运仍成谜",
    "place_zh": "伊朗"
   },
   {
@@ -11945,6 +11966,26 @@
    "place_zh": "霍尔木兹海峡"
   },
   {
+   "id": "3b7cf184d3342e2d",
+   "title": "U.S. and Israel launch major new attacks on Iran",
+   "summary": "President Trump says the United States launched a major new attack on Iran. Israel’s military says it joined the U.S. in conducting the strikes, as sirens were heard throughout that country. NBC News’ Gabe Gutierrez & Matt Bradley report.",
+   "source": "NBC News",
+   "channel": "News",
+   "url": "https://www.nbcnews.com/nightly-news/video/u-s-and-israel-launch-major-new-attacks-on-iran-276183621503",
+   "published_at": "2027-01-02T00:14:51Z",
+   "category": "政治",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "United States",
+   "place_precision": "country",
+   "region": "北美",
+   "lat": 39.8,
+   "lon": -98.6,
+   "title_zh": "美国与以色列对伊朗发动大规模新攻势",
+   "summary_zh": "特朗普总统表示，美国对伊朗发动了大规模新攻势。以色列军方表示，以色列已与美国共同实施此次打击；整个以色列境内均传来了警报声。NBC新闻记者加布·古蒂埃雷斯与马特·布拉德利带来报道。",
+   "place_zh": "美国"
+  },
+  {
    "id": "f9c865cc52e75288",
    "title": "NISA program for children to promote early asset building",
    "summary": "The tax-exemption system for small-lot investments is expected to help prepare funds for children's education and future planning.",
@@ -12080,8 +12121,8 @@
    "region": "大洋洲",
    "lat": -31.9,
    "lon": 115.9,
-   "summary_zh": "这座城市正经历今夏最炎热的一天。12月刚刚过去，便很快让西澳大利亚州居民意识到这个季节的强度究竟如何——读者拍摄的照片正生动地讲述着这一故事。",
    "title_zh": "珀斯以44.6℃的高温打破一月纪录；夏季在西澳大利亚州展现极端气候下的生活面貌",
+   "summary_zh": "这座城市正经历今夏最炎热的一天。12月刚刚过去，便很快让西澳大利亚州居民意识到这个季节的强度究竟如何——读者拍摄的照片正生动地讲述着这一故事。",
    "place_zh": "澳大利亚珀斯"
   },
   {
@@ -12509,26 +12550,6 @@
    "title_zh": "从河马菲奥娜到猴子潘奇：回顾2026年的动物世界",
    "summary_zh": "从因在早产后成功存活而广受关注的河马菲奥娜，到走红网络的日本猕猴潘奇——2026年，我们失去了几只令人难忘的动物。CBS新闻的朱丽叶特·古德里奇回忆起他们，以及那些至今仍与我们同在的人。",
    "place_zh": "日本"
-  },
-  {
-   "id": "06c8fd7a61d1a31d",
-   "title": "Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'",
-   "summary": "Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.",
-   "source": "ABC Australia",
-   "channel": "Just In",
-   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-   "published_at": "2027-01-01T23:08:27Z",
-   "category": "冲突",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Iran",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 32.4,
-   "lon": 53.7,
-   "title_zh": "实时报道：美国投下“史上最强炸弹”后，伊朗警告将采取“毁灭性”回应",
-   "summary_zh": "伊朗新闻来源称，在伊朗首都德黑兰以及马什哈德均听到了爆炸声。",
-   "place_zh": "伊朗"
   },
   {
    "id": "9b2e9d6a0d05a4ec",
@@ -14465,8 +14486,8 @@
    "region": "亚洲",
    "lat": 34.1,
    "lon": 74.8,
-   "summary_zh": "克什米尔正遭遇半个世纪以来最严重的冬季风暴之一。",
    "title_zh": "印度克什米尔地区雪崩遇难人数上升至74人",
+   "summary_zh": "克什米尔正遭遇半个世纪以来最严重的冬季风暴之一。",
    "place_zh": "克什米尔"
   },
   {
@@ -15072,9 +15093,6 @@
    "region": "欧洲",
    "lat": 46.8,
    "lon": 8.2,
-   "also_sources": [
-    "ABC News"
-   ],
    "title_zh": "悼念者齐聚一堂，纪念瑞士滑雪度假村夜店火灾一周年：这场灾难性火灾已造成多人丧生",
    "summary_zh": "在2026年伊始不到90分钟时，一场火灾突然爆发，导致41人死亡、115人受伤",
    "place_zh": "瑞士"
@@ -17440,26 +17458,6 @@
    "place_zh": "美国"
   },
   {
-   "id": "854d872cf6c8c235",
-   "title": "Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag?",
-   "summary": "It was a fast-moving year for agentic AI development. In December, OpenAI rolled out Skydive, which allows you to control your computer with your voice. Panic World co-host Ryan Broderick Ryan Broderick and longtime technology journalist Katie Notopoulos join Max Chafkin on the E",
-   "source": "Bloomberg",
-   "channel": "Technology",
-   "url": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
-   "published_at": "2027-01-01T11:47:01Z",
-   "category": "科技",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "New York, USA",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 40.7,
-   "lon": -74.0,
-   "title_zh": "人人都在关注：OpenAI的Skydive是否物有所值？",
-   "summary_zh": "今年是代理式人工智能发展的快速推进之年。12月，OpenAI推出了Skydive，该技术可让你通过语音控制电脑。《Panic World》联合主持人瑞安·布罗德里克与资深科技记者凯蒂·诺托普洛斯，将与马克斯·查夫金一同参与E",
-   "place_zh": "美国纽约"
-  },
-  {
    "id": "df694b2197bf82c2",
    "title": "New Year's Eve: How the world ushered in 2027",
    "summary": "From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe.",
@@ -18120,26 +18118,6 @@
    "place_zh": "巴西"
   },
   {
-   "id": "83f76ee20e39224d",
-   "title": "New Year travellers stuck for over 10 hours as Cathay flight from Taipei delayed",
-   "summary": "A Cathay Pacific Airways flight from Taipei to Hong Kong was delayed by more than 10 hours on Friday due to a technical issue, frustrating passengers travelling for the New Year holiday. Flight CX407, operated by a Boeing 777-300, was scheduled to leave Taiwan Taoyuan Internation",
-   "source": "SCMP",
-   "channel": "China",
-   "url": "https://www.scmp.com/news/hong-kong/transport/article/3380071/new-year-travellers-stuck-over-10-hours-cathay-flight-taipei-delayed",
-   "published_at": "2027-01-01T10:02:43Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Hong Kong",
-   "place_precision": "country",
-   "region": "亚洲",
-   "lat": 22.3,
-   "lon": 114.2,
-   "title_zh": "新年出行旅客滞留逾10小时：国泰航空台北航班延误",
-   "summary_zh": "国泰航空一架从台北飞往香港的航班于周五因技术故障延误了10个多小时，令正在前往度假的乘客感到颇为沮丧。CX407航班由波音777-300执飞，原定从台湾桃园国际机场起飞……",
-   "place_zh": "香港"
-  },
-  {
    "id": "a7c2951cc233b52c",
    "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
    "summary": "Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds Once again, the Young Country Diary series is open for submissions! Every three months we ask you to send us an article written by a child",
@@ -18484,26 +18462,6 @@
    "title_zh": "如今终止订阅已变得更加便捷——以下是具体操作方法",
    "summary_zh": "企业必须在续费付款到期时及时通知客户，以便客户有足够时间决定是否终止合同。",
    "place_zh": "英国伦敦"
-  },
-  {
-   "id": "b640e4d3c605825d",
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "summary": "Russia and Ukraine have started a 48-hour ceasefire to mark New Year's and exchanged 700 prisoners of war",
-   "source": "ABC News",
-   "channel": "International",
-   "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
-   "published_at": "2027-01-01T08:58:20Z",
-   "category": "冲突",
-   "importance": 3,
-   "expiry_minutes": 360,
-   "place": "Ukraine",
-   "place_precision": "country",
-   "region": "欧洲",
-   "lat": 48.4,
-   "lon": 31.2,
-   "title_zh": "俄罗斯与乌克兰启动为期两天的新年停火协议，双方预计将互换更多战俘",
-   "summary_zh": "俄罗斯与乌克兰已启动为期48小时的停火协议，以庆祝新年，并已互换700名战俘",
-   "place_zh": "乌克兰"
   },
   {
    "id": "7c2c453eeb367a2a",
@@ -19089,26 +19047,6 @@
    "place_zh": "英国伦敦"
   },
   {
-   "id": "eff318c0a8712583",
-   "title": "UN peacekeepers' nearly 50-year mandate in Lebanon is ending, and other Mideast news",
-   "summary": "The nearly 50-year mandate of the U.N. peacekeeping force in southern Lebanon is ending with the last day of the year",
-   "source": "ABC News",
-   "channel": "International",
-   "url": "https://abcnews.com/International/wireStory/peacekeepers-50-year-mandate-lebanon-ending-mideast-news-139278281",
-   "published_at": "2027-01-01T06:58:35Z",
-   "category": "社会",
-   "importance": 2,
-   "expiry_minutes": 240,
-   "place": "Lebanon",
-   "place_precision": "country",
-   "region": "中东",
-   "lat": 33.9,
-   "lon": 35.9,
-   "title_zh": "联合国维和部队在黎巴嫩的维和任务即将于今年年底结束，任期近50年；此外还有其他中东地区新闻",
-   "summary_zh": "联合国维和部队在黎巴嫩南部的维和任务即将于今年最后一天结束，任期近50年",
-   "place_zh": "黎巴嫩"
-  },
-  {
    "id": "f3cdc41a0ae1ce54",
    "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
    "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia a",
@@ -19287,6 +19225,26 @@
    "title_zh": "看看全球最大的城市是如何迎接新年的",
    "summary_zh": "从北京到柏林，从伦敦到洛杉矶，世界各地的庆祝者以烟花迎接2027年；而在乌克兰和俄罗斯，新年伊始则迎来了停火。",
    "place_zh": "美国洛杉矶"
+  },
+  {
+   "id": "99eaf603f4ebe506",
+   "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+   "summary": "The avalanche struck likely several days before it was reported, burying homes and cutting off all communication.",
+   "source": "The Straits Times",
+   "channel": "Asia",
+   "url": "https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing",
+   "published_at": "2027-01-01T06:13:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "Kashmir",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 34.1,
+   "lon": 74.8,
+   "title_zh": "雪崩掩埋克什米尔一处村庄，至少65人遇难；救援人员正在搜寻幸存者",
+   "summary_zh": "此次雪崩很可能在事发数日后才被报告；雪崩掩埋了房屋，并切断了所有通信联络。",
+   "place_zh": "克什米尔"
   },
   {
    "id": "8740115e53d8d552",
@@ -20675,6 +20633,66 @@
    "place_zh": "新西兰惠灵顿"
   },
   {
+   "id": "7f8910194c3338c9",
+   "title": "France’s passport and ID portal goes dark after hackers breach system, steal personal data",
+   "summary": "PARIS, Jan 1 — France’s website for processing ID cards, passports and driving licences has been suspended after it was...",
+   "source": "Malay Mail",
+   "channel": "World",
+   "url": "https://www.malaymail.com/news/world/2027/01/01/frances-passport-and-id-portal-goes-dark-after-hackers-breach-system-steal-personal-data/249140",
+   "published_at": "2027-01-01T00:55:00Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "France",
+   "place_precision": "country",
+   "region": "欧洲",
+   "lat": 46.6,
+   "lon": 2.5,
+   "title_zh": "法国护照与身份证件服务平台遭黑客入侵，个人数据被盗，服务一度中断",
+   "summary_zh": "巴黎，1月1日——法国用于办理身份证、护照和驾驶执照的官方网站已暂停服务，此前该网站……",
+   "place_zh": "法国"
+  },
+  {
+   "id": "92069f273e256be8",
+   "title": "(LEAD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+   "summary": "SEOUL, Jan. 1 (Yonhap) -- South Korea's exports more than doubled from a year ea...",
+   "source": "Yonhap",
+   "channel": "News",
+   "url": "https://en.yna.co.kr/view/AEN20270101001451320",
+   "published_at": "2027-01-01T00:47:58Z",
+   "category": "经济",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "South Korea",
+   "place_precision": "country",
+   "region": "亚洲",
+   "lat": 36.5,
+   "lon": 127.9,
+   "summary_zh": "首尔，1月1日（韩联社）——韩国出口额较一年前增长了逾一倍……",
+   "title_zh": "（头条）12月韩国月度出口额达1413亿美元，创下芯片销售纪录",
+   "place_zh": "韩国"
+  },
+  {
+   "id": "eff10f3f4c3c9aa3",
+   "title": "South Africans turn to drones to help tackle sky-high crime rate",
+   "summary": "South Africa has one of the world's highest crime rates - now security firms are taking to the skies to try and curb it.",
+   "source": "BBC",
+   "channel": "Africa",
+   "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T00:38:44Z",
+   "category": "社会",
+   "importance": 2,
+   "expiry_minutes": 240,
+   "place": "South Africa",
+   "place_precision": "country",
+   "region": "非洲",
+   "lat": -29.0,
+   "lon": 25.0,
+   "title_zh": "南非人转而借助无人机，以应对居高不下的犯罪率",
+   "summary_zh": "南非的犯罪率位居全球最高之列——如今，安保公司正将目光投向天空，试图遏制犯罪泛滥。",
+   "place_zh": "南非"
+  },
+  {
    "id": "cd1b8d77979ffac4",
    "title": "At least 65 dead as avalanche buries village in Indian Kashmir",
    "summary": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday when survivors managed to reach a network signal and seek help, Indian authorities said.",
@@ -20693,26 +20711,6 @@
    "title_zh": "印度克什米尔地区一场雪崩掩埋村庄，至少65人遇难",
    "summary_zh": "印度当局表示，在印度克什米尔一个偏远村庄，一场规模巨大的雪崩已造成至少65人遇难。该事件直到周四才被报道——当时幸存者终于接收到网络信号，并得以寻求救援。",
    "place_zh": "克什米尔"
-  },
-  {
-   "id": "4a42096e803c19aa",
-   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-   "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the",
-   "source": "The Guardian",
-   "channel": "Business",
-   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-   "published_at": "2026-12-31T12:00:50Z",
-   "category": "冲突",
-   "importance": 5,
-   "expiry_minutes": 1440,
-   "place": "London, UK",
-   "place_precision": "source",
-   "region": "全球",
-   "lat": 51.5,
-   "lon": -0.1,
-   "title_zh": "她花了30年时间致力于帕塔戈尼亚的自然重野化。克里斯·汤普金斯能否将她的遗产从大型科技企业的入侵中拯救出来？",
-   "summary_zh": "帕塔戈尼亚服装公司的前首席执行官与已故丈夫道格共同投入数百万美元，创建了南美地区的16座国家公园。然而，人工智能时代的到来以及极右翼势力的崛起，正在改变这片土地的面貌。安第斯山脉雪白的山峰近在眼前，仿佛触手可及，但",
-   "place_zh": "英国伦敦"
   }
  ],
  "translation_failures": {
